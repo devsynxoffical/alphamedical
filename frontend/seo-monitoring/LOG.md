@@ -843,3 +843,49 @@ The ADHD and anxiety pages already answer the ADD, history-of-ADHD and F41.9 que
   - secondary claims, proof of timely filing (999/277CA), prevention and CO-29 handling;
   - 6 FAQs.
 - The site now has 91 pages.
+
+## Run #23: 2026-11-29 12:41 UTC (scheduled)
+
+**Deploy:** #68 (7f10063) succeeded and all verify checks passed (404, form healthcheck, crawler check).
+
+**Citation check (warnings)**
+- **404:** the CMS MM8863 PDF I cited in the Modifier 59 article last run. Fixed: replaced with CMS Transmittal 1422 (R1422OTN.pdf), which implemented CR 8863.
+- **403 (bot blocks only, pages exist):** cdc.gov (3), hhs.gov, palmettogba.com, softwareadvice.com.
+
+**Search Console, daily**
+
+| Day | Impr | Clicks | Pos |
+|---|---|---|---|
+| 24 Nov | 490 | 0 | 29.1 |
+| 25 Nov | 419 | 1 | 25.6 |
+| 26 Nov | 423 | 0 | 37.7 |
+| 27 Nov | 447 | 1 | 38.9 |
+| 28 Nov | **497** | 0 | 40.4 (record impressions; may still change) |
+
+**Pages, 23–29 Nov**
+
+| Page | Impr | Clicks | Pos |
+|---|---|---|---|
+| ADHD | 627 | 0 | 29.7 |
+| anxiety | 393 | 0 | 43.7 |
+| void claim | 279 | 2 | **5.4** |
+| rendering vs referring | 243 | 0 | **9.8** (was 12.2, now page 1) |
+| reversal vs recoupment | 165 | 0 | 31.3 |
+| common denial codes | 125 | 0 | 71.4 |
+| paid-claim reversal | 93 | 0 | **8.5** (was 9.6) |
+| autism | 61 | 0 | 27.2 (was 27) |
+| PTSD | 56 | 0 | 26.4 (was 34) |
+| co-109 | 21 | 0 | 38.2 |
+
+**Striking distance, 28 days:** same list as run #22. No cannibalization.
+
+**Changes**
+1. Fixed the dead MM8863 citation (above).
+2. The rendering vs referring article (now page 1) links to the new CMS-1500 guide.
+
+**Published (backlog)**
+- /blog/cms-1500-claim-form-box-by-box-guide, sourced from NUCC 1500 (02/12) instructions, CMS Claims Processing Manual Ch. 26 and X12. It covers:
+  - items 1–13, 14–23, 24A–J and 25–33;
+  - common errors mapped to CO-4, CO-11, CO-16 and CO-18;
+  - 6 FAQs.
+- The site now has 92 pages.

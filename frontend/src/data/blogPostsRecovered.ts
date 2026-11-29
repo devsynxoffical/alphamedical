@@ -286,6 +286,7 @@ export const recoveredPosts: BlogPost[] = [
       'Alpha Medi Assist sets up provider enrollment, credentialing and claim rules so the right NPIs go on every claim.',
     ],
     related: [
+      { label: 'CMS-1500 claim form box-by-box guide', path: '/blog/cms-1500-claim-form-box-by-box-guide' },
       { label: 'Medical credentialing services', path: '/medical-credentialing-service' },
       { label: 'How long does credentialing take?', path: '/blog/how-long-does-medical-credentialing-take' },
       { label: 'Outsourced medical billing services', path: '/medical-billing-services' },

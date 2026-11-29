@@ -6,10 +6,12 @@ import type { BlogPost } from './blogPosts'
 const AMA_CPT = { label: 'AMA: CPT (Current Procedural Terminology)', url: 'https://www.ama-assn.org/practice-management/cpt' }
 const CMS_NCCI = { label: 'CMS: National Correct Coding Initiative (NCCI) edits', url: 'https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits' }
 const CMS_CLM12 = { label: 'CMS: Medicare Claims Processing Manual, Chapter 12 (Physicians/Nonphysician Practitioners)', url: 'https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c12.pdf' }
-const CMS_X_MODS = { label: 'CMS MLN Matters MM8863: Specific modifiers for distinct procedural services (X{EPSU})', url: 'https://www.cms.gov/outreach-and-education/medicare-learning-network-mln/mlnmattersarticles/downloads/mm8863.pdf' }
+const CMS_X_MODS = { label: 'CMS Transmittal 1422 (CR 8863): Specific modifiers for distinct procedural services (X{EPSU})', url: 'https://www.cms.gov/Regulations-and-Guidance/Guidance/Transmittals/downloads/R1422OTN.pdf' }
 const CFR_424_44 = { label: 'eCFR: 42 CFR 424.44, Time limits for filing claims (Medicare)', url: 'https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-424/subpart-C/section-424.44' }
 const CFR_447_45 = { label: 'eCFR: 42 CFR 447.45, Timely claims payment (Medicaid)', url: 'https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-C/part-447/subpart-A/section-447.45' }
 const CMS_CLM01 = { label: 'CMS: Medicare Claims Processing Manual, Chapter 1 (General Billing Requirements)', url: 'https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c01.pdf' }
+const NUCC_1500 = { label: 'NUCC: 1500 Health Insurance Claim Form reference instruction manual', url: 'https://www.nucc.org/index.php/1500-claim-form-mainmenu-35' }
+const CMS_CLM26 = { label: 'CMS: Medicare Claims Processing Manual, Chapter 26 (Completing and Processing Form CMS-1500)', url: 'https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c26.pdf' }
 const X12_CARC = { label: 'X12: Claim Adjustment Reason Codes (CARC)', url: 'https://x12.org/codes/claim-adjustment-reason-codes' }
 
 export const codingPosts: BlogPost[] = [
@@ -370,5 +372,115 @@ export const codingPosts: BlogPost[] = [
       { label: 'Medical billing services', path: '/medical-billing-services' },
     ],
     references: [CFR_424_44, CFR_447_45, CMS_CLM01, X12_CARC],
+  },
+  {
+    slug: 'cms-1500-claim-form-box-by-box-guide',
+    category: 'Claims & A/R',
+    datePublished: '2026-11-29',
+    title: 'CMS-1500 Claim Form: Box-by-Box Guide to Filling It Out Correctly',
+    seoTitle: 'CMS-1500 Claim Form: Box-by-Box Instructions',
+    seoDescription:
+      'How to fill out the CMS-1500 claim form box by box: patient and insured items, referring provider, diagnosis codes, service lines, NPIs and common errors.',
+    excerpt:
+      'What goes in every item of the CMS-1500 (02/12) claim form, from insured ID to billing provider NPI, and the errors that cause rejections and denials.',
+    intro: [
+      'Short answer: the CMS-1500 is the standard paper claim form for professional services billed by physicians, other practitioners and suppliers. Its 33 numbered items (many with lettered sub-items) identify the patient and insurance, the condition and referring provider, each service line with its codes and charges, and the provider who performed the service and the one being paid. The current version is the 1500 (02/12), maintained by the National Uniform Claim Committee (NUCC).',
+      'Most practices submit the electronic equivalent, the ASC X12 837P, but every 837P field maps to a CMS-1500 item, so knowing the form helps you read claims, fix rejections and work denials. This guide walks through each section. Payers can add their own instructions, so always check the payer\'s manual as well.',
+    ],
+    sections: [
+      {
+        heading: 'Items 1 to 13: patient and insured information',
+        bullets: [
+          'Item 1: type of health insurance coverage (Medicare, Medicaid, TRICARE, CHAMPVA, group health plan, FECA black lung or other).',
+          'Item 1a: the insured\'s ID number exactly as it appears on the insurance card. A wrong or outdated ID is one of the most common causes of rejections.',
+          'Items 2, 3 and 5: patient\'s name, date of birth, sex and address.',
+          'Items 4, 6 and 7: insured\'s name, the patient\'s relationship to the insured, and the insured\'s address.',
+          'Item 8: reserved for NUCC use.',
+          'Items 9, 9a and 9d: other insured\'s name, policy or group number, and plan name, when the patient has secondary coverage (9b and 9c are reserved for NUCC use).',
+          'Items 10a to 10c: whether the condition is related to employment, an auto accident (with the state) or another accident. These drive coordination of benefits with workers\' compensation and auto insurers.',
+          'Item 10d: claim codes designated by NUCC, when required by the payer.',
+          'Items 11 to 11d: the insured\'s policy group or FECA number, date of birth and sex, other claim ID, plan name, and whether there is another health benefit plan.',
+          'Item 12: patient\'s or authorized person\'s signature authorizing release of information ("Signature on File" is accepted when a signed form is on file).',
+          'Item 13: insured\'s signature authorizing payment of benefits directly to the provider.',
+        ],
+      },
+      {
+        heading: 'Items 14 to 23: condition, referring provider and claim details',
+        bullets: [
+          'Item 14: date of the current illness, injury or pregnancy, with a qualifier (431 for onset of current symptoms or illness, 484 for last menstrual period).',
+          'Item 15: another date related to the condition, with its qualifier.',
+          'Item 16: dates the patient was unable to work in the current occupation.',
+          'Items 17, 17a and 17b: name of the referring, ordering or supervising provider, with a qualifier (DN referring, DK ordering, DQ supervising), and that provider\'s NPI in 17b. Missing or invalid referring provider information is a frequent cause of denials for services that require a referral or order.',
+          'Item 18: hospitalization dates related to the current services.',
+          'Item 19: additional claim information, as the payer instructs.',
+          'Item 20: whether an outside lab performed purchased services, and the charges.',
+          'Item 21: the ICD indicator (0 for ICD-10-CM) and up to 12 diagnosis codes, lettered A to L, coded to the highest specificity documented.',
+          'Item 22: the resubmission code and original reference number. Use frequency code 7 for a replacement (corrected) claim and 8 to void a claim, with the payer\'s original claim number.',
+          'Item 23: the prior authorization or referral number, CLIA number or other number the payer requires.',
+        ],
+      },
+      {
+        heading: 'Item 24: the service lines',
+        paragraphs: [
+          'The form has six service lines. The unshaded part of each line holds the required data; the shaded part holds supplemental information, such as NDC codes for drugs, when a payer asks for it.',
+        ],
+        bullets: [
+          '24A: dates of service (from and to).',
+          '24B: place of service code, such as 11 for office or 02 and 10 for telehealth.',
+          '24C: emergency indicator, when the payer requires it.',
+          '24D: the CPT or HCPCS code and up to four modifiers, such as 25, 59 or 26.',
+          '24E: diagnosis pointer: the letters (A to L) from item 21 that apply to this line, primary first. A pointer that links a procedure to a diagnosis the payer does not cover for it causes CO-11 and medical necessity denials.',
+          '24F: charges for the line.',
+          '24G: days or units.',
+          '24H: EPSDT or family planning indicator, mainly for Medicaid.',
+          '24I and 24J: the rendering provider\'s ID qualifier and NPI. This is the individual who performed the service.',
+        ],
+      },
+      {
+        heading: 'Items 25 to 33: billing and provider information',
+        bullets: [
+          'Item 25: the federal tax ID (EIN or SSN) of the billing provider.',
+          'Item 26: the patient account number from your practice management system, which makes payments easier to post.',
+          'Item 27: whether the provider accepts assignment.',
+          'Items 28 and 29: total charge and amount paid by the patient or other payers. Item 30 is reserved for NUCC use.',
+          'Item 31: signature of the physician or supplier, or a valid signature statement.',
+          'Items 32 and 32a: name, address and NPI of the service facility where the services were provided, when it differs from the billing location.',
+          'Items 33 and 33a: name, address, phone and NPI of the billing provider: the practice, group or individual being paid. In a group practice this NPI differs from the rendering NPI in 24J.',
+        ],
+      },
+      {
+        heading: 'Common CMS-1500 errors that cause rejections and denials',
+        bullets: [
+          'Insured ID, name or date of birth that does not match the payer\'s records (items 1a, 2, 3).',
+          'Missing or invalid referring or ordering provider NPI (items 17 and 17b).',
+          'Diagnosis pointers that do not link each service to the diagnosis that supports it (items 21 and 24E).',
+          'Modifiers missing or on the wrong line (item 24D), leading to CO-4 or CO-97.',
+          'Rendering and billing NPIs swapped or missing (items 24J and 33a).',
+          'A corrected claim sent as a new claim, without frequency code 7 and the original claim number in item 22, which often causes CO-18 duplicate denials.',
+          'Missing prior authorization number (item 23) for a service that requires one.',
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'What is the CMS-1500 form used for?', answer: 'The CMS-1500 is the standard claim form for professional services billed by physicians, other practitioners and suppliers. Institutional providers such as hospitals use the UB-04 (CMS-1450) instead. The electronic version of the CMS-1500 is the 837P.' },
+      { question: 'What is the current version of the CMS-1500?', answer: 'The current version is the 1500 (02/12), maintained by the National Uniform Claim Committee (NUCC). It supports up to 12 ICD-10 diagnosis codes in item 21.' },
+      { question: 'Where does the rendering provider NPI go on the CMS-1500?', answer: 'The rendering provider\'s NPI goes in item 24J of each service line. The billing provider\'s NPI goes in item 33a, and the referring provider\'s NPI goes in item 17b.' },
+      { question: 'What goes in box 22 of the CMS-1500?', answer: 'Item 22 holds the resubmission code and the original claim reference number. Use 7 for a replacement (corrected) claim and 8 to void a claim, with the payer\'s original claim number.' },
+      { question: 'How many diagnosis codes can a CMS-1500 hold?', answer: 'Item 21 holds up to 12 diagnosis codes, lettered A to L. Each service line points to up to four of them in item 24E.' },
+      { question: 'What is the difference between the CMS-1500 and the UB-04?', answer: 'The CMS-1500 is used for professional claims from physicians, practitioners and suppliers. The UB-04 (CMS-1450) is used for institutional claims from hospitals, skilled nursing facilities and other facilities.' },
+    ],
+    closing: [
+      'Most claim rejections trace back to a handful of CMS-1500 items: the insured ID, the NPIs, the diagnosis pointers, the modifiers and the resubmission code. Getting those right on the first submission is the cheapest way to raise your clean claim rate.',
+      'Alpha Medi Assist scrubs every claim against payer rules before submission and fixes rejections the same day, so clean claims reach the payer the first time.',
+    ],
+    related: [
+      { label: 'Rendering vs. referring provider', path: '/blog/rendering-vs-referring-provider' },
+      { label: 'What is a void claim in medical billing', path: '/blog/what-is-void-claim-in-medical-billing' },
+      { label: 'Modifier 25 in medical billing', path: '/blog/modifier-25-in-medical-billing' },
+      { label: 'CO-16: claim lacks information', path: '/denial-codes/co-16' },
+      { label: 'Medical billing services', path: '/medical-billing-services' },
+      { label: 'Denial codes: meanings and fixes', path: '/denial-codes' },
+    ],
+    references: [NUCC_1500, CMS_CLM26, X12_CARC],
   },
 ]
