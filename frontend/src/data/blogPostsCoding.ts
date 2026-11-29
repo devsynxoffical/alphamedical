@@ -14,7 +14,7 @@ const NUCC_1500 = { label: 'NUCC: 1500 Health Insurance Claim Form reference ins
 const CMS_CLM26 = { label: 'CMS: Medicare Claims Processing Manual, Chapter 26 (Completing and Processing Form CMS-1500)', url: 'https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c26.pdf' }
 const X12_835 = { label: 'X12: 835 Health Care Claim Payment/Advice', url: 'https://x12.org/products/transaction-sets' }
 const X12_RARC = { label: 'X12: Remittance Advice Remark Codes (RARC)', url: 'https://x12.org/codes/remittance-advice-remark-codes' }
-const CMS_MREP = { label: 'CMS: Medicare Remit Easy Print (MREP)', url: 'https://www.cms.gov/medicare/billing/electronicbillingeditrans/mrep' }
+const CMS_MREP = { label: 'CMS: Medicare Remit Easy Print (MREP)', url: 'https://www.cms.gov/data-research/cms-information-technology/access-cms-data-application/medicare-remit-easy-print' }
 const X12_CARC = { label: 'X12: Claim Adjustment Reason Codes (CARC)', url: 'https://x12.org/codes/claim-adjustment-reason-codes' }
 
 export const codingPosts: BlogPost[] = [
