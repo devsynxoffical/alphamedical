@@ -5,7 +5,7 @@ Every item must target real demand: a query the site already gets impressions fo
 No item that needs owner facts (prices, results, offices, states, credentials) may be published from this list.
 
 ## Ready (verifiable content, no owner input needed)
-10. ERA and EOB: how to read a remittance (supports all denial guides)
+Daily order: see the 30-day calendar in DAILY-CONTENT-PLAN.md section 5. Publish the first item there that is not in Done yet. New Search Console demand wins over the calendar.
 
 ## Blocked (owner input needed)
 - State pages (TX, CA, NY, PA, NJ, GA, NC, MD, OH, MI, IL, AZ, CO), city pages, /locations hub
@@ -23,3 +23,4 @@ No item that needs owner facts (prices, results, offices, states, credentials) m
 - 2026-11-28: /blog/modifier-59-vs-x-modifiers
 - 2026-11-29: /blog/timely-filing-limits-in-medical-billing
 - 2026-11-29: /blog/cms-1500-claim-form-box-by-box-guide
+- 2026-11-29: /blog/era-vs-eob-how-to-read-a-remittance (calendar day 1)

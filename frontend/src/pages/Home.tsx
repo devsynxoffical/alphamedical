@@ -32,6 +32,19 @@ import healthcareVideo from '../Images/healthcare.mp4'
 import experimentVideo from '../Images/experiment.mp4'
 import generalSurgeryGif from '../Images/tools_17405975.webp'
 
+// Visible FAQ (also emitted as FAQPage schema at build time from data-faq-q / data-faq-a).
+// Company facts here must match those used elsewhere on the site.
+const HOME_FAQS = [
+  { q: 'What is Alpha Medi Assist?', a: 'Alpha Medi Assist is a U.S. medical billing and revenue cycle management (RCM) company with offices in Spotsylvania, Virginia and St. Petersburg, Florida. It provides outsourced medical billing, medical coding, payment posting, denial management, provider credentialing, virtual medical assistants and virtual medical receptionists for physician practices in 90+ specialties.' },
+  { q: 'What does a medical billing company do?', a: 'A medical billing company turns patient visits into payments. It verifies insurance eligibility, reviews coding, submits clean claims, posts payments from ERAs and EOBs, works denials and unpaid claims (A/R follow-up), and sends patient statements, so the practice is paid fully and on time.' },
+  { q: 'How much does outsourced medical billing cost?', a: 'Most medical billing companies charge a percentage of net collections, commonly 4% to 10% depending on specialty, claim volume, payer mix and scope. Per-claim and flat monthly pricing also exist. Alpha Medi Assist gives a fixed quote after a free review of your claim volume and payer mix.' },
+  { q: 'What is the difference between medical billing and revenue cycle management?', a: 'Medical billing is the part of the revenue cycle that prepares, submits and follows up on claims. Revenue cycle management covers the whole process: eligibility and prior authorization before the visit, coding and charge capture, claims, payment posting, denials, patient collections and reporting.' },
+  { q: 'Can Alpha Medi Assist handle multiple specialties?', a: 'Yes. Alpha Medi Assist provides specialty medical billing and coding for 90+ specialties, including internal medicine, cardiology, orthopedics, radiology, psychiatry, mental health, pain management, gastroenterology and urology.' },
+  { q: 'Do we have to change our EHR or practice management system?', a: 'No. Alpha Medi Assist works inside the EHR and practice management system your practice already uses.' },
+  { q: 'Is outsourced medical billing HIPAA compliant?', a: 'It is when the billing company signs a HIPAA Business Associate Agreement (BAA) and protects patient data with access controls. Alpha Medi Assist signs a BAA with every client and uses role-based access to client systems.' },
+  { q: 'How quickly are claims submitted?', a: 'Alpha Medi Assist submits most claims within 72 hours of receiving charges, with a 92% first-pass claim acceptance rate, and works clearinghouse rejections daily so clean claims reach payers quickly.' },
+]
+
 const Home: React.FC = () => {
   const [currentSlide, setCurrentSlide] = useState(0)
   const totalSlides = 6
@@ -711,30 +724,16 @@ const Home: React.FC = () => {
         <section className="faq-section" style={{ padding: '4rem 0', background: '#f9f9f9' }}>
           <div className="container">
             <div className="section-header">
-              <h2>FAQs</h2>
-              <p>Common questions about our medical billing and coding services</p>
+              <h2>Medical billing FAQs</h2>
+              <p>Straight answers about outsourced medical billing, coding and revenue cycle management</p>
             </div>
             <div className="faq-grid" style={{ maxWidth: '800px', margin: '0 auto', display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
-              <div className="faq-item" style={{ background: '#fff', padding: '1.5rem', borderRadius: '10px', boxShadow: '0 2px 10px rgba(0,0,0,0.05)' }}>
-                <h3 style={{ fontSize: '1.1rem', marginBottom: '0.5rem', color: '#0b3d91' }}>Q1: What are medical billing services?</h3>
-                <p style={{ color: '#555' }}>A: Medical billing services manage claims and reimbursements with insurance companies to ensure accurate, timely revenue.</p>
-              </div>
-              <div className="faq-item" style={{ background: '#fff', padding: '1.5rem', borderRadius: '10px', boxShadow: '0 2px 10px rgba(0,0,0,0.05)' }}>
-                <h3 style={{ fontSize: '1.1rem', marginBottom: '0.5rem', color: '#0b3d91' }}>Q2: How do medical coding services help my practice?</h3>
-                <p style={{ color: '#555' }}>A: Certified medical coding services ensure proper coding, regulatory compliance, and optimal reimbursement.</p>
-              </div>
-              <div className="faq-item" style={{ background: '#fff', padding: '1.5rem', borderRadius: '10px', boxShadow: '0 2px 10px rgba(0,0,0,0.05)' }}>
-                <h3 style={{ fontSize: '1.1rem', marginBottom: '0.5rem', color: '#0b3d91' }}>Q3: Can Alpha Medi Assist handle multiple specialties?</h3>
-                <p style={{ color: '#555' }}>A: Yes, we provide specialty medical billing and coding services for 90+ specialties, including cardiology, orthopedics, urology, radiology, and more.</p>
-              </div>
-              <div className="faq-item" style={{ background: '#fff', padding: '1.5rem', borderRadius: '10px', boxShadow: '0 2px 10px rgba(0,0,0,0.05)' }}>
-                <h3 style={{ fontSize: '1.1rem', marginBottom: '0.5rem', color: '#0b3d91' }}>Q4: What is the advantage of virtual medical services?</h3>
-                <p style={{ color: '#555' }}>A: Remote medical billing services reduce overhead, improve workflow, and allow staff to focus on patient care.</p>
-              </div>
-              <div className="faq-item" style={{ background: '#fff', padding: '1.5rem', borderRadius: '10px', boxShadow: '0 2px 10px rgba(0,0,0,0.05)' }}>
-                <h3 style={{ fontSize: '1.1rem', marginBottom: '0.5rem', color: '#0b3d91' }}>Q5: How fast are claims processed?</h3>
-                <p style={{ color: '#555' }}>A: Most claims are processed within 72 hours with a 92% first-submission pass rate.</p>
-              </div>
+              {HOME_FAQS.map((f) => (
+                <div key={f.q} className="faq-item" style={{ background: '#fff', padding: '1.5rem', borderRadius: '10px', boxShadow: '0 2px 10px rgba(0,0,0,0.05)' }}>
+                  <h3 data-faq-q style={{ fontSize: '1.1rem', marginBottom: '0.5rem', color: '#0b3d91' }}>{f.q}</h3>
+                  <p data-faq-a style={{ color: '#555' }}>{f.a}</p>
+                </div>
+              ))}
             </div>
           </div>
         </section>

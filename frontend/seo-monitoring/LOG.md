@@ -889,3 +889,44 @@ The ADHD and anxiety pages already answer the ADD, history-of-ADHD and F41.9 que
   - common errors mapped to CO-4, CO-11, CO-16 and CO-18;
   - 6 FAQs.
 - The site now has 92 pages.
+
+## Owner request: 2026-11-29 (7-day rule waived; daily blog plan; landing pages; SEO/AEO/GEO; performance)
+
+**Plan:** DAILY-CONTENT-PLAN.md covers:
+- the daily cadence: a morning run publishes 1 article, an evening run enhances 1 landing page and monitors;
+- the indexing workflow;
+- the landing page roadmap;
+- a 30-day article calendar;
+- the AEO/GEO status, gaps and measurement;
+- KPIs.
+
+**Performance.** Lighthouse mobile, simulated slow 4G, measured on the local build:
+
+| Page | Before | After |
+|---|---|---|
+| Homepage | 56 (LCP 10.0 s) | 75 (LCP 4.4 s) |
+| /medical-billing-services | 56 (LCP 10.2 s) | 75 (LCP 4.4 s) |
+| ADHD article | 56 (LCP 9.4 s) | 79 (LCP 3.9 s) |
+| CO-97 | 56 | 79 (LCP 3.9 s) |
+
+What changed:
+- Route-level code splitting with a lazyPage helper. Pages are preloaded on the server, so the prerendered HTML is byte-identical (checked on all 93 pages, apart from asset names and Suspense markers). The main JS went from 1.47 MB to 314 KB (300 KB to 89 KB gzip).
+- The schema builder is loaded on demand in the browser.
+- Chunk CSS is linked up front, so there is no layout shift.
+- Google Fonts no longer block rendering.
+- Header and footer logo: the 2454 px, 58 KB PNG became a 480 px, 18 KB WebP. favicon.png was resized to 512 px wide.
+- "Learn more" links on 20 specialty pages became "Learn more about Alpha Medi Assist". This was the Lighthouse SEO link-text audit; radiology SEO went from 92 to 100.
+
+**Landing pages**
+- **/revenue-cycle-management-services:** 841 to 1,758 words, 5 to 10 FAQs. Added the 8-step revenue cycle, a KPI formula table, an in-house vs outsourced table, problems we fix (with CARC codes), and onboarding.
+- **/medical-billing-for-small-practices:** 737 to 1,168 words, 4 to 7 FAQs. Added a cost-to-collect worksheet, how we work, and what to look for in a billing company.
+- **/denial-management-services:** to 1,814 words, 9 FAQs. Added how to read group codes, CARCs and RARCs; the 5 Medicare appeal levels with deadlines; and a prevention checklist.
+- **Homepage:** rewrote the 5 thin FAQs as 8 entity-rich FAQs, now emitted as FAQPage schema (none before). Added "What is Alpha Medi Assist?", cost, billing vs RCM, EHR, HIPAA/BAA and claim speed.
+
+**Published (calendar day 1)**
+- /blog/era-vs-eob-how-to-read-a-remittance: 835 contents, claim status codes, group codes, a line-balancing example, posting steps, ERA enrollment and MREP. Includes 6 FAQs.
+- Linked from the CO-45 guide and the reversal vs recoupment article.
+
+**Found**
+- The deploy's Search Console sync step logs "GOOGLE_SA_JSON not set", so the sitemap is never auto-submitted to Google. Owner action is needed.
+- The OpenSEO account has 2 credits, so the AI-visibility baseline cannot run. A manual 10-prompt check is described in the plan.

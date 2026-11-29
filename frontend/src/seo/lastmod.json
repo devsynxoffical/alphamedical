@@ -1,7 +1,7 @@
 {
   "/": {
-    "hash": "7bf237bb09242085",
-    "date": "2026-11-24"
+    "hash": "3213d42390faf492",
+    "date": "2026-11-29"
   },
   "/services": {
     "hash": "a0f2bf4266151e30",
@@ -12,12 +12,12 @@
     "date": "2026-11-24"
   },
   "/revenue-cycle-management-services": {
-    "hash": "7a88df90994bbb67",
-    "date": "2026-11-23"
+    "hash": "241579589d232cd6",
+    "date": "2026-11-29"
   },
   "/medical-billing-for-small-practices": {
-    "hash": "9eb50a4c8bb4f347",
-    "date": "2026-11-24"
+    "hash": "675d61435c241aed",
+    "date": "2026-11-29"
   },
   "/medical-billing-services-florida": {
     "hash": "b5a665f5f28431cc",
@@ -28,8 +28,8 @@
     "date": "2026-11-23"
   },
   "/denial-management-services": {
-    "hash": "95ff382eb1e64b63",
-    "date": "2026-11-24"
+    "hash": "2931503920c87b1c",
+    "date": "2026-11-29"
   },
   "/medical-coding-services": {
     "hash": "a723442d5a5b0ca2",
@@ -156,7 +156,7 @@
     "date": "2026-11-23"
   },
   "/blog": {
-    "hash": "d77e8a796dc067af",
+    "hash": "5e847bbf2910a83a",
     "date": "2026-11-29"
   },
   "/blog/top-10-reasons-for-medical-claim-denials-and-how-to-fix-them": {
@@ -192,8 +192,8 @@
     "date": "2026-11-25"
   },
   "/blog/difference-between-reversal-and-recoupment-in-medical-billing": {
-    "hash": "16e48dc974f359bd",
-    "date": "2026-11-27"
+    "hash": "d69de7546bf76f3a",
+    "date": "2026-11-29"
   },
   "/blog/rendering-vs-referring-provider": {
     "hash": "f14622b22e855beb",
@@ -236,8 +236,8 @@
     "date": "2026-11-28"
   },
   "/denial-codes/co-45": {
-    "hash": "b2c63092fc6f0c4d",
-    "date": "2026-11-24"
+    "hash": "0b414f16d636ddff",
+    "date": "2026-11-29"
   },
   "/denial-codes/pr-1": {
     "hash": "c8a704177b6981be",
@@ -284,7 +284,7 @@
     "date": "2026-11-23"
   },
   "/sitemap": {
-    "hash": "c7c29c571f368afb",
+    "hash": "0cc3fe5d4c27655f",
     "date": "2026-11-29"
   },
   "/privacy-policy": {
@@ -360,11 +360,15 @@
     "date": "2026-11-29"
   },
   "/blog/timely-filing-limits-in-medical-billing": {
-    "hash": "d9e6dec2b970fec8",
+    "hash": "67b5ef8ebcbef140",
     "date": "2026-11-29"
   },
   "/blog/cms-1500-claim-form-box-by-box-guide": {
-    "hash": "66fdfcb6b4797f4f",
+    "hash": "eabd92d50138ef9f",
+    "date": "2026-11-29"
+  },
+  "/blog/era-vs-eob-how-to-read-a-remittance": {
+    "hash": "c361a27876b3ef45",
     "date": "2026-11-29"
   }
 }

@@ -1388,6 +1388,7 @@ export const denialCodeExtras: Record<string, { example: string; specialties: { 
   'co-45': {
     example: 'A practice bills $250 for an office visit and the payer allows $142, adjusting $108 with CO-45. The biller posts $108 as a contractual write-off and checks that $142 matches the contracted rate for that code.',
     specialties: [{ label: 'Dermatology billing', path: '/specialties/dermatology' }, { label: 'Internal medicine billing', path: '/specialties/internal-medicine' }],
+    guide: { label: 'reading an ERA or EOB', path: '/blog/era-vs-eob-how-to-read-a-remittance' },
   },
   'pr-1': {
     example: 'In January, a patient with a high-deductible plan has an MRI read. The payer allows the professional fee and applies all of it to the deductible as PR-1. The practice bills the patient, after confirming there is no secondary coverage.',

@@ -12,6 +12,9 @@ const CFR_447_45 = { label: 'eCFR: 42 CFR 447.45, Timely claims payment (Medicai
 const CMS_CLM01 = { label: 'CMS: Medicare Claims Processing Manual, Chapter 1 (General Billing Requirements)', url: 'https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c01.pdf' }
 const NUCC_1500 = { label: 'NUCC: 1500 Health Insurance Claim Form reference instruction manual', url: 'https://www.nucc.org/index.php/1500-claim-form-mainmenu-35' }
 const CMS_CLM26 = { label: 'CMS: Medicare Claims Processing Manual, Chapter 26 (Completing and Processing Form CMS-1500)', url: 'https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c26.pdf' }
+const X12_835 = { label: 'X12: 835 Health Care Claim Payment/Advice', url: 'https://x12.org/products/transaction-sets' }
+const X12_RARC = { label: 'X12: Remittance Advice Remark Codes (RARC)', url: 'https://x12.org/codes/remittance-advice-remark-codes' }
+const CMS_MREP = { label: 'CMS: Medicare Remit Easy Print (MREP)', url: 'https://www.cms.gov/medicare/billing/electronicbillingeditrans/mrep' }
 const X12_CARC = { label: 'X12: Claim Adjustment Reason Codes (CARC)', url: 'https://x12.org/codes/claim-adjustment-reason-codes' }
 
 export const codingPosts: BlogPost[] = [
@@ -482,5 +485,118 @@ export const codingPosts: BlogPost[] = [
       { label: 'Denial codes: meanings and fixes', path: '/denial-codes' },
     ],
     references: [NUCC_1500, CMS_CLM26, X12_CARC],
+  },
+  {
+    slug: 'era-vs-eob-how-to-read-a-remittance',
+    category: 'Claims & A/R',
+    datePublished: '2026-11-29',
+    title: 'ERA vs. EOB: How to Read a Remittance Advice in Medical Billing',
+    seoTitle: 'ERA vs. EOB: How to Read a Remittance Advice',
+    seoDescription:
+      'ERA vs. EOB explained: what the 835 remittance contains, how to read claim status, group codes, CARCs and RARCs, and how to post payments and denials.',
+    excerpt:
+      'The difference between an ERA and an EOB, what each part of a remittance means, and how to use it to post payments, spot denials and catch underpayments.',
+    intro: [
+      'Short answer: an ERA (electronic remittance advice) is the electronic payment explanation a payer sends to a provider in the HIPAA standard X12 835 format. An EOB (explanation of benefits) is a paper or PDF statement explaining how a claim was processed; patients receive EOBs, and many providers still call the paper version of their remittance an EOB. Both show what was billed, what was allowed, what was paid, what the patient owes and why any amount was adjusted.',
+      'Reading remittances correctly is the foundation of payment posting, denial management and underpayment recovery. This guide explains every part of a remittance and how to act on it.',
+    ],
+    sections: [
+      {
+        heading: 'ERA vs. EOB at a glance',
+        bullets: [
+          'Format: the ERA is an electronic X12 835 file; the EOB is a paper or PDF document.',
+          'Recipient: the ERA goes to the provider (often through a clearinghouse); the patient EOB goes to the patient, and a paper provider remittance goes to the provider.',
+          'Posting: ERAs can be auto-posted into a practice management system; paper remittances must be keyed in by hand.',
+          'Payment link: an ERA is matched to its electronic funds transfer (EFT) using the trace number, which is the same on both.',
+          'Content: both carry the same core data: charges, allowed amount, payment, patient responsibility and adjustment reason codes.',
+        ],
+      },
+      {
+        heading: 'What a remittance contains',
+        paragraphs: [
+          'Whether you read a raw 835, a clearinghouse view or a paper remittance, the same information is organized from the payment down to each service line:',
+        ],
+        bullets: [
+          'Payment information: payer, payee, payment method, check or EFT trace number, payment date and total amount.',
+          'Claim level: patient name, your patient account number, the payer\'s claim number (ICN), claim status, total charge, total paid and patient responsibility.',
+          'Service line level: date of service, procedure code and modifiers, units, charge, allowed amount and paid amount.',
+          'Adjustments: a group code and a Claim Adjustment Reason Code (CARC) with the amount for every difference between charge and payment.',
+          'Remark codes: Remittance Advice Remark Codes (RARCs) that add detail to the adjustment.',
+          'Provider-level adjustments: amounts not tied to one claim, such as an overpayment recovery taken from this payment or interest the payer added.',
+        ],
+      },
+      {
+        heading: 'Claim status codes you will see',
+        paragraphs: [
+          'Each claim on an 835 carries a status code that tells you how the payer handled it:',
+        ],
+        bullets: [
+          '1: processed as primary.',
+          '2: processed as secondary.',
+          '3: processed as tertiary.',
+          '4: denied.',
+          '19: processed as primary and forwarded to an additional payer, such as a Medicare crossover to a supplemental plan.',
+          '22: reversal of a previous payment. Look for the matching corrected claim or a recoupment.',
+        ],
+      },
+      {
+        heading: 'How to read the adjustments',
+        paragraphs: [
+          'On every service line, the charge should equal the amount paid plus all adjustments. Each adjustment has a group code that says who is responsible and a CARC that says why:',
+        ],
+        bullets: [
+          'CO (contractual obligation): the provider absorbs the amount and cannot bill the patient. CO-45 is the usual contractual write-off between your charge and the allowed amount.',
+          'PR (patient responsibility): the patient owes it. PR-1 is deductible, PR-2 coinsurance and PR-3 copay.',
+          'OA (other adjustment): an adjustment that is neither contractual nor patient responsibility, such as OA-23 for the impact of a prior payer\'s payment.',
+          'PI (payer-initiated reduction): a reduction the payer made that is not covered by the contract and not billable to the patient.',
+          'RARCs, such as N290 (missing or invalid rendering provider identifier), explain what to fix when the CARC alone is too general.',
+        ],
+      },
+      {
+        heading: 'Example: reading one service line',
+        paragraphs: [
+          'Illustrative example, not a specific client case: a line for an established patient office visit shows a charge of $180, an allowed amount of $110, a payment of $80, CO-45 of $70 and PR-2 of $30. Read it as: the contract allows $110, so $70 is written off; the payer paid $80; and the patient owes $30 coinsurance. Check: 80 + 70 + 30 = 180, so the line balances. Before posting, compare the $110 allowed amount with the contracted rate for that code to make sure it is not an underpayment.',
+        ],
+      },
+      {
+        heading: 'How to post a remittance correctly',
+        bullets: [
+          'Match the ERA to the bank deposit using the EFT trace number before posting.',
+          'Post at the service-line level, not just the claim total, so denials and underpayments are visible per code.',
+          'Post contractual adjustments (CO) as write-offs and transfer patient responsibility (PR) to the patient balance or the secondary payer.',
+          'Send every denied line to the denial work queue with its CARC and RARC.',
+          'Compare allowed amounts with your fee schedules to catch underpayments.',
+          'Post provider-level adjustments, such as recoupments, against the original claims they relate to.',
+          'Reconcile the total posted with the total deposit every day.',
+        ],
+      },
+      {
+        heading: 'How to start receiving ERAs',
+        paragraphs: [
+          'ERA and EFT enrollment is done separately with each payer, usually through the payer\'s provider portal or your clearinghouse. Medicare enrollment goes through your Medicare Administrative Contractor. To read Medicare 835 files without a billing system, CMS offers free software: Medicare Remit Easy Print (MREP) for professional claims and PC Print for institutional claims.',
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'What is the difference between an ERA and an EOB?', answer: 'An ERA is the electronic remittance advice (X12 835 file) a payer sends to a provider. An EOB is a paper or PDF explanation of benefits; patients receive EOBs, and paper provider remittances are often called EOBs too. Both explain charges, payments, adjustments and patient responsibility.' },
+      { question: 'What is an 835 file?', answer: 'The 835 is the HIPAA standard electronic transaction for health care claim payment and remittance advice. It carries payment details, claim and line-level payments, adjustment reason codes and remark codes.' },
+      { question: 'What does CO-45 mean on a remittance?', answer: 'CO-45 means the charge exceeds the fee schedule or maximum allowable amount. It is the normal contractual adjustment between your charge and the allowed amount, written off by the provider and not billed to the patient.' },
+      { question: 'What do PR-1, PR-2 and PR-3 mean?', answer: 'They are patient responsibility adjustments: PR-1 is the deductible amount, PR-2 is coinsurance and PR-3 is the copayment. These amounts are billed to the patient or a secondary payer.' },
+      { question: 'What is claim status code 22 on an ERA?', answer: 'Claim status code 22 means a reversal of a previous payment. The payer has taken back an earlier payment, often because the claim was reprocessed or corrected.' },
+      { question: 'How do you match an ERA to a payment?', answer: 'Match the trace number on the ERA, which is the check or EFT number, to the trace number on the bank deposit. The amounts should also match.' },
+    ],
+    closing: [
+      'Every remittance tells you exactly what happened to each claim. Read it at the line level, check that it balances, and act on every denial, underpayment and recoupment it shows.',
+      'Alpha Medi Assist posts ERAs at the line level, reconciles them with deposits every day, and routes every denial to follow-up by reason code.',
+    ],
+    related: [
+      { label: 'Medical payment posting services', path: '/medical-payment-posting-services' },
+      { label: 'CO-45: charges exceed the fee schedule', path: '/denial-codes/co-45' },
+      { label: 'PR-1: deductible amount', path: '/denial-codes/pr-1' },
+      { label: 'Reversal vs. recoupment in medical billing', path: '/blog/difference-between-reversal-and-recoupment-in-medical-billing' },
+      { label: 'Denial codes: meanings and fixes', path: '/denial-codes' },
+      { label: 'Denial management services', path: '/denial-management-services' },
+    ],
+    references: [X12_835, X12_CARC, X12_RARC, CMS_MREP],
   },
 ]

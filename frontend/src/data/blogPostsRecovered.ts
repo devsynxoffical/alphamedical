@@ -223,6 +223,7 @@ export const recoveredPosts: BlogPost[] = [
       'Alpha Medi Assist\'s payment posting team reconciles every reversal and recoupment to the original claim.',
     ],
     related: [
+      { label: 'ERA vs. EOB: how to read a remittance', path: '/blog/era-vs-eob-how-to-read-a-remittance' },
       { label: 'Medical payment posting services', path: '/medical-payment-posting-services' },
       { label: 'Can an insurer reverse a paid claim?', path: '/blog/can-an-health-insurance-company-reverse-a-paid-claim' },
       { label: 'Revenue cycle management services', path: '/revenue-cycle-management-services' },

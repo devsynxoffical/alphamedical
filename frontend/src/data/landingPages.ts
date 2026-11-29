@@ -268,6 +268,72 @@ export const landingPages: LandingPageData[] = [
         ],
       },
       {
+        heading: 'The revenue cycle, step by step',
+        steps: [
+          { title: 'Scheduling and registration', text: 'Patient demographics and insurance details are captured correctly the first time, because a wrong member ID or date of birth rejects the claim weeks later.' },
+          { title: 'Eligibility and benefits verification', text: 'Coverage, copays, deductibles and plan limits are confirmed before the visit, so the practice knows what the patient owes and which payer to bill.' },
+          { title: 'Prior authorization', text: 'Services that need payer approval (imaging, procedures, some drugs and therapies) are authorized and the number is tracked against the claim.' },
+          { title: 'Charge capture and coding', text: 'Every billable service is captured from the encounter and coded with ICD-10-CM, CPT and HCPCS codes and the right modifiers, supported by the documentation.' },
+          { title: 'Claim scrubbing and submission', text: 'Claims are checked against payer rules and NCCI edits before they go out, then submitted electronically (837P) within 72 hours of receiving charges.' },
+          { title: 'Rejections and payment posting', text: 'Clearinghouse rejections are fixed daily. Payments from ERAs and EOBs are posted line by line, and underpayments are flagged against the contracted rate.' },
+          { title: 'Denial management and A/R follow-up', text: 'Every denial is worked by reason code (CARC and RARC), corrected or appealed, and every unpaid claim is followed up before it nears the payer\'s timely filing limit.' },
+          { title: 'Patient statements and reporting', text: 'Patient balances are billed clearly, and a monthly report shows collections, denials and A/R so the causes of lost revenue are fixed upstream.' },
+        ],
+      },
+      {
+        heading: 'How to calculate the key RCM metrics',
+        paragraphs: [
+          'You can measure your own revenue cycle with data from your practice management system. These are the formulas we use in client reporting:',
+        ],
+        table: {
+          head: ['Metric', 'How to calculate it', 'What it tells you'],
+          rows: [
+            ['Net collection rate', 'Payments received / (charges - contractual adjustments) x 100', 'How much of the money you are contractually owed you actually collect'],
+            ['Days in A/R', 'Total A/R / average daily charges (charges for the last 90 days / 90)', 'How long, on average, it takes to get paid'],
+            ['First-pass (clean claim) rate', 'Claims accepted on first submission / claims submitted x 100', 'How often claims go through without rework'],
+            ['Denial rate', 'Claims denied / claims submitted x 100, tracked by payer and reason code', 'Where revenue is being blocked, and why'],
+            ['A/R over 90 days', 'A/R older than 90 days / total A/R x 100', 'How much revenue is at risk of never being collected'],
+            ['Charge lag', 'Average days from date of service to claim submission', 'Whether delays start inside the practice'],
+          ],
+        },
+      },
+      {
+        heading: 'In-house billing vs. outsourced RCM',
+        table: {
+          head: ['Factor', 'In-house team', 'Outsourced RCM with Alpha Medi Assist'],
+          rows: [
+            ['Cost structure', 'Salaries, benefits, software, clearinghouse fees and training, paid whether claims are collected or not', 'A fee tied to collections, quoted after a free review'],
+            ['Coverage', 'Work stops during vacations, sick days and turnover', 'A team covers every function, every working day'],
+            ['Expertise', 'Depends on one or two people', 'Certified coders, denial specialists and A/R follow-up staff'],
+            ['Denials', 'Often worked only when time allows', 'Worked by reason code, with root-cause fixes'],
+            ['Reporting', 'Varies; often limited to aging reports', 'Monthly KPI report and review call'],
+            ['Systems', 'Your EHR and practice management system', 'The same systems; no software change needed'],
+          ],
+        },
+      },
+      {
+        heading: 'Common revenue cycle problems we fix',
+        bullets: [
+          'Eligibility and registration denials (CO-27, CO-31, CO-109) caused by front-desk data errors',
+          'Missing prior authorizations (CO-197, CO-15) for imaging, procedures and specialty drugs',
+          'Bundling and modifier denials (CO-97, CO-4) from coding gaps',
+          'Missing information denials (CO-16) from incomplete claims',
+          'Timely filing denials (CO-29) from rejections that were never corrected',
+          'Underpayments that nobody compares against the payer contract',
+          'Aging A/R over 90 days that no one has time to work',
+        ],
+      },
+      {
+        heading: 'How onboarding works',
+        steps: [
+          { title: 'Free assessment', text: 'We review a sample of your claims, denials and aging A/R and show where revenue is being lost.' },
+          { title: 'Agreement and access', text: 'We agree on scope and pricing, sign a HIPAA Business Associate Agreement and get secure, role-based access to your systems.' },
+          { title: 'Setup', text: 'We map your payers, fee schedules and workflows, and agree on how charges, documents and questions flow between your team and ours.' },
+          { title: 'Go-live and cleanup', text: 'New claims start going out on our process, while we work your existing denials and aging A/R in parallel.' },
+          { title: 'Monthly review', text: 'Each month you get a KPI report and a review call covering collections, denials and next steps.' },
+        ],
+      },
+      {
         heading: 'Who our RCM services are for',
         paragraphs: [
           'Independent physician practices, multi-provider groups, behavioral health practices, ambulatory surgery and specialty clinics, and nurse-practitioner-led practices across the United States. Whether you need complete revenue cycle outsourcing or support for one part of the cycle, such as denials or aging A/R, we scope the engagement to your gaps.',
@@ -280,6 +346,11 @@ export const landingPages: LandingPageData[] = [
       { question: 'What is a good net collection rate?', answer: 'A net collection rate of 95% or higher is widely considered a healthy benchmark for physician practices. Alpha Medi Assist reports a 98% net collection rate for its clients.' },
       { question: 'Can you take over only our denials or old A/R?', answer: 'Yes. We offer full RCM outsourcing or targeted projects such as denial management or cleanup of aging A/R over 90 days.' },
       { question: 'How do you report performance?', answer: 'Clients receive a monthly report covering collections, net collection rate, days in A/R, first-pass rate and denials by reason code, plus a review call.' },
+      { question: 'What are the steps of the revenue cycle?', answer: 'The main steps are scheduling and registration, eligibility and benefits verification, prior authorization, charge capture and coding, claim submission, payment posting, denial management and A/R follow-up, and patient statements, with reporting across the whole cycle.' },
+      { question: 'How do you calculate days in A/R?', answer: 'Divide total accounts receivable by your average daily charges. Average daily charges are usually your gross charges for the last 90 days divided by 90. The result is the average number of days it takes to collect payment.' },
+      { question: 'How do you calculate the net collection rate?', answer: 'Divide the payments you received by your charges minus contractual adjustments, then multiply by 100. It shows how much of the money you are contractually owed you actually collect.' },
+      { question: 'How much does outsourced revenue cycle management cost?', answer: 'Most RCM companies charge a percentage of net collections, commonly 4% to 10% depending on specialty, volume, payer mix and scope. Alpha Medi Assist quotes a fixed rate after a free review of your claims.' },
+      { question: 'How long does RCM onboarding take?', answer: 'Most practices are onboarded within a few days after the assessment, system access and a signed Business Associate Agreement. Cleanup of existing denials and old A/R runs in parallel with new claims.' },
     ],
     related: [
       { label: 'Outsourced medical billing services', path: '/medical-billing-services' },
@@ -336,6 +407,45 @@ export const landingPages: LandingPageData[] = [
         ],
       },
       {
+        heading: 'Work out your own cost to collect',
+        paragraphs: [
+          'The fairest way to compare in-house billing with outsourcing is your cost to collect: everything billing costs you in a year, divided by what you collect. Add up these lines for the last 12 months:',
+        ],
+        table: {
+          head: ['Cost line', 'What to include'],
+          rows: [
+            ['Billing staff', 'Salary or wages for every person who spends time on billing, including part of a front-desk or manager role'],
+            ['Benefits and payroll taxes', 'Health insurance, retirement, paid time off and the employer share of payroll taxes'],
+            ['Software and clearinghouse', 'Billing or practice management fees, clearinghouse transaction fees, eligibility tools, statement printing and postage'],
+            ['Training', 'Coding updates, payer webinars and credential renewals'],
+            ['Turnover and gaps', 'Recruiting and onboarding a replacement, and claims left unworked during absences'],
+            ['Lost revenue', 'Denials never appealed, claims past timely filing and underpayments nobody caught'],
+          ],
+        },
+      },
+      {
+        heading: 'How we work with a small practice',
+        steps: [
+          { title: 'Free billing review', text: 'We look at your claim volume, payer mix, denials and aging A/R, then send a fixed quote.' },
+          { title: 'Paperwork and access', text: 'We sign a HIPAA Business Associate Agreement and get secure access to your existing EHR and practice management system.' },
+          { title: 'Daily billing', text: 'You send charges as you do today. We code, scrub and submit claims, fix rejections and post payments.' },
+          { title: 'Follow-up', text: 'Every denial and unpaid claim is worked until it is paid, appealed or correctly closed.' },
+          { title: 'Monthly check-in', text: 'A short report and call show what was billed, collected and denied, and what we are fixing.' },
+        ],
+      },
+      {
+        heading: 'What to look for in a billing company',
+        bullets: [
+          'A signed HIPAA Business Associate Agreement before any patient data is shared',
+          'Clear pricing: what the percentage applies to, and what is included or extra',
+          'Experience with your specialty and your main payers',
+          'Certified coders, not only claim entry staff',
+          'Denial work by reason code, not just resubmission',
+          'Reports you can understand, with net collection rate, days in A/R and denial rate',
+          'You keep ownership of your data and your practice management system',
+        ],
+      },
+      {
         heading: 'Signs your practice should outsource billing',
         bullets: [
           'Days in A/R are creeping above 40 to 50 days',
@@ -351,6 +461,9 @@ export const landingPages: LandingPageData[] = [
       { question: 'How much does medical billing cost for a small practice?', answer: 'Percentage-of-collections pricing is most common for small practices, typically in the 4% to 10% range depending on specialty, volume and scope. We give a fixed quote after reviewing your claim volume and payer mix.' },
       { question: 'Do you work with solo physicians and nurse practitioners?', answer: 'Yes. We support solo physicians, nurse-practitioner-led practices and small multi-provider groups across 90+ specialties.' },
       { question: 'Do I need to change my EHR?', answer: 'No. We work inside the EHR and practice-management system you already use.' },
+      { question: 'When should a small practice outsource medical billing?', answer: 'Common signs are rising days in A/R, denials piling up without appeals, billing knowledge sitting with one employee, plans to add a provider, or physicians spending evenings on billing questions.' },
+      { question: 'What does a billing company need from my practice?', answer: 'Access to your EHR or practice management system, your payer list and contracts or fee schedules, a signed Business Associate Agreement, and a simple way to send charges and documents each day.' },
+      { question: 'Will I still own my billing data?', answer: 'Yes. Claims, payments and patient records stay in your own systems. We work inside them with role-based access.' },
     ],
     related: [
       { label: 'Outsourced medical billing services', path: '/medical-billing-services' },
@@ -573,6 +686,49 @@ export const landingPages: LandingPageData[] = [
         },
       },
       {
+        heading: 'How to read a denial: group codes, CARCs and RARCs',
+        paragraphs: [
+          'Every denied or adjusted line on an ERA carries three pieces of information. Reading all three tells you who owes the balance and what to fix:',
+        ],
+        table: {
+          head: ['Element', 'Example', 'What it tells you'],
+          rows: [
+            ['Group code', 'CO, PR, OA, PI', 'Who is responsible: CO contractual obligation (write off, do not bill the patient), PR patient responsibility, OA other adjustment, PI payer-initiated reduction'],
+            ['Claim Adjustment Reason Code (CARC)', '16, 97, 29, 197', 'Why the line was adjusted or denied'],
+            ['Remittance Advice Remark Code (RARC)', 'N290, M51, N286', 'Extra detail, such as which data element is missing or invalid'],
+          ],
+        },
+      },
+      {
+        heading: 'The five levels of Medicare appeals',
+        paragraphs: [
+          'Commercial payers each set their own appeal levels and deadlines in the provider contract. Medicare Part A and Part B use the same five levels for everyone:',
+        ],
+        table: {
+          head: ['Level', 'Who reviews it', 'Filing deadline'],
+          rows: [
+            ['1. Redetermination', 'The Medicare Administrative Contractor (MAC) that processed the claim', '120 days from receipt of the initial determination'],
+            ['2. Reconsideration', 'A Qualified Independent Contractor (QIC)', '180 days from receipt of the redetermination decision'],
+            ['3. Hearing', 'An Administrative Law Judge (Office of Medicare Hearings and Appeals)', '60 days from receipt of the reconsideration; a minimum amount in controversy applies'],
+            ['4. Council review', 'The Medicare Appeals Council', '60 days from receipt of the hearing decision'],
+            ['5. Judicial review', 'A federal district court', '60 days from receipt of the Council decision; a minimum amount in controversy applies'],
+          ],
+        },
+      },
+      {
+        heading: 'Denial prevention checklist',
+        bullets: [
+          'Verify eligibility and benefits before every visit, and again for recurring services',
+          'Track prior authorizations by CPT code, units and date range, and attach the number to the claim',
+          'Scrub claims against NCCI edits and payer rules before submission',
+          'Put modifiers 25, 59 and the X modifiers on the right lines, supported by documentation',
+          'Link every procedure to the diagnosis that supports it with correct diagnosis pointers',
+          'Confirm rendering, referring and billing NPIs and taxonomy codes',
+          'Work clearinghouse rejections daily so the timely filing clock does not run out',
+          'Report denials by payer and reason code every month and fix the top causes upstream',
+        ],
+      },
+      {
         heading: 'Why denials keep coming back in busy practices',
         paragraphs: [
           'Most practices do not have a denial problem so much as a follow-up problem. Front-office staff are busy with patients, denials sit in a work queue, and by the time someone looks at them the appeal window is closing. Medicare, for example, allows 120 days from the initial determination to request a redetermination, and commercial payers often allow less. A dedicated denial team changes that: denials are worked while they are still recoverable, and the same mistakes stop repeating.',
@@ -598,6 +754,10 @@ export const landingPages: LandingPageData[] = [
       { question: 'How long do I have to appeal a denied claim?', answer: 'It depends on the payer. For Medicare Part A and B, a redetermination must be requested within 120 days of receiving the initial determination. Commercial and Medicaid plans set their own limits in the provider manual or contract, and some are shorter.' },
       { question: 'Can you work old denials that are already in aging A/R?', answer: 'Yes. We start with an audit of open denials and aging A/R, then work the claims that are still within filing or appeal limits, highest value first.' },
       { question: 'Do I have to outsource all of my billing to use denial management?', answer: 'No. We can manage denials and A/R follow-up on their own while your team keeps charge entry and claim submission, or we can handle the full billing cycle.' },
+      { question: 'What are the most common claim denial codes?', answer: 'Frequent denial codes include CO-16 (missing or invalid information), CO-97 (bundled into another service), CO-4 (modifier problem), CO-11 (diagnosis inconsistent with procedure), CO-18 (duplicate), CO-22 (coordination of benefits), CO-29 (timely filing), CO-50 (not medically necessary), CO-109 (wrong payer) and CO-197 (missing prior authorization).' },
+      { question: 'What do the CO, PR, OA and PI group codes mean?', answer: 'CO means contractual obligation: the provider writes off the amount and cannot bill the patient. PR means patient responsibility, such as deductible, coinsurance or copay. OA is another adjustment, and PI is a payer-initiated reduction.' },
+      { question: 'What are the levels of Medicare appeals?', answer: 'Medicare has five levels: redetermination by the MAC (120 days to file), reconsideration by a QIC (180 days), an Administrative Law Judge hearing (60 days), Medicare Appeals Council review (60 days) and federal district court review (60 days).' },
+      { question: 'Should a denied claim be corrected or appealed?', answer: 'Correct and resubmit when the claim had an error, such as a missing modifier or wrong ID. Appeal when the claim was correct and the payer denied it anyway, for example a medical necessity or bundling decision you can support with documentation.' },
     ],
     related: [
       { label: 'Outsourced medical billing services', path: '/medical-billing-services' },
