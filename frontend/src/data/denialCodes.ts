@@ -1414,6 +1414,7 @@ export const denialCodeExtras: Record<string, { example: string; specialties: { 
   'co-29': {
     example: 'A batch of claims was rejected at the clearinghouse and never corrected, and months later the payer denies them CO-29. There is no acceptance report inside the filing limit, so the claims are written off and rejections are now worked every day.',
     specialties: [{ label: 'Mental health billing', path: '/specialties/mental-health-counseling' }, { label: 'Gastroenterology billing', path: '/specialties/gastroenterology' }],
+    guide: { label: 'timely filing limits by payer', path: '/blog/timely-filing-limits-in-medical-billing' },
   },
   'co-50': {
     example: 'A repeat epidural steroid injection is denied CO-50 because the coverage policy requires documented relief from the earlier injection. The note does document the relief and the functional improvement, so the practice appeals with that record and the policy criteria.',

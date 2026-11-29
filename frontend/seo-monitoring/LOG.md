@@ -787,3 +787,59 @@ The ADHD and anxiety pages already answer the ADD, history-of-ADHD and F41.9 que
 
 **Published (backlog)**
 - /blog/modifier-59-vs-x-modifiers, sourced from CPT, NCCI and CMS MM8863. Covers the 59 definition, XE/XS/XP/XU, which modifier to choose, NCCI column 2 and modifier indicators 0/1/9, when not to use it, examples, the CO-97/CO-4/CO-236 denials and fixes, and 6 FAQs. The site now has 90 pages.
+
+## Run #22: 2026-11-29 00:40 UTC (scheduled)
+
+**Deploy:** #67 (2ec136c) succeeded and all verify checks passed (404, form healthcheck, crawler check).
+
+**Search Console, daily**
+
+| Day | Impr | Clicks | Pos |
+|---|---|---|---|
+| 23 Nov | 412 | 1 | 26.4 |
+| 24 Nov | 490 | 0 | 29.1 |
+| 25 Nov | 419 | 1 | 25.6 |
+| 26 Nov | 423 | 0 | 37.7 |
+| 27 Nov | 446 | 1 | 39 |
+| 28 Nov | 207 | 0 | 37.9 (partial) |
+
+**Pages, 22–28 Nov**
+
+| Page | Impr | Clicks | Pos |
+|---|---|---|---|
+| ADHD | 738 | 0 | 29.3 |
+| anxiety | 414 | 0 | 43.4 |
+| void claim | 284 | **2** | **5.7** |
+| rendering vs referring | 262 | 0 | 12.2 |
+| reversal vs recoupment | 195 | 1 | 32.5 |
+| common denial codes | 109 | 0 | 72.9 |
+| paid-claim reversal | 93 | 0 | **9.6** |
+| PTSD | 34 | 0 | 25.5 |
+| autism | 27 | 0 | 23 (new) |
+
+**Striking distance, 28 days**
+- "rendering provider vs referring provider" #6.5
+- "void claim in medical billing" #7.4
+- "voided claim code" #7.5
+- "rendered meaning in medical" #11
+- "what does recoupment mean" #13.3
+- "attention deficit hyperactivity disorder icd 10" #13.3
+- "best virtual medical receptionist in florida" #15.1
+- "icd 10 code for adult add" #17
+
+**Checks:** no cannibalization.
+- The void claim title (frequency code 8) is already in place and the page is improving, so I left it alone.
+- The Florida receptionist query is already answered in a visible FAQ.
+
+**Changes**
+1. ADHD FAQ: "adult ADHD" became "adult ADHD or ADD", and the answer now adds that inattentive-type ADD is F90.0. This targets "icd 10 code for adult add" (#17).
+2. The CO-29 guide now links to the new timely filing article.
+
+**Published (backlog)**
+- /blog/timely-filing-limits-in-medical-billing, sourced from 42 CFR 424.44, 42 CFR 447.45, CMS Claims Processing Manual Ch. 1 and X12. It covers:
+  - Medicare's 12-month rule and its 4 exceptions;
+  - the Medicaid 12-month federal maximum, with shorter state limits described generally;
+  - commercial and Medicare Advantage limits, described generally with no invented numbers;
+  - secondary claims, proof of timely filing (999/277CA), prevention and CO-29 handling;
+  - 6 FAQs.
+- The site now has 91 pages.

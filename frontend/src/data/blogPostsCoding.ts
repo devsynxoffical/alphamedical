@@ -7,6 +7,9 @@ const AMA_CPT = { label: 'AMA: CPT (Current Procedural Terminology)', url: 'http
 const CMS_NCCI = { label: 'CMS: National Correct Coding Initiative (NCCI) edits', url: 'https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits' }
 const CMS_CLM12 = { label: 'CMS: Medicare Claims Processing Manual, Chapter 12 (Physicians/Nonphysician Practitioners)', url: 'https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c12.pdf' }
 const CMS_X_MODS = { label: 'CMS MLN Matters MM8863: Specific modifiers for distinct procedural services (X{EPSU})', url: 'https://www.cms.gov/outreach-and-education/medicare-learning-network-mln/mlnmattersarticles/downloads/mm8863.pdf' }
+const CFR_424_44 = { label: 'eCFR: 42 CFR 424.44, Time limits for filing claims (Medicare)', url: 'https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-424/subpart-C/section-424.44' }
+const CFR_447_45 = { label: 'eCFR: 42 CFR 447.45, Timely claims payment (Medicaid)', url: 'https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-C/part-447/subpart-A/section-447.45' }
+const CMS_CLM01 = { label: 'CMS: Medicare Claims Processing Manual, Chapter 1 (General Billing Requirements)', url: 'https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c01.pdf' }
 const X12_CARC = { label: 'X12: Claim Adjustment Reason Codes (CARC)', url: 'https://x12.org/codes/claim-adjustment-reason-codes' }
 
 export const codingPosts: BlogPost[] = [
@@ -255,5 +258,117 @@ export const codingPosts: BlogPost[] = [
       { label: 'Denial codes: meanings and fixes', path: '/denial-codes' },
     ],
     references: [AMA_CPT, CMS_NCCI, CMS_X_MODS, X12_CARC],
+  },
+  {
+    slug: 'timely-filing-limits-in-medical-billing',
+    category: 'Claims & A/R',
+    datePublished: '2026-11-29',
+    title: 'Timely Filing Limits in Medical Billing: Medicare, Medicaid and Commercial Payers',
+    seoTitle: 'Timely Filing Limits: Medicare, Medicaid, Commercial',
+    seoDescription:
+      'Timely filing limits explained: Medicare\'s 12-month rule and its exceptions, Medicaid and commercial deadlines, proof of timely filing, and CO-29 denials.',
+    excerpt:
+      'How long you have to file a claim with Medicare, Medicaid and commercial payers, what counts as proof of timely filing, and how to handle CO-29 denials.',
+    intro: [
+      'Short answer: a timely filing limit is the deadline a payer sets for receiving a claim, counted from the date of service. Medicare requires claims to be filed no later than 12 months (one calendar year) after the date of service. Federal rules require state Medicaid programs to have providers submit claims within 12 months of the date of service, and many states set shorter deadlines. Commercial payer limits are set by each plan and provider contract and are often much shorter than a year.',
+      'A claim that arrives after the deadline is denied with CO-29 (the time limit for filing has expired), and the practice usually cannot bill the patient for it. This guide explains how each type of payer sets its limit, what counts as proof that a claim was filed on time, and how to keep claims from aging past the deadline.',
+    ],
+    sections: [
+      {
+        heading: 'Medicare: 12 months from the date of service',
+        paragraphs: [
+          'Under 42 CFR 424.44, Medicare Part A and Part B claims must be filed no later than the end of the period that ends one calendar year after the date of service. For institutional claims that span several days, the "through" date on the claim is used as the date of service.',
+          'A claim counts as filed when the Medicare Administrative Contractor (MAC) receives it in a processable form. A claim that is rejected as unprocessable (for example, for missing required data) is not considered filed, so the clock keeps running until a clean claim is received.',
+        ],
+      },
+      {
+        heading: 'Medicare exceptions to the 12-month limit',
+        paragraphs: [
+          'The regulation allows the deadline to be extended only in specific situations. In each case the extension generally runs through the last day of the sixth calendar month after the month in which the situation is corrected or the provider is notified:',
+        ],
+        bullets: [
+          'Administrative error: a Medicare contractor or CMS employee caused the late filing, for example through misinformation or a delay.',
+          'Retroactive Medicare entitlement: the patient\'s Medicare entitlement was established retroactively to a date more than 12 months before entitlement was determined.',
+          'Retroactive Medicare entitlement involving a state Medicaid agency: Medicaid paid first and recovered the payment after the patient was found to have retroactive Medicare entitlement.',
+          'Retroactive disenrollment from a Medicare Advantage plan or PACE: the patient was disenrolled retroactively and the plan recovered its payment.',
+        ],
+      },
+      {
+        heading: 'Medicaid: 12 months under federal rules, often shorter by state',
+        paragraphs: [
+          'Under 42 CFR 447.45, a state Medicaid program must require providers to submit all claims no later than 12 months from the date of service. States can, and many do, set shorter deadlines, and some allow longer periods for specific situations such as retroactive eligibility, Medicare crossover claims or claims returned for correction.',
+          'Medicaid managed care plans set their own filing limits in their provider contracts, within the state\'s rules. Always check the current provider manual of the state program or plan you bill, because the fee-for-service program and each managed care plan can have different deadlines.',
+        ],
+      },
+      {
+        heading: 'Commercial payers and Medicare Advantage',
+        paragraphs: [
+          'Commercial insurers and Medicare Advantage plans set filing limits in their provider agreements and policies. Limits vary widely by payer, plan and network status, and are often well under a year, so a deadline that works for Medicare can be too late for a commercial plan. Some states also have laws that set a minimum filing period for certain insured plans.',
+          'Out-of-network claims may have a different limit than in-network claims, and corrected claims and appeals usually have their own separate deadlines. Keep a payer matrix with each payer\'s initial filing, corrected claim and appeal deadlines, taken from the current contract or provider manual, and review it at least once a year.',
+        ],
+      },
+      {
+        heading: 'Secondary claims and coordination of benefits',
+        bullets: [
+          'Secondary payers often measure their filing limit from the date of the primary payer\'s remittance (EOB or ERA) instead of the date of service. Check each payer\'s policy, because some still count from the date of service.',
+          'Medicare crossover claims are sent automatically from Medicare to many supplemental and Medicaid payers. If a crossover does not happen, the secondary claim must be filed manually within that payer\'s limit.',
+          'When the wrong payer was billed first, the clock for the correct payer usually keeps running from the date of service. Prompt eligibility checks and coordination of benefits updates are the best protection.',
+        ],
+      },
+      {
+        heading: 'What counts as proof of timely filing',
+        paragraphs: [
+          'If a claim is denied CO-29 but was sent on time, the practice must prove it. Accepted proof varies by payer, but usually includes:',
+        ],
+        bullets: [
+          'Clearinghouse reports showing the payer accepted the claim, such as the 999 and 277CA acknowledgments, with the claim and the date.',
+          'A payer acknowledgment, claim number or portal record showing the claim was received.',
+          'An earlier remittance or denial from the same payer for the same claim, showing it was on file before the deadline.',
+          'For paper claims, a certified mail receipt or similar dated proof of delivery, where the payer accepts it.',
+        ],
+      },
+      {
+        heading: 'How to prevent timely filing denials',
+        bullets: [
+          'Submit claims within a few days of the date of service and track charge lag (days from service to claim) for every provider.',
+          'Work clearinghouse rejections daily. A rejected claim was never received, so it does not stop the clock.',
+          'Verify eligibility and coordination of benefits before the visit so the claim goes to the right payer first.',
+          'Run aging reports by payer and flag any unpaid claim with no payer response at 30 days, well before the shortest filing limit.',
+          'Keep and file every clearinghouse acceptance report, so proof of timely filing is ready if needed.',
+          'Track corrected-claim and appeal deadlines separately from initial filing deadlines.',
+        ],
+      },
+      {
+        heading: 'What to do when a claim is denied for timely filing',
+        bullets: [
+          'Confirm the date of service and the payer\'s filing limit in the current contract or provider manual.',
+          'Look for proof the claim was received on time. If you have it, send a reconsideration or appeal with that proof attached.',
+          'Check whether a payer exception applies, such as retroactive eligibility or a payer error.',
+          'If the claim was truly late and no exception applies, write it off as a timely filing adjustment. For in-network claims, the contract usually prohibits billing the patient.',
+          'Find the cause (charge lag, an unworked rejection, the wrong payer) and fix it so it does not repeat.',
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'What is the timely filing limit for Medicare?', answer: 'Medicare claims must be filed no later than 12 months, or one calendar year, after the date of service under 42 CFR 424.44. For institutional claims that span several days, the "through" date is used.' },
+      { question: 'Are there exceptions to Medicare\'s timely filing limit?', answer: 'Yes, but only a few: administrative error by Medicare, retroactive Medicare entitlement, retroactive entitlement involving a state Medicaid agency, and retroactive disenrollment from a Medicare Advantage plan or PACE. Each allows a limited extension after the situation is corrected.' },
+      { question: 'What is the timely filing limit for Medicaid?', answer: 'Federal rules require state Medicaid programs to have providers submit claims within 12 months of the date of service. Many states and Medicaid managed care plans set shorter limits, so check the current provider manual for the program you bill.' },
+      { question: 'What is the timely filing limit for commercial insurance?', answer: 'There is no single limit. Each commercial payer sets its own deadline in the provider contract or policy, often well under a year, and it can differ for in-network, out-of-network and corrected claims.' },
+      { question: 'What denial code is used for timely filing?', answer: 'CO-29, "The time limit for filing has expired." It means the payer received the claim after its filing deadline.' },
+      { question: 'Does a rejected claim count as filed on time?', answer: 'Usually not. A claim rejected by the clearinghouse or payer as unprocessable was not received as a valid claim, so the filing clock keeps running until a clean claim is accepted.' },
+    ],
+    closing: [
+      'Timely filing denials are almost always preventable. Submit quickly, work rejections every day, keep proof of every accepted claim and track each payer\'s deadline.',
+      'Alpha Medi Assist tracks filing deadlines by payer, follows up on unpaid claims long before the limit, and works CO-29 denials with proof of timely filing when the claim went out on time.',
+    ],
+    related: [
+      { label: 'CO-29: time limit for filing has expired', path: '/denial-codes/co-29' },
+      { label: 'What is a void claim in medical billing', path: '/blog/what-is-void-claim-in-medical-billing' },
+      { label: 'Denial codes: meanings and fixes', path: '/denial-codes' },
+      { label: 'Revenue cycle management services', path: '/revenue-cycle-management-services' },
+      { label: 'Denial management services', path: '/denial-management-services' },
+      { label: 'Medical billing services', path: '/medical-billing-services' },
+    ],
+    references: [CFR_424_44, CFR_447_45, CMS_CLM01, X12_CARC],
   },
 ]
