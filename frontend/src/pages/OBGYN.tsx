@@ -76,7 +76,7 @@ const OBGYN: React.FC = () => {
                                     AlphaMedi Assist is a leading provider of OB/GYN billing services across the United States. Our team of experienced billing specialists delivers comprehensive gynecology medical billing services designed to optimize financial performance for private clinics, multi-provider facilities, and hospital-affiliated OB-GYN practices.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about-us" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 

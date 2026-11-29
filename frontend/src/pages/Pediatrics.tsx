@@ -75,7 +75,7 @@ const Pediatrics: React.FC = () => {
                                     AlphaMedi Assist is a trusted provider of pediatric medical billing services across the United States. Our team of experts delivers end-to-end billing, coding, and pediatric revenue cycle management solutions tailored specifically for pediatric clinics, including private practices, multi-provider offices, and hospital-affiliated pediatric centers.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about-us" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 

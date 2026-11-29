@@ -75,7 +75,7 @@ const NursePractitioner: React.FC = () => {
                                     AlphaMedi Assist is a trusted provider of nurse practitioner billing solutions serving healthcare providers nationwide. Our expert team delivers complete medical billing and coding services designed specifically for nurse practitioners working in primary care, family medicine, urgent care, specialty clinics, and independent practices.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about-us" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 

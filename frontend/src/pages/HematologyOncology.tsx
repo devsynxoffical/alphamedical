@@ -75,7 +75,7 @@ const HematologyOncology: React.FC = () => {
                                     AlphaMedi Assist is a trusted provider of hematology medical billing services and oncology billing solutions across the United States. Our team of experienced professionals delivers end-to-end billing, coding, and oncology revenue cycle management services tailored specifically for hematology and oncology clinics.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about-us" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 

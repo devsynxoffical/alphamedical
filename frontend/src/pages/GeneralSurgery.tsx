@@ -75,7 +75,7 @@ const GeneralSurgery: React.FC = () => {
                                     Alpha Medi Assist is a trusted general surgery medical billing company providing comprehensive billing, coding, and revenue cycle support to surgical practices across the United States. We work with hospital-based surgeons, ambulatory surgery centers, and private general surgery clinics to ensure accurate billing and predictable cash flow.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about-us" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 

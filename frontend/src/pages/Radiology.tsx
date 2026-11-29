@@ -76,7 +76,7 @@ const Radiology: React.FC = () => {
                                     AlphaMedi Assist is a trusted provider of radiology billing solutions for imaging centers, hospital-based radiology departments, and independent diagnostic facilities across the United States. Our experienced billing professionals deliver end-to-end services designed specifically for radiology workflows, high-volume imaging environments, and complex payer requirements.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about-us" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 

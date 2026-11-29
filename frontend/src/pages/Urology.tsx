@@ -76,7 +76,7 @@ const Urology: React.FC = () => {
                                     AlphaMedi Assist is a trusted provider of urology billing services serving practices nationwide. Our experienced team delivers complete medical billing for urology clinics, covering coding, claims management, patient billing, and financial reporting.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about-us" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 

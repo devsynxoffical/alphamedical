@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { Menu, X, ChevronDown } from 'lucide-react'
-import logo from '../Images/ALPHA-MEDI-ASSIST-LOGO-PNG.png'
+import logo from '../Images/alpha-medi-assist-logo-480.webp'
 import { specialties } from '../data/specialties'
 
 const Header: React.FC = () => {

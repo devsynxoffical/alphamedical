@@ -76,7 +76,7 @@ const Anesthesiology: React.FC = () => {
                                     AlphaMedi Assist is a trusted partner for anesthesia providers across the United States, delivering specialized anesthesiology medical billing services tailored to hospital-based anesthesiologists, ambulatory surgery centers, and private anesthesia groups. Our experienced team understands the time-based nature of anesthesia billing and the documentation precision required for compliance.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about-us" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 

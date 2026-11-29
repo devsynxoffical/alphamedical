@@ -75,7 +75,7 @@ const ReproductiveEndocrinology: React.FC = () => {
                                     Alpha Medi Assist is a trusted provider of endocrinology medical billing services across the United States, supporting reproductive endocrinologists, fertility specialists, and IVF clinics. Our experienced billing professionals deliver end-to-end billing, coding, and revenue cycle solutions tailored specifically to the complexities of fertility treatments and hormonal care.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about-us" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 

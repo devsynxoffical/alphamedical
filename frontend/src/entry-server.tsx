@@ -5,13 +5,14 @@ import { StaticRouter } from 'react-router-dom'
 import App from './App'
 import { HeadContext, type HeadCollector } from './seo/HeadContext'
 import { renderHeadTags } from './seo/headTags'
-import { globalSchema, faqSchema } from './seo/schema'
+import { globalSchema, faqSchema, pageSchema } from './seo/schema'
 import { siteRoutes, redirects } from './seo/routes'
 import { blogPosts } from './data/blogPosts'
 import { BRAND, SITE_URL } from './seo/site'
+import { preloadAllPages } from './utils/lazyPage'
 
 export function render(url: string) {
-  const collector: HeadCollector = {}
+  const collector: HeadCollector = { pageSchema: pageSchema as HeadCollector['pageSchema'] }
   const html = renderToString(
     <StrictMode>
       <HeadContext.Provider value={collector}>
@@ -31,4 +32,4 @@ export function render(url: string) {
   }
 }
 
-export { globalSchema, faqSchema, siteRoutes, redirects, blogPosts, BRAND, SITE_URL }
+export { preloadAllPages, globalSchema, faqSchema, siteRoutes, redirects, blogPosts, BRAND, SITE_URL }

@@ -2,7 +2,7 @@ import { useContext, useEffect } from 'react'
 import { useLocation } from 'react-router-dom'
 import { HeadContext, type HeadData } from '../seo/HeadContext'
 import { renderHeadTags } from '../seo/headTags'
-import { pageSchema, type PageSchemaInput } from '../seo/schema'
+import type { PageSchemaInput } from '../seo/schema'
 import { BRAND, absoluteUrl } from '../seo/site'
 
 interface PageTitleProps {
@@ -36,23 +36,36 @@ const PageTitle: React.FC<PageTitleProps> = ({ title, description, path, image, 
     robots: noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1',
     ogType: ogType ?? (article ? 'article' : 'website'),
     image: absoluteUrl(image ?? BRAND.ogImagePath),
-    jsonLd: noindex ? [] : [pageSchema({ path: canonicalPath, title, description, image, article })],
+    jsonLd: [],
   }
 
   // Build-time prerender: hand the data to the collector synchronously.
-  if (collector) collector.data = data
+  if (collector) {
+    if (!noindex && collector.pageSchema) data.jsonLd = [collector.pageSchema({ path: canonicalPath, title, description, image, article })]
+    collector.data = data
+  }
 
-  const serialized = renderHeadTags(data)
+  const articleKey = JSON.stringify(article ?? null)
 
   useEffect(() => {
+    let cancelled = false
     document.title = title
-    // Keep the build-time FAQ schema only on the page it was generated for.
-    document.head.querySelectorAll('[data-seo]').forEach((el) => {
-      const keep = el.hasAttribute('data-seo-faq') && el.getAttribute('data-seo-faq') === canonicalPath
-      if (!keep) el.remove()
+    // The schema builder needs the full route registry, so it is loaded on demand in the
+    // browser (prerendered pages already have the same tags in their HTML).
+    import('../seo/schema').then(({ pageSchema }) => {
+      if (cancelled) return
+      const jsonLd = noindex ? [] : [pageSchema({ path: canonicalPath, title, description, image, article: JSON.parse(articleKey) })]
+      const serialized = renderHeadTags({ ...data, jsonLd })
+      // Keep the build-time FAQ schema only on the page it was generated for.
+      document.head.querySelectorAll('[data-seo]').forEach((el) => {
+        const keep = el.hasAttribute('data-seo-faq') && el.getAttribute('data-seo-faq') === canonicalPath
+        if (!keep) el.remove()
+      })
+      document.head.insertAdjacentHTML('beforeend', serialized)
     })
-    document.head.insertAdjacentHTML('beforeend', serialized)
-  }, [title, serialized, canonicalPath])
+    return () => { cancelled = true }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [title, description, canonicalPath, noindex, image, articleKey])
 
   return null
 }

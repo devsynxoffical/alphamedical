@@ -78,7 +78,7 @@ const Neurology: React.FC = () => {
                                     Neurology billing requires precision due to complex diagnostics, extended visit times, and frequent use of advanced testing. Our team delivers reliable neurology billing solutions that align with payer rules and documentation standards.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about-us" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 

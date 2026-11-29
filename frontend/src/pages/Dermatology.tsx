@@ -76,7 +76,7 @@ const Dermatology: React.FC = () => {
                                     Alpha Medi Assist is a trusted provider of specialty medical billing solutions for dermatology practices across the United States. We deliver end-to-end billing, coding, and revenue cycle support for private dermatology clinics, cosmetic dermatology centers, medical spas, and multi-provider practices.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about-us" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 

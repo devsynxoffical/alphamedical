@@ -76,7 +76,7 @@ const Rheumatology: React.FC = () => {
                                     AlphaMedi Assist is a trusted rheumatology billing company providing comprehensive billing, coding, and revenue management services nationwide. Our experienced team delivers end-to-end rheumatology medical billing services designed specifically for rheumatologists, infusion centers, private clinics, and multi-provider practices.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about-us" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 

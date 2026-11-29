@@ -76,7 +76,7 @@ const Psychiatry: React.FC = () => {
                                     Alpha Medi Assist is a trusted psychiatry billing company delivering comprehensive billing, coding, and RCM solutions to psychiatry and behavioral health practices across the United States. Our team understands the unique complexities of psychiatric care, including time-based coding, telepsychiatry services, payer variability, and strict documentation requirements.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about-us" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 

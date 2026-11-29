@@ -76,7 +76,7 @@ const Cardiology: React.FC = () => {
                                     AlphaMedi Assist is a trusted partner for cardiology practices across the United States, delivering specialized cardiology medical billing services tailored to private cardiology clinics, hospital-based cardiologists, diagnostic centers, and multi-provider heart care facilities.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about-us" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 

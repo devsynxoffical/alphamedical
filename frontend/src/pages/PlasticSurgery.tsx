@@ -75,7 +75,7 @@ const PlasticSurgery: React.FC = () => {
                                     AlphaMedi Assist is a trusted plastic surgery billing company serving practices across the United States. Our experienced billing professionals deliver end-to-end plastic surgery medical billing and coding solutions tailored for cosmetic surgeons, reconstructive specialists, and multi-provider aesthetic clinics.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about-us" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 

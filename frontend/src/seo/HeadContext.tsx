@@ -17,6 +17,8 @@ export interface HeadData {
  */
 export interface HeadCollector {
   data?: HeadData
+  /** Server only: schema builder injected by entry-server so the client bundle does not need route data. */
+  pageSchema?: (input: { path: string; title: string; description?: string; image?: string; article?: unknown }) => Record<string, unknown>
 }
 
 export const HeadContext = createContext<HeadCollector | null>(null)

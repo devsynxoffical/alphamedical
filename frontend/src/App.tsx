@@ -1,52 +1,55 @@
+import { Suspense } from 'react'
 import { Routes, Route, Navigate } from 'react-router-dom'
 import Header from './components/Header'
 import Footer from './components/Footer'
 import ScrollToTop from './components/ScrollToTop'
-import Home from './pages/Home'
-import Services from './pages/Services'
-import ServiceDetail from './pages/ServiceDetail'
-import Specialties from './pages/Specialties'
-import SpecialtyDetail from './pages/SpecialtyDetail'
-import BookAppointment from './pages/BookAppointment'
-import About from './pages/About'
-import Contact from './pages/Contact'
-import Blog from './pages/Blog'
-import BlogPostDetail from './pages/BlogPostDetail'
-import FreeConsultation from './pages/FreeConsultation'
-import TermsAndConditions from './pages/TermsAndConditions'
-import PrivacyPolicy from './pages/PrivacyPolicy'
-import InternalMedicine from './pages/InternalMedicine'
-import AllergyImmunology from './pages/AllergyImmunology'
-import Orthopedics from './pages/Orthopedics'
-import PainManagement from './pages/PainManagement'
-import Neurology from './pages/Neurology'
-import Gastroenterology from './pages/Gastroenterology'
-import GeneralSurgery from './pages/GeneralSurgery'
-import Anesthesiology from './pages/Anesthesiology'
-import Cardiology from './pages/Cardiology'
-import Dermatology from './pages/Dermatology'
-import EmergencyMedicine from './pages/EmergencyMedicine'
-import OBGYN from './pages/OBGYN'
-import HematologyOncology from './pages/HematologyOncology'
-import Pediatrics from './pages/Pediatrics'
-import PlasticSurgery from './pages/PlasticSurgery'
-import Psychiatry from './pages/Psychiatry'
-import MentalHealthCounseling from './pages/MentalHealthCounseling'
-import Radiology from './pages/Radiology'
-import ReproductiveEndocrinology from './pages/ReproductiveEndocrinology'
-import Rheumatology from './pages/Rheumatology'
-import Urology from './pages/Urology'
-import NursePractitioner from './pages/NursePractitioner'
 import './App.css'
 import ChatWidgetEmbed from './components/ChatWidgetEmbed'
 import StickyCta from './components/StickyCta'
-import DenialCodesHub from './pages/DenialCodesHub'
-import HtmlSitemap from './pages/HtmlSitemap'
-import DenialCodePage from './pages/DenialCodePage'
 import NotFound from './pages/NotFound'
-import LandingPage from './pages/LandingPage'
-import { landingPages } from './data/landingPages'
-import { redirects } from './seo/routes'
+import { landingPaths } from './data/landingPaths'
+import { redirects } from './seo/redirects'
+import { lazyPage } from './utils/lazyPage'
+
+const Home = lazyPage(() => import('./pages/Home'))
+const Services = lazyPage(() => import('./pages/Services'))
+const ServiceDetail = lazyPage(() => import('./pages/ServiceDetail'))
+const Specialties = lazyPage(() => import('./pages/Specialties'))
+const SpecialtyDetail = lazyPage(() => import('./pages/SpecialtyDetail'))
+const BookAppointment = lazyPage(() => import('./pages/BookAppointment'))
+const About = lazyPage(() => import('./pages/About'))
+const Contact = lazyPage(() => import('./pages/Contact'))
+const Blog = lazyPage(() => import('./pages/Blog'))
+const BlogPostDetail = lazyPage(() => import('./pages/BlogPostDetail'))
+const FreeConsultation = lazyPage(() => import('./pages/FreeConsultation'))
+const TermsAndConditions = lazyPage(() => import('./pages/TermsAndConditions'))
+const PrivacyPolicy = lazyPage(() => import('./pages/PrivacyPolicy'))
+const InternalMedicine = lazyPage(() => import('./pages/InternalMedicine'))
+const AllergyImmunology = lazyPage(() => import('./pages/AllergyImmunology'))
+const Orthopedics = lazyPage(() => import('./pages/Orthopedics'))
+const PainManagement = lazyPage(() => import('./pages/PainManagement'))
+const Neurology = lazyPage(() => import('./pages/Neurology'))
+const Gastroenterology = lazyPage(() => import('./pages/Gastroenterology'))
+const GeneralSurgery = lazyPage(() => import('./pages/GeneralSurgery'))
+const Anesthesiology = lazyPage(() => import('./pages/Anesthesiology'))
+const Cardiology = lazyPage(() => import('./pages/Cardiology'))
+const Dermatology = lazyPage(() => import('./pages/Dermatology'))
+const EmergencyMedicine = lazyPage(() => import('./pages/EmergencyMedicine'))
+const OBGYN = lazyPage(() => import('./pages/OBGYN'))
+const HematologyOncology = lazyPage(() => import('./pages/HematologyOncology'))
+const Pediatrics = lazyPage(() => import('./pages/Pediatrics'))
+const PlasticSurgery = lazyPage(() => import('./pages/PlasticSurgery'))
+const Psychiatry = lazyPage(() => import('./pages/Psychiatry'))
+const MentalHealthCounseling = lazyPage(() => import('./pages/MentalHealthCounseling'))
+const Radiology = lazyPage(() => import('./pages/Radiology'))
+const ReproductiveEndocrinology = lazyPage(() => import('./pages/ReproductiveEndocrinology'))
+const Rheumatology = lazyPage(() => import('./pages/Rheumatology'))
+const Urology = lazyPage(() => import('./pages/Urology'))
+const NursePractitioner = lazyPage(() => import('./pages/NursePractitioner'))
+const DenialCodesHub = lazyPage(() => import('./pages/DenialCodesHub'))
+const HtmlSitemap = lazyPage(() => import('./pages/HtmlSitemap'))
+const DenialCodePage = lazyPage(() => import('./pages/DenialCodePage'))
+const LandingRoute = lazyPage(() => import('./pages/LandingRoute'))
 
 function App() {
   return (
@@ -56,12 +59,13 @@ function App() {
       <div className="App">
         <Header />
         <main>
+          <Suspense fallback={null}>
           <Routes>
             <Route path="/" element={<Home />} />
             <Route path="/about-us" element={<About />} />
             <Route path="/services" element={<Services />} />
-            {landingPages.map((page) => (
-              <Route key={page.path} path={page.path} element={<LandingPage page={page} />} />
+            {landingPaths.map((path) => (
+              <Route key={path} path={path} element={<LandingRoute />} />
             ))}
             <Route path="/medical-coding-services" element={<ServiceDetail serviceId="medical-coding" />} />
             <Route path="/virtual-medical-assistant-services" element={<ServiceDetail serviceId="virtual-assistant" />} />
@@ -108,6 +112,7 @@ function App() {
             ))}
             <Route path="*" element={<NotFound />} />
           </Routes>
+          </Suspense>
         </main>
         <Footer />
         <StickyCta />

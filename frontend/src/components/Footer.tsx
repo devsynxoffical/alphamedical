@@ -1,7 +1,7 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
 import { Mail, Phone, MapPin, Facebook, Instagram, Linkedin } from 'lucide-react'
-import logo from '../Images/ALPHA-MEDI-ASSIST-LOGO-PNG.png'
+import logo from '../Images/alpha-medi-assist-logo-480.webp'
 import PreferredSourceButton from './PreferredSourceButton'
 import hipaaIcon from '../Images/HIPAA-1-768x296 - Edited.png'
 import accreditedIcon from '../Images/Accredited.png'

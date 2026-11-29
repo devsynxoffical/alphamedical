@@ -75,7 +75,7 @@ const EmergencyMedicine: React.FC = () => {
                                     AlphaMedi Assist is a trusted provider of emergency medicine medical billing services for hospitals, physician-owned emergency groups, freestanding emergency departments, and critical care facilities across the United States. Our billing experts understand the unique challenges emergency providers face, including time-based coding, medical necessity documentation, and frequent payer audits.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about-us" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 

@@ -76,7 +76,7 @@ const MentalHealthCounseling: React.FC = () => {
                                     AlphaMedi Assist is a trusted provider of mental health billing solutions serving counseling and behavioral health practices across the United States. Our experienced team delivers complete billing, coding, and revenue cycle support specifically designed for licensed professional counselors, clinical mental health counselors, psychologists, and multi-provider therapy clinics.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about-us" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 

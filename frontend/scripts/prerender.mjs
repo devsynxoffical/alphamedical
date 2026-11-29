@@ -17,11 +17,23 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const dist = path.join(root, 'dist')
 const ssrEntry = path.join(root, 'dist-ssr', 'entry-server.js')
 
-const { render, globalSchema, faqSchema, siteRoutes, redirects, blogPosts, BRAND, SITE_URL } = await import(
+const { render, preloadAllPages, globalSchema, faqSchema, siteRoutes, redirects, blogPosts, BRAND, SITE_URL } = await import(
   pathToFileURL(ssrEntry).href
 )
+await preloadAllPages()
 
-const template = fs.readFileSync(path.join(dist, 'index.html'), 'utf8')
+let template = fs.readFileSync(path.join(dist, 'index.html'), 'utf8')
+// Route chunks are code-split; their CSS would otherwise arrive after first paint and shift the
+// layout. Link every chunk stylesheet up front (they are small) so prerendered pages paint styled.
+{
+  const mainCss = (template.match(/href="(\/assets\/index-[^"]+\.css)"/) || [])[1]
+  const extra = fs.readdirSync(path.join(dist, 'assets'))
+    .filter((f) => f.endsWith('.css') && `/assets/${f}` !== mainCss)
+    .sort()
+    .map((f) => `<link rel="stylesheet" crossorigin href="/assets/${f}">`)
+    .join('\n  ')
+  if (extra) template = template.replace('</head>', `  ${extra}\n</head>`)
+}
 const safeJson = (obj) => JSON.stringify(obj).replace(/</g, '\\u003c')
 const decode = (s) =>
   s

@@ -76,7 +76,7 @@ const Gastroenterology: React.FC = () => {
                                     AlphaMedi Assist is a trusted provider of gastroenterology medical billing services across the United States. We support gastroenterologists, endoscopy centers, hospital-based GI departments, and multi-provider clinics with complete billing, coding, and revenue cycle solutions tailored to the complexity of digestive health care.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about-us" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 

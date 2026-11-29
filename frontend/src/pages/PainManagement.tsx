@@ -79,7 +79,7 @@ const PainManagement: React.FC = () => {
                                     Our team understands the complexity of pain management documentation, modifiers, and payer requirements.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about-us" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 

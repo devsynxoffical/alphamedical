@@ -78,7 +78,7 @@ const AllergyImmunology: React.FC = () => {
                                     Alpha Medi Assist is a trusted provider of medical billing allergy immunology solutions across the United States. Our team of experts offers end-to-end billing, coding, and revenue cycle management services specifically designed for allergy and immunology practices.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about-us" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 
