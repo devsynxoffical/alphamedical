@@ -184,3 +184,22 @@ Data: the 26 articles had 2,000+ impressions in 14 days, while /medical-billing-
 Checks: 26 of 26 articles have a callout, 0 broken links, no mobile overflow, no console errors, client-side navigation from a callout link works.
 
 Check on 14 December: impressions and positions for the service pages above.
+
+---
+
+# On-page plan, group 4: denial codes cannibalization (30 Nov 2026)
+
+Data: Search Console, 28 days. /blog/common-claim-denial-codes-and-how-to-fix-them (171 impressions in 14 days, position 72) showed for the same queries as the code pages ("co 16 denial code", "co 97", "co 197", "co 29"), with both URLs at positions 60 to 98. It also drew queries for codes without their own page: "co 253 denial code" (about 30 impressions), CO-216, CO-107, CO-5, CO-58, CO-226, CO-A1, OA-133. "pr 1 2 3 in medical billing" was split across the PR-1, PR-2 and PR-3 pages.
+
+| Change | Detail |
+|---|---|
+| 301 /blog/common-claim-denial-codes-and-how-to-fix-them → /denial-codes | Post removed; redirect emitted to .htaccess, _redirects and web.config; out of sitemap and llms.txt. Internal links in 4 data files and the hub now point to /denial-codes |
+| New guide /denial-codes/co-253 (sequestration) | Same template as the other code guides: 2% Medicare fee-for-service reduction, history (April 2013 start, May 2020 to March 2022 suspension, 1% April to June 2022, 2% from July 2022), applied after deductible and coinsurance, not billable or appealable, worked example ($80 Medicare share, $1.60 reduction), 5 FAQs. Sources: X12 CARC, CMS Claims Processing Manual |
+| Hub: PR-1 vs PR-2 vs PR-3 table | Deductible, coinsurance, copay with links to each guide (answers "pr 1 2 3 in medical billing") |
+| Hub: "Other common denial codes" table | Extended from 3 to 9 codes the blog post ranked for (CO-5, CO-58, CO-107, CO-167, CO-198, CO-216, CO-226, CO-A1, OA-133), with a new "What to do" column. Meanings are paraphrased in plain English |
+| Hub: FAQs | 3 new (PR-1/2/3, CO-253, first step when a claim is denied): 7 in total, in FAQ schema |
+| Hub: description | Names PR-2, PR-3 and CO-253 |
+
+Checks: 94 pages built (one post removed, one guide added), 0 broken internal links, titles 51 and 58 characters, descriptions 139 and 152, one H1, no em dashes, no mobile overflow, no console errors.
+
+Check on 14 December: the old blog URL should leave Search Console; impressions and positions for /denial-codes, /denial-codes/co-253 and the code pages.

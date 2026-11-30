@@ -139,7 +139,7 @@ export const recoveredPosts2: BlogPost[] = [
       { label: 'Psychiatry billing services', path: '/specialties/psychiatry' },
       { label: 'Mental health counseling billing', path: '/specialties/mental-health-counseling' },
       { label: 'ICD-10 codes for anxiety', path: '/blog/what-is-the-icd-10-code-for-anxiety' },
-      { label: 'Common denial codes and fixes', path: '/blog/common-claim-denial-codes-and-how-to-fix-them' },
+      { label: 'Denial codes: meanings and fixes', path: '/denial-codes' },
     ],
     references: [
       CDC_ICD10CM_GUIDELINES,
@@ -399,7 +399,7 @@ export const recoveredPosts2: BlogPost[] = [
       { label: 'Outsourced medical billing services', path: '/medical-billing-services' },
       { label: 'Denial management services', path: '/denial-management-services' },
       { label: 'Revenue cycle management services', path: '/revenue-cycle-management-services' },
-      { label: 'Common denial codes and fixes', path: '/blog/common-claim-denial-codes-and-how-to-fix-them' },
+      { label: 'Denial codes: meanings and fixes', path: '/denial-codes' },
       { label: 'Steps in the medical billing cycle', path: '/blog/steps-involved-in-the-medical-billing-cycle' },
     ],
     references: [

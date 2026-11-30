@@ -1,6 +1,8 @@
 // Kept free of data imports so the client bundle can use it without pulling in all page data.
 /** Old / duplicate URLs -> canonical URL (emitted as 301s in server configs). */
 export const redirects: Record<string, string> = {
+  // On-page plan group 4 (30 Nov 2026): the denial codes blog post competed with the code library for the same queries; merged into the hub.
+  '/blog/common-claim-denial-codes-and-how-to-fix-them': '/denial-codes',
   '/about': '/about-us',
   '/specialties': '/medical-billing-specialities',
   '/services/medical-billing': '/medical-billing-services',

@@ -762,7 +762,7 @@ export const landingPages: LandingPageData[] = [
     related: [
       { label: 'Outsourced medical billing services', path: '/medical-billing-services' },
       { label: 'Revenue cycle management services', path: '/revenue-cycle-management-services' },
-      { label: 'Common denial codes and how to fix them', path: '/blog/common-claim-denial-codes-and-how-to-fix-them' },
+      { label: 'Denial codes: meanings and fixes', path: '/denial-codes' },
       { label: 'Top 10 reasons for claim denials', path: '/blog/top-10-reasons-for-medical-claim-denials-and-how-to-fix-them' },
       { label: 'What is a void claim in medical billing?', path: '/blog/what-is-void-claim-in-medical-billing' },
     ],

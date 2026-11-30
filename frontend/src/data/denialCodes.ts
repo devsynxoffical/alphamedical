@@ -1347,13 +1347,71 @@ export const denialCodes: DenialCode[] = [
     ],
     relatedCodes: ['co-22', 'co-45', 'pr-2'],
   },
+  // ------------------------------------------------------------------ CO-253
+  {
+    slug: 'co-253',
+    code: 'CO-253',
+    carc: '253',
+    group: 'CO',
+    name: 'Sequestration: reduction in federal payment',
+    official: 'Sequestration - reduction in federal payment.',
+    definition:
+      'Denial code CO-253 means Medicare reduced its payment because of sequestration, the mandatory federal cut of 2% to Medicare fee-for-service payments; it is not a denial, cannot be appealed or billed to the patient, and is posted as a contractual adjustment.',
+    seoTitle: 'CO-253 Denial Code: Medicare Sequestration (2% Cut)',
+    seoDescription:
+      'CO-253 is the 2% Medicare sequestration cut, not a denial. How it is calculated, why it cannot be billed to the patient or appealed, and how to post it.',
+    glance: [
+      { label: 'Group code', value: 'CO (Contractual Obligation)' },
+      { label: 'Bill the patient?', value: 'No' },
+      { label: 'Usual fix', value: 'None needed: post as a contractual adjustment' },
+      { label: 'Appeal needed?', value: 'No, it is required by federal law' },
+    ],
+    intro: [
+      'CO-253 shows up on almost every Medicare fee-for-service remittance. It is not a denial: the claim was approved, and Medicare reduced what it paid by the amount federal sequestration requires. Since July 1, 2022 that reduction has been 2% of the Medicare payment.',
+      'Sequestration has applied to Medicare claims since April 1, 2013 under the Budget Control Act of 2011. It was suspended from May 1, 2020 through March 31, 2022 during the COVID-19 public health emergency, set at 1% from April 1 to June 30, 2022, and returned to 2% on July 1, 2022. The reduction applies to Medicare\'s payment after deductible and coinsurance are calculated, so the patient\'s share does not change.',
+    ],
+    causes: [
+      { title: 'Medicare fee-for-service claims', text: 'Every Medicare Part A and Part B fee-for-service payment is reduced by the sequestration percentage, so CO-253 appears on routine paid claims.' },
+      { title: 'Medicare Advantage contracts', text: 'Some Medicare Advantage plans apply a similar reduction when their provider contract allows it. Check your contract if you see CO-253 from a Medicare Advantage plan.' },
+      { title: 'Crossover and secondary claims', text: 'The reduction is applied to Medicare\'s payment only. A secondary payer processes the patient\'s cost sharing as usual.' },
+    ],
+    fix: [
+      { title: 'Confirm the amount', text: 'Check that the CO-253 amount is about 2% of the Medicare payment on the line (the amount Medicare would have paid after deductible and coinsurance).' },
+      { title: 'Post it as a contractual adjustment', text: 'Write off the CO-253 amount with its own adjustment code in your billing system, so it is reported separately from other contractual adjustments.' },
+      { title: 'Do not bill the patient', text: 'The patient\'s deductible and coinsurance are unchanged; the reduction cannot be passed on to them.' },
+      { title: 'Check Medicare Advantage contracts', text: 'If a Medicare Advantage plan applies CO-253, confirm that your contract allows it.' },
+    ],
+    appeal: [
+      'CO-253 cannot be appealed. The reduction is required by federal law and applies to all Medicare fee-for-service payments.',
+      'Question it only if the amount is clearly more than the sequestration percentage of Medicare\'s payment, or if a Medicare Advantage plan applies it without a contract basis.',
+    ],
+    prevent: [
+      'Nothing prevents CO-253 on Medicare claims. Build the reduction into your Medicare revenue forecasts.',
+      'Map CARC 253 to its own adjustment code so payment posting is automatic and reports stay clean.',
+      'Review Medicare Advantage contracts for sequestration language when they are renewed.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-253 mean?', answer: 'CO-253 means sequestration, a reduction in federal payment. Medicare reduced its payment by the required sequestration percentage, currently 2%. The claim was approved; it is not a denial.' },
+      { question: 'Can I bill the patient for CO-253?', answer: 'No. The reduction applies to Medicare\'s share of the payment only. The patient\'s deductible and coinsurance stay the same, and the CO group code means the provider absorbs the amount.' },
+      { question: 'Can a CO-253 adjustment be appealed?', answer: 'No. Sequestration is required by federal law and applies to all Medicare fee-for-service payments. Post it as a contractual adjustment.' },
+      { question: 'How is the Medicare sequestration amount calculated?', answer: 'Medicare first calculates the allowed amount, deductible and coinsurance. The sequestration reduction, currently 2%, is then applied to the amount Medicare pays, not to the patient\'s share.' },
+      { question: 'Do Medicare Advantage plans apply sequestration?', answer: 'Some do, when their provider contract allows it. Medicare Advantage plans are not required to pass the reduction on, so check your contract.' },
+    ],
+    relatedCodes: ['co-45', 'pr-2', 'pr-1'],
+  },
 ]
 
-/** Codes summarised on the hub that do not have their own page yet. */
-export const otherCodes: { code: string; meaning: string }[] = [
-  { code: 'CO-198', meaning: 'Precertification/notification/authorization/pre-treatment exceeded.' },
-  { code: 'CO-216', meaning: 'Based on the findings of a review organization.' },
-  { code: 'CO-253', meaning: 'Sequestration: reduction in federal payment.' },
+/** Codes summarised on the hub that do not have their own page yet (meaning paraphrased, plus the usual next step). */
+export const otherCodes: { code: string; meaning: string; action: string }[] = [
+  { code: 'CO-5', meaning: 'The procedure code or bill type does not match the place of service.', action: 'Check the place of service code against the procedure, correct it and resubmit.' },
+  { code: 'CO-58', meaning: 'The payer considers the place of service inappropriate or invalid for this service.', action: 'Confirm where the service was performed. Correct the claim if the code was wrong, or appeal with records if it was right.' },
+  { code: 'CO-107', meaning: 'The related or qualifying claim or service is not on this claim.', action: 'Common with add-on codes billed without their primary code. Bill the primary service and resubmit them together.' },
+  { code: 'CO-167', meaning: 'The diagnosis is not covered.', action: 'Check diagnosis specificity and the payer coverage policy. Correct the code or appeal with clinical records.' },
+  { code: 'CO-198', meaning: 'The authorization was exceeded (more units, visits or days than approved).', action: 'Ask the payer to update or extend the authorization, then resubmit or appeal.' },
+  { code: 'CO-216', meaning: 'Adjusted based on the findings of a review organization.', action: 'Request the review findings and appeal with supporting records if you disagree.' },
+  { code: 'CO-226', meaning: 'Information the payer requested from the provider was not sent, was late or was incomplete.', action: 'Send the requested records with the claim number before the payer deadline.' },
+  { code: 'CO-A1', meaning: 'Claim or service denied; the remark code gives the reason.', action: 'Read the remark code (RARC) on the line and fix what it names.' },
+  { code: 'OA-133', meaning: 'The service line is pending further review.', action: 'No action yet. Wait for the final decision; resubmitting now creates a duplicate.' },
 ]
 
 export const DENIAL_HUB_PATH = '/denial-codes'
@@ -1457,5 +1515,9 @@ export const denialCodeExtras: Record<string, { example: string; specialties: { 
   'co-252': {
     example: 'A surgeon bills an unlisted procedure code, and the payer denies it CO-252 with remark M127. The biller uploads the operative report and a short description of the procedure through the payer portal with the claim number, and the claim is reprocessed.',
     specialties: [{ label: 'General surgery billing', path: '/specialties/general-surgery' }, { label: 'Gastroenterology billing', path: '/specialties/gastroenterology' }],
+  },
+  'co-253': {
+    example: 'Medicare allows $100 for an office visit after the deductible is met. The patient owes 20% coinsurance ($20), so Medicare\'s share is $80. The 2% sequestration reduction is $1.60, shown as CO-253, and Medicare pays $78.40. The biller posts $1.60 as a sequestration adjustment and bills the $20 coinsurance to the patient or their secondary plan.',
+    specialties: [{ label: 'Internal medicine billing', path: '/specialties/internal-medicine' }, { label: 'Cardiology billing', path: '/specialties/cardiology' }],
   },
 }

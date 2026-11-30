@@ -179,7 +179,7 @@ export const recoveredPosts: BlogPost[] = [
     related: [
       { label: 'Outsourced medical billing services', path: '/medical-billing-services' },
       { label: 'Can an insurer reverse a paid claim?', path: '/blog/can-an-health-insurance-company-reverse-a-paid-claim' },
-      { label: 'Common denial codes and fixes', path: '/blog/common-claim-denial-codes-and-how-to-fix-them' },
+      { label: 'Denial codes: meanings and fixes', path: '/denial-codes' },
     ],
     references: [CMS_CLAIMS_MANUAL, X12_CARC],
   },

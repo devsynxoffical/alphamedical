@@ -11,8 +11,6 @@ export const blogServiceLinks: Record<string, string> = {
     'Denials piling up? Our [denial management services](/denial-management-services) find the root cause, correct and appeal denied claims, and fix the front-end steps that caused them.',
   'how-to-reduce-medical-claim-denials-complete-guide':
     'Want these steps done for you? Our [denial management services](/denial-management-services) work every denial to resolution, and our [revenue cycle management](/revenue-cycle-management-services) team fixes the causes upstream.',
-  'common-claim-denial-codes-and-how-to-fix-them':
-    'Each code has its own guide in our [denial codes library](/denial-codes). If you would rather hand denials off, our [denial management services](/denial-management-services) correct, resubmit and appeal them.',
   'can-an-health-insurance-company-reverse-a-paid-claim':
     'Takebacks are easy to miss on a remittance. Our [medical payment posting services](/medical-payment-posting-services) reconcile every reversal, and our [denial management services](/denial-management-services) dispute the ones that are wrong.',
 

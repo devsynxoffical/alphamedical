@@ -28,8 +28,8 @@
     "date": "2026-11-23"
   },
   "/denial-management-services": {
-    "hash": "2931503920c87b1c",
-    "date": "2026-11-29"
+    "hash": "e4ad26b53d1b54b8",
+    "date": "2026-11-30"
   },
   "/medical-coding-services": {
     "hash": "a723442d5a5b0ca2",
@@ -156,15 +156,15 @@
     "date": "2026-11-23"
   },
   "/blog": {
-    "hash": "c6aba9cd21c09f34",
+    "hash": "f85528f2f612fec4",
     "date": "2026-11-30"
   },
   "/blog/top-10-reasons-for-medical-claim-denials-and-how-to-fix-them": {
-    "hash": "18397c43244aaae9",
+    "hash": "a8c0befe889152a0",
     "date": "2026-11-30"
   },
   "/blog/how-to-reduce-medical-claim-denials-complete-guide": {
-    "hash": "59330d68406d67ab",
+    "hash": "10d8e190f3a95805",
     "date": "2026-11-30"
   },
   "/blog/how-much-does-medical-billing-cost": {
@@ -179,16 +179,12 @@
     "hash": "c138dcb4d54016a5",
     "date": "2026-11-30"
   },
-  "/blog/common-claim-denial-codes-and-how-to-fix-them": {
-    "hash": "25fa25a5fecd4748",
-    "date": "2026-11-30"
-  },
   "/blog/can-an-health-insurance-company-reverse-a-paid-claim": {
-    "hash": "eb8af6b449483dca",
+    "hash": "b091f9e9c2e2a2b7",
     "date": "2026-11-30"
   },
   "/blog/what-is-void-claim-in-medical-billing": {
-    "hash": "990c825e5a368cd0",
+    "hash": "f0182dec75bab1b3",
     "date": "2026-11-30"
   },
   "/blog/difference-between-reversal-and-recoupment-in-medical-billing": {
@@ -200,7 +196,7 @@
     "date": "2026-11-30"
   },
   "/blog/what-is-the-icd-10-code-for-adhd": {
-    "hash": "a6974802f6d360eb",
+    "hash": "1c79fcc00fb8db71",
     "date": "2026-11-30"
   },
   "/blog/what-is-the-icd-10-code-for-anxiety": {
@@ -208,7 +204,7 @@
     "date": "2026-11-30"
   },
   "/blog/what-is-authorization-in-medical-billing": {
-    "hash": "5f5b4e06c34d36c3",
+    "hash": "43213dde7b28fcf5",
     "date": "2026-11-30"
   },
   "/blog/steps-involved-in-the-medical-billing-cycle": {
@@ -224,8 +220,8 @@
     "date": "2026-11-30"
   },
   "/denial-codes": {
-    "hash": "b3fafda516f68488",
-    "date": "2026-11-27"
+    "hash": "0b791b1a3ab8eaa1",
+    "date": "2026-11-30"
   },
   "/denial-codes/co-16": {
     "hash": "7e6f86b91c2ee9b6",
@@ -284,7 +280,7 @@
     "date": "2026-11-23"
   },
   "/sitemap": {
-    "hash": "15fc05de28e4d011",
+    "hash": "a0abfff79bde529c",
     "date": "2026-11-30"
   },
   "/privacy-policy": {
@@ -373,6 +369,10 @@
   },
   "/blog/what-is-the-icd-10-code-for-insomnia": {
     "hash": "66f0b5f4ef60b5a5",
+    "date": "2026-11-30"
+  },
+  "/denial-codes/co-253": {
+    "hash": "8f0e0af1a391d3dd",
     "date": "2026-11-30"
   }
 }
