@@ -24,10 +24,10 @@ export const recoveredPosts2: BlogPost[] = [
     datePublished: '2026-11-19',
     category: 'Coding',
     title: 'What Is the ICD-10 Code for ADHD? F90.0 to F90.9 Explained',
-    dateModified: '2026-11-23',
-    seoTitle: 'ADHD ICD-10 Codes: F90.0 Inattentive, F90.2 Combined, NOS',
+    dateModified: '2026-11-30',
+    seoTitle: 'ADHD ICD-10: F90.0 Inattentive, F90.2 Combined Presentation',
     seoDescription:
-      'ADHD ICD-10-CM codes: F90.0 inattentive, F90.1 hyperactive-impulsive, F90.2 combined, F90.8 other, F90.9 unspecified (ADHD NOS). Adult ADHD and denials.',
+      'ADHD ICD-10-CM codes by DSM-5-TR presentation: F90.0 inattentive, F90.1 hyperactive-impulsive, F90.2 combined, F90.8, F90.9 (NOS), adult ADHD.',
     excerpt:
       'The ADHD codes in ICD-10-CM category F90, how they map to DSM-5-TR presentations, and the documentation and claim errors that cause denials.',
     intro: [
@@ -40,13 +40,17 @@ export const recoveredPosts2: BlogPost[] = [
         paragraphs: [
           'Category F90 sits in the block F90-F98, behavioral and emotional disorders with onset usually occurring in childhood and adolescence. It has five billable codes:',
         ],
-        bullets: [
-          'F90.0 - Attention-deficit hyperactivity disorder, predominantly inattentive type.',
-          'F90.1 - Attention-deficit hyperactivity disorder, predominantly hyperactive type.',
-          'F90.2 - Attention-deficit hyperactivity disorder, combined type.',
-          'F90.8 - Attention-deficit hyperactivity disorder, other type.',
-          'F90.9 - Attention-deficit hyperactivity disorder, unspecified type (includes ADHD of childhood or adolescence NOS and ADHD NOS).',
-        ],
+        table: {
+          caption: 'ADHD codes in ICD-10-CM category F90, with the matching DSM-5-TR presentation',
+          head: ['Code', 'ICD-10-CM description', 'DSM-5-TR term', 'Use when the record documents'],
+          rows: [
+            ['F90.0', 'ADHD, predominantly inattentive type', 'Predominantly inattentive presentation', 'Inattention criteria met, hyperactivity-impulsivity criteria not met'],
+            ['F90.1', 'ADHD, predominantly hyperactive type', 'Predominantly hyperactive/impulsive presentation', 'Hyperactivity-impulsivity criteria met, inattention criteria not met'],
+            ['F90.2', 'ADHD, combined type', 'Combined presentation', 'Both inattention and hyperactivity-impulsivity criteria met'],
+            ['F90.8', 'ADHD, other type', 'Other specified ADHD', 'ADHD symptoms that do not meet full criteria, with the reason documented'],
+            ['F90.9', 'ADHD, unspecified type (includes ADHD NOS)', 'Unspecified ADHD', 'ADHD diagnosed but the presentation is not documented'],
+          ],
+        },
       },
       {
         heading: 'Matching DSM-5-TR presentations to ICD-10-CM codes',
@@ -126,6 +130,9 @@ export const recoveredPosts2: BlogPost[] = [
       { question: 'What is F90.9?', answer: 'F90.9 is attention-deficit hyperactivity disorder, unspecified type. Use it when ADHD is diagnosed but the documentation does not specify the presentation. Once the presentation is documented, switch to F90.0, F90.1, F90.2 or F90.8.' },
       { question: 'Can ADHD and anxiety be coded together?', answer: 'Yes. Category F90 has an Excludes2 note for anxiety disorders, which means both conditions can be reported when both are documented, for example F90.2 with F41.1.' },
       { question: 'Can R41.840 be billed with an ADHD code?', answer: 'No. R41.840 (attention and concentration deficit) has an Excludes1 note for F90.-. Use the symptom code only when ADHD has not been diagnosed.' },
+      { question: 'What is the ICD-10 code for ADHD combined presentation?', answer: 'F90.2. DSM-5-TR "combined presentation" corresponds to ICD-10-CM F90.2, attention-deficit hyperactivity disorder, combined type: both inattention and hyperactivity-impulsivity criteria are met.' },
+      { question: 'What is the ICD-10 code for ADHD predominantly inattentive presentation?', answer: 'F90.0. DSM-5-TR "predominantly inattentive presentation" corresponds to ICD-10-CM F90.0, attention-deficit hyperactivity disorder, predominantly inattentive type.' },
+      { question: 'What is the ICD-10 code for other specified ADHD?', answer: 'F90.8, attention-deficit hyperactivity disorder, other type. DSM-5-TR uses "other specified ADHD" when symptoms cause impairment but do not meet full criteria and the clinician records the reason.' },
     ],
     closing: [
       'ADHD coding is simple on paper, five codes, but denials usually come from the gaps around it: unspecified codes, truncated codes, missing authorizations for testing, and notes that do not show how criteria were met.',
@@ -154,11 +161,12 @@ export const recoveredPosts2: BlogPost[] = [
     // Old URL kept exactly (about 2.6k impressions on the previous site).
     slug: 'what-is-the-icd-10-code-for-anxiety',
     datePublished: '2026-11-19',
+    dateModified: '2026-11-30',
     category: 'Coding',
     title: 'What Is the ICD-10 Code for Anxiety? F41.9, F41.1 and Related Codes',
-    seoTitle: 'ICD-10 Code for Anxiety: F41.9, F41.1 (GAD), F41.0 & F40.x',
+    seoTitle: 'Anxiety ICD-10 Code: F41.9 Unspecified, F41.1 GAD & More',
     seoDescription:
-      'Unspecified anxiety is F41.9 and generalized anxiety disorder is F41.1. Codes for panic, social anxiety, phobias, mixed anxiety, adjustment and PTSD.',
+      'Unspecified anxiety disorder is F41.9, GAD is F41.1 and other specified anxiety is F41.8. Code tables for panic, social anxiety, phobias and DSM-5-TR.',
     excerpt:
       'Anxiety has several ICD-10-CM codes, not one. Which code fits which diagnosis, how to tell anxiety from adjustment disorder and PTSD, and how to avoid denials.',
     intro: [
@@ -168,24 +176,34 @@ export const recoveredPosts2: BlogPost[] = [
     sections: [
       {
         heading: 'Category F41: other anxiety disorders',
-        bullets: [
-          'F41.0 - Panic disorder [episodic paroxysmal anxiety]. Covers panic attacks and panic states. Panic disorder with agoraphobia is not coded here; it is F40.01.',
-          'F41.1 - Generalized anxiety disorder.',
-          'F41.3 - Other mixed anxiety disorders.',
-          'F41.8 - Other specified anxiety disorders. Inclusion terms include anxiety depression (mild or not persistent), anxiety hysteria, and mixed anxiety and depressive disorder.',
-          'F41.9 - Anxiety disorder, unspecified (anxiety NOS).',
-          'F41 by itself is a category heading and is not billable.',
+        paragraphs: [
+          'F41 by itself is a category heading and is not billable; claims need one of the codes below.',
         ],
+        table: {
+          caption: 'Anxiety codes in ICD-10-CM category F41',
+          head: ['Code', 'Description', 'DSM-5-TR diagnosis', 'Notes'],
+          rows: [
+            ['F41.0', 'Panic disorder [episodic paroxysmal anxiety]', 'Panic disorder', 'Includes panic attacks and panic states. Panic disorder with agoraphobia is F40.01'],
+            ['F41.1', 'Generalized anxiety disorder', 'Generalized anxiety disorder (GAD)', 'Use when GAD is documented'],
+            ['F41.3', 'Other mixed anxiety disorders', 'None', 'Mixed anxiety disorders not classified elsewhere'],
+            ['F41.8', 'Other specified anxiety disorders', 'Other specified anxiety disorder', 'Includes mixed anxiety and depressive disorder, and anxiety depression (mild or not persistent)'],
+            ['F41.9', 'Anxiety disorder, unspecified', 'Unspecified anxiety disorder', 'Anxiety NOS. Use only when no more specific diagnosis is documented'],
+          ],
+        },
       },
       {
         heading: 'Category F40: phobic anxiety disorders',
-        bullets: [
-          'F40.00 - Agoraphobia, unspecified; F40.01 - agoraphobia with panic disorder; F40.02 - agoraphobia without panic disorder.',
-          'F40.10 - Social phobia, unspecified; F40.11 - social phobia, generalized. Social anxiety disorder is coded here.',
-          'F40.2- - Specific (isolated) phobias. These are subdivided by type (animal, natural environment, blood/injection/injury, situational and other) and must be coded to the full, most specific code in the subcategory.',
-          'F40.8 - Other phobic anxiety disorders.',
-          'F40.9 - Phobic anxiety disorder, unspecified.',
-        ],
+        table: {
+          caption: 'Phobic anxiety codes in ICD-10-CM category F40',
+          head: ['Code', 'Description', 'Notes'],
+          rows: [
+            ['F40.00 to F40.02', 'Agoraphobia: unspecified, with panic disorder, without panic disorder', 'Panic disorder with agoraphobia is F40.01'],
+            ['F40.10, F40.11', 'Social phobia: unspecified, generalized', 'Social anxiety disorder is coded here'],
+            ['F40.2-', 'Specific (isolated) phobias', 'Code to the full subcategory code for the phobia type (animal, natural environment, blood/injection/injury, situational, other)'],
+            ['F40.8', 'Other phobic anxiety disorders', ''],
+            ['F40.9', 'Phobic anxiety disorder, unspecified', ''],
+          ],
+        },
       },
       {
         heading: 'DSM-5-TR anxiety diagnoses and their ICD-10-CM codes',
@@ -263,6 +281,9 @@ export const recoveredPosts2: BlogPost[] = [
       { question: 'What is the ICD-10 code for social anxiety disorder?', answer: 'Social anxiety disorder (social phobia) is coded F40.10, social phobia, unspecified. F40.11 is social phobia, generalized.' },
       { question: 'Is adjustment disorder with anxiety coded as F41?', answer: 'No. Adjustment disorder with anxiety is F43.22, and adjustment disorder with mixed anxiety and depressed mood is F43.23. They are used when symptoms follow an identifiable stressor and the clinician diagnoses an adjustment disorder.' },
       { question: 'What is the ICD-10 code for anxiety screening?', answer: 'Screening for anxiety in a patient without a diagnosis is generally reported with Z13.39, encounter for screening examination for other mental health and behavioral disorders. If a disorder is diagnosed, report its F code.' },
+      { question: 'What is the ICD-10 code for unspecified anxiety disorder?', answer: 'F41.9, anxiety disorder, unspecified (anxiety NOS). It matches the DSM-5-TR diagnosis "unspecified anxiety disorder". Use a more specific code, such as F41.1 for generalized anxiety disorder, when the documentation supports it.' },
+      { question: 'What is the ICD-10 code for other specified anxiety disorder?', answer: 'F41.8, other specified anxiety disorders. DSM-5-TR "other specified anxiety disorder" maps here, and F41.8 also includes mixed anxiety and depressive disorder.' },
+      { question: 'What is the ICD-10 code for panic attacks?', answer: 'Panic attacks are included in F41.0, panic disorder [episodic paroxysmal anxiety]. If the panic disorder occurs with agoraphobia, use F40.01 instead.' },
     ],
     closing: [
       'Anxiety coding errors are rarely about knowing F41.9. They come from staying on an unspecified code after the record supports something more specific, confusing adjustment disorder with an anxiety disorder, and time documentation that does not support the psychotherapy code.',

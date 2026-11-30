@@ -203,3 +203,18 @@ Data: Search Console, 28 days. /blog/common-claim-denial-codes-and-how-to-fix-th
 Checks: 94 pages built (one post removed, one guide added), 0 broken internal links, titles 51 and 58 characters, descriptions 139 and 152, one H1, no em dashes, no mobile overflow, no console errors.
 
 Check on 14 December: the old blog URL should leave Search Console; impressions and positions for /denial-codes, /denial-codes/co-253 and the code pages.
+
+---
+
+# On-page plan, group 5: ICD-10 ADHD and anxiety articles (30 Nov 2026)
+
+Data: Search Console, 14 days. ADHD 879 impressions at position 29, anxiety 494 at position 44 (the two highest-impression pages on the site, 0 clicks). Many ADHD queries use the DSM-5-TR wording ("adhd combined presentation f90.2", "adhd inattentive presentation icd 10", positions 25 to 57); the article's code list used only the ICD-10-CM "type" wording. Anxiety queries include "unspecified anxiety disorder" (#60), "other specified anxiety disorder" (#22) and "gad icd 10".
+
+| Page | Changes |
+|---|---|
+| /blog/what-is-the-icd-10-code-for-adhd | "At a glance" bullets replaced by a table: code, ICD-10-CM description, DSM-5-TR presentation, when to use (F90.0 to F90.9). Title "ADHD ICD-10: F90.0 Inattentive, F90.2 Combined Presentation"; description names the presentations. 3 FAQs: combined presentation (F90.2), predominantly inattentive presentation (F90.0), other specified ADHD (F90.8). dateModified 30 Nov |
+| /blog/what-is-the-icd-10-code-for-anxiety | F41 and F40 bullet lists replaced by two tables (code, description, DSM-5-TR diagnosis, notes). Title "Anxiety ICD-10 Code: F41.9 Unspecified, F41.1 GAD & More"; description leads with unspecified, GAD and other specified. 3 FAQs: unspecified anxiety disorder (F41.9), other specified anxiety disorder (F41.8), panic attacks (F41.0, F40.01 with agoraphobia). dateModified added (30 Nov) |
+
+Checks: titles 59 and 56 characters, descriptions 142 and 150, one H1, FAQ schema 12 and 14 Q&As, no em dashes, no mobile overflow, no console errors. Codes and descriptors are unchanged from the existing article text (ICD-10-CM FY2027 and DSM-5-TR); only the format and query wording changed.
+
+Check on 14 December: positions for "adhd combined presentation", "adhd inattentive presentation", "unspecified anxiety disorder", "other specified anxiety disorder", "anxiety icd 10", "adhd icd 10".
