@@ -90,3 +90,7 @@
 .bp-table th, .bp-table td { border: 1px solid #e2e8f0; padding: 0.6rem 0.75rem; text-align: left; vertical-align: top; }
 .bp-table thead th { background: #f1f5f9; color: #0f172a; }
 .bp-table tbody th { font-weight: 600; color: #0f172a; background: #fafcff; }
+
+/* Contextual service link after the article introduction */
+.bp-service-callout { margin: 0 0 1.5rem; padding: 0.9rem 1.1rem; border-left: 4px solid #2563eb; background: #f1f6ff; border-radius: 0 10px 10px 0; color: #1e293b; line-height: 1.6; }
+.bp-service-callout a { color: #1d4ed8; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }

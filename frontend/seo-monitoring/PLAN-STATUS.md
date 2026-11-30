@@ -168,3 +168,19 @@ All five:
 Not changed (owner decision): the hero badge "Dr. Samuel, 5/5, 6 years working with AlphaMedi Assist" and the shared testimonials. If they are not real, attributable clients, they should be removed.
 
 Check on 14 December: position for the queries above.
+
+---
+
+# On-page plan, group 3: contextual links from articles to service pages (30 Nov 2026)
+
+Data: the 26 articles had 2,000+ impressions in 14 days, while /medical-billing-services, /revenue-cycle-management-services and /denial-management-services had under 5 each. Every page already links to the service pages from the header menu; what was missing were links inside the article text, with descriptive anchors, where the reader's next step is.
+
+| Change | Detail |
+|---|---|
+| Service callout after each article's introduction (`src/data/blogServiceLinks.ts`) | All 26 articles. One or two sentences matched to the article: denial articles → denial management; void, CMS-1500, timely filing → medical billing; ERA, reversal, recoupment → payment posting; prior authorization and billing cycle → RCM; modifiers and CPT updates → medical coding; ICD-10 behavioral health articles → mental health and psychiatry billing; credentialing → credentialing; cost and in-house vs outsourced → medical billing and small practices |
+| Inline links in article text | Intro, paragraphs, bullets and closing now render `[anchor](/path)` as links (`src/utils/inlineLinks.tsx`), so future articles can link in context |
+| New in-content links | medical billing 8, psychiatry 7, mental health 6, denial management 5, medical coding 5, RCM 4, payment posting 3, credentialing 2 |
+
+Checks: 26 of 26 articles have a callout, 0 broken links, no mobile overflow, no console errors, client-side navigation from a callout link works.
+
+Check on 14 December: impressions and positions for the service pages above.

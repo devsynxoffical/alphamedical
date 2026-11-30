@@ -1,4 +1,6 @@
 import React from 'react'
+import { renderInline } from '../utils/inlineLinks'
+import { blogServiceLinks } from '../data/blogServiceLinks'
 import { Link, useParams } from 'react-router-dom'
 import { ArrowRight, Clock, CalendarDays, ExternalLink, ShieldCheck, Phone } from 'lucide-react'
 import PageTitle from '../components/PageTitle'
@@ -72,9 +74,13 @@ const BlogPostDetail: React.FC = () => {
           <article className="bp-article">
             <div className="bp-lead">
               {post.intro.map((paragraph, index) => (
-                <p key={`intro-${index}`}>{paragraph}</p>
+                <p key={`intro-${index}`}>{renderInline(paragraph)}</p>
               ))}
             </div>
+
+            {blogServiceLinks[post.slug] && (
+              <p className="bp-service-callout">{renderInline(blogServiceLinks[post.slug])}</p>
+            )}
 
             <nav className="bp-toc bp-toc-inline" aria-label="In this article">
               <p className="bp-toc-title">In this article</p>
@@ -87,11 +93,11 @@ const BlogPostDetail: React.FC = () => {
               <section key={section.heading} id={slugify(section.heading)} className="bp-section">
                 <h2>{section.heading}</h2>
                 {section.paragraphs?.map((paragraph, index) => (
-                  <p key={`${section.heading}-${index}`}>{paragraph}</p>
+                  <p key={`${section.heading}-${index}`}>{renderInline(paragraph)}</p>
                 ))}
                 {section.bullets && (
                   <ul className="bp-list">
-                    {section.bullets.map((item) => <li key={item}>{item}</li>)}
+                    {section.bullets.map((item) => <li key={item}>{renderInline(item)}</li>)}
                   </ul>
                 )}
                 {section.table && (
@@ -126,7 +132,7 @@ const BlogPostDetail: React.FC = () => {
 
             <section className="bp-section bp-closing">
               {post.closing.map((paragraph, index) => (
-                <p key={`closing-${index}`}>{paragraph}</p>
+                <p key={`closing-${index}`}>{renderInline(paragraph)}</p>
               ))}
             </section>
 
