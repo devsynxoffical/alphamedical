@@ -66,6 +66,9 @@ const OBGYN: React.FC = () => {
                     </div>
                 </section>
 
+                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
+                <SpecialtyInsights id="gynecology-obstetrics" name="OB/GYN" />
+
                 {/* About Section - Redesigned Layout */}
                 <section className="section bg-white">
                     <div className="container">
@@ -446,8 +449,6 @@ const OBGYN: React.FC = () => {
                         </div>
                     </div>
                 </section>
-
-                <SpecialtyInsights id="gynecology-obstetrics" name="OB/GYN" />
 
                 <LeadSection title="Get a free OB-GYN billing assessment" />
 

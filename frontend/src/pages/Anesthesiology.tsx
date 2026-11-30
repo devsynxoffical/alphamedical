@@ -25,8 +25,8 @@ const Anesthesiology: React.FC = () => {
     return (
         <div className="internal-medicine-page">
             <PageTitle
-                title="Anesthesia Billing Services & Coding | Alpha Medi Assist"
-                description="Outsourced anesthesia billing and coding for anesthesiologists and CRNA groups: time and base units, modifiers, denial management and A/R follow-up."
+                title="Anesthesia Billing Company & Services | Alpha Medi Assist"
+                description="Anesthesia billing company for anesthesiologists and CRNA groups: base and time units, AA/QK/QZ modifiers, concurrency, prior authorization and denials."
             />
 
             <div className="specialty-detail-page internal-medicine-page">
@@ -43,7 +43,7 @@ const Anesthesiology: React.FC = () => {
                                 <div className="specialty-hero-text">
                                     <h1 className="specialty-title">Anesthesia Billing Company &amp; Coding Services</h1>
                                     <p className="specialty-description">
-                                        Efficient billing is essential for anesthesiology practices to maintain financial stability and uninterrupted clinical operations. At Alpha Medi Assist, we specialize in anesthesiology medical billing services to manage claims, coding, and revenue cycle workflows with precision. Our solutions reduce administrative pressure, improve reimbursement accuracy, and ensure HIPAA-compliant billing for anesthesia providers.
+                                        Alpha Medi Assist is an anesthesia billing company for anesthesiology groups, CRNAs and ambulatory surgery practices. We bill base and time units with the right medical direction modifiers (AA, QK, QX, QY, QZ), track concurrent cases, and follow up on every denial, so your team can stay focused on patients in the OR.
                                     </p>
 
                                     <div className="testimonial-badge">
@@ -65,6 +65,9 @@ const Anesthesiology: React.FC = () => {
                         </div>
                     </div>
                 </section>
+
+                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
+                <SpecialtyInsights id="anesthesiology" name="Anesthesia" />
 
                 {/* About Section - Redesigned Layout */}
                 <section className="section bg-white">
@@ -448,8 +451,6 @@ const Anesthesiology: React.FC = () => {
                         </div>
                     </div>
                 </section>
-
-                <SpecialtyInsights id="anesthesiology" name="Anesthesia" />
 
                 <LeadSection title="Get a free Anesthesiology billing assessment" />
 

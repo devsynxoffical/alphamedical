@@ -218,3 +218,20 @@ Data: Search Console, 14 days. ADHD 879 impressions at position 29, anxiety 494 
 Checks: titles 59 and 56 characters, descriptions 142 and 150, one H1, FAQ schema 12 and 14 Q&As, no em dashes, no mobile overflow, no console errors. Codes and descriptors are unchanged from the existing article text (ICD-10-CM FY2027 and DSM-5-TR); only the format and query wording changed.
 
 Check on 14 December: positions for "adhd combined presentation", "adhd inattentive presentation", "unspecified anxiety disorder", "other specified anxiety disorder", "anxiety icd 10", "adhd icd 10".
+
+---
+
+# On-page round 2 (30 Nov 2026)
+
+Data: Search Console, 28 days.
+
+| Page | Queries (position) | Changes |
+|---|---|---|
+| /specialties/neurology | "neurology billing services" (#62), "neurology billing company" (#59) | New "billing at a glance" block (it had none): EEG 95816/95819, nerve conduction 95907 to 95913, needle EMG add-ons 95885/95886, chemodenervation 64615 with J0585, modifiers 26/TC, 25, JW/JZ, denial drivers, documentation, payer rules (Medicare LCDs for NCS/EMG, prior authorization for botulinum toxin), common denials table (CO-151, CO-197, CO-50, CO-4) and 3 FAQs. Title "Neurology Billing Company & Services"; H1 and description rewritten; answer-first hero text |
+| /specialties/anesthesiology | "anesthesiology billing companies" (#81), "anesthesia billing services" (#46) | Title "Anesthesia Billing Company & Services"; description; answer-first hero text (base and time units, AA/QK/QX/QY/QZ, concurrency) |
+| /virtual-medical-receptionist-services | "medical virtual receptionist" (#36), "medical receptionist service" (#38), "virtual medical receptionist services" (#32) | Opening paragraph starts with a definition ("A virtual medical receptionist is..."); 3 FAQs: what a virtual medical receptionist does, vs. an answering service, insurance verification |
+| Cardiology, orthopedics, psychiatry, mental health counseling, urology, OB-GYN, internal medicine | (positions 26 to 64) | Specialty block moved directly below the hero, as done for 5 pages in group 2. Specialty block now first on 15 pages |
+
+Not changed: the homepage gets only brand queries ("alpha medi", #3); ranking it for "medical billing company" needs authority (links, reviews), and its title/description still carry the owner-gated "98%" and "HIPAA-compliant" claims.
+
+Checks: 0 broken links, titles 47 to 60 characters, descriptions 128 to 154, one H1, FAQ schema 552 Q&As site-wide (+6), no em dashes, no mobile overflow, no console errors.

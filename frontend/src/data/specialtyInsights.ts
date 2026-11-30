@@ -27,6 +27,52 @@ export interface SpecialtyInsight {
 }
 
 export const specialtyInsights: Record<string, SpecialtyInsight> = {
+  neurology: {
+    intro:
+      'Neurology billing combines office E/M visits with diagnostic testing (EEG, nerve conduction studies and EMG) and drug-based procedures such as botulinum toxin injections for chronic migraine, so unit counts, medical necessity rules and prior authorization drive most denials.',
+    codes: [
+      { code: '99202–99215', desc: 'New and established patient office visits (E/M)' },
+      { code: '95816', desc: 'Electroencephalogram (EEG) including recording awake and drowsy' },
+      { code: '95819', desc: 'Electroencephalogram (EEG) including recording awake and asleep' },
+      { code: '95907–95913', desc: 'Nerve conduction studies, reported by the number of studies performed' },
+      { code: '95885–95886', desc: 'Needle electromyography (EMG) per extremity, limited or complete, done with nerve conduction studies (add-on codes)' },
+      { code: '64615', desc: 'Chemodenervation of muscles innervated by facial, trigeminal, cervical spinal and accessory nerves, bilateral (for example for chronic migraine)' },
+      { code: 'J0585', desc: 'Injection, onabotulinumtoxinA, 1 unit (billed with the injection procedure)' },
+    ],
+    modifiers: [
+      { mod: '26 / TC', use: 'Split billing when the neurologist interprets an EEG or study recorded on hospital or outside equipment' },
+      { mod: '25', use: 'Significant, separately identifiable E/M on the same day as a procedure such as botulinum toxin injections' },
+      { mod: 'JW / JZ', use: 'Drug wastage reporting for single-dose vials: JW for the discarded amount, JZ when nothing was discarded' },
+    ],
+    denials: [
+      'Nerve conduction studies billed with more units than the record or the payer limit supports',
+      'Botulinum toxin for chronic migraine given without a current prior authorization or without the documentation the policy requires',
+      'Diagnostic testing where the diagnosis on the claim does not meet the payer or Medicare coverage policy',
+      'Global vs. split billing errors on EEG or EMG performed in a hospital or outside facility',
+    ],
+    documentation: [
+      'A signed interpretation and report for every EEG, nerve conduction study and EMG billed, listing each nerve and muscle tested',
+      'The clinical reason for each test, linked to diagnosis codes that meet the payer coverage policy',
+      'For botulinum toxin: headache history required by the payer, dose per site, total units given and units discarded',
+    ],
+    payerRules: [
+      'Medicare contractors publish coverage policies (LCDs) for nerve conduction studies and EMG that list covered indications and expected numbers of studies.',
+      'Many commercial and Medicare Advantage plans require prior authorization for botulinum toxin injections for chronic migraine, and often renewal at set intervals.',
+      'Who owns the equipment decides the billing: global billing for practice-owned equipment, modifier 26 for the professional interpretation and TC for the technical component.',
+    ],
+    denialCodes: ['co-151', 'co-197', 'co-50', 'co-4'],
+    denialWhy: {
+      'co-151': 'Nerve conduction study or EMG units above what the record or the payer limit supports',
+      'co-197': 'Botulinum toxin injections for chronic migraine without a current prior authorization',
+      'co-50': 'EEG, nerve conduction or EMG testing where the diagnosis does not meet the coverage policy',
+      'co-4': 'Missing or wrong 26/TC split-billing modifiers, or JW/JZ drug wastage modifiers',
+    },
+    faqs: [
+      { question: 'Why are nerve conduction studies denied?', answer: 'Most denials come from units that exceed what the payer allows for the diagnosis, a report that does not list each nerve tested, or diagnosis codes that do not meet the payer or Medicare coverage policy. Reporting each study separately in the report and linking the right diagnosis prevents most of them.' },
+      { question: 'How is Botox for chronic migraine billed?', answer: 'The injection procedure is billed with 64615 and the drug with J0585 per unit. Report any discarded amount from a single-dose vial with modifier JW, or use JZ when nothing was discarded. Most plans require prior authorization and documentation of the headache history before payment.' },
+      { question: 'When should a neurologist bill the professional component of an EEG?', answer: 'Bill with modifier 26 when the neurologist only interprets an EEG recorded on hospital or other facility equipment. The facility bills the technical component. Bill globally only when the practice owns the equipment and performs both the recording and the interpretation.' },
+    ],
+  },
   cardiology: {
     intro:
       'Cardiology billing mixes office E/M visits with high-value diagnostic testing, where the same test is often split into a professional and a technical component, and many tests require prior authorization or must meet Medicare coverage policies.',

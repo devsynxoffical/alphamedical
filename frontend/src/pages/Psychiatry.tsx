@@ -66,6 +66,9 @@ const Psychiatry: React.FC = () => {
                     </div>
                 </section>
 
+                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
+                <SpecialtyInsights id="psychiatry" name="Psychiatry" />
+
                 {/* About Section - Redesigned Layout */}
                 <section className="section bg-white">
                     <div className="container">
@@ -452,8 +455,6 @@ const Psychiatry: React.FC = () => {
                         </div>
                     </div>
                 </section>
-
-                <SpecialtyInsights id="psychiatry" name="Psychiatry" />
 
                 <LeadSection title="Get a free Psychiatry billing assessment" />
 

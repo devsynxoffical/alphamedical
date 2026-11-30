@@ -55,6 +55,9 @@ const InternalMedicine: React.FC = () => {
                     </div>
                 </section>
 
+                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
+                <SpecialtyInsights id="internal-medicine" name="Internal medicine" />
+
                 {/* About Section */}
                 <section className="section bg-white">
                     <div className="container">
@@ -369,8 +372,6 @@ const InternalMedicine: React.FC = () => {
                         </div>
                     </div>
                 </section>
-
-                <SpecialtyInsights id="internal-medicine" name="Internal medicine" />
 
                 <LeadSection title="Get a free Internal Medicine billing assessment" />
 

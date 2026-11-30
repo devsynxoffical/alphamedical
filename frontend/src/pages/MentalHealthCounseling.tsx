@@ -66,6 +66,9 @@ const MentalHealthCounseling: React.FC = () => {
                     </div>
                 </section>
 
+                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
+                <SpecialtyInsights id="mental-health-counseling" name="Mental health" />
+
                 {/* About Section - Redesigned Layout */}
                 <section className="section bg-white">
                     <div className="container">
@@ -452,8 +455,6 @@ const MentalHealthCounseling: React.FC = () => {
                         </div>
                     </div>
                 </section>
-
-                <SpecialtyInsights id="mental-health-counseling" name="Mental health" />
 
                 <LeadSection title="Get a free Mental Health & Therapy billing assessment" />
 

@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { CheckCircle, Shield, TrendingUp, Users, Activity, FileText, Settings, ChevronDown, ChevronUp, Star, Database, DollarSign, ArrowLeft } from 'lucide-react'
 import PageTitle from '../components/PageTitle'
 import RelatedLinks from '../components/RelatedLinks'
+import SpecialtyInsights from '../components/SpecialtyInsights'
 import LeadSection from '../components/LeadSection'
 import { specialtyRelatedLinks } from '../data/relatedLinks'
 import drLissa from '../Images/doc lessa jenn.jpg'
@@ -24,8 +25,8 @@ const Neurology: React.FC = () => {
     return (
         <div className="internal-medicine-page">
             <PageTitle
-                title="Neurology Medical Billing Services | Alpha Medi Assist"
-                description="Streamline neurology medical billing services with AlphaMedi Assist. Accurate coding, faster claims, and optimized RCM for neurology practices."
+                title="Neurology Billing Company & Services | Alpha Medi Assist"
+                description="Neurology billing for practices: EEG, nerve conduction and EMG coding, 26/TC split billing, Botox for migraine authorization, JW/JZ modifiers and denials."
             />
 
             <div className="specialty-detail-page internal-medicine-page">
@@ -40,9 +41,9 @@ const Neurology: React.FC = () => {
 
                             <div className="specialty-hero-main">
                                 <div className="specialty-hero-text">
-                                    <h1 className="specialty-title">Neurology Medical Billing Services</h1>
+                                    <h1 className="specialty-title">Neurology Billing Services for EEG, EMG and Migraine Care</h1>
                                     <p className="specialty-description">
-                                        Efficient billing is essential for neurology practices to maintain smooth operations and consistent revenue. At AlphaMedi Assist, we specialize in neurology medical billing services to streamline claims, coding, and revenue cycle management. Our solutions reduce administrative burdens, improve reimbursement accuracy, and ensure HIPAA-compliant patient care.
+                                        Alpha Medi Assist provides neurology billing for neurology practices and neurodiagnostic labs. We code EEGs, nerve conduction studies and EMG with the right units and 26/TC modifiers, secure prior authorizations for botulinum toxin, report drug wastage correctly, and follow up on every denial.
                                     </p>
 
                                     <div className="testimonial-badge">
@@ -64,6 +65,9 @@ const Neurology: React.FC = () => {
                         </div>
                     </div>
                 </section>
+
+                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
+                <SpecialtyInsights id="neurology" name="Neurology" />
 
                 {/* About Section - Redesigned Layout */}
                 <section className="section bg-white">

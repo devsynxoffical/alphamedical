@@ -66,6 +66,10 @@ const Orthopedics: React.FC = () => {
                     </div>
                 </section>
 
+                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
+                <SpecialtyInsights id="orthopedics" name="Orthopedic" />
+                <SpecialtyInsights id="orthopedic-surgery" name="Orthopedic surgery" />
+
                 {/* About Section - Redesigned Layout */}
                 <section className="section bg-white">
                     <div className="container">
@@ -439,9 +443,6 @@ const Orthopedics: React.FC = () => {
                         </div>
                     </div>
                 </section>
-
-                <SpecialtyInsights id="orthopedics" name="Orthopedic" />
-                <SpecialtyInsights id="orthopedic-surgery" name="Orthopedic surgery" />
 
                 <LeadSection title="Get a free Orthopedic Practice billing assessment" />
 

@@ -66,6 +66,9 @@ const Cardiology: React.FC = () => {
                     </div>
                 </section>
 
+                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
+                <SpecialtyInsights id="cardiology" name="Cardiology" />
+
                 {/* About Section - Redesigned Layout */}
                 <section className="section bg-white">
                     <div className="container">
@@ -448,8 +451,6 @@ const Cardiology: React.FC = () => {
                         </div>
                     </div>
                 </section>
-
-                <SpecialtyInsights id="cardiology" name="Cardiology" />
 
                 <LeadSection title="Get a free Cardiology billing assessment" />
 

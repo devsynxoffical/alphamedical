@@ -809,7 +809,7 @@ export const services: Service[] = [
     id: 'virtual-receptionist',
     name: 'Virtual Medical Receptionist Services',
     shortDescription: 'Professional virtual reception and patient coordination.',
-    description: 'At Alpha Medi Assist, we deliver professional virtual medical receptionist services designed to help healthcare practices manage patient communications efficiently while reducing administrative overhead. A reliable front desk is essential for patient satisfaction, appointment management, and practice growth. Our virtual receptionists ensure your phones are always answered, appointments are scheduled accurately, and patient inquiries are handled professionally.\n\nOur virtual medical receptionist services support clinics, private practices, and multi specialty healthcare organizations across the United States. By outsourcing front desk responsibilities to our trained team, providers can focus on patient care while we manage calls, messages, and scheduling with complete HIPAA compliance.',
+    description: 'A virtual medical receptionist is a remote front-desk team member who answers your practice’s phone calls, schedules and confirms appointments in your system, takes patient intake details and handles insurance and billing questions, so patients reach a person instead of voicemail.\n\nAlpha Medi Assist provides virtual medical receptionist services for clinics, private practices and multi-specialty groups across the United States. Our receptionists work inside your scheduling and phone systems, follow your call scripts, and hand clinical questions to your staff, so your in-office team can focus on the patients in front of them.',
     icon: '/src/Images/efficiency-management.png',
     metaTitle: 'Virtual Medical Receptionist Services | Alpha Medi Assist',
     metaDescription: 'HIPAA-compliant virtual medical receptionists for US practices: call answering, appointment scheduling, patient intake and insurance inquiries.',
@@ -1007,6 +1007,18 @@ export const services: Service[] = [
       {
         question: 'How quickly can we get started?',
         answer: 'After assessment and setup, services can typically begin within a few days.'
+      },
+      {
+        question: 'What does a virtual medical receptionist do?',
+        answer: 'A virtual medical receptionist answers and routes patient calls, schedules, reschedules and confirms appointments, collects intake and insurance details, answers billing and general questions, and passes clinical questions to your staff. They work remotely inside your scheduling and phone systems.'
+      },
+      {
+        question: 'What is the difference between a virtual medical receptionist and an answering service?',
+        answer: 'An answering service mainly takes messages. A virtual medical receptionist works like part of your front desk: they book appointments directly in your schedule, collect intake and insurance information and follow your practice’s scripts and procedures.'
+      },
+      {
+        question: 'Can a virtual medical receptionist verify insurance?',
+        answer: 'Yes. Our receptionists collect insurance details at scheduling and can check eligibility and benefits before the visit, so coverage problems are found before the patient arrives instead of after the claim is denied.'
       }
     ],
     ctaSection: {

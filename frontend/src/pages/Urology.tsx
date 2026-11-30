@@ -66,6 +66,9 @@ const Urology: React.FC = () => {
                     </div>
                 </section>
 
+                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
+                <SpecialtyInsights id="urology" name="Urology" />
+
                 {/* About Section - Redesigned Layout */}
                 <section className="section bg-white">
                     <div className="container">
@@ -457,8 +460,6 @@ const Urology: React.FC = () => {
                         </div>
                     </div>
                 </section>
-
-                <SpecialtyInsights id="urology" name="Urology" />
 
                 <LeadSection title="Get a free Urology billing assessment" />
 
