@@ -25,8 +25,8 @@ const Gastroenterology: React.FC = () => {
     return (
         <div className="internal-medicine-page">
             <PageTitle
-                title="Gastroenterology Billing Services | Alpha Medi Assist"
-                description="Streamline gastroenterology medical billing services with AlphaMedi Assist. Accurate coding, faster claims, and optimized RCM for GI practices."
+                title="Gastroenterology and Hepatology Billing Services"
+                description="Gastroenterology and hepatology billing for GI practices: screening vs. diagnostic colonoscopy coding, endoscopy rules, prior authorization and denials."
             />
 
             <div className="specialty-detail-page internal-medicine-page">
@@ -41,9 +41,9 @@ const Gastroenterology: React.FC = () => {
 
                             <div className="specialty-hero-main">
                                 <div className="specialty-hero-text">
-                                    <h1 className="specialty-title">Gastroenterology Medical Billing Services</h1>
+                                    <h1 className="specialty-title">Gastroenterology and Hepatology Billing Services</h1>
                                     <p className="specialty-description">
-                                        Efficient billing is essential for gastroenterology practices to maintain smooth operations and consistent revenue. At Alpha Medi Assist, we specialize in gastroenterology medical billing services to streamline claims, coding, and revenue cycle management. Our solutions reduce administrative workload, improve reimbursement accuracy, and ensure HIPAA-compliant patient care for gastroenterology providers.
+                                        Alpha Medi Assist provides gastroenterology and hepatology billing for GI practices. We code screening and diagnostic colonoscopies and EGDs correctly, apply Medicare’s multiple endoscopy payment rules, handle prior authorizations and follow up on every denial, so your physicians can focus on patients.
                                     </p>
 
                                     <div className="testimonial-badge">
@@ -65,6 +65,10 @@ const Gastroenterology: React.FC = () => {
                         </div>
                     </div>
                 </section>
+
+                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
+
+                <SpecialtyInsights id="gastroenterology" name="Gastroenterology" />
 
                 {/* About Section - Redesigned Layout */}
                 <section className="section bg-white">
@@ -448,8 +452,6 @@ const Gastroenterology: React.FC = () => {
                         </div>
                     </div>
                 </section>
-
-                <SpecialtyInsights id="gastroenterology" name="Gastroenterology" />
 
                 <LeadSection title="Get a free Gastroenterology billing assessment" />
 

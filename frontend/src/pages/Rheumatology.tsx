@@ -25,8 +25,8 @@ const Rheumatology: React.FC = () => {
     return (
         <div className="internal-medicine-page">
             <PageTitle
-                title="Rheumatology Medical Billing Services | Alpha Medi Assist"
-                description="Expert rheumatology medical billing services with accurate coding, claims management, and RCM for rheumatology clinics nationwide."
+                title="Rheumatology Billing Company & Services | Alpha Medi Assist"
+                description="Rheumatology billing company for practices and infusion suites: biologic drug units, JW/JZ modifiers, infusion-day E/M, prior authorization and denials."
             />
 
             <div className="specialty-detail-page internal-medicine-page">
@@ -41,9 +41,9 @@ const Rheumatology: React.FC = () => {
 
                             <div className="specialty-hero-main">
                                 <div className="specialty-hero-text">
-                                    <h1 className="specialty-title">Rheumatology Medical Billing Services</h1>
+                                    <h1 className="specialty-title">Rheumatology Billing Services for Practices and Infusion Suites</h1>
                                     <p className="specialty-description">
-                                        Efficient billing is essential for rheumatology practices to maintain smooth operations and ensure consistent revenue growth. At AlphaMedi Assist, we specialize in rheumatology medical billing services to streamline claims processing, coding accuracy, and revenue cycle management. Our expert solutions reduce administrative burdens, improve reimbursements, and ensure HIPAA-compliant billing for rheumatology clinics and specialty practices across the United States.
+                                        Alpha Medi Assist is a rheumatology billing company for rheumatology practices and in-office infusion suites. We bill office visits, biologic infusions and injectables with the correct drug units and JW or JZ modifiers, manage prior authorizations, and follow up on every denial.
                                     </p>
 
                                     <div className="testimonial-badge">
@@ -65,6 +65,10 @@ const Rheumatology: React.FC = () => {
                         </div>
                     </div>
                 </section>
+
+                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
+
+                <SpecialtyInsights id="rheumatology" name="Rheumatology" />
 
                 {/* About Section - Redesigned Layout */}
                 <section className="section bg-white">
@@ -457,8 +461,6 @@ const Rheumatology: React.FC = () => {
                         </div>
                     </div>
                 </section>
-
-                <SpecialtyInsights id="rheumatology" name="Rheumatology" />
 
                 <LeadSection title="Get a free Rheumatology billing assessment" />
 

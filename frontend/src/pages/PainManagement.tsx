@@ -41,9 +41,9 @@ const PainManagement: React.FC = () => {
 
                             <div className="specialty-hero-main">
                                 <div className="specialty-hero-text">
-                                    <h1 className="specialty-title">Pain Management Billing Company &amp; Services</h1>
+                                    <h1 className="specialty-title">Pain Management Billing Company for Pain Clinics</h1>
                                     <p className="specialty-description">
-                                        Efficient billing is essential for pain management practices to maintain smooth operations and consistent cash flow. At Alpha Medi Assist, we specialize in pain management medical billing services that streamline claims, coding, and revenue cycle management. Our solutions reduce administrative burdens, improve reimbursement accuracy, and ensure HIPAA-compliant patient care.
+                                        Alpha Medi Assist is a pain management billing company for interventional pain practices and pain clinics. We code epidural and facet injections, nerve blocks, radiofrequency ablation and drug testing, secure prior authorizations, and work the denials that come from medical necessity and LCD documentation rules.
                                     </p>
 
                                     <div className="testimonial-badge">
@@ -65,6 +65,10 @@ const PainManagement: React.FC = () => {
                         </div>
                     </div>
                 </section>
+
+                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
+
+                <SpecialtyInsights id="pain-management" name="Pain management" />
 
                 {/* About Section - Redesigned Layout */}
                 <section className="section bg-white">
@@ -448,8 +452,6 @@ const PainManagement: React.FC = () => {
                         </div>
                     </div>
                 </section>
-
-                <SpecialtyInsights id="pain-management" name="Pain management" />
 
                 <LeadSection title="Get a free Pain Management billing assessment" />
 

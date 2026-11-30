@@ -25,8 +25,8 @@ const Radiology: React.FC = () => {
     return (
         <div className="internal-medicine-page">
             <PageTitle
-                title="Radiology Billing Services & Outsourcing | Alpha Medi Assist"
-                description="Outsourced radiology billing for radiologists and imaging centers: 26/TC split billing, prior authorization for CT/MRI, coding and denial management."
+                title="Radiology Billing Services | Imaging Center Billing Company"
+                description="Radiology billing company for radiologists, teleradiology groups and imaging centers: 26/TC split billing, CT and MRI prior authorization, coding, denials."
             />
 
             <div className="specialty-detail-page internal-medicine-page">
@@ -41,9 +41,9 @@ const Radiology: React.FC = () => {
 
                             <div className="specialty-hero-main">
                                 <div className="specialty-hero-text">
-                                    <h1 className="specialty-title">Radiology Billing Services &amp; Outsourcing</h1>
+                                    <h1 className="specialty-title">Radiology Billing Services for Radiologists and Imaging Centers</h1>
                                     <p className="specialty-description">
-                                        Efficient billing is essential for radiology practices to maintain operational efficiency, reduce claim denials, and ensure consistent revenue flow. At AlphaMedi Assist, we provide specialized radiology medical billing services that streamline claims processing, improve coding accuracy, and strengthen revenue cycle management (RCM). Our solutions reduce administrative workload, accelerate reimbursements, and maintain full HIPAA compliance so radiologists can focus on delivering accurate diagnostic care.
+                                        Alpha Medi Assist is a radiology billing company for radiology groups, teleradiology providers and imaging centers. We handle professional and technical component (26/TC) billing, prior authorizations for CT, MRI and PET, coding, claim follow-up and denials, so your radiologists can focus on reading studies.
                                     </p>
 
                                     <div className="testimonial-badge">
@@ -65,6 +65,10 @@ const Radiology: React.FC = () => {
                         </div>
                     </div>
                 </section>
+
+                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
+
+                <SpecialtyInsights id="radiology" name="Radiology" />
 
                 {/* About Section - Redesigned Layout */}
                 <section className="section bg-white">
@@ -452,8 +456,6 @@ const Radiology: React.FC = () => {
                         </div>
                     </div>
                 </section>
-
-                <SpecialtyInsights id="radiology" name="Radiology" />
 
                 <LeadSection title="Get a free Radiology billing assessment" />
 

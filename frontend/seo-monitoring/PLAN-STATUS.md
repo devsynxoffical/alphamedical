@@ -143,3 +143,28 @@ All three: dateModified 2026-11-30 (Article schema), FAQ schema rebuilt from the
 Template: blog sections now support an optional `table` (caption, head, rows), rendered as a real HTML table inside a horizontal-scroll wrapper. Tables give search and AI answer engines clean facts to quote.
 
 Check on 7 and 14 December: CTR and clicks for these 3 pages in Search Console (compare with the numbers above).
+
+---
+
+# On-page plan, group 2: specialty pages ranking on pages 3 to 8 (30 Nov 2026)
+
+Data: Search Console, 28 days. The queries are commercial ("radiology billing company", "outsource imaging centers billing", "pain management billing company", "gastroenterology billing services", "hepatology billing services", "rheumatology billing company", "dermatology medical billing").
+
+Main finding: on every specialty page the unique content (the "billing at a glance" block with codes, modifiers, denial drivers, payer rules, common denials and specialty FAQs) sat at the bottom, below generic sections shared by all specialty pages (About, Why choose, process, testimonials). The hero text was generic too.
+
+| Page | Position (28 days) | Changes |
+|---|---|---|
+| /specialties/radiology | "radiology billing services" #42 (54 impr), "radiology billing company" #29 | Title "Radiology Billing Services \| Imaging Center Billing Company"; H1 "Radiology Billing Services for Radiologists and Imaging Centers"; description names teleradiology and imaging centers |
+| /specialties/pain-management | "pain management billing company" #79 (32 impr) | Title kept (already matches); H1 "Pain Management Billing Company for Pain Clinics" |
+| /specialties/gastroenterology | "gastroenterology billing services" #79 (26), "hepatology billing services" #74 | Title and H1 "Gastroenterology and Hepatology Billing Services"; new description (old one was generic) |
+| /specialties/rheumatology | "rheumatology billing company" #61 (16), "services" #61 (15) | Title "Rheumatology Billing Company & Services \| Alpha Medi Assist"; H1 for practices and infusion suites; new description |
+| /specialties/dermatology | "dermatology medical billing" #51 | Title kept; new description (biopsy, excision, Mohs, modifier 25, cosmetic vs. covered) |
+
+All five:
+- Hero paragraph rewritten answer-first: who the service is for and what is billed, in two sentences (AEO and GEO: the first text on the page now answers "who does X billing").
+- The specialty block moved directly below the hero, so codes, modifiers, payer rules, common denials and FAQs come first.
+- Titles 48 to 59 characters, descriptions 151 to 155, one H1, FAQ schema unchanged (9 to 11 Q&As), no mobile overflow, no console errors.
+
+Not changed (owner decision): the hero badge "Dr. Samuel, 5/5, 6 years working with AlphaMedi Assist" and the shared testimonials. If they are not real, attributable clients, they should be removed.
+
+Check on 14 December: position for the queries above.

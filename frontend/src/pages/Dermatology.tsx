@@ -26,7 +26,7 @@ const Dermatology: React.FC = () => {
         <div className="internal-medicine-page">
             <PageTitle
                 title="Dermatology Medical Billing Services | Alpha Medi Assist"
-                description="Expert dermatology medical billing services by AlphaMedi Assist. Accurate coding, faster claims, and optimized revenue cycle management."
+                description="Dermatology medical billing for general, surgical and cosmetic practices: biopsy, excision and Mohs coding, modifier 25, cosmetic vs. covered, denials."
             />
 
             <div className="specialty-detail-page internal-medicine-page">
@@ -43,7 +43,7 @@ const Dermatology: React.FC = () => {
                                 <div className="specialty-hero-text">
                                     <h1 className="specialty-title">Dermatology Medical Billing Services</h1>
                                     <p className="specialty-description">
-                                        Efficient billing is essential for dermatology practices to maintain steady cash flow and focus on patient care. At Alpha Medi Assist, we specialize in dermatology medical billing services to manage claims, accurate coding, and complete revenue cycle management workflows. Our solutions reduce administrative pressure, improve reimbursement accuracy, and ensure HIPAA-compliant billing for dermatology and aesthetic practices.
+                                        Alpha Medi Assist provides dermatology medical billing for general, surgical and cosmetic dermatology practices. We code biopsies, excisions, Mohs surgery and destruction procedures with the right modifiers, separate cosmetic from covered services before the visit is billed, and follow up on every denial.
                                     </p>
 
                                     <div className="testimonial-badge">
@@ -65,6 +65,10 @@ const Dermatology: React.FC = () => {
                         </div>
                     </div>
                 </section>
+
+                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
+
+                <SpecialtyInsights id="dermatology" name="Dermatology" />
 
                 {/* About Section - Redesigned Layout */}
                 <section className="section bg-white">
@@ -448,8 +452,6 @@ const Dermatology: React.FC = () => {
                         </div>
                     </div>
                 </section>
-
-                <SpecialtyInsights id="dermatology" name="Dermatology" />
 
                 <LeadSection title="Get a free Dermatology billing assessment" />
 
