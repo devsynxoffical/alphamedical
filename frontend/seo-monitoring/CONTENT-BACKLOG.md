@@ -24,3 +24,5 @@ Daily order: see the 30-day calendar in DAILY-CONTENT-PLAN.md section 5. Publish
 - 2026-11-29: /blog/timely-filing-limits-in-medical-billing
 - 2026-11-29: /blog/cms-1500-claim-form-box-by-box-guide
 - 2026-11-29: /blog/era-vs-eob-how-to-read-a-remittance (calendar day 1)
+- 2026-11-30: /blog/what-is-the-icd-10-code-for-insomnia (calendar day 2)
+- 2026-11-30: calendar day 7 (adjustment disorder) dropped: already covered on the PTSD page, which ranks #10 for 'adjustment disorder icd 10'; added an FAQ there instead

@@ -13,6 +13,7 @@ const CDC_ICD10CM_GUIDELINES = {
 }
 const CMS_ICD10 = { label: 'CMS: ICD-10 code sets and annual updates', url: 'https://www.cms.gov/medicare/coding-billing/icd-10-codes' }
 const APA_DSM = { label: 'American Psychiatric Association: DSM-5-TR', url: 'https://www.psychiatry.org/psychiatrists/practice/dsm' }
+const NHLBI_INSOMNIA = { label: 'NIH NHLBI: Insomnia', url: 'https://www.nhlbi.nih.gov/health/insomnia' }
 const X12_CARC = { label: 'X12: Claim Adjustment Reason Codes (CARC)', url: 'https://x12.org/codes/claim-adjustment-reason-codes' }
 
 export const icdPosts: BlogPost[] = [
@@ -147,6 +148,7 @@ export const icdPosts: BlogPost[] = [
       'Alpha Medi Assist\'s certified coders review psychiatry and counseling documentation before claims go out, so the diagnosis on the claim matches the record and supports the service billed.',
     ],
     related: [
+      { label: 'ICD-10 codes for insomnia', path: '/blog/what-is-the-icd-10-code-for-insomnia' },
       { label: 'ICD-10 code for bipolar disorder', path: '/blog/what-is-the-icd-10-code-for-bipolar-disorder' },
       { label: 'Psychiatry billing services', path: '/specialties/psychiatry' },
       { label: 'Mental health counseling billing', path: '/specialties/mental-health-counseling' },
@@ -278,6 +280,7 @@ export const icdPosts: BlogPost[] = [
       },
     ],
     faqs: [
+      { question: 'What is the ICD-10 code for adjustment disorder?', answer: 'Adjustment disorders are coded F43.20 to F43.29 by subtype: F43.20 unspecified, F43.21 with depressed mood, F43.22 with anxiety, F43.23 with mixed anxiety and depressed mood, F43.24 with disturbance of conduct, F43.25 with mixed disturbance of emotions and conduct, and F43.29 with other symptoms.' },
       { question: 'What is the ICD-10 code for PTSD?', answer: 'PTSD is coded in subcategory F43.1: F43.10 (post-traumatic stress disorder, unspecified), F43.11 (acute) and F43.12 (chronic). F43.1 alone is not billable.' },
       { question: 'What is the difference between F43.10 and F43.12?', answer: 'F43.10 is PTSD, unspecified, used when the record does not say whether it is acute or chronic. F43.12 is chronic PTSD. By the long-standing DSM-IV convention, chronic means symptoms lasting 3 months or more; document the duration to support F43.12.' },
       { question: 'What is the ICD-10 code for complex PTSD?', answer: 'There is no separate complex PTSD code in U.S. ICD-10-CM. Code the PTSD with F43.10, F43.11 or F43.12 based on the documentation, and code other diagnosed conditions separately. Complex PTSD has its own code only in the WHO ICD-11.' },
@@ -584,5 +587,114 @@ export const icdPosts: BlogPost[] = [
       APA_DSM,
       X12_CARC,
     ],
+  },
+  {
+    slug: 'what-is-the-icd-10-code-for-insomnia',
+    datePublished: '2026-11-30',
+    category: 'Coding',
+    title: 'What Is the ICD-10 Code for Insomnia? G47.00, F51.01 and Related Codes',
+    seoTitle: 'ICD-10 Code for Insomnia: G47.00, G47.01, F51.01 & More',
+    seoDescription:
+      'Insomnia ICD-10-CM codes explained: G47.00, G47.01 and G47.09 vs. F51.01 to F51.09, DSM-5-TR insomnia disorder, sleep codes, documentation and denials.',
+    excerpt:
+      'Insomnia is coded in two places: G47.0- (organic or unspecified) and F51.0- (not due to a substance or known physiological condition). How to pick the right one.',
+    intro: [
+      'Short answer: unspecified insomnia is G47.00 in ICD-10-CM. Insomnia due to a medical condition is G47.01 and other insomnia is G47.09. Insomnia that is not due to a substance or a known physiological condition is coded in subcategory F51.0-, for example F51.01 primary insomnia, F51.02 adjustment insomnia and F51.05 insomnia due to other mental disorder. DSM-5-TR insomnia disorder maps to F51.01.',
+      'The two families exist because ICD-10-CM separates sleep problems with a physical or unspecified cause (chapter 6, nervous system) from those classified as mental and behavioral (chapter 5). This guide lists every insomnia code, explains how to choose between them, and covers the documentation and claim problems behind most denials.',
+    ],
+    sections: [
+      {
+        heading: 'Insomnia codes at a glance',
+        bullets: [
+          'G47.00 - Insomnia, unspecified.',
+          'G47.01 - Insomnia due to medical condition. Code also the associated medical condition.',
+          'G47.09 - Other insomnia.',
+          'F51.01 - Primary insomnia.',
+          'F51.02 - Adjustment insomnia.',
+          'F51.03 - Paradoxical insomnia.',
+          'F51.04 - Psychophysiologic insomnia.',
+          'F51.05 - Insomnia due to other mental disorder. Code also the associated mental disorder.',
+          'F51.09 - Other insomnia not due to a substance or known physiological condition.',
+          'G47.0 and F51.0 are category headings and are not billable on their own.',
+        ],
+      },
+      {
+        heading: 'G47.0- or F51.0-: how to choose',
+        paragraphs: [
+          'The choice follows the cause the provider documents, not the setting or the specialty:',
+        ],
+        bullets: [
+          'Insomnia linked to a physical condition, such as chronic pain, sleep-disrupting reflux or menopause: G47.01, plus a code for that condition.',
+          'Insomnia documented without a stated cause or type: G47.00.',
+          'Insomnia the provider describes as primary, psychophysiologic, paradoxical or related to a stressor: the matching F51.0- code.',
+          'Insomnia caused by a mental disorder such as depression or generalized anxiety: F51.05, plus the code for that disorder.',
+          'Insomnia caused by alcohol or drugs: neither family. It is coded with the substance-induced sleep disorder codes in the F10 to F19 categories.',
+        ],
+      },
+      {
+        heading: 'Excludes notes: can G47.0- and F51.0- be reported together?',
+        paragraphs: [
+          'The G47.0 and F51.0 subcategories point to each other with Excludes2 notes. Excludes2 means "not included here": the conditions are different, and both codes may be reported when the patient actually has both and the provider documents both. In practice that is rare. For a single insomnia problem, choose the one code that matches the documented cause.',
+          'Always check the current year\'s tabular list in your coding software, because ICD-10-CM is revised every October 1.',
+        ],
+      },
+      {
+        heading: 'DSM-5-TR insomnia disorder',
+        paragraphs: [
+          'Behavioral health clinicians who diagnose using DSM-5-TR will find insomnia disorder listed with ICD-10-CM code F51.01. DSM-5-TR specifiers, such as episodic, persistent or recurrent, and comorbid mental or medical conditions, belong in the note; the comorbid conditions are coded separately.',
+        ],
+      },
+      {
+        heading: 'Related sleep codes that are often confused with insomnia',
+        bullets: [
+          'G47.30 - Sleep apnea, unspecified; G47.33 - Obstructive sleep apnea.',
+          'G47.10 - Hypersomnia, unspecified; F51.11 - Primary hypersomnia.',
+          'G47.2- - Circadian rhythm sleep disorders, such as delayed sleep phase type.',
+          'G47.9 - Sleep disorder, unspecified.',
+          'Z72.820 - Sleep deprivation, for lack of sleep that is not a disorder.',
+          'R40.0 - Somnolence, a symptom code for drowsiness.',
+        ],
+      },
+      {
+        heading: 'Documentation that supports an insomnia code',
+        bullets: [
+          'The type or cause of the insomnia, in the provider\'s words: primary, due to a named medical condition, due to a named mental disorder, adjustment-related.',
+          'Duration and frequency, and how the sleep problem affects daytime functioning.',
+          'Related conditions that are being treated, coded alongside the insomnia code where the tabular says "code also".',
+          'The treatment plan: sleep hygiene, cognitive behavioral therapy for insomnia (CBT-I), medication or referral.',
+          'For follow-up visits, whether the insomnia is improving, stable or worsening.',
+        ],
+      },
+      {
+        heading: 'Common insomnia claim denials and how to avoid them',
+        bullets: [
+          'Header codes: billing G47.0 or F51.0 without the final character. Expect a rejection or a denial such as CARC 16 (claim lacks information) or CARC 146 (diagnosis invalid for the date of service).',
+          'Diagnosis does not support the service: CARC 11 when, for example, a sleep study or a therapy service is linked to a code the payer\'s policy does not list for that service.',
+          'Missing "code also" condition: G47.01 or F51.05 billed without the medical condition or mental disorder causing the insomnia.',
+          'Unspecified G47.00 used for ongoing treatment when the record clearly states a type or cause. Update the code as the diagnosis becomes more specific.',
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'What is the ICD-10 code for insomnia?', answer: 'Unspecified insomnia is G47.00. Insomnia due to a medical condition is G47.01 and other insomnia is G47.09. Insomnia not due to a substance or known physiological condition is coded in F51.0-, such as F51.01 primary insomnia.' },
+      { question: 'What is the difference between G47.00 and F51.01?', answer: 'G47.00 is insomnia, unspecified, in the nervous system chapter. F51.01 is primary insomnia, in the mental and behavioral chapter, for insomnia not due to a substance or known physiological condition. Choose the code that matches the provider\'s documented cause.' },
+      { question: 'What ICD-10 code is used for DSM-5-TR insomnia disorder?', answer: 'DSM-5-TR lists insomnia disorder with ICD-10-CM code F51.01. Comorbid mental or medical conditions are coded separately.' },
+      { question: 'What is the ICD-10 code for insomnia due to anxiety or depression?', answer: 'Insomnia due to another mental disorder is F51.05. Code also the mental disorder itself, such as F41.1 for generalized anxiety disorder or the appropriate F32 or F33 code for depression.' },
+      { question: 'Can G47.00 and F51.01 be billed together?', answer: 'The two subcategories have Excludes2 notes, so both can be reported only if the patient has two different documented conditions. For a single insomnia problem, report the one code that matches the documented cause.' },
+      { question: 'Is G47.0 a billable code?', answer: 'No. G47.0 is a subcategory heading. Use a complete code such as G47.00, G47.01 or G47.09.' },
+    ],
+    closing: [
+      'Insomnia coding comes down to one decision: does the documentation point to a physical or unspecified cause (G47.0-) or to a non-physiological or mental cause (F51.0-)? Code to that documentation, add the "code also" condition, and avoid header codes.',
+      'Alpha Medi Assist\'s certified coders review behavioral health, neurology and primary care documentation before claims go out, so the diagnosis supports the service billed.',
+    ],
+    related: [
+      { label: 'ICD-10 codes for anxiety', path: '/blog/what-is-the-icd-10-code-for-anxiety' },
+      { label: 'ICD-10 codes for depression', path: '/blog/what-is-the-icd-10-code-for-depression' },
+      { label: 'Psychiatry billing services', path: '/specialties/psychiatry' },
+      { label: 'Neurology billing services', path: '/specialties/neurology' },
+      { label: 'Medical coding services', path: '/medical-coding-services' },
+      { label: 'Denial code CO-11: diagnosis inconsistent with procedure', path: '/denial-codes/co-11' },
+    ],
+    references: [CDC_ICD10CM_GUIDELINES, CMS_ICD10, APA_DSM, NHLBI_INSOMNIA, X12_CARC],
   },
 ]

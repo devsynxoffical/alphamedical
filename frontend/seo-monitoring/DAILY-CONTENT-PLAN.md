@@ -117,7 +117,7 @@ Picked from demand the site already shows in Search Console:
 | 4 | ICD-10 code for OCD (F42) | ICD-10 |
 | 5 | CO-204: service not covered under the patient's benefit plan | Denial codes |
 | 6 | Modifier 26 and TC: professional vs technical component | Modifiers |
-| 7 | ICD-10 code for adjustment disorder (F43.2x) | ICD-10 |
+| 7 | ~~ICD-10 code for adjustment disorder~~ covered by the PTSD page (FAQ added 30 Nov); use CO-216 instead (5 impressions for "co 216 denial code") | Denial codes |
 | 8 | Coordination of benefits: primary vs secondary insurance | Claims & A/R |
 | 9 | ICD-10 code for schizophrenia (F20) | ICD-10 |
 | 10 | NPI Type 1 vs Type 2 | Credentialing |

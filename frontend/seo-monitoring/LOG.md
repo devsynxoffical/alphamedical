@@ -930,3 +930,60 @@ What changed:
 **Found**
 - The deploy's Search Console sync step logs "GOOGLE_SA_JSON not set", so the sitemap is never auto-submitted to Google. Owner action is needed.
 - The OpenSEO account has 2 credits, so the AI-visibility baseline cannot run. A manual 10-prompt check is described in the plan.
+
+## Run #24: 2026-11-30 00:40 UTC (morning, daily blog)
+
+**Deploy:** #72 (5661309) succeeded. All verify checks passed and the MREP citation returns 200.
+
+**Search Console, daily**
+
+| Day | Impr | Clicks | Pos |
+|---|---|---|---|
+| 24 Nov | 490 | 0 | 29.1 |
+| 25 Nov | 419 | 1 | 25.6 |
+| 26 Nov | 423 | 0 | 37.7 |
+| 27 Nov | 447 | 1 | 38.9 |
+| 28 Nov | **502** | 0 | 40.2 (record) |
+| 29 Nov | 355 | 0 | 39.2 (partial) |
+
+**Pages, 24–30 Nov**
+
+| Page | Impr | Clicks | Pos |
+|---|---|---|---|
+| ADHD | 580 | 0 | 31.1 |
+| anxiety | 407 | 0 | 43.8 |
+| void claim | 220 | 1 | **4.6** (best yet) |
+| rendering vs referring | 205 | 0 | **10.2** |
+| reversal vs recoupment | 151 | 0 | 31.5 |
+| common denial codes | 130 | 0 | 70.8 |
+| PTSD | **102** | 0 | 26.4 (doubled again) |
+| autism | 78 | 0 | 28.9 |
+| paid-claim reversal | 75 | 0 | **7.9** |
+| CO-16 | 46 | 0 | 56.9 |
+
+**Striking distance, 28 days**
+- "rendering provider vs referring provider" #6.1
+- "adhd icd10" #7
+- "void claim in medical billing" #7.4
+- "voided claim code" #7.5
+- "icd 10 unspecified trauma and stressor related disorder" #8
+- "adjustment disorder icd 10" #10 (PTSD page)
+- "best virtual medical receptionist in florida" #15.9
+- "radiology billing outsourcing company" #19.6
+
+**New demand:** "co 216 denial code" has 5 impressions at #75 on the common-denial-codes article. There is no CO-216 guide yet, so it is added to the calendar (replaces day 7).
+
+**Lighthouse, mobile (weekly):**
+- Home 76
+- /medical-billing-services 75
+- ADHD 67 (variance; it was 79 on 29 Nov)
+- CO-97 73
+- SEO score 100 on all 4.
+
+**Changes**
+1. PTSD article: new FAQ "What is the ICD-10 code for adjustment disorder?" (F43.20–F43.29) for the query ranking #10.
+2. The anxiety and depression articles link to the new insomnia article.
+
+**Published (calendar day 2)**
+- /blog/what-is-the-icd-10-code-for-insomnia: G47.00/.01/.09 vs F51.01–F51.09, how to choose, the Excludes2 cross-notes (checked via AAPC tabular summaries; the CDC files cannot be reached from the sandbox), DSM-5-TR F51.01, related sleep codes, documentation, denials, and 6 FAQs.
+- The site now has 94 pages.

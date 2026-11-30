@@ -269,6 +269,7 @@ export const recoveredPosts2: BlogPost[] = [
       'Alpha Medi Assist codes and bills for psychiatrists, therapists and counseling practices, and reviews diagnosis specificity and session documentation before claims go out.',
     ],
     related: [
+      { label: 'ICD-10 codes for insomnia', path: '/blog/what-is-the-icd-10-code-for-insomnia' },
       { label: 'ICD-10 code for depression', path: '/blog/what-is-the-icd-10-code-for-depression' },
       { label: 'ICD-10 code for PTSD', path: '/blog/what-is-the-icd-10-code-for-ptsd' },
       { label: 'Mental health counseling billing', path: '/specialties/mental-health-counseling' },
