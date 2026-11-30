@@ -1,11 +1,12 @@
 # Repository rules
 
 ## Git
-- Always commit and push directly to `main` (`git push origin main`). Do not create feature branches or pull requests unless asked.
+- Always commit and push directly to `main` (`git push origin main`). Push right after every commit; never leave a commit unpushed. Do not create feature branches or pull requests unless asked.
 - Every push to `main` triggers `.github/workflows/deploy.yml`, which builds the site and deploys it via FTP. Only push work that builds (`cd frontend && npm run build`).
-- Commit author must be **devsynx**:
-  - `git config user.name "devsynx"`
-  - `git config user.email "242815470+devsynxoffical@users.noreply.github.com"`
+- Commit author must be **ranarehan77736-hash** (owner instruction, 30 Nov 2026; earlier commits are by devsynx and stay as they are):
+  - `git config user.name "ranarehan77736-hash"`
+  - `git config user.email "ranarehan77736-hash@users.noreply.github.com"`
+- Optional auto-push: `git config core.hooksPath .githooks` makes every commit on `main` push to `origin main` automatically.
 - Do not add AI attribution lines (`Co-Authored-By`, session links, etc.) to commit messages.
 
 ## Project
