@@ -125,3 +125,21 @@ Source: `CLAUDE_CODE_STRUCTURE_medi.md` + `Alpha_Medi_Assist_Page_Map_24-Nov-202
 | Descriptions of 155 characters or fewer | 33 over 155 (the earlier audit missed them because of the meta tag attribute order) | 0 over 155; all titles 60 or fewer; one H1 per page |
 
 Still with the owner: the "onboarding in 30 days" section (the site currently says "within a few days"; needs the owner's real process), software/results sections, all state and city pages, the /locations hub, phone number, testimonials and homepage figures.
+
+---
+
+# On-page plan, group 1: click-through on page-1 articles (30 Nov 2026)
+
+Data: Search Console, last 14 days (pages) and 28 days (queries). These pages rank on or near page 1 but get almost no clicks.
+
+| Page | Position / impressions / clicks (14 days) | Before | After |
+|---|---|---|---|
+| /blog/what-is-void-claim-in-medical-billing | 5.6 / 306 / 2 | "Void Claim in Medical Billing: Frequency Code 8 Explained" | Title "Void Claim in Medical Billing: Meaning, Code 8 vs Code 7"; new description; "Claim frequency codes at a glance" table (1, 7, 8); FAQs for "claim voided" on an EOB, voided vs denied, rebilling after a void (queries: claim voided meaning, voided claim code, voided claim rebill) |
+| /blog/rendering-vs-referring-provider | 12.2 / 285 / 0 | "Rendering vs. Referring Provider: Meaning in Billing" | Title "Rendering Provider Meaning vs Referring and Billing" (most impressions are "rendering provider meaning/definition" at #20 to #49); "Provider roles at a glance" table with CMS-1500 items and 837P loops; FAQs for referring = rendering, servicing provider, requesting vs servicing on prior authorization (queries at #1 to #20) |
+| /blog/can-an-health-insurance-company-reverse-a-paid-claim | 9.9 / 103 / 0 | "Can an Insurance Company Reverse a Paid Claim? (Yes)": the answer was in the title, so no reason to click | Title "Can Insurance Reverse a Paid Claim? Reasons and Limits"; description promises reasons, time limits, disputes; FAQs for duplicate payments and spotting a reversal on the 835 |
+
+All three: dateModified 2026-11-30 (Article schema), FAQ schema rebuilt from the visible FAQs (7, 7 and 6 Q&As), titles 51 to 56 characters, descriptions 148 to 151, one H1, no em dashes, no mobile overflow, no console errors.
+
+Template: blog sections now support an optional `table` (caption, head, rows), rendered as a real HTML table inside a horizontal-scroll wrapper. Tables give search and AI answer engines clean facts to quote.
+
+Check on 7 and 14 December: CTR and clicks for these 3 pages in Search Console (compare with the numbers above).

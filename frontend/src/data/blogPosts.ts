@@ -14,6 +14,8 @@ export type BlogPost = {
     heading: string
     paragraphs?: string[]
     bullets?: string[]
+    /** Optional comparison table (easy for search and AI answers to extract). */
+    table?: { caption: string; head: string[]; rows: string[][] }
   }>
   /** Internal links shown at the end of the article (service / specialty pages). */
   related?: Array<{ label: string; path: string }>

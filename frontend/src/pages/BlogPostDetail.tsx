@@ -94,6 +94,21 @@ const BlogPostDetail: React.FC = () => {
                     {section.bullets.map((item) => <li key={item}>{item}</li>)}
                   </ul>
                 )}
+                {section.table && (
+                  <div className="bp-table-wrap">
+                    <table className="bp-table">
+                      <caption>{section.table.caption}</caption>
+                      <thead>
+                        <tr>{section.table.head.map((h) => <th key={h} scope="col">{h}</th>)}</tr>
+                      </thead>
+                      <tbody>
+                        {section.table.rows.map((row) => (
+                          <tr key={row[0]}>{row.map((cell, i) => (i === 0 ? <th key={i} scope="row">{cell}</th> : <td key={i}>{cell}</td>))}</tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
               </section>
             ))}
 

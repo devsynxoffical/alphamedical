@@ -14,11 +14,12 @@ export const recoveredPosts: BlogPost[] = [
     // Old URL kept exactly (it ranked at about position 7 for its main query).
     slug: 'can-an-health-insurance-company-reverse-a-paid-claim',
     datePublished: '2026-11-19',
+    dateModified: '2026-11-30',
     category: 'Denial management',
     title: 'Can a Health Insurance Company Reverse a Paid Claim?',
-    seoTitle: 'Can an Insurance Company Reverse a Paid Claim? (Yes)',
+    seoTitle: 'Can Insurance Reverse a Paid Claim? Reasons and Limits',
     seoDescription:
-      'Yes, insurers can reverse a paid claim and take the money back. Common reasons, how reversals show on the ERA, time limits and how to respond.',
+      'Insurers can take back a paid claim, usually by offsetting future payments. Why it happens, how far back they can go, and how to dispute a takeback.',
     excerpt:
       'Insurers can and do take back payments after a claim is paid. Why it happens, how to spot it on the remittance, and what to do next.',
     intro: [
@@ -76,6 +77,8 @@ export const recoveredPosts: BlogPost[] = [
       { question: 'What does claim status code 22 mean on an ERA?', answer: 'Claim status code 22 means "reversal of previous payment". The payer is cancelling a payment it made earlier on that claim, and a corrected payment line may follow if the claim is reprocessed.' },
       { question: 'Do patients have to pay when a claim is reversed?', answer: 'Sometimes. If coverage was terminated retroactively, the patient may become responsible. If the reversal is due to a payer or provider error, the provider contract often prevents billing the patient. Check the reason codes and the contract before billing.' },
       { question: 'Can a claim reversal be appealed?', answer: 'Yes. If the payer reversed the claim incorrectly, file an appeal within the payer\'s deadline with supporting documentation such as eligibility verification and medical records.' },
+      { question: 'If insurance pays a claim twice, can they take it back?', answer: 'Yes. A duplicate payment is an overpayment, and the payer can recover it, usually by offsetting a later payment or asking for a refund. Many provider contracts require you to refund known overpayments within a set time, so it is better to return the duplicate than to wait for a takeback.' },
+      { question: 'How do I know a payment was reversed and not just adjusted?', answer: 'On the electronic remittance (835), a reversal shows the original claim with claim status code 22 and negative amounts, often followed by a new line if the claim was reprocessed. On a paper EOB, look for a takeback or offset section that references the original claim number.' },
     ],
     closing: [
       'Reversals are a normal part of payer reconciliation, but unexplained takebacks quietly drain revenue. Posting them accurately and appealing the wrong ones protects your collections.',
@@ -92,11 +95,12 @@ export const recoveredPosts: BlogPost[] = [
   {
     slug: 'what-is-void-claim-in-medical-billing',
     datePublished: '2026-11-19',
+    dateModified: '2026-11-30',
     category: 'Claims',
     title: 'What Is a Void Claim in Medical Billing? (And When to Use One)',
-    seoTitle: 'Void Claim in Medical Billing: Frequency Code 8 Explained',
+    seoTitle: 'Void Claim in Medical Billing: Meaning, Code 8 vs Code 7',
     seoDescription:
-      'A voided claim is canceled with frequency code 8 and the original claim number (ICN). When to void vs. send a corrected claim, step by step.',
+      'A void claim cancels a billed claim with frequency code 8 and the payer claim number. Void vs. corrected claim (code 7), when to use each, and steps.',
     excerpt:
       'Void claims cancel a previously submitted claim entirely. How they differ from corrected claims, and how to submit one correctly.',
     intro: [
@@ -117,6 +121,21 @@ export const recoveredPosts: BlogPost[] = [
           'Corrected / replacement (claim frequency code 7): the claim is valid but something on it was wrong (a code, modifier, units, date or diagnosis). The replacement claim supersedes the original.',
           'Original claim: frequency code 1.',
         ],
+      },
+      {
+        heading: 'Claim frequency codes at a glance',
+        paragraphs: [
+          'The claim frequency code tells the payer what to do with a claim. On the CMS-1500 it goes in Item 22 (resubmission code); on an 837P claim it is the claim frequency type code (CLM05-3).',
+        ],
+        table: {
+          caption: 'Claim frequency codes for professional claims',
+          head: ['Code', 'Meaning', 'Use it when'],
+          rows: [
+            ['1', 'Original claim', 'You bill the service for the first time'],
+            ['7', 'Replacement of a prior claim', 'The service should be paid, but a code, modifier, unit, date or diagnosis was wrong'],
+            ['8', 'Void or cancel a prior claim', 'The whole claim should not have been billed, such as the wrong patient, the wrong payer, a duplicate or a service not performed'],
+          ],
+        },
       },
       {
         heading: 'How to submit a void claim',
@@ -149,6 +168,9 @@ export const recoveredPosts: BlogPost[] = [
       { question: 'What is the claim frequency code for a void?', answer: 'Frequency code 8 means void or cancel a prior claim. Code 7 is a replacement (corrected) claim, and code 1 is an original claim.' },
       { question: 'Should I void a claim or send a corrected claim?', answer: 'Send a corrected (replacement) claim when the service should still be paid but details were wrong. Void only when the whole claim should not have been billed.' },
       { question: 'What does DCN stand for in medical billing?', answer: 'DCN stands for document control number, the identifier a payer assigns to a claim. Along with the ICN (internal control number), it is used to reference the original claim when voiding or correcting it.' },
+      { question: 'What does "claim voided" mean on an EOB or remittance?', answer: 'It means the payer has cancelled the claim. If the claim had been paid, the payment is taken back, usually by offsetting a future payment. A voided claim is not a denial: it is treated as if it had never been billed.' },
+      { question: 'Is a voided claim the same as a denied claim?', answer: 'No. A denied claim was processed and the payer refused to pay it. A voided claim was cancelled, usually because the provider sent a void (frequency code 8), so there is nothing left to appeal or pay on that claim.' },
+      { question: 'Can I rebill a claim after voiding it?', answer: 'Yes, when the service should still be billed, for example to the correct payer or for the correct patient. Wait until the void has processed, then send a new original claim (frequency code 1). If only details were wrong and the same payer should pay, a replacement claim (code 7) is usually the better choice than void and rebill.' },
     ],
     closing: [
       'Voids and corrections look like small clerical steps, but used incorrectly they create duplicate payments, takebacks and denials that take months to untangle.',
@@ -234,11 +256,12 @@ export const recoveredPosts: BlogPost[] = [
     // Replaces /uncategorized/rendering-and-referring-providers-... (301 redirect).
     slug: 'rendering-vs-referring-provider',
     datePublished: '2026-11-19',
+    dateModified: '2026-11-30',
     category: 'Claims',
     title: 'Rendering vs. Referring Provider: What\'s the Difference in Billing?',
-    seoTitle: 'Rendering vs. Referring Provider: Meaning in Billing',
+    seoTitle: 'Rendering Provider Meaning vs Referring and Billing',
     seoDescription:
-      'The rendering provider performed the service; the referring provider sent the patient. Where each goes on the CMS-1500 and 837P, and common errors.',
+      'A rendering provider is the clinician who performed the service. How it differs from referring, billing and servicing providers, with the claim fields.',
     excerpt:
       'Who is the rendering, referring, ordering and billing provider on a claim, and where each NPI goes.',
     intro: [
@@ -266,6 +289,23 @@ export const recoveredPosts: BlogPost[] = [
         ],
       },
       {
+        heading: 'Provider roles at a glance',
+        paragraphs: [
+          'Each role answers a different question on the claim: who did the work, who sent the patient, who ordered the test, who supervised, and who gets paid.',
+        ],
+        table: {
+          caption: 'Provider roles on a professional claim (CMS-1500 and 837P)',
+          head: ['Role', 'Who it is', 'CMS-1500', '837P'],
+          rows: [
+            ['Rendering', 'The clinician who performed the service', 'Item 24J', 'Loop 2310B (2420A at line level)'],
+            ['Referring', 'The clinician who sent the patient', 'Items 17 and 17b, qualifier DN', 'Loop 2310A'],
+            ['Ordering', 'The clinician who ordered a test, imaging or equipment', 'Items 17 and 17b, qualifier DK', 'Loop 2420E'],
+            ['Supervising', 'The physician who supervised the service, when required', 'Items 17 and 17b, qualifier DQ', 'Loop 2310D'],
+            ['Billing', 'The practice or provider that bills and is paid', 'Items 33 and 33a', 'Loop 2010AA'],
+          ],
+        },
+      },
+      {
         heading: 'Common errors that cause denials',
         bullets: [
           'Rendering provider not credentialed or enrolled with the payer.',
@@ -281,6 +321,9 @@ export const recoveredPosts: BlogPost[] = [
       { question: 'What does rendering provider mean in medical billing?', answer: 'The rendering provider is the individual clinician who performed the service. Their NPI goes in Item 24J of the CMS-1500 (or the rendering provider loop on an 837P claim).' },
       { question: 'What is a referring provider?', answer: 'The referring provider is the clinician who sent the patient to another provider for care. Their name and NPI go in Item 17 and 17b of the CMS-1500 with qualifier DN.' },
       { question: 'Can the rendering and billing provider be the same?', answer: 'Yes. A solo provider billing under their own NPI can be both. In a group practice, the billing provider is usually the group NPI and the rendering provider is the individual clinician.' },
+      { question: 'Can the referring and rendering provider be the same?', answer: 'Yes. A clinician can order or refer a service and also perform it, for example a physician who orders and performs an in-office test. Medicare\'s claims manual says that when the ordering physician is also the performing physician, that physician\'s name and NPI go in Items 17 and 17b as well as on the service line.' },
+      { question: 'Is a servicing provider the same as a rendering provider?', answer: 'Usually, yes. Many payers say "servicing provider" for the provider who performs the service, which is the same role a claim calls the rendering provider. Check the payer\'s own definitions, because some use "servicing" for the facility or location instead.' },
+      { question: 'What is the requesting provider vs. the servicing provider on a prior authorization?', answer: 'The requesting provider is the clinician asking the payer to approve the service, usually the one who ordered it. The servicing provider is the provider or facility that will perform it. They can be the same, and the claim should match the provider the authorization was issued for.' },
     ],
     closing: [
       'Provider fields look simple but drive a large share of front-end rejections, especially in multi-provider groups.',
