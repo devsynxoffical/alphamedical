@@ -1,8 +1,8 @@
 # Repository rules
 
 ## Git
-- Owner instruction (30 Nov 2026): every change goes live directly. Do not ask before deploying; build, commit to `main`, push, and confirm the change on the live site.
-- Always commit and push directly to `main` (`git push origin main`). Push right after every commit; never leave a commit unpushed. Do not create feature branches or pull requests unless asked.
+- Owner instruction (3 Dec 2026, replaces the 30 Nov "go live directly" rule): show the owner every change first (local preview or screenshots) and push only after the owner approves it. After pushing, confirm the change on the live site.
+- Commit and push directly to `main` (`git push origin main`), once the owner has approved the change. Do not create feature branches or pull requests unless asked.
 - Every push to `main` triggers `.github/workflows/deploy.yml`, which builds the site and deploys it via FTP. Only push work that builds (`cd frontend && npm run build`).
 - Commit author must be **ranarehan77736-hash** (owner instruction, 30 Nov 2026; earlier commits are by devsynx and stay as they are):
   - `git config user.name "ranarehan77736-hash"`

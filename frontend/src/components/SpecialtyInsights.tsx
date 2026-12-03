@@ -3,7 +3,20 @@ import { Link } from 'react-router-dom'
 import { AlertTriangle, ClipboardCheck, ArrowRight, Landmark, FileWarning } from 'lucide-react'
 import { specialtyInsights } from '../data/specialtyInsights'
 import { denialCodes, DENIAL_HUB_PATH } from '../data/denialCodes'
+import { renderInline } from '../utils/inlineLinks'
 import '../styles/landing.css'
+
+// Keyword anchors back to the core service pages. The variant is picked per
+// specialty so the 22 pages do not all repeat the same anchor text.
+const BILLING_ANCHORS = ['outsourced medical billing services', 'medical billing services', 'medical billing outsourcing', 'full-service medical billing']
+const DENIAL_ANCHORS = ['denial management services', 'denial management team', 'claim denial management']
+const pick = (list: string[], id: string) => list[[...id].reduce((n, c) => n + c.charCodeAt(0), 0) % list.length]
+
+const serviceLine = (id: string, name: string) =>
+  `Alpha Medi Assist runs ${name.toLowerCase()} billing as part of our [${pick(BILLING_ANCHORS, id)}](/medical-billing-services): ` +
+  `claims are reviewed by certified coders through our [medical coding services](/medical-coding-services), ` +
+  `every denial is worked by our [${pick(DENIAL_ANCHORS, id)}](/denial-management-services), ` +
+  `and new providers are enrolled with payers through [provider credentialing services](/medical-credentialing-service).`
 
 /**
  * Specialty-specific billing knowledge (codes, modifiers, denial drivers,
@@ -98,6 +111,8 @@ const SpecialtyInsights: React.FC<{ id: string; name: string }> = ({ id, name })
             </div>
           </div>
         )}
+
+        <p className="si-services">{renderInline(serviceLine(id, name))}</p>
 
         <h3 className="si-faq-title">{name} billing questions</h3>
         <div className="lp-faqs">

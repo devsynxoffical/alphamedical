@@ -13,6 +13,13 @@ export interface LandingSection {
   bullets?: string[]
   steps?: { title: string; text: string }[]
   table?: { head: string[]; rows: string[][] }
+  /** Infographic from public/images/infographics; mobileSrc is a tall version for phones. */
+  figure?: { src: string; mobileSrc?: string; alt: string; caption?: string; width: number; height: number }
+  /** Photo cards linking to specialty pages (src/components/SpecialtyPhotoGrid.tsx). */
+  specialtyGrid?: boolean
+  /** Photo beside the text: a key of SECTION_PHOTOS in src/pages/LandingPage.tsx. */
+  photo?: 'office' | 'provider' | 'team' | 'rcm' | 'claims' | 'small' | 'call'
+  photoAlt?: string
 }
 
 export interface LandingPageData {
@@ -74,15 +81,23 @@ export const landingPages: LandingPageData[] = [
         paragraphs: [
           'Outsourced medical billing means a specialist team handles every step between the patient visit and the final payment. You keep seeing patients and documenting care; we turn that documentation into paid claims.',
         ],
+        figure: {
+          src: '/images/infographics/medical-billing-cycle.svg',
+          mobileSrc: '/images/infographics/medical-billing-cycle-mobile.svg',
+          alt: 'The medical billing cycle in 8 steps: eligibility check, charge entry, coding review, claim scrubbing, claim submission, payment posting, denial management and A/R follow-up',
+          caption: 'The 8 steps of the medical billing cycle our team runs for your practice',
+          width: 1200,
+          height: 660,
+        },
         bullets: [
           'Insurance eligibility and benefits verification before the visit',
-          'Charge entry and coding review (ICD-10-CM, CPT and HCPCS, with correct modifiers)',
+          'Charge entry and [medical coding](/medical-coding-services) review (ICD-10-CM, CPT and HCPCS, with correct modifiers)',
           'Electronic claim submission and clearinghouse rejection management',
-          'ERA/EOB payment posting and reconciliation',
-          'Denial management: root-cause analysis, corrected claims and appeals',
+          '[ERA/EOB payment posting](/medical-payment-posting-services) and reconciliation',
+          '[Denial management](/denial-management-services): root-cause analysis, corrected claims and appeals',
           'Accounts receivable follow-up on every unpaid claim over 30 days',
           'Patient statements and patient-balance support',
-          'Provider credentialing and payer enrollment when you add providers or locations',
+          '[Provider credentialing and payer enrollment](/medical-credentialing-service) when you add providers or locations',
         ],
       },
       {
@@ -91,12 +106,12 @@ export const landingPages: LandingPageData[] = [
           { title: 'Free billing assessment', text: 'We review a sample of your claims, denials and aging A/R to find where revenue is leaking.' },
           { title: 'Onboarding', text: 'We connect to your EHR / practice-management system, sign a HIPAA Business Associate Agreement and map your payer mix. Most practices are live within a few days.' },
           { title: 'Daily claim cycle', text: 'Charges are coded, scrubbed and submitted, rejections are fixed the same day, and payments are posted as ERAs arrive.' },
-          { title: 'Denials and A/R', text: 'Every denial is categorized by reason code, corrected or appealed, and aging A/R is worked by payer until it is resolved.' },
+          { title: 'Denials and A/R', text: 'Every denial is categorized by [denial reason code](/denial-codes), corrected or appealed, and aging A/R is worked by payer until it is resolved.' },
           { title: 'Reporting', text: 'You receive a monthly report on collections, denial rate, first-pass rate and days in A/R, plus a call to review trends.' },
         ],
       },
       {
-        heading: 'In-house billing vs. outsourced medical billing',
+        heading: 'In-house billing vs. medical billing outsourcing',
         table: {
           head: ['', 'In-house billing', 'Alpha Medi Assist'],
           rows: [
@@ -111,7 +126,7 @@ export const landingPages: LandingPageData[] = [
       {
         heading: 'How medical billing services are priced',
         paragraphs: [
-          'Billing companies use three main pricing models. The right one depends on your claim volume, specialty and how much of the revenue cycle you hand over. Whatever the model, ask exactly which tasks are included: some low quotes leave out denial follow-up, patient billing or old A/R.',
+          'Billing companies use three main pricing models. The right one depends on your claim volume, specialty and how much of the revenue cycle you hand over. Whatever the model, ask exactly which tasks are included: some low quotes leave out denial follow-up, patient billing or old A/R. Our [medical billing cost guide](/blog/how-much-does-medical-billing-cost) explains typical rates in more detail.',
         ],
         table: {
           head: ['Pricing model', 'How it works', 'Best suited to'],
@@ -151,9 +166,9 @@ export const landingPages: LandingPageData[] = [
       {
         heading: 'Signs it is time to outsource your medical billing',
         bullets: [
-          'Days in A/R keep rising, or a large share of A/R is older than 90 days',
+          'Days in A/R keep rising, or a large share of A/R is older than 90 days (a job for [revenue cycle management](/revenue-cycle-management-services))',
           'Denials sit in a work queue until filing or appeal deadlines are close',
-          'Billing depends on one person, and work stops when they are out',
+          'Billing depends on one person, and work stops when they are out (common in [small practices](/medical-billing-for-small-practices))',
           'Your team spends more time on hold with payers than helping patients',
           'You are adding providers or locations and enrollment is falling behind',
           'You do not get a clear monthly report on collections and denials',
@@ -174,12 +189,15 @@ export const landingPages: LandingPageData[] = [
         paragraphs: [
           'Coding rules, modifiers and payer policies differ by specialty. Our billers are assigned by specialty, so your claims are handled by people who know your CPT codes and your most common denial reasons, from E/M levels in internal medicine to time-based psychotherapy codes in behavioral health and global surgical packages in orthopedics.',
         ],
+        specialtyGrid: true,
       },
       {
         heading: 'HIPAA-compliant and transparent',
         paragraphs: [
           'We sign a Business Associate Agreement with every client, use role-based access to your systems, and never move protected health information outside secure, audited workflows. You keep full ownership of your data and your payer contracts.',
         ],
+        photo: 'office',
+        photoAlt: 'Practice staff working in a HIPAA-compliant medical billing workflow',
       },
     ],
     faqs: [
