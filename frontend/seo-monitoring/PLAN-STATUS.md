@@ -235,3 +235,19 @@ Data: Search Console, 28 days.
 Not changed: the homepage gets only brand queries ("alpha medi", #3); ranking it for "medical billing company" needs authority (links, reviews), and its title/description still carry the owner-gated "98%" and "HIPAA-compliant" claims.
 
 Checks: 0 broken links, titles 47 to 60 characters, descriptions 128 to 154, one H1, FAQ schema 552 Q&As site-wide (+6), no em dashes, no mobile overflow, no console errors.
+
+---
+
+# On-page round 3 (3 Dec 2026)
+
+| Page | Changes |
+|---|---|
+| Emergency medicine, plastic surgery, pediatrics, allergy and immunology, general surgery, hematology-oncology, reproductive endocrinology, nurse practitioner | New "billing at a glance" block directly below the hero (none of the 8 had one): common codes, modifiers, denial drivers, documentation, payer rules, common denials table linked to the /denial-codes guides, and 3 FAQs each. Specialty block now on all 22 specialty pages |
+| /specialties/reproductive-endocrinology | Title "Reproductive Endocrinology & IVF Billing" (was "Endocrinology Medical Billing Services", which did not match the H1 or the page) |
+| ICD-10 articles: depression, PTSD, bipolar disorder, autism, insomnia | Code bullet lists replaced by tables (code, ICD-10-CM description, DSM-5-TR diagnosis, when to use), as done for ADHD and anxiety. Codes and descriptors unchanged from the existing text. dateModified 3 Dec |
+
+Not changed: titles of the 7 other specialty pages and the 5 ICD-10 articles. Search Console was not connected in this session, so there was no query data to match titles to; review them on 7 December with Search Console data.
+
+Checks: build OK, 94 pages, FAQ schema 576 Q&As (+24), one H1 per page, no em dashes.
+
+Check on 7 and 14 December: impressions and positions for the 8 specialty pages and the 5 ICD-10 articles.
