@@ -13,6 +13,11 @@ export interface Service {
   metaTitle?: string
   metaDescription?: string
   heroCtaText?: string
+  /** Hero photo: a key of HERO_PHOTOS in src/pages/ServiceDetail.tsx. */
+  heroPhoto?: 'credentialing'
+  heroPhotoAlt?: string
+  /** Infographic, shown where 'figure' appears in sectionOrder. */
+  figure?: { src: string; mobileSrc?: string; alt: string; caption?: string; title?: string; intro?: string; width: number; height: number }
   aboutSection?: {
     title: string
     content: string
@@ -1295,14 +1300,27 @@ export const services: Service[] = [
   {
     id: 'credentialing',
     name: 'Medical Credentialing Services',
-    shortDescription: 'professional medical credentialing services designed to simplify the complex process of credentialing for healthcare providers.',
-    description: 'At AlphaMedi Assist, we provide professional medical credentialing services designed to simplify the complex process of credentialing for healthcare providers. Our expert team ensures that physicians, clinics, and healthcare organizations can secure proper credentials with insurance companies and regulatory bodies efficiently and accurately.\nProper credentialing is essential for maintaining compliance, ensuring timely reimbursements, and building trust with patients and payers. Our medical credentialing services help healthcare providers save time, reduce administrative stress, and maintain uninterrupted operations.',
+    shortDescription: 'Get your providers approved by insurance companies, and keep them credentialed.',
+    description: 'Medical credentialing is how a provider gets approved by insurance companies so the practice can bill them. Alpha Medi Assist handles medical and provider credentialing for physicians, nurse practitioners, groups and clinics across the US: CAQH ProView profiles, NPI updates, Medicare enrollment through PECOS, Medicaid and commercial payer applications, follow-up until approval, and re-credentialing.\nMost payers take 60 to 180 days to approve a complete application (see [how long medical credentialing takes](/blog/how-long-does-medical-credentialing-take)), and claims sent before the effective date are denied. We track every application so your providers can start seeing insured patients, and our [medical billing services](/medical-billing-services) team can bill from day one.',
     heroCtaText: 'Get Started',
+    heroPhoto: 'credentialing',
+    heroPhotoAlt: 'Credentialing specialist reviewing a provider insurance enrollment application with a physician',
+    figure: {
+      src: '/images/infographics/provider-credentialing-steps.svg',
+      mobileSrc: '/images/infographics/provider-credentialing-steps-mobile.svg',
+      alt: 'Provider credentialing in 6 steps: gather documents, NPI and CAQH, payer applications, verification and follow-up, approval and contract, and re-credentialing. Typical timeline 60 to 180 days.',
+      title: 'The provider credentialing process, step by step',
+      intro: 'From the first document to an approved provider, this is the path every credentialing application follows. Payer review is the longest part, so complete applications and steady follow-up matter most.',
+      caption: 'Typical timelines from a complete application: Medicare about 30 to 90 days, Medicaid about 45 to 120 days, commercial payers about 60 to 180 days.',
+      width: 1200,
+      height: 760,
+    },
     sectionOrder: [
       'about',
       'key-benefits',
       'detailed-services',
       'process',
+      'figure',
       'specialties',
       'why-choose',
       'testimonials',
@@ -1310,8 +1328,8 @@ export const services: Service[] = [
       'faqs'
     ],
     icon: '/src/Images/credential.png',
-    metaTitle: 'Medical Credentialing Services | Alpha Medi Assist',
-    metaDescription: 'Professional medical credentialing services for healthcare providers. Streamline provider insurance verification, and compliance with AlphaMedi Assist.',
+    metaTitle: 'Medical & Provider Credentialing Services for US Practices',
+    metaDescription: 'Medical credentialing and provider enrollment for US practices: CAQH, Medicare PECOS, Medicaid and commercial payers, tracked from application to approval.',
     aboutSection: {
       title: 'About AlphaMedi Assist',
       content: 'AlphaMedi Assist is a trusted provider of healthcare credentialing services across the United States. We specialize in delivering end-to-end medical credentialing solutions that streamline provider enrollment, improve reimbursement efficiency, and ensure compliance with state and federal regulations.\nOur team consists of experienced professionals trained in medical billing, credentialing, and healthcare administration. Every credentialing specialist follows strict protocols to ensure accuracy and confidentiality.',
@@ -1352,7 +1370,7 @@ export const services: Service[] = [
         description: 'Each healthcare provider receives a personalized credentialing plan designed to meet their specific insurance networks and requirements.'
       }
     ],
-    detailedServicesTitle: 'Our Medical Credentialing Services',
+    detailedServicesTitle: 'Provider Credentialing Services We Offer',
     detailedServicesDescription: 'AlphaMedi Assist offers a comprehensive range of medical provider credentialing services to meet the needs of all healthcare organizations:',
     detailedServices: [
       {
@@ -1521,7 +1539,7 @@ export const services: Service[] = [
       },
       {
         question: '3. How long does credentialing take?',
-        answer: 'Credentialing timelines vary by insurance company, but our team ensures all applications are submitted accurately and monitored for timely approval.'
+        answer: 'Most payers take 60 to 180 days from a complete application to the effective date: Medicare is often 30 to 90 days, Medicaid 45 to 120 days and commercial payers up to 180 days. See our guide on [how long medical credentialing takes](/blog/how-long-does-medical-credentialing-take) for each payer type.'
       },
       {
         question: '4. Do you provide ongoing credentialing maintenance?',

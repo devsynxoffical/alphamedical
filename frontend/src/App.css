@@ -11773,3 +11773,13 @@ header.header.scrolled,
     padding: 1rem;
   }
 }
+/* Service pages: hero photo and infographic */
+.service-hero-photo { flex: 0 0 42%; max-width: 520px; }
+.service-hero-photo img { width: 100%; height: auto; border-radius: 18px; box-shadow: 0 12px 32px rgba(15, 23, 42, 0.15); display: block; }
+.service-figure { margin: 2rem auto 0; max-width: 1200px; }
+.service-figure img { width: 100%; height: auto; border-radius: 16px; display: block; }
+.service-figure figcaption { text-align: center; color: #475569; font-size: 0.95rem; margin-top: 0.85rem; }
+.service-description a { color: #1d4ed8; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+@media (max-width: 768px) {
+  .service-hero-photo { flex: none; max-width: 100%; width: 100%; }
+}
