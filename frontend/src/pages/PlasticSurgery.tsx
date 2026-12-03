@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom'
 import { CheckCircle, Shield, TrendingUp, Users, Activity, FileText, Settings, ChevronDown, ChevronUp, Star, Database, DollarSign, ArrowLeft } from 'lucide-react'
 import PageTitle from '../components/PageTitle'
 import RelatedLinks from '../components/RelatedLinks'
-import SpecialtyInsights from '../components/SpecialtyInsights'
 import LeadSection from '../components/LeadSection'
 import { specialtyRelatedLinks } from '../data/relatedLinks'
 import drJoe from '../Images/doc lessa jenn.jpg'
@@ -65,9 +64,6 @@ const PlasticSurgery: React.FC = () => {
                         </div>
                     </div>
                 </section>
-
-                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
-                <SpecialtyInsights id="plastic-surgery" name="Plastic Surgery" />
 
                 {/* About Section - Redesigned Layout */}
                 <section className="section bg-white">
