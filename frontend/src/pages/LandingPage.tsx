@@ -106,7 +106,7 @@ const SectionBody: React.FC<{ section: LandingSection; image?: string; imageAlt?
             <tbody>
               {section.table.rows.map((row, r) => (
                 <tr key={r}>
-                  {row.map((cell, c) => (c === 0 ? <th key={c} scope="row">{cell}</th> : <td key={c}>{cell}</td>))}
+                  {row.map((cell, c) => (c === 0 ? <th key={c} scope="row">{renderInline(cell)}</th> : <td key={c}>{renderInline(cell)}</td>))}
                 </tr>
               ))}
             </tbody>

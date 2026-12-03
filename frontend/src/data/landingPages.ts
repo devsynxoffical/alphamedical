@@ -681,25 +681,28 @@ export const landingPages: LandingPageData[] = [
           { title: 'Prioritize', text: 'High-value denials and those closest to their filing or appeal deadline are worked first.' },
           { title: 'Correct or appeal', text: 'Fixable errors go back as corrected claims; medical-necessity and policy denials get a written appeal with records.' },
           { title: 'Follow up', text: 'We track every reopened claim with the payer until it is paid, and escalate to the next appeal level when needed.' },
-          { title: 'Prevent', text: 'Repeat causes are fixed at the source: eligibility checks, prior authorization, coding edits and documentation.' },
+          { title: 'Prevent', text: 'Repeat causes are fixed at the source: eligibility checks, prior authorization, coding edits and documentation, as part of our [revenue cycle management services](/revenue-cycle-management-services).' },
         ],
       },
       {
         heading: 'Common denial reason codes we work',
         paragraphs: [
           'Remittance advice uses standard Claim Adjustment Reason Codes (CARC) from X12, often paired with a Remittance Advice Remark Code (RARC) that explains the problem in more detail. These are some of the codes practices see most often and how we handle them.',
+          'Step-by-step fixes: [CO-16 denial code](/denial-codes/co-16), [CO-97 denial code](/denial-codes/co-97), [CO-45 denial code](/denial-codes/co-45) and [PR-1 denial code](/denial-codes/pr-1), or browse [all denial codes and their meanings](/denial-codes).',
         ],
         table: {
           head: ['Code', 'What it means', 'How we resolve it'],
           rows: [
-            ['CO-16', 'Claim lacks information or has submission/billing errors', 'Read the paired RARC, fix the missing data and resubmit'],
-            ['CO-197', 'Precertification/authorization/notification absent', 'Check for a retro-authorization option, appeal with records, and tighten the auth workflow'],
-            ['CO-50', 'Not deemed a medical necessity by the payer', 'Appeal with clinical notes and the payer policy criteria'],
-            ['CO-11', 'Diagnosis is inconsistent with the procedure', 'Coding review and corrected claim with the supported diagnosis'],
-            ['CO-4', 'Procedure code inconsistent with the modifier, or modifier missing', 'Correct the modifier (e.g. 25, 59/X{EPSU}, 26/TC) and resubmit'],
-            ['CO-22', 'May be covered by another payer (coordination of benefits)', 'Confirm primary coverage with the patient and bill the correct payer'],
-            ['CO-27', 'Expenses incurred after coverage terminated', 'Re-verify eligibility, find current coverage or move to patient responsibility'],
-            ['CO-29', 'Time limit for filing has expired', 'Appeal only with proof of timely filing; fix the submission lag that caused it'],
+            ['[CO-16](/denial-codes/co-16)', 'Claim lacks information or has submission/billing errors', 'Read the paired RARC, fix the missing data and resubmit'],
+            ['[CO-197](/denial-codes/co-197)', 'Precertification/authorization/notification absent', 'Check for a retro-authorization option, appeal with records, and tighten the auth workflow'],
+            ['[CO-50](/denial-codes/co-50)', 'Not deemed a medical necessity by the payer', 'Appeal with clinical notes and the payer policy criteria'],
+            ['[CO-11](/denial-codes/co-11)', 'Diagnosis is inconsistent with the procedure', 'Coding review and corrected claim with the supported diagnosis'],
+            ['[CO-4](/denial-codes/co-4)', 'Procedure code inconsistent with the modifier, or modifier missing', 'Correct the modifier (e.g. 25, 59/X{EPSU}, 26/TC) and resubmit'],
+            ['[CO-22](/denial-codes/co-22)', 'May be covered by another payer (coordination of benefits)', 'Confirm primary coverage with the patient and bill the correct payer'],
+            ['[CO-27](/denial-codes/co-27)', 'Expenses incurred after coverage terminated', 'Re-verify eligibility, find current coverage or move to patient responsibility'],
+            ['[CO-29](/denial-codes/co-29)', 'Time limit for filing has expired', 'Appeal only with proof of timely filing; fix the submission lag that caused it'],
+            ['[CO-97](/denial-codes/co-97)', 'Service is bundled into another service already paid', 'Check NCCI edits; add a supported modifier (59 or X{EPSU}) or appeal if the service was separate'],
+            ['[CO-45](/denial-codes/co-45)', 'Charge exceeds the fee schedule or contracted amount', 'Usually a contractual write-off; check the payment against your contract and dispute underpayments'],
           ],
         },
       },
@@ -708,10 +711,18 @@ export const landingPages: LandingPageData[] = [
         paragraphs: [
           'Every denied or adjusted line on an ERA carries three pieces of information. Reading all three tells you who owes the balance and what to fix:',
         ],
+        figure: {
+          src: '/images/infographics/how-to-read-a-denial-code.svg',
+          mobileSrc: '/images/infographics/how-to-read-a-denial-code-mobile.svg',
+          alt: 'How to read a denial code: in CO-16 with remark N290, CO is the group code (who owes it), 16 is the CARC reason code (why it was denied) and N290 is the RARC remark code (what to fix)',
+          caption: 'Example: CO-16 with remark code N290 means the rendering provider NPI is missing or invalid',
+          width: 1200,
+          height: 640,
+        },
         table: {
           head: ['Element', 'Example', 'What it tells you'],
           rows: [
-            ['Group code', 'CO, PR, OA, PI', 'Who is responsible: CO contractual obligation (write off, do not bill the patient), PR patient responsibility, OA other adjustment, PI payer-initiated reduction'],
+            ['Group code', 'CO, PR, OA, PI', 'Who is responsible: CO contractual obligation (write off, do not bill the patient), PR patient responsibility (for example [PR-1 deductible](/denial-codes/pr-1)), OA other adjustment, PI payer-initiated reduction'],
             ['Claim Adjustment Reason Code (CARC)', '16, 97, 29, 197', 'Why the line was adjusted or denied'],
             ['Remittance Advice Remark Code (RARC)', 'N290, M51, N286', 'Extra detail, such as which data element is missing or invalid'],
           ],
@@ -722,6 +733,14 @@ export const landingPages: LandingPageData[] = [
         paragraphs: [
           'Commercial payers each set their own appeal levels and deadlines in the provider contract. Medicare Part A and Part B use the same five levels for everyone:',
         ],
+        figure: {
+          src: '/images/infographics/medicare-appeal-levels.svg',
+          mobileSrc: '/images/infographics/medicare-appeal-levels-mobile.svg',
+          alt: 'The 5 levels of Medicare appeals: redetermination (120 days), reconsideration (180 days), ALJ hearing (60 days), Medicare Appeals Council review (60 days) and federal district court review (60 days)',
+          caption: 'Medicare appeal levels and filing deadlines (source: CMS)',
+          width: 1200,
+          height: 640,
+        },
         table: {
           head: ['Level', 'Who reviews it', 'Filing deadline'],
           rows: [
@@ -737,19 +756,19 @@ export const landingPages: LandingPageData[] = [
         heading: 'Denial prevention checklist',
         bullets: [
           'Verify eligibility and benefits before every visit, and again for recurring services',
-          'Track prior authorizations by CPT code, units and date range, and attach the number to the claim',
+          'Track [prior authorizations](/blog/what-is-authorization-in-medical-billing) by CPT code, units and date range, and attach the number to the claim',
           'Scrub claims against NCCI edits and payer rules before submission',
-          'Put modifiers 25, 59 and the X modifiers on the right lines, supported by documentation',
+          'Put [modifier 25](/blog/modifier-25-in-medical-billing), [59 and the X modifiers](/blog/modifier-59-vs-x-modifiers) on the right lines, supported by documentation',
           'Link every procedure to the diagnosis that supports it with correct diagnosis pointers',
-          'Confirm rendering, referring and billing NPIs and taxonomy codes',
-          'Work clearinghouse rejections daily so the timely filing clock does not run out',
+          'Confirm [rendering, referring](/blog/rendering-vs-referring-provider) and billing NPIs and taxonomy codes',
+          'Work clearinghouse rejections daily so the [timely filing](/blog/timely-filing-limits-in-medical-billing) clock does not run out',
           'Report denials by payer and reason code every month and fix the top causes upstream',
         ],
       },
       {
         heading: 'Why denials keep coming back in busy practices',
         paragraphs: [
-          'Most practices do not have a denial problem so much as a follow-up problem. Front-office staff are busy with patients, denials sit in a work queue, and by the time someone looks at them the appeal window is closing. Medicare, for example, allows 120 days from the initial determination to request a redetermination, and commercial payers often allow less. A dedicated denial team changes that: denials are worked while they are still recoverable, and the same mistakes stop repeating.',
+          'Most practices do not have a denial problem so much as a follow-up problem. Front-office staff are busy with patients, denials sit in a work queue, and by the time someone looks at them the appeal window is closing. Medicare, for example, allows 120 days from the initial determination to request a redetermination, and commercial payers often allow less. A dedicated denial team, on its own or as part of [outsourced medical billing services](/medical-billing-services), changes that: denials are worked while they are still recoverable, and the same mistakes stop repeating.',
         ],
       },
       {
