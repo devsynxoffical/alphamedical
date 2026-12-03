@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { CheckCircle, Shield, TrendingUp, Users, Activity, FileText, Settings, ChevronDown, ChevronUp, Star, Database, DollarSign, ArrowLeft } from 'lucide-react'
 import PageTitle from '../components/PageTitle'
 import RelatedLinks from '../components/RelatedLinks'
+import SpecialtyInsights from '../components/SpecialtyInsights'
 import LeadSection from '../components/LeadSection'
 import { specialtyRelatedLinks } from '../data/relatedLinks'
 import drJoe from '../Images/doc lessa jenn.jpg'
@@ -24,7 +25,7 @@ const ReproductiveEndocrinology: React.FC = () => {
     return (
         <div className="internal-medicine-page">
             <PageTitle
-                title="Endocrinology Medical Billing Services | Alpha Medi Assist"
+                title="Reproductive Endocrinology & IVF Billing | Alpha Medi Assist"
                 description="Expert endocrinology medical billing services for fertility clinics. Accurate coding, claims management, and RCM by AlphaMedi Assist."
             />
 
@@ -64,6 +65,9 @@ const ReproductiveEndocrinology: React.FC = () => {
                         </div>
                     </div>
                 </section>
+
+                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
+                <SpecialtyInsights id="reproductive-endocrinology" name="Reproductive Endocrinology" />
 
                 {/* About Section - Redesigned Layout */}
                 <section className="section bg-white">

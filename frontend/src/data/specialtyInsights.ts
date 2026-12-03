@@ -690,4 +690,370 @@ export const specialtyInsights: Record<string, SpecialtyInsight> = {
       { question: 'How are E/M office visits leveled?', answer: 'Since 2021, office E/M visits are leveled by either medical decision-making or total time on the date of the encounter. History and exam are documented as medically appropriate but no longer determine the level.' },
     ],
   },
+  'emergency-medicine': {
+    intro:
+      'Emergency medicine billing runs on five ED visit levels, critical care time and procedures done in the same encounter, so the level the record supports, accurate time and same-day modifiers decide most payments and denials.',
+    codes: [
+      { code: '99281–99285', desc: 'Emergency department visits, levels 1 to 5, chosen by medical decision-making' },
+      { code: '99291', desc: 'Critical care, first 30 to 74 minutes' },
+      { code: '99292', desc: 'Critical care, each additional 30 minutes (add-on)' },
+      { code: '31500', desc: 'Emergency endotracheal intubation' },
+      { code: '12001–12007', desc: 'Simple repair of superficial wounds of the scalp, neck, trunk or extremities, by total length' },
+      { code: '93010', desc: 'Electrocardiogram interpretation and report only' },
+    ],
+    modifiers: [
+      { mod: '25', use: 'Significant, separately identifiable ED visit on the same day as a procedure such as a laceration repair' },
+      { mod: '26', use: 'Professional interpretation of an ECG or imaging study performed on hospital equipment' },
+      { mod: 'FS', use: 'Split (or shared) visit when a physician and a nurse practitioner or physician assistant both see the patient' },
+    ],
+    denials: [
+      'Level 4 and 5 ED visits downcoded because the record does not support the medical decision-making level',
+      'Critical care billed without total time documented, or with time spent on separately billed procedures counted',
+      'Claims denied as non-emergency based on the final diagnosis instead of the presenting symptoms',
+      'ED visit billed with a laceration repair or other procedure without modifier 25',
+    ],
+    documentation: [
+      'Medical decision-making that supports the level: problems addressed, data reviewed and the risk of management',
+      'For critical care: total time, the critical illness or injury, and a note that procedure time was not counted',
+      'Procedure notes with wound length, location and repair type, and a signed interpretation for every ECG billed',
+    ],
+    payerRules: [
+      'Since 2023, ED visit levels 99281 to 99285 are chosen by medical decision-making only; time does not set the level.',
+      'Medicare counts critical care differently from CPT: 99292 is billable only after 104 total minutes, while CPT allows it from 75 minutes.',
+      'The prudent layperson standard requires most plans to cover emergency care based on the symptoms at arrival, not the final diagnosis, and the No Surprises Act limits patient cost-sharing for out-of-network emergency care.',
+    ],
+    denialCodes: ['co-50', 'co-4', 'co-97', 'co-16'],
+    denialWhy: {
+      'co-50': 'ED visits denied as not an emergency, judged on the final diagnosis',
+      'co-4': 'Missing modifier 25 on an ED visit billed with a procedure, or missing FS on a split visit',
+      'co-97': 'Procedures or ECG reads bundled into the ED visit or critical care',
+      'co-16': 'Critical care claims missing time or other required details',
+    },
+    faqs: [
+      { question: 'How is the ED visit level chosen?', answer: 'Since 2023, emergency department visits 99281 to 99285 are leveled by medical decision-making only: the number and complexity of problems, the data reviewed and the risk of management. Time spent does not determine the level.' },
+      { question: 'Can an ED visit and critical care be billed on the same day?', answer: 'Yes, when the ED visit was provided before the patient became critically ill. Medicare has allowed both since 2023 when the record shows the earlier visit, with modifier 25 on the ED visit. Time for separately billed procedures is not counted toward critical care.' },
+      { question: 'What should we do when a payer denies an ED claim as non-emergency?', answer: 'Appeal with the presenting symptoms and the record, citing the prudent layperson standard, which requires most plans to judge emergency coverage on the symptoms at arrival rather than the final diagnosis.' },
+    ],
+  },
+  'plastic-surgery': {
+    intro:
+      'Plastic surgery billing starts by separating reconstructive work, which insurance may cover, from cosmetic work, which the patient pays for, so medical necessity evidence, prior authorization and the surgical global period drive most denials.',
+    codes: [
+      { code: '19318', desc: 'Breast reduction' },
+      { code: '19357', desc: 'Tissue expander placement in breast reconstruction, including later expansions' },
+      { code: '11970', desc: 'Replacement of a tissue expander with a permanent implant' },
+      { code: '15823', desc: 'Upper eyelid blepharoplasty with excessive skin weighting down the lid' },
+      { code: '15830', desc: 'Excision of excessive skin and subcutaneous tissue of the lower abdomen (panniculectomy)' },
+      { code: '14000–14061', desc: 'Adjacent tissue transfer or rearrangement, by area and location' },
+    ],
+    modifiers: [
+      { mod: '50 / RT / LT', use: 'Bilateral procedures, or the side treated, as the payer requires' },
+      { mod: '58', use: 'Staged or related procedure during the global period, such as expander to implant exchange' },
+      { mod: '51', use: 'Multiple procedures in the same operative session' },
+    ],
+    denials: [
+      'Breast reduction, panniculectomy or blepharoplasty denied as cosmetic because photos, symptoms or test results do not meet the payer policy',
+      'Surgery performed without prior authorization, or after the authorization expired',
+      'Staged reconstruction billed in the global period without modifier 58',
+      'Bilateral and multiple procedure reporting that does not match the payer format',
+    ],
+    documentation: [
+      'Photographs and the functional problems the payer policy requires, such as visual field testing for blepharoplasty or skin breakdown and back pain history for reduction or panniculectomy',
+      'For breast reduction: weight of tissue removed from each side, compared with the payer table',
+      'An operative note listing each procedure, side, size and location, plus a signed financial agreement for any cosmetic part',
+    ],
+    payerRules: [
+      'The Women’s Health and Cancer Rights Act requires group plans that cover mastectomy to cover reconstruction, surgery on the other breast for symmetry and prostheses.',
+      'Many payers set a minimum tissue weight for breast reduction based on body surface area, often using the Schnur sliding scale.',
+      'Cosmetic procedures are not covered, so the patient is billed directly under a written financial agreement signed before surgery.',
+    ],
+    denialCodes: ['co-50', 'co-197', 'co-96', 'co-97'],
+    denialWhy: {
+      'co-50': 'Reconstructive procedures judged cosmetic because the policy criteria were not documented',
+      'co-197': 'Surgery done without a valid prior authorization',
+      'co-96': 'Cosmetic procedures billed to insurance',
+      'co-97': 'Staged or related procedures bundled into the global period',
+    },
+    faqs: [
+      { question: 'Is breast reconstruction after mastectomy covered?', answer: 'Yes, for most group plans. The Women’s Health and Cancer Rights Act requires plans that cover mastectomy to cover reconstruction of the affected breast, surgery on the other breast for symmetry, and prostheses. Prior authorization is still often required.' },
+      { question: 'Why is blepharoplasty denied as cosmetic?', answer: 'Payers cover upper eyelid surgery only when the excess skin blocks vision. Most policies require visual field testing with and without the lids taped and photographs. Without them, the claim is treated as cosmetic.' },
+      { question: 'How is a staged expander to implant reconstruction billed?', answer: 'The expander placement is 19357. The later exchange for a permanent implant is 11970, billed with modifier 58 when it falls in the global period of the first surgery, so the payer sees it as planned and related.' },
+    ],
+  },
+  pediatrics: {
+    intro:
+      'Pediatric billing is built on preventive visits, vaccines and developmental screenings, often on the same day as a sick visit, and on Medicaid and CHIP rules, so age-based codes, vaccine administration codes and same-day modifiers drive most denials.',
+    codes: [
+      { code: '99381–99385', desc: 'Preventive medicine visits, new patient, by age' },
+      { code: '99391–99395', desc: 'Preventive medicine visits, established patient, by age' },
+      { code: '90460', desc: 'Immunization administration through age 18 with counseling, first vaccine component' },
+      { code: '90461', desc: 'Each additional vaccine component with counseling (add-on)' },
+      { code: '96110', desc: 'Developmental screening with scoring and documentation, per standardized instrument' },
+      { code: '96127', desc: 'Brief emotional or behavioral assessment, per standardized instrument' },
+      { code: '99173', desc: 'Visual acuity screening, quantitative, both eyes' },
+    ],
+    modifiers: [
+      { mod: '25', use: 'Problem-oriented visit billed on the same day as a well-child visit' },
+      { mod: 'SL', use: 'State-supplied vaccine, such as Vaccines for Children stock, when the state Medicaid program requires it' },
+      { mod: 'EP', use: 'EPSDT services under Medicaid, where the state requires it' },
+    ],
+    denials: [
+      'Sick and well visits on the same day billed without modifier 25 or without separate documentation of the problem',
+      '90460 billed when no physician or qualified provider counseled the family, or for a patient over 18',
+      'Vaccines for Children vaccines billed with a product charge instead of the state rule',
+      'Screenings billed above the payer frequency limit or without a named standardized instrument',
+    ],
+    documentation: [
+      'Separate documentation of any problem addressed during the well-child visit',
+      'Vaccine counseling by the physician or qualified provider, each vaccine component, and the Vaccine Information Statement given',
+      'The name and score of every standardized screening instrument billed',
+    ],
+    payerRules: [
+      'Under the Affordable Care Act, most plans cover the Bright Futures preventive services for children without cost-sharing.',
+      'Medicaid EPSDT covers screening, diagnostic and treatment services for enrollees under 21, with state-specific billing rules.',
+      'Vaccines for Children vaccines are free to the practice, so only administration is paid; each state sets how the product line is reported.',
+    ],
+    denialCodes: ['co-4', 'co-97', 'co-119', 'co-16'],
+    denialWhy: {
+      'co-4': 'Missing modifier 25 on a sick visit, or missing SL or EP where the state requires it',
+      'co-97': 'Screening or vaccine counseling bundled into the preventive visit',
+      'co-119': 'Preventive visits or screenings above the plan frequency limit',
+      'co-16': 'Vaccine claims missing the NDC or other required details',
+    },
+    faqs: [
+      { question: 'Can a sick visit and a well-child visit be billed on the same day?', answer: 'Yes, when a significant problem is addressed that needs work beyond the preventive visit. Bill the preventive code and the problem-oriented E/M with modifier 25, and document the problem separately. The family may owe cost-sharing for the sick portion.' },
+      { question: 'What is the difference between 90460 and 90471?', answer: '90460 and 90461 are used for patients 18 and younger when a physician or qualified provider counsels the family, and are billed per vaccine component. 90471 and 90472 are used when there is no such counseling or the patient is older, and are billed per vaccine.' },
+      { question: 'How are Vaccines for Children vaccines billed?', answer: 'The vaccine itself is free, so the practice bills the administration code. Depending on the state, the vaccine product code is reported at zero charge or with modifier SL. Follow the state Medicaid manual.' },
+    ],
+  },
+  'allergy-immunology': {
+    intro:
+      'Allergy and immunology billing combines testing billed by the number of tests, allergen immunotherapy billed separately for injections and for preparing the extract, and high-cost biologics, so units, dose definitions and prior authorization drive most denials.',
+    codes: [
+      { code: '95004', desc: 'Percutaneous (prick or puncture) allergy tests, immediate reaction, by number of tests' },
+      { code: '95024', desc: 'Intradermal allergy tests, immediate reaction, by number of tests' },
+      { code: '95044', desc: 'Patch or application tests, by number of tests' },
+      { code: '95115 / 95117', desc: 'Allergen immunotherapy injection, single injection or two or more injections (extract not included)' },
+      { code: '95165', desc: 'Preparation of antigens for allergen immunotherapy, by number of doses' },
+      { code: '95076', desc: 'Ingestion challenge test, initial 120 minutes' },
+      { code: 'J2357', desc: 'Injection, omalizumab, 5 mg' },
+    ],
+    modifiers: [
+      { mod: '25', use: 'Separately identifiable E/M on the same day as allergy testing or injections' },
+      { mod: 'JW / JZ', use: 'Drug wastage reporting for single-dose biologics: JW for the discarded amount, JZ when nothing was discarded' },
+      { mod: '59 / XU', use: 'Distinct service when a payer edit bundles two services that were separate' },
+    ],
+    denials: [
+      '95165 doses counted by injection instead of the payer dose definition, or above the yearly limit',
+      'Test units above payer limits or without a documented reason for each test type',
+      'E/M billed with every injection visit without modifier 25 or separate work',
+      'Biologics given without a current prior authorization',
+    ],
+    documentation: [
+      'The number and type of tests performed, with the readings',
+      'For immunotherapy: vial contents and dilutions, doses prepared, dose given and any reaction',
+      'The history that justifies testing, and for biologics the dose, units given and units discarded',
+    ],
+    payerRules: [
+      'Medicare counts a 95165 dose as a 1 cc aliquot from a single multidose vial, whatever amount is given to the patient.',
+      'Medicare contractors and many plans limit the number and type of allergy tests and the number of immunotherapy doses covered each year.',
+      'Biologics such as omalizumab usually need prior authorization, and some plans require them through a specialty pharmacy instead of buy-and-bill.',
+    ],
+    denialCodes: ['co-151', 'co-197', 'co-4', 'co-50'],
+    denialWhy: {
+      'co-151': 'Test units or immunotherapy doses above what the payer allows',
+      'co-197': 'Biologics given without a current prior authorization',
+      'co-4': 'Missing modifier 25 on E/M visits, or JW/JZ on biologics',
+      'co-50': 'Testing where the documented history does not meet the coverage policy',
+    },
+    faqs: [
+      { question: 'How are 95165 doses counted?', answer: 'For Medicare, one dose is a 1 cc aliquot from a single multidose vial, regardless of how much the patient receives at each injection. Bill the number of doses prepared. Commercial plans may use their own definition, so check each payer policy.' },
+      { question: 'What is the difference between 95115 and 95117?', answer: '95115 is one allergen immunotherapy injection and 95117 is two or more injections on the same date. Neither includes the extract, which is billed with 95165 when the practice prepares it.' },
+      { question: 'Can an E/M visit be billed with allergy testing?', answer: 'Yes, when the visit includes significant, separately identifiable work such as evaluating a new problem or changing treatment. Add modifier 25 to the E/M. Routine review before testing or an injection is not billed separately.' },
+    ],
+  },
+  'general-surgery': {
+    intro:
+      'General surgery billing is shaped by the surgical global period, multiple procedure rules and modifiers for visits and returns to the operating room, so modifier choice and complete operative notes decide most payments and denials.',
+    codes: [
+      { code: '47562', desc: 'Laparoscopic cholecystectomy' },
+      { code: '47563', desc: 'Laparoscopic cholecystectomy with cholangiography' },
+      { code: '49650', desc: 'Laparoscopic inguinal hernia repair, initial' },
+      { code: '49591–49596', desc: 'Initial anterior abdominal hernia repair, by total defect size and whether reducible or incarcerated' },
+      { code: '44970', desc: 'Laparoscopic appendectomy' },
+      { code: '19301', desc: 'Partial mastectomy (lumpectomy)' },
+      { code: '10060', desc: 'Incision and drainage of abscess, simple or single' },
+    ],
+    modifiers: [
+      { mod: '57', use: 'Decision for surgery made at an E/M visit the day before or the day of a major surgery' },
+      { mod: '24', use: 'Unrelated E/M visit during the postoperative period' },
+      { mod: '58 / 78 / 79', use: 'Staged or related procedure, unplanned return to the operating room, or unrelated procedure during the global period' },
+      { mod: '80 / 82 / AS', use: 'Assistant at surgery, by a surgeon or by a PA or NP' },
+    ],
+    denials: [
+      'E/M visits in the global period billed without modifier 57, 24 or 25',
+      'Procedures in the global period billed without 58, 78 or 79',
+      'Multiple procedures billed in the wrong order, or bundled under NCCI edits',
+      'Assistant surgeon billed for a procedure the payer does not pay assistants for',
+    ],
+    documentation: [
+      'An operative note listing each procedure, the approach (laparoscopic or open) and, for hernia repairs, the total defect size and mesh use',
+      'The visit where the decision for surgery was made, documented as such',
+      'The reason for any return to the operating room and whether it was planned or a complication',
+    ],
+    payerRules: [
+      'Medicare sets a 0, 10 or 90 day global period for each procedure; a 90 day global includes the day before, the day of surgery and 90 days after.',
+      'Under Medicare multiple procedure rules, the highest-valued procedure is paid at 100% and the others at 50%.',
+      'The Medicare Physician Fee Schedule shows for each code whether an assistant at surgery is payable.',
+    ],
+    denialCodes: ['co-97', 'co-59', 'co-4', 'co-16'],
+    denialWhy: {
+      'co-97': 'Visits or procedures bundled into the surgical global period',
+      'co-59': 'Payment reduced under multiple procedure rules',
+      'co-4': 'Missing or wrong global period or assistant surgeon modifiers',
+      'co-16': 'Hernia repair or other claims missing details such as defect size',
+    },
+    faqs: [
+      { question: 'What is included in a 90 day surgical global period?', answer: 'The preoperative visit the day before or the day of surgery, the surgery, routine postoperative care and treatment of complications that do not need a return to the operating room, for 90 days. Unrelated visits and procedures are billed separately with the right modifier.' },
+      { question: 'When is modifier 57 used instead of 25?', answer: 'Modifier 57 is used when the decision for a major surgery (90 day global) is made at the visit the day before or the day of surgery. Modifier 25 applies to a separate E/M on the same day as a minor procedure (0 or 10 day global).' },
+      { question: 'How are anterior abdominal hernia repairs coded?', answer: 'Since 2023, open and laparoscopic repairs of ventral, umbilical, spigelian, incisional and similar hernias use 49591 to 49618, chosen by total defect size, whether the hernia is reducible or incarcerated, and whether it is initial or recurrent. Mesh placement is included. Inguinal hernia repairs keep their own codes.' },
+    ],
+  },
+  'hematology-oncology': {
+    intro:
+      'Hematology and oncology billing pairs chemotherapy and infusion administration codes with drugs billed by HCPCS units, so infusion times, drug units and wastage, and prior authorization for each regimen drive most denials.',
+    codes: [
+      { code: '96413', desc: 'Chemotherapy administration, IV infusion, up to 1 hour, single or initial drug' },
+      { code: '96415', desc: 'Chemotherapy IV infusion, each additional hour (add-on)' },
+      { code: '96417', desc: 'Chemotherapy IV infusion, each additional sequential drug, up to 1 hour (add-on)' },
+      { code: '96401', desc: 'Chemotherapy administration, subcutaneous or intramuscular, non-hormonal' },
+      { code: '96365', desc: 'IV infusion for therapy or prophylaxis (not chemotherapy), initial, up to 1 hour' },
+      { code: '96375', desc: 'Therapeutic IV push, each additional sequential new drug (add-on)' },
+      { code: 'J9271', desc: 'Injection, pembrolizumab, 1 mg' },
+    ],
+    modifiers: [
+      { mod: 'JW / JZ', use: 'Drug wastage from single-dose vials: JW for the discarded amount, JZ when nothing was discarded' },
+      { mod: '25', use: 'Separately identifiable E/M on the same day as chemotherapy or infusion' },
+      { mod: '59 / XU', use: 'Distinct infusion service through a separate access site or at a separate encounter' },
+    ],
+    denials: [
+      'Drug units that do not match the HCPCS unit (for example 1 mg versus 10 mg), or a missing or invalid NDC',
+      'A regimen given without prior authorization, or a drug used for a diagnosis the policy does not cover',
+      'More than one initial administration code per encounter, or missing start and stop times',
+      'E/M visits on chemotherapy days billed without modifier 25',
+    ],
+    documentation: [
+      'Start and stop times for every infusion and the time of every push',
+      'Each drug, dose, NDC, units given and units discarded',
+      'Diagnosis and staging that support the regimen, and the prior authorization number',
+    ],
+    payerRules: [
+      'Medicare covers off-label use of anticancer drugs when the use is supported by recognized compendia such as NCCN.',
+      'Medicare requires JW or JZ on Part B drugs from single-dose containers, with JZ required since July 2023 when nothing is discarded.',
+      'Only one initial administration service is billed per encounter, chosen by the hierarchy chemotherapy, then therapeutic infusion, then hydration.',
+    ],
+    denialCodes: ['co-197', 'co-50', 'co-16', 'co-4'],
+    denialWhy: {
+      'co-197': 'Chemotherapy or immunotherapy given without a current prior authorization',
+      'co-50': 'Drug used for a diagnosis that the policy or compendia do not support',
+      'co-16': 'Drug claims with a missing or invalid NDC or units',
+      'co-4': 'Missing JW/JZ or modifier 25, or wrong administration code sequence',
+    },
+    faqs: [
+      { question: 'How is chemotherapy administration coded when several drugs are given?', answer: 'Bill one initial service per encounter, chosen by the hierarchy: chemotherapy first, then therapeutic infusions, then hydration. The first chemotherapy infusion is 96413, extra hours are 96415, and each additional sequential drug is 96417. Start and stop times must support each code.' },
+      { question: 'What are the JW and JZ modifiers?', answer: 'They report drug wastage from single-dose containers. JW goes on a separate line for the amount discarded, and JZ shows that nothing was discarded. Medicare requires one of them on Part B drugs from single-dose vials.' },
+      { question: 'Do chemotherapy drugs need prior authorization?', answer: 'Most commercial and Medicare Advantage plans require prior authorization for chemotherapy and immunotherapy, often per regimen and renewed at set intervals. Checking the authorization before each cycle prevents most denials.' },
+    ],
+  },
+  'reproductive-endocrinology': {
+    intro:
+      'Reproductive endocrinology billing depends on what each patient’s plan covers: many plans exclude or cap infertility treatment, state mandates differ, and the same cycle can mix covered diagnostic work with self-pay treatment, so benefit checks and diagnosis coding drive most denials.',
+    codes: [
+      { code: '58970', desc: 'Follicle puncture for oocyte retrieval, any method' },
+      { code: '58974', desc: 'Embryo transfer, intrauterine' },
+      { code: '89250', desc: 'Culture of oocytes or embryos, less than 4 days' },
+      { code: '89280 / 89281', desc: 'Assisted oocyte fertilization (ICSI), 10 oocytes or fewer / more than 10 oocytes' },
+      { code: '58322', desc: 'Artificial insemination, intrauterine' },
+      { code: '76830', desc: 'Transvaginal ultrasound' },
+      { code: '58340', desc: 'Catheterization and saline or contrast introduction for sonohysterography or hysterosalpingography' },
+    ],
+    modifiers: [
+      { mod: '26 / TC', use: 'Split billing when the physician only interprets an ultrasound or imaging study' },
+      { mod: '25', use: 'Separately identifiable E/M on the same day as a procedure' },
+      { mod: '52 / 53', use: 'Reduced or discontinued procedure, such as a cycle stopped before retrieval or transfer' },
+    ],
+    denials: [
+      'Treatment billed to a plan that excludes infertility, or after the lifetime benefit maximum is used',
+      'Diagnostic services denied because an infertility diagnosis code triggered the plan exclusion',
+      'IVF cycles started without the prior authorization the plan or state mandate requires',
+      'Embryology lab services billed by the wrong entity or without the oocyte or embryo counts',
+    ],
+    documentation: [
+      'The infertility diagnosis and its duration, as the plan or state mandate defines it, plus any underlying condition',
+      'Cycle records: monitoring ultrasounds, oocytes retrieved, oocytes fertilized and embryos transferred',
+      'Benefit verification results and signed financial agreements for any self-pay part of the cycle',
+    ],
+    payerRules: [
+      'Coverage depends on state mandates: some states require insurers to cover infertility diagnosis and treatment, some including IVF, but self-funded employer plans are exempt from state mandates.',
+      'Many plans cap infertility benefits with a lifetime dollar or cycle maximum.',
+      'Diagnostic testing may be covered even when treatment is excluded, so the underlying condition, such as polycystic ovary syndrome or endometriosis, should be coded when documented.',
+    ],
+    denialCodes: ['co-96', 'co-119', 'co-197', 'co-50'],
+    denialWhy: {
+      'co-96': 'Infertility treatment billed to a plan that excludes it',
+      'co-119': 'Cycles billed after the lifetime benefit maximum was reached',
+      'co-197': 'IVF or medications started without prior authorization',
+      'co-50': 'Diagnostic services where the diagnosis on the claim does not meet the policy',
+    },
+    faqs: [
+      { question: 'Is IVF covered by insurance?', answer: 'It depends on the plan and the state. Some states require fully insured plans to cover IVF, others only diagnosis or limited treatment, and self-funded employer plans are exempt from state mandates. Verify benefits, limits and authorization rules before each cycle.' },
+      { question: 'How is ICSI billed?', answer: 'Intracytoplasmic sperm injection is billed with 89280 when 10 or fewer oocytes are injected and 89281 when more than 10 are injected. Embryo culture is billed separately, for example 89250 for less than 4 days.' },
+      { question: 'Why are infertility diagnostic tests denied?', answer: 'Plans that exclude infertility often deny any claim with an infertility diagnosis code, even for covered testing. When the provider documents an underlying condition, such as polycystic ovary syndrome or a tubal problem, code that condition so the claim reflects the medical reason for the test.' },
+    ],
+  },
+  'nurse-practitioner': {
+    intro:
+      'Nurse practitioner billing depends on whose name goes on the claim: services billed under the NP’s own NPI are paid at a lower Medicare rate, incident-to and split or shared visits have strict rules, and every payer must credential the NP, so enrollment and billing-provider choice drive most denials.',
+    codes: [
+      { code: '99202–99215', desc: 'New and established patient office visits (E/M)' },
+      { code: 'G2211', desc: 'Visit complexity add-on for ongoing care of a serious or complex condition (Medicare)' },
+      { code: '99495 / 99496', desc: 'Transitional care management, moderate or high complexity' },
+      { code: '99497', desc: 'Advance care planning, first 30 minutes' },
+      { code: 'G0438 / G0439', desc: 'Annual wellness visit, initial or subsequent (Medicare)' },
+      { code: '99490', desc: 'Chronic care management, first 20 minutes of clinical staff time in a month' },
+    ],
+    modifiers: [
+      { mod: 'FS', use: 'Split (or shared) visit in a facility setting, billed by the practitioner who did the substantive portion' },
+      { mod: 'AS', use: 'Nurse practitioner, physician assistant or clinical nurse specialist assisting at surgery' },
+      { mod: '25', use: 'Separately identifiable E/M on the same day as a procedure or wellness visit' },
+    ],
+    denials: [
+      'Claims under the NP’s NPI before the NP is credentialed or enrolled with the payer',
+      'Incident-to billing under the physician when the rules were not met, such as a new patient or a new problem',
+      'Split or shared visits billed under the wrong practitioner or without modifier FS',
+      'Services outside the NP’s state scope of practice or the payer’s policy',
+    ],
+    documentation: [
+      'Who performed each part of the visit, and for split or shared visits who did the substantive portion',
+      'For incident-to: the physician’s initial visit and plan of care, and a supervising physician present in the office suite',
+      'Time for time-based services such as advance care planning and chronic care management',
+    ],
+    payerRules: [
+      'Medicare pays nurse practitioners billing under their own NPI at 85% of the physician fee schedule amount.',
+      'Incident-to billing at 100% applies only in the office setting, for an established plan of care, with direct physician supervision; it does not apply in hospitals.',
+      'Commercial plans and Medicaid set their own credentialing rules, and NP scope of practice differs by state.',
+    ],
+    denialCodes: ['co-16', 'co-4', 'co-119', 'co-97'],
+    denialWhy: {
+      'co-16': 'Claims with missing or wrong rendering or billing provider details',
+      'co-4': 'Missing FS on split or shared visits, or 25 on same-day services',
+      'co-119': 'Wellness visits or care management billed above the plan limit',
+      'co-97': 'Services bundled into another visit or the global period',
+    },
+    faqs: [
+      { question: 'Can nurse practitioners bill under their own NPI?', answer: 'Yes. Once enrolled with the payer, an NP can bill under their own NPI. Medicare pays 85% of the physician fee schedule amount. Commercial and Medicaid rates and credentialing rules vary by plan and state.' },
+      { question: 'What is incident-to billing?', answer: 'Incident-to lets an NP’s service in the office be billed under the supervising physician’s NPI at 100% of the fee schedule. The physician must have seen the patient first and set the plan of care, the NP must follow it, and a physician must be in the office suite. New patients and new problems do not qualify.' },
+      { question: 'What is a split or shared visit?', answer: 'A visit in a hospital or other facility performed jointly by a physician and an NP or PA in the same group. It is billed with modifier FS under the practitioner who performed the substantive portion, as defined by the current Medicare rules.' },
+    ],
+  },
 }
