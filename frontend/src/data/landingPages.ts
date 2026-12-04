@@ -259,28 +259,39 @@ export const landingPages: LandingPageData[] = [
     sections: [
       {
         heading: 'The three stages of the revenue cycle',
+        figure: {
+          src: '/images/infographics/revenue-cycle-stages.svg',
+          mobileSrc: '/images/infographics/revenue-cycle-stages-mobile.svg',
+          alt: 'The revenue cycle in 3 stages: front end (scheduling, registration, eligibility, prior authorization), mid cycle (documentation, charge capture, medical coding, claim scrubbing) and back end (payment posting, denial management, A/R follow-up, patient statements)',
+          width: 1200,
+          height: 580,
+        },
         table: {
           head: ['Stage', 'What happens', 'What we handle'],
           rows: [
-            ['Front end', 'Scheduling, registration, eligibility, prior authorization', 'Benefits verification, authorization tracking, demographic accuracy'],
-            ['Mid cycle', 'Documentation, coding, charge capture', 'ICD-10-CM / CPT / HCPCS coding review, modifier checks, charge reconciliation'],
-            ['Back end', 'Claims, payments, denials, patient balances', 'Claim scrubbing and submission, payment posting, appeals, A/R follow-up, statements'],
+            ['Front end', 'Scheduling, registration, eligibility, prior authorization', 'Benefits verification, [prior authorization](/blog/what-is-authorization-in-medical-billing) tracking, demographic accuracy'],
+            ['Mid cycle', 'Documentation, coding, charge capture', '[Medical coding](/medical-coding-services) review (ICD-10-CM, CPT, HCPCS), modifier checks, charge reconciliation'],
+            ['Back end', 'Claims, payments, denials, patient balances', 'Claim scrubbing and submission, [payment posting](/medical-payment-posting-services), [appeals](/denial-management-services), A/R follow-up, statements'],
           ],
         },
       },
       {
         heading: 'Why denials start at the front desk',
+        photo: 'call',
+        photoAlt: 'Billing specialist verifying patient insurance eligibility by phone before the visit',
         paragraphs: [
-          'A large share of claim denials trace back to registration and eligibility errors (wrong member ID, inactive coverage, missing authorization) rather than to coding. That is why our RCM service starts before the visit: verifying coverage and authorizations up front prevents the denials that are hardest to recover later.',
+          'A large share of [claim denials](/denial-management-services) trace back to registration and eligibility errors (wrong member ID, inactive coverage, missing authorization) rather than to coding. That is why our RCM service starts before the visit: verifying coverage and authorizations up front prevents the denials that are hardest to recover later.',
         ],
       },
       {
         heading: 'Revenue cycle KPIs we track and report',
+        photo: 'claims',
+        photoAlt: 'Billing specialist reviewing claim, denial and A/R reports for revenue cycle KPIs',
         bullets: [
           'Net collection rate: the share of collectible revenue actually collected',
           'Days in A/R: the average time from service to payment',
           'First-pass resolution rate: claims paid on first submission',
-          'Denial rate by payer and by reason code (CARC/RARC)',
+          'Denial rate by payer and by reason code ([CARC and RARC denial codes](/denial-codes))',
           'A/R over 90 days as a percentage of total A/R',
           'Charge lag: days from date of service to claim submission',
         ],
@@ -290,11 +301,11 @@ export const landingPages: LandingPageData[] = [
         steps: [
           { title: 'Scheduling and registration', text: 'Patient demographics and insurance details are captured correctly the first time, because a wrong member ID or date of birth rejects the claim weeks later.' },
           { title: 'Eligibility and benefits verification', text: 'Coverage, copays, deductibles and plan limits are confirmed before the visit, so the practice knows what the patient owes and which payer to bill.' },
-          { title: 'Prior authorization', text: 'Services that need payer approval (imaging, procedures, some drugs and therapies) are authorized and the number is tracked against the claim.' },
-          { title: 'Charge capture and coding', text: 'Every billable service is captured from the encounter and coded with ICD-10-CM, CPT and HCPCS codes and the right modifiers, supported by the documentation.' },
+          { title: 'Prior authorization', text: 'Services that need payer approval (imaging, procedures, some drugs and therapies) are authorized and the number is tracked against the claim. See [how prior authorization works](/blog/what-is-authorization-in-medical-billing).' },
+          { title: 'Charge capture and coding', text: 'Every billable service is captured from the encounter and [coded](/medical-coding-services) with ICD-10-CM, CPT and HCPCS codes and the right modifiers, supported by the documentation.' },
           { title: 'Claim scrubbing and submission', text: 'Claims are checked against payer rules and NCCI edits before they go out, then submitted electronically (837P) within 72 hours of receiving charges.' },
-          { title: 'Rejections and payment posting', text: 'Clearinghouse rejections are fixed daily. Payments from ERAs and EOBs are posted line by line, and underpayments are flagged against the contracted rate.' },
-          { title: 'Denial management and A/R follow-up', text: 'Every denial is worked by reason code (CARC and RARC), corrected or appealed, and every unpaid claim is followed up before it nears the payer\'s timely filing limit.' },
+          { title: 'Rejections and payment posting', text: 'Clearinghouse rejections are fixed daily. Payments from ERAs and EOBs are [posted line by line](/medical-payment-posting-services), and underpayments are flagged against the contracted rate.' },
+          { title: 'Denial management and A/R follow-up', text: 'Every denial is [worked by reason code](/denial-codes) (CARC and RARC), corrected or appealed, and every unpaid claim is followed up before it nears the payer\'s [timely filing limit](/blog/timely-filing-limits-in-medical-billing).' },
           { title: 'Patient statements and reporting', text: 'Patient balances are billed clearly, and a monthly report shows collections, denials and A/R so the causes of lost revenue are fixed upstream.' },
         ],
       },
@@ -317,6 +328,9 @@ export const landingPages: LandingPageData[] = [
       },
       {
         heading: 'In-house billing vs. outsourced RCM',
+        paragraphs: [
+          'If you only need claims and follow-up, our [medical billing services](/medical-billing-services) cover that part of the cycle. For a full cost comparison, read [in-house vs. outsourced medical billing](/blog/in-house-vs-outsourced-medical-billing).',
+        ],
         table: {
           head: ['Factor', 'In-house team', 'Outsourced RCM with Alpha Medi Assist'],
           rows: [
@@ -332,11 +346,11 @@ export const landingPages: LandingPageData[] = [
       {
         heading: 'Common revenue cycle problems we fix',
         bullets: [
-          'Eligibility and registration denials (CO-27, CO-31, CO-109) caused by front-desk data errors',
-          'Missing prior authorizations (CO-197, CO-15) for imaging, procedures and specialty drugs',
-          'Bundling and modifier denials (CO-97, CO-4) from coding gaps',
-          'Missing information denials (CO-16) from incomplete claims',
-          'Timely filing denials (CO-29) from rejections that were never corrected',
+          'Eligibility and registration denials ([CO-27](/denial-codes/co-27), CO-31, [CO-109](/denial-codes/co-109)) caused by front-desk data errors',
+          'Missing prior authorizations ([CO-197](/denial-codes/co-197), CO-15) for imaging, procedures and specialty drugs',
+          'Bundling and modifier denials ([CO-97](/denial-codes/co-97), [CO-4](/denial-codes/co-4)) from coding gaps',
+          'Missing information denials ([CO-16](/denial-codes/co-16)) from incomplete claims',
+          'Timely filing denials ([CO-29](/denial-codes/co-29)) from rejections that were never corrected',
           'Underpayments that nobody compares against the payer contract',
           'Aging A/R over 90 days that no one has time to work',
         ],
@@ -353,8 +367,10 @@ export const landingPages: LandingPageData[] = [
       },
       {
         heading: 'Who our RCM services are for',
+        photo: 'team',
+        photoAlt: 'Revenue cycle management team reviewing a physician practice billing report',
         paragraphs: [
-          'Independent physician practices, multi-provider groups, behavioral health practices, ambulatory surgery and specialty clinics, and nurse-practitioner-led practices across the United States. Whether you need complete revenue cycle outsourcing or support for one part of the cycle, such as denials or aging A/R, we scope the engagement to your gaps.',
+          'Independent physician practices, multi-provider groups, [behavioral health practices](/specialties/mental-health-counseling), ambulatory surgery and specialty clinics, and nurse-practitioner-led practices across the United States. Small offices can start with our [medical billing for small practices](/medical-billing-for-small-practices). Whether you need complete revenue cycle outsourcing or support for one part of the cycle, such as denials or aging A/R, we scope the engagement to your gaps.',
         ],
       },
     ],
