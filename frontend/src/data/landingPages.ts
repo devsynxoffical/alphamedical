@@ -548,13 +548,22 @@ export const landingPages: LandingPageData[] = [
     sections: [
       {
         heading: 'Florida payer landscape: what your billing team must know',
+        figure: {
+          src: '/images/infographics/florida-claim-streams.svg',
+          mobileSrc: '/images/infographics/florida-claim-streams-mobile.svg',
+          alt: 'Florida medical billing has 4 claim streams: traditional Medicare through First Coast Service Options (Jurisdiction N), Medicare Advantage plans with their own prior authorization rules, Florida Medicaid through Statewide Medicaid Managed Care plans, and commercial payers with prompt-pay deadlines under Section 627.6131, Florida Statutes',
+          width: 1200,
+          height: 476,
+        },
         paragraphs: [
-          'Florida billing has its own complexity. Medicare Part B claims for Florida are processed by First Coast Service Options (Jurisdiction N), Florida Medicaid is delivered largely through Statewide Medicaid Managed Care (SMMC) health plans, and the state has a large Medicare Advantage population, so a single practice often bills traditional Medicare, several Medicare Advantage plans and multiple Medicaid managed care plans.',
-          'Florida\'s prompt-pay law (Section 627.6131, Florida Statutes) sets deadlines for insurers to pay, deny or contest clean claims. We track those timelines per payer so late or underpaid claims are followed up and escalated on time.',
+          'Florida billing has its own complexity. Medicare Part B claims for Florida are processed by First Coast Service Options (Jurisdiction N), Florida Medicaid is delivered largely through Statewide Medicaid Managed Care (SMMC) health plans, and the state has a large Medicare Advantage population, so a single practice often bills traditional Medicare, several Medicare Advantage plans and multiple Medicaid managed care plans, each with its own [prior authorization](/blog/what-is-authorization-in-medical-billing) and [timely filing](/blog/timely-filing-limits-in-medical-billing) rules.',
+          'Florida\'s prompt-pay law (Section 627.6131, Florida Statutes) sets deadlines for insurers to pay, deny or contest clean claims. We track those timelines per payer so late or underpaid claims are followed up and escalated on time, as part of our [revenue cycle management services](/revenue-cycle-management-services).',
         ],
       },
       {
         heading: 'Areas we serve in Florida',
+        photo: 'office',
+        photoAlt: 'Florida physician practice front office working with an outsourced medical billing team',
         paragraphs: [
           'From our St. Petersburg office we support practices throughout Tampa Bay, including St. Petersburg, Tampa, Clearwater, Largo, Brandon, Sarasota and Bradenton, as well as Orlando, Jacksonville, Miami, Fort Lauderdale and practices statewide.',
         ],
@@ -562,18 +571,20 @@ export const landingPages: LandingPageData[] = [
       {
         heading: 'Florida medical billing services',
         bullets: [
-          'Full-service medical billing and A/R follow-up',
-          'Medical coding review (ICD-10-CM, CPT, HCPCS)',
+          'Full-service [medical billing](/medical-billing-services) and A/R follow-up',
+          '[Medical coding](/medical-coding-services) review (ICD-10-CM, CPT, HCPCS)',
           'Medicare and Medicaid managed care billing',
-          'Denial management and appeals',
-          'Provider credentialing and Florida Medicaid / commercial payer enrollment',
-          'Virtual medical assistants and receptionists for Florida practices',
+          '[Denial management](/denial-management-services) and appeals',
+          '[Provider credentialing](/medical-credentialing-service) and Florida Medicaid / commercial payer enrollment',
+          '[Virtual medical assistants](/virtual-medical-assistant-services) and [receptionists](/virtual-medical-receptionist-services) for Florida practices',
         ],
       },
       {
         heading: 'Specialties we support in Florida',
+        photo: 'team',
+        photoAlt: 'Medical billing team supporting Florida practices across specialties',
         paragraphs: [
-          'Florida clients include internal medicine, cardiology, orthopedics, pain management, dermatology, psychiatry and mental health, urology, OB/GYN, pediatrics and nurse-practitioner-led practices. See all specialties we bill for below.',
+          'Florida clients include [internal medicine](/specialties/internal-medicine), [cardiology](/specialties/cardiology), [orthopedics](/specialties/orthopedics), [pain management](/specialties/pain-management), [dermatology](/specialties/dermatology), [psychiatry](/specialties/psychiatry) and [mental health](/specialties/mental-health-counseling), [urology](/specialties/urology), [OB/GYN](/specialties/gynecology-obstetrics), [pediatrics](/specialties/pediatrics) and [nurse-practitioner-led practices](/specialties/nurse-practitioner). See [all specialties we bill for](/medical-billing-specialities).',
         ],
       },
     ],
