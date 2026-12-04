@@ -635,9 +635,16 @@ export const landingPages: LandingPageData[] = [
     sections: [
       {
         heading: 'Virginia payer landscape',
+        figure: {
+          src: '/images/infographics/virginia-claim-streams.svg',
+          mobileSrc: '/images/infographics/virginia-claim-streams-mobile.svg',
+          alt: 'Virginia medical billing has 3 claim streams: Medicare Part B claims processed by Palmetto GBA for Jurisdiction M, Virginia Medicaid (Cardinal Care, administered by DMAS) with most members in managed care plans, and commercial payers, each with its own enrollment, prior authorization and timely filing rules',
+          width: 1200,
+          height: 476,
+        },
         paragraphs: [
           'Medicare Part B claims for Virginia are processed by Palmetto GBA as the Medicare Administrative Contractor for Jurisdiction M. Virginia Medicaid operates as Cardinal Care, administered by the Department of Medical Assistance Services (DMAS), with most members enrolled in managed care plans. Commercial volume is concentrated among a handful of large regional and national carriers.',
-          'Each of these payers has its own enrollment process, prior-authorization rules and timely-filing limits. Our Virginia team tracks them per payer so claims go out clean and follow-up happens before deadlines.',
+          'Each of these payers has its own [enrollment process](/medical-credentialing-service), [prior-authorization rules](/blog/what-is-authorization-in-medical-billing) and [timely-filing limits](/blog/timely-filing-limits-in-medical-billing). Our Virginia team tracks them per payer so claims go out clean and follow-up happens before deadlines.',
         ],
       },
       {
@@ -649,12 +656,21 @@ export const landingPages: LandingPageData[] = [
       {
         heading: 'Virginia medical billing services',
         bullets: [
-          'Full-service medical billing and A/R follow-up',
-          'Medical coding review (ICD-10-CM, CPT, HCPCS)',
+          'Full-service [medical billing](/medical-billing-services) and A/R follow-up',
+          '[Medical coding](/medical-coding-services) review (ICD-10-CM, CPT, HCPCS)',
           'Medicare and Cardinal Care Medicaid billing',
-          'Denial management and appeals',
-          'Provider credentialing and payer enrollment',
-          'Virtual medical assistants and receptionists',
+          '[Denial management](/denial-management-services) and appeals',
+          '[Provider credentialing](/medical-credentialing-service) and payer enrollment',
+          '[Virtual medical assistants](/virtual-medical-assistant-services) and [receptionists](/virtual-medical-receptionist-services)',
+        ],
+      },
+      {
+        heading: 'Specialties we bill for in Virginia',
+        photo: 'team',
+        photoAlt: 'Medical billing team supporting Virginia physician practices across specialties',
+        paragraphs: [
+          'We bill for Virginia practices in [internal medicine](/specialties/internal-medicine), [cardiology](/specialties/cardiology), [orthopedics](/specialties/orthopedics), [pain management](/specialties/pain-management), [dermatology](/specialties/dermatology), [psychiatry](/specialties/psychiatry), [mental health and therapy](/specialties/mental-health-counseling), [pediatrics](/specialties/pediatrics) and many other fields; see [medical billing by specialty](/medical-billing-specialities).',
+          'Smaller offices can start with our [medical billing for small practices](/medical-billing-for-small-practices), and practices that want the full cycle handled, from eligibility to A/R, can use our [revenue cycle management services](/revenue-cycle-management-services).',
         ],
       },
     ],
