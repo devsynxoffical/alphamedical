@@ -7,6 +7,10 @@ import radiology from '../Images/specialty/radiology.webp'
 import gastroenterology from '../Images/specialty/gastroenterology.webp'
 import painManagement from '../Images/specialty/pain-management.webp'
 import rheumatology from '../Images/specialty/rheumatology.webp'
+import dermatology from '../Images/specialty/dermatology.webp'
+import neurology from '../Images/specialty/neurology.webp'
+import cardiology from '../Images/specialty/cardiology.webp'
+import orthopedics from '../Images/specialty/orthopedics.webp'
 
 export interface SpecialtyMedia {
   photo: string
@@ -19,5 +23,9 @@ export const specialtyMedia: Record<string, SpecialtyMedia> = {
   radiology: { photo: radiology, photoAlt: 'Radiology technologist reviewing an X-ray film for radiology billing and coding', infographicHeight: 406 },
   gastroenterology: { photo: gastroenterology, photoAlt: 'Gastroenterologist explaining a stomach model, supported by gastroenterology billing', infographicHeight: 406 },
   'pain-management': { photo: painManagement, photoAlt: 'Illustration of joint and back pain treated by pain management practices', infographicHeight: 406 },
+  dermatology: { photo: dermatology, photoAlt: 'Dermatologist examining a patient skin condition, supported by dermatology medical billing', infographicHeight: 406 },
+  neurology: { photo: neurology, photoAlt: 'Neurologist holding a brain illustration, supported by neurology billing for EEG and EMG', infographicHeight: 406 },
+  cardiology: { photo: cardiology, photoAlt: 'Anatomical heart model and stethoscope representing cardiology medical billing', infographicHeight: 406 },
+  orthopedics: { photo: orthopedics, photoAlt: 'Orthopedic physician reviewing a foot X-ray on a tablet, supported by orthopedic billing', infographicHeight: 406 },
   rheumatology: { photo: rheumatology, photoAlt: 'Rheumatologist examining a patient hand for arthritis, supported by rheumatology billing', infographicHeight: 406 },
 }
