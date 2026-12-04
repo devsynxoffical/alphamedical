@@ -285,8 +285,6 @@ export const landingPages: LandingPageData[] = [
       },
       {
         heading: 'Revenue cycle KPIs we track and report',
-        photo: 'claims',
-        photoAlt: 'Billing specialist reviewing claim, denial and A/R reports for revenue cycle KPIs',
         bullets: [
           'Net collection rate: the share of collectible revenue actually collected',
           'Days in A/R: the average time from service to payment',
@@ -426,16 +424,16 @@ export const landingPages: LandingPageData[] = [
       {
         heading: 'The real cost of in-house billing in a small practice',
         paragraphs: [
-          'A single in-house biller costs far more than a salary: benefits, payroll taxes, training, billing software, clearinghouse fees and the revenue lost whenever that person is out or leaves. In a small office, billing often falls to front-desk staff who also answer phones and check patients in, so denials and A/R follow-up are the first tasks to slip.',
+          'A single in-house biller costs far more than a salary: benefits, payroll taxes, training, billing software, clearinghouse fees and the revenue lost whenever that person is out or leaves. In a small office, billing often falls to front-desk staff who also answer phones and check patients in, so denials and A/R follow-up are the first tasks to slip. For a full side-by-side comparison, see [in-house vs. outsourced medical billing](/blog/in-house-vs-outsourced-medical-billing).',
         ],
       },
       {
         heading: 'What small practices get with Alpha Medi Assist',
         bullets: [
           'Eligibility verification so claims are not denied for coverage issues',
-          'Coding review by certified coders, including E/M level checks',
-          'Same-week claim submission and daily rejection fixes',
-          'Denial and A/R follow-up on every unpaid claim',
+          '[Coding review](/medical-coding-services) by certified coders, including E/M level checks',
+          'Same-week claim submission and daily rejection fixes, as part of our [medical billing services](/medical-billing-services)',
+          '[Denial management](/denial-management-services) and A/R follow-up on every unpaid claim',
           'Patient statements and answers to patient billing questions',
           'Simple monthly reporting you can read in five minutes',
         ],
@@ -445,6 +443,13 @@ export const landingPages: LandingPageData[] = [
         paragraphs: [
           'The fairest way to compare in-house billing with outsourcing is your cost to collect: everything billing costs you in a year, divided by what you collect. Add up these lines for the last 12 months:',
         ],
+        figure: {
+          src: '/images/infographics/cost-to-collect.svg',
+          mobileSrc: '/images/infographics/cost-to-collect-mobile.svg',
+          alt: 'How to work out your cost to collect: add up 12 months of billing staff, benefits and taxes, software and clearinghouse, training, turnover and gaps, and lost revenue, then divide by total collections for the same 12 months and multiply by 100',
+          width: 1200,
+          height: 520,
+        },
         table: {
           head: ['Cost line', 'What to include'],
           rows: [
@@ -453,7 +458,7 @@ export const landingPages: LandingPageData[] = [
             ['Software and clearinghouse', 'Billing or practice management fees, clearinghouse transaction fees, eligibility tools, statement printing and postage'],
             ['Training', 'Coding updates, payer webinars and credential renewals'],
             ['Turnover and gaps', 'Recruiting and onboarding a replacement, and claims left unworked during absences'],
-            ['Lost revenue', 'Denials never appealed, claims past timely filing and underpayments nobody caught'],
+            ['Lost revenue', 'Denials never appealed, claims past [timely filing](/blog/timely-filing-limits-in-medical-billing) and underpayments nobody caught'],
           ],
         },
       },
@@ -471,21 +476,30 @@ export const landingPages: LandingPageData[] = [
         heading: 'What to look for in a billing company',
         bullets: [
           'A signed HIPAA Business Associate Agreement before any patient data is shared',
-          'Clear pricing: what the percentage applies to, and what is included or extra',
-          'Experience with your specialty and your main payers',
+          'Clear pricing: what the percentage applies to, and what is included or extra (see [how much medical billing costs](/blog/how-much-does-medical-billing-cost))',
+          'Experience with [your specialty](/medical-billing-specialities) and your main payers',
           'Certified coders, not only claim entry staff',
-          'Denial work by reason code, not just resubmission',
+          'Denial work by [reason code](/denial-codes), not just resubmission',
           'Reports you can understand, with net collection rate, days in A/R and denial rate',
           'You keep ownership of your data and your practice management system',
         ],
       },
       {
+        heading: 'Billing support for small practices in every specialty',
+        photo: 'team',
+        photoAlt: 'Medical billing team supporting a small physician practice',
+        paragraphs: [
+          'Solo physicians, nurse practitioners and small groups each have their own codes, payers and denial patterns. We bill for small practices in [internal medicine](/specialties/internal-medicine), [mental health and therapy](/specialties/mental-health-counseling), [pediatrics](/specialties/pediatrics), [dermatology](/specialties/dermatology), [orthopedics](/specialties/orthopedics) and many other fields; see [medical billing by specialty](/medical-billing-specialities).',
+          'If you are adding a provider, our [credentialing team](/medical-credentialing-service) enrolls them with your payers so their first claims are not denied, and if you want help beyond claims, our [revenue cycle management services](/revenue-cycle-management-services) cover the full cycle.',
+        ],
+      },
+      {
         heading: 'Signs your practice should outsource billing',
         bullets: [
-          'Days in A/R are creeping above 40 to 50 days',
+          '[Days in A/R](/revenue-cycle-management-services) are creeping above 40 to 50 days',
           'Denied claims are piling up without appeals',
           'Your billing knowledge sits with one employee',
-          'You are adding a provider and need credentialing and billing to scale',
+          'You are adding a provider and need [credentialing](/medical-credentialing-service) and billing to scale',
           'Physicians are spending evenings on billing questions',
         ],
       },
