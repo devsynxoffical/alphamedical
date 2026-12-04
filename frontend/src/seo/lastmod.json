@@ -1,0 +1,378 @@
+{
+  "/": {
+    "hash": "3213d42390faf492",
+    "date": "2026-11-29"
+  },
+  "/services": {
+    "hash": "a0f2bf4266151e30",
+    "date": "2026-11-23"
+  },
+  "/medical-billing-services": {
+    "hash": "c8d11e86d50f9ea8",
+    "date": "2026-12-03"
+  },
+  "/revenue-cycle-management-services": {
+    "hash": "d3ad6109d9606e06",
+    "date": "2026-12-04"
+  },
+  "/medical-billing-for-small-practices": {
+    "hash": "3d11cdc64c905890",
+    "date": "2026-12-04"
+  },
+  "/medical-billing-services-florida": {
+    "hash": "fc5379f0622b1af5",
+    "date": "2026-12-04"
+  },
+  "/medical-billing-services-virginia": {
+    "hash": "1edb9e3fce470374",
+    "date": "2026-12-04"
+  },
+  "/denial-management-services": {
+    "hash": "73a59945b5eddca8",
+    "date": "2026-12-03"
+  },
+  "/medical-coding-services": {
+    "hash": "a723442d5a5b0ca2",
+    "date": "2026-11-23"
+  },
+  "/medical-credentialing-service": {
+    "hash": "ec91fb688ce84dbe",
+    "date": "2026-12-03"
+  },
+  "/medical-payment-posting-services": {
+    "hash": "a70a70ea98876924",
+    "date": "2026-11-23"
+  },
+  "/virtual-medical-assistant-services": {
+    "hash": "bccadb20ca0b43d8",
+    "date": "2026-11-23"
+  },
+  "/virtual-medical-receptionist-services": {
+    "hash": "c6a80107bc7aceb2",
+    "date": "2026-11-30"
+  },
+  "/healthcare-seo-services": {
+    "hash": "1e574bd9ba87eab8",
+    "date": "2026-11-23"
+  },
+  "/medical-billing-specialities": {
+    "hash": "31b925169ec013f7",
+    "date": "2026-11-24"
+  },
+  "/specialties/internal-medicine": {
+    "hash": "2cff0fb9f9663e9e",
+    "date": "2026-12-03"
+  },
+  "/specialties/allergy-immunology": {
+    "hash": "1f2bdb222d4c3fe3",
+    "date": "2026-12-03"
+  },
+  "/specialties/orthopedics": {
+    "hash": "fb48e9b9a2959967",
+    "date": "2026-12-03"
+  },
+  "/specialties/pain-management": {
+    "hash": "aca8919b5998ba53",
+    "date": "2026-12-03"
+  },
+  "/specialties/neurology": {
+    "hash": "5519f0f051b1afaf",
+    "date": "2026-12-03"
+  },
+  "/specialties/gastroenterology": {
+    "hash": "8499220c87ba3725",
+    "date": "2026-12-03"
+  },
+  "/specialties/general-surgery": {
+    "hash": "444b7e8e9debe3c3",
+    "date": "2026-12-03"
+  },
+  "/specialties/anesthesiology": {
+    "hash": "7e1fb3172a81fd11",
+    "date": "2026-12-03"
+  },
+  "/specialties/cardiology": {
+    "hash": "c813a7db61cac98f",
+    "date": "2026-12-03"
+  },
+  "/specialties/dermatology": {
+    "hash": "c68bec0e1b7a181f",
+    "date": "2026-12-03"
+  },
+  "/specialties/emergency-medicine": {
+    "hash": "ed4b99154520b498",
+    "date": "2026-12-03"
+  },
+  "/specialties/gynecology-obstetrics": {
+    "hash": "1829958051c65f8a",
+    "date": "2026-12-03"
+  },
+  "/specialties/hematology-oncology": {
+    "hash": "42b7190222a4a294",
+    "date": "2026-12-03"
+  },
+  "/specialties/pediatrics": {
+    "hash": "cfa2956fb1306e53",
+    "date": "2026-12-03"
+  },
+  "/specialties/plastic-surgery": {
+    "hash": "be1d50314914f9e2",
+    "date": "2026-12-03"
+  },
+  "/specialties/psychiatry": {
+    "hash": "fb1ecce780c06bc7",
+    "date": "2026-12-03"
+  },
+  "/specialties/mental-health-counseling": {
+    "hash": "024ea683124b101a",
+    "date": "2026-12-03"
+  },
+  "/specialties/radiology": {
+    "hash": "67a59c4c8ac28600",
+    "date": "2026-12-03"
+  },
+  "/specialties/reproductive-endocrinology": {
+    "hash": "09276c52c2b2365a",
+    "date": "2026-12-03"
+  },
+  "/specialties/rheumatology": {
+    "hash": "585745ba7f68eef7",
+    "date": "2026-12-03"
+  },
+  "/specialties/urology": {
+    "hash": "bec2aee2b029c368",
+    "date": "2026-12-03"
+  },
+  "/specialties/nurse-practitioner": {
+    "hash": "39a8c36197d7ce62",
+    "date": "2026-12-03"
+  },
+  "/about-us": {
+    "hash": "48536f1657952b32",
+    "date": "2026-11-24"
+  },
+  "/contact": {
+    "hash": "0a5c09b43448e785",
+    "date": "2026-11-23"
+  },
+  "/blog": {
+    "hash": "5ab1808650348e8e",
+    "date": "2026-12-03"
+  },
+  "/blog/top-10-reasons-for-medical-claim-denials-and-how-to-fix-them": {
+    "hash": "a8c0befe889152a0",
+    "date": "2026-11-30"
+  },
+  "/blog/how-to-reduce-medical-claim-denials-complete-guide": {
+    "hash": "10d8e190f3a95805",
+    "date": "2026-11-30"
+  },
+  "/blog/how-much-does-medical-billing-cost": {
+    "hash": "4a2cc0b5aafed6ae",
+    "date": "2026-11-30"
+  },
+  "/blog/how-long-does-medical-credentialing-take": {
+    "hash": "65ebca1b5e56032a",
+    "date": "2026-11-30"
+  },
+  "/blog/medical-billing-vs-medical-coding": {
+    "hash": "c138dcb4d54016a5",
+    "date": "2026-11-30"
+  },
+  "/blog/can-an-health-insurance-company-reverse-a-paid-claim": {
+    "hash": "b091f9e9c2e2a2b7",
+    "date": "2026-11-30"
+  },
+  "/blog/what-is-void-claim-in-medical-billing": {
+    "hash": "f0182dec75bab1b3",
+    "date": "2026-11-30"
+  },
+  "/blog/difference-between-reversal-and-recoupment-in-medical-billing": {
+    "hash": "11a9f0ec2bdcf484",
+    "date": "2026-11-30"
+  },
+  "/blog/rendering-vs-referring-provider": {
+    "hash": "658fdd3e32d35cda",
+    "date": "2026-11-30"
+  },
+  "/blog/what-is-the-icd-10-code-for-adhd": {
+    "hash": "243c960d143bb5d8",
+    "date": "2026-11-30"
+  },
+  "/blog/what-is-the-icd-10-code-for-anxiety": {
+    "hash": "4e28978521f1c24d",
+    "date": "2026-11-30"
+  },
+  "/blog/what-is-authorization-in-medical-billing": {
+    "hash": "43213dde7b28fcf5",
+    "date": "2026-11-30"
+  },
+  "/blog/steps-involved-in-the-medical-billing-cycle": {
+    "hash": "192339905a94e89f",
+    "date": "2026-11-30"
+  },
+  "/blog/in-house-vs-outsourced-medical-billing": {
+    "hash": "a8044e900eaa6fa8",
+    "date": "2026-11-30"
+  },
+  "/blog/annual-cpt-code-updates-how-practices-should-prepare": {
+    "hash": "4e228d766eee718d",
+    "date": "2026-11-30"
+  },
+  "/denial-codes": {
+    "hash": "0b791b1a3ab8eaa1",
+    "date": "2026-11-30"
+  },
+  "/denial-codes/co-16": {
+    "hash": "cf6d8de308369b69",
+    "date": "2026-12-04"
+  },
+  "/denial-codes/co-97": {
+    "hash": "b652773c90e63323",
+    "date": "2026-12-04"
+  },
+  "/denial-codes/co-45": {
+    "hash": "26175bc9694070f4",
+    "date": "2026-12-04"
+  },
+  "/denial-codes/pr-1": {
+    "hash": "341d57d154a4f9ae",
+    "date": "2026-12-04"
+  },
+  "/denial-codes/co-4": {
+    "hash": "0f1463f152622ea7",
+    "date": "2026-12-04"
+  },
+  "/denial-codes/co-11": {
+    "hash": "8520061db538f0db",
+    "date": "2026-12-04"
+  },
+  "/denial-codes/co-18": {
+    "hash": "2d7c66969f3fd2f2",
+    "date": "2026-12-04"
+  },
+  "/denial-codes/co-22": {
+    "hash": "771c93274686061e",
+    "date": "2026-12-04"
+  },
+  "/denial-codes/co-29": {
+    "hash": "b1e2a7b320c21f7a",
+    "date": "2026-12-04"
+  },
+  "/denial-codes/co-50": {
+    "hash": "b6ecdd842931b28d",
+    "date": "2026-12-04"
+  },
+  "/denial-codes/co-109": {
+    "hash": "413086e643dacb04",
+    "date": "2026-12-04"
+  },
+  "/denial-codes/co-197": {
+    "hash": "cd098812a21f6793",
+    "date": "2026-12-04"
+  },
+  "/free-consultation": {
+    "hash": "ad2f5ff8a55b39ef",
+    "date": "2026-11-23"
+  },
+  "/book-appointment": {
+    "hash": "6380252e67030e22",
+    "date": "2026-11-23"
+  },
+  "/sitemap": {
+    "hash": "a0abfff79bde529c",
+    "date": "2026-11-30"
+  },
+  "/privacy-policy": {
+    "hash": "029d3b0993886d23",
+    "date": "2026-11-24"
+  },
+  "/terms-and-conditions": {
+    "hash": "1f444903afb21d31",
+    "date": "2026-11-23"
+  },
+  "/blog/what-is-the-icd-10-code-for-depression": {
+    "hash": "bcb606d70034a6ec",
+    "date": "2026-12-03"
+  },
+  "/blog/what-is-the-icd-10-code-for-ptsd": {
+    "hash": "02c66142e20d0b7f",
+    "date": "2026-12-03"
+  },
+  "/denial-codes/pr-2": {
+    "hash": "2051255aa77cf936",
+    "date": "2026-12-04"
+  },
+  "/denial-codes/pr-3": {
+    "hash": "7ef015a2e16858ee",
+    "date": "2026-12-04"
+  },
+  "/denial-codes/co-24": {
+    "hash": "4a4e8df1709f0645",
+    "date": "2026-12-04"
+  },
+  "/denial-codes/co-59": {
+    "hash": "afa79904b7995a5c",
+    "date": "2026-12-04"
+  },
+  "/denial-codes/co-96": {
+    "hash": "ccf6af517809fb48",
+    "date": "2026-12-04"
+  },
+  "/denial-codes/co-151": {
+    "hash": "108424fdab45ce16",
+    "date": "2026-12-04"
+  },
+  "/denial-codes/co-252": {
+    "hash": "bf2fd2c45e47b7f3",
+    "date": "2026-12-04"
+  },
+  "/blog/what-is-the-icd-10-code-for-bipolar-disorder": {
+    "hash": "9d889c941196b874",
+    "date": "2026-12-03"
+  },
+  "/blog/what-is-the-icd-10-code-for-autism": {
+    "hash": "21700709e40e71d8",
+    "date": "2026-12-03"
+  },
+  "/denial-codes/co-119": {
+    "hash": "069bcdc06d7a47f1",
+    "date": "2026-12-04"
+  },
+  "/denial-codes/co-27": {
+    "hash": "d80160e92202db1c",
+    "date": "2026-12-04"
+  },
+  "/denial-codes/co-23": {
+    "hash": "b9eb3b4bb132d68e",
+    "date": "2026-12-04"
+  },
+  "/blog/modifier-25-in-medical-billing": {
+    "hash": "5a22f28e7f45cd46",
+    "date": "2026-11-30"
+  },
+  "/blog/modifier-59-vs-x-modifiers": {
+    "hash": "51efdffdd90d266e",
+    "date": "2026-11-30"
+  },
+  "/blog/timely-filing-limits-in-medical-billing": {
+    "hash": "9aae906399a91931",
+    "date": "2026-11-30"
+  },
+  "/blog/cms-1500-claim-form-box-by-box-guide": {
+    "hash": "13e09b67a83034c9",
+    "date": "2026-11-30"
+  },
+  "/blog/era-vs-eob-how-to-read-a-remittance": {
+    "hash": "0959126b20b3f754",
+    "date": "2026-11-30"
+  },
+  "/blog/what-is-the-icd-10-code-for-insomnia": {
+    "hash": "b5a6cb8234c2d027",
+    "date": "2026-12-03"
+  },
+  "/denial-codes/co-253": {
+    "hash": "6eaa35d95442c02f",
+    "date": "2026-12-04"
+  }
+}

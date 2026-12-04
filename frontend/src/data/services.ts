@@ -13,6 +13,11 @@ export interface Service {
   metaTitle?: string
   metaDescription?: string
   heroCtaText?: string
+  /** Hero photo: a key of HERO_PHOTOS in src/pages/ServiceDetail.tsx. */
+  heroPhoto?: 'credentialing'
+  heroPhotoAlt?: string
+  /** Infographic, shown where 'figure' appears in sectionOrder. */
+  figure?: { src: string; mobileSrc?: string; alt: string; caption?: string; title?: string; intro?: string; width: number; height: number }
   aboutSection?: {
     title: string
     content: string
@@ -809,10 +814,10 @@ export const services: Service[] = [
     id: 'virtual-receptionist',
     name: 'Virtual Medical Receptionist Services',
     shortDescription: 'Professional virtual reception and patient coordination.',
-    description: 'At Alpha Medi Assist, we deliver professional virtual medical receptionist services designed to help healthcare practices manage patient communications efficiently while reducing administrative overhead. A reliable front desk is essential for patient satisfaction, appointment management, and practice growth. Our virtual receptionists ensure your phones are always answered, appointments are scheduled accurately, and patient inquiries are handled professionally.\n\nOur virtual medical receptionist services support clinics, private practices, and multi specialty healthcare organizations across the United States. By outsourcing front desk responsibilities to our trained team, providers can focus on patient care while we manage calls, messages, and scheduling with complete HIPAA compliance.',
+    description: 'A virtual medical receptionist is a remote front-desk team member who answers your practice’s phone calls, schedules and confirms appointments in your system, takes patient intake details and handles insurance and billing questions, so patients reach a person instead of voicemail.\n\nAlpha Medi Assist provides virtual medical receptionist services for clinics, private practices and multi-specialty groups across the United States. Our receptionists work inside your scheduling and phone systems, follow your call scripts, and hand clinical questions to your staff, so your in-office team can focus on the patients in front of them.',
     icon: '/src/Images/efficiency-management.png',
     metaTitle: 'Virtual Medical Receptionist Services | Alpha Medi Assist',
-    metaDescription: 'Professional virtual medical receptionist services for healthcare practices. HIPAA compliant call handling, and front desk support by Alpha Medi Assist.',
+    metaDescription: 'HIPAA-compliant virtual medical receptionists for US practices: call answering, appointment scheduling, patient intake and insurance inquiries.',
     aboutSection: {
       title: 'About Alpha Medi Assist',
       content: 'Alpha Medi Assist is a trusted healthcare support company specializing in remote administrative services for medical practices nationwide. We help providers streamline front desk operations through dependable medical virtual receptionist solutions that improve patient engagement and operational efficiency. Our team consists of experienced professionals trained in medical communication, appointment scheduling, and patient support. Every virtual receptionist follows strict HIPAA guidelines and works seamlessly within your existing systems. Healthcare organizations choose Alpha Medi Assist because we provide:',
@@ -981,6 +986,10 @@ export const services: Service[] = [
     ],
     faqs: [
       {
+        question: 'Do you provide virtual medical receptionists for Florida practices?',
+        answer: 'Yes. Alpha Medi Assist has an office in St. Petersburg, Florida and supports practices across Florida and the rest of the US. Our virtual receptionists answer and route calls, schedule appointments, help with patient intake and handle insurance and general questions, following HIPAA requirements.'
+      },
+      {
         question: 'What are virtual medical receptionist services?',
         answer: 'They involve remote professionals managing calls, scheduling, and patient communication for medical practices.'
       },
@@ -1003,6 +1012,18 @@ export const services: Service[] = [
       {
         question: 'How quickly can we get started?',
         answer: 'After assessment and setup, services can typically begin within a few days.'
+      },
+      {
+        question: 'What does a virtual medical receptionist do?',
+        answer: 'A virtual medical receptionist answers and routes patient calls, schedules, reschedules and confirms appointments, collects intake and insurance details, answers billing and general questions, and passes clinical questions to your staff. They work remotely inside your scheduling and phone systems.'
+      },
+      {
+        question: 'What is the difference between a virtual medical receptionist and an answering service?',
+        answer: 'An answering service mainly takes messages. A virtual medical receptionist works like part of your front desk: they book appointments directly in your schedule, collect intake and insurance information and follow your practice’s scripts and procedures.'
+      },
+      {
+        question: 'Can a virtual medical receptionist verify insurance?',
+        answer: 'Yes. Our receptionists collect insurance details at scheduling and can check eligibility and benefits before the visit, so coverage problems are found before the patient arrives instead of after the claim is denied.'
       }
     ],
     ctaSection: {
@@ -1022,7 +1043,7 @@ export const services: Service[] = [
     shortDescription: 'Grow online visibility for clinics and practitioners.',
     description: 'At AlphaMedi Assist, we provide professional Healthcare SEO Services designed to help medical practices, clinics, and healthcare organizations increase their online visibility, attract new patients, and grow their practice. In today’s digital age, a strong online presence is essential for healthcare providers looking to reach potential patients, enhance credibility, and stay ahead of competitors.\n\nOur Healthcare SEO Services focus on optimizing websites, creating targeted strategies, and ensuring your practice ranks high on search engines. Whether you are a private practice, multi-specialty clinic, or hospital system, we deliver customized solutions tailored to your specific needs.',
     icon: '/src/Images/growth.png',
-    metaTitle: 'Healthcare SEO Services | AlphaMedi Assist',
+    metaTitle: 'Healthcare SEO Services | Alpha Medi Assist',
     metaDescription: 'Boost your medical practice online with expert Healthcare SEO Services. Improve visibility, attract patients, and grow your practice with AlphaMedi Assist.',
     aboutSection: {
       title: 'About AlphaMedi Assist',
@@ -1279,14 +1300,27 @@ export const services: Service[] = [
   {
     id: 'credentialing',
     name: 'Medical Credentialing Services',
-    shortDescription: 'professional medical credentialing services designed to simplify the complex process of credentialing for healthcare providers.',
-    description: 'At AlphaMedi Assist, we provide professional medical credentialing services designed to simplify the complex process of credentialing for healthcare providers. Our expert team ensures that physicians, clinics, and healthcare organizations can secure proper credentials with insurance companies and regulatory bodies efficiently and accurately.\nProper credentialing is essential for maintaining compliance, ensuring timely reimbursements, and building trust with patients and payers. Our medical credentialing services help healthcare providers save time, reduce administrative stress, and maintain uninterrupted operations.',
+    shortDescription: 'Get your providers approved by insurance companies, and keep them credentialed.',
+    description: 'Medical credentialing is how a provider gets approved by insurance companies so the practice can bill them. Alpha Medi Assist handles medical and provider credentialing for physicians, nurse practitioners, groups and clinics across the US: CAQH ProView profiles, NPI updates, Medicare enrollment through PECOS, Medicaid and commercial payer applications, follow-up until approval, and re-credentialing.\nMost payers take 60 to 180 days to approve a complete application (see [how long medical credentialing takes](/blog/how-long-does-medical-credentialing-take)), and claims sent before the effective date are denied. We track every application so your providers can start seeing insured patients, and our [medical billing services](/medical-billing-services) team can bill from day one.',
     heroCtaText: 'Get Started',
+    heroPhoto: 'credentialing',
+    heroPhotoAlt: 'Credentialing specialist reviewing a provider insurance enrollment application with a physician',
+    figure: {
+      src: '/images/infographics/provider-credentialing-steps.svg',
+      mobileSrc: '/images/infographics/provider-credentialing-steps-mobile.svg',
+      alt: 'Provider credentialing in 6 steps: gather documents, NPI and CAQH, payer applications, verification and follow-up, approval and contract, and re-credentialing. Typical timeline 60 to 180 days.',
+      title: 'The provider credentialing process, step by step',
+      intro: 'From the first document to an approved provider, this is the path every credentialing application follows. Payer review is the longest part, so complete applications and steady follow-up matter most.',
+      caption: 'Typical timelines from a complete application: Medicare about 30 to 90 days, Medicaid about 45 to 120 days, commercial payers about 60 to 180 days.',
+      width: 1200,
+      height: 760,
+    },
     sectionOrder: [
       'about',
       'key-benefits',
       'detailed-services',
       'process',
+      'figure',
       'specialties',
       'why-choose',
       'testimonials',
@@ -1294,8 +1328,8 @@ export const services: Service[] = [
       'faqs'
     ],
     icon: '/src/Images/credential.png',
-    metaTitle: 'Medical Credentialing Services | AlphaMedi Assist',
-    metaDescription: 'Professional medical credentialing services for healthcare providers. Streamline provider insurance verification, and compliance with AlphaMedi Assist.',
+    metaTitle: 'Medical & Provider Credentialing Services for US Practices',
+    metaDescription: 'Medical credentialing and provider enrollment for US practices: CAQH, Medicare PECOS, Medicaid and commercial payers, tracked from application to approval.',
     aboutSection: {
       title: 'About AlphaMedi Assist',
       content: 'AlphaMedi Assist is a trusted provider of healthcare credentialing services across the United States. We specialize in delivering end-to-end medical credentialing solutions that streamline provider enrollment, improve reimbursement efficiency, and ensure compliance with state and federal regulations.\nOur team consists of experienced professionals trained in medical billing, credentialing, and healthcare administration. Every credentialing specialist follows strict protocols to ensure accuracy and confidentiality.',
@@ -1336,7 +1370,7 @@ export const services: Service[] = [
         description: 'Each healthcare provider receives a personalized credentialing plan designed to meet their specific insurance networks and requirements.'
       }
     ],
-    detailedServicesTitle: 'Our Medical Credentialing Services',
+    detailedServicesTitle: 'Provider Credentialing Services We Offer',
     detailedServicesDescription: 'AlphaMedi Assist offers a comprehensive range of medical provider credentialing services to meet the needs of all healthcare organizations:',
     detailedServices: [
       {
@@ -1505,7 +1539,7 @@ export const services: Service[] = [
       },
       {
         question: '3. How long does credentialing take?',
-        answer: 'Credentialing timelines vary by insurance company, but our team ensures all applications are submitted accurately and monitored for timely approval.'
+        answer: 'Most payers take 60 to 180 days from a complete application to the effective date: Medicare is often 30 to 90 days, Medicaid 45 to 120 days and commercial payers up to 180 days. See our guide on [how long medical credentialing takes](/blog/how-long-does-medical-credentialing-take) for each payer type.'
       },
       {
         question: '4. Do you provide ongoing credentialing maintenance?',
@@ -1537,7 +1571,7 @@ export const services: Service[] = [
     description: 'Alpha Medi Assist provides comprehensive medical billing specialties services designed to help healthcare providers maximize revenue, reduce administrative burdens, and maintain compliance. From primary care to complex surgical practices, our expert team ensures accurate claims, precise coding, and optimized revenue cycles tailored to your specialty.',
     icon: '/src/Images/Internal Medicine.jpg',
     heroCtaText: 'Get Your Free Consultation',
-    metaTitle: 'Medical Billing Specialties | AlphaMedi Assist',
+    metaTitle: 'Medical Billing Specialties | Alpha Medi Assist',
     metaDescription: 'Medical billing specialties services for 90+ practices. Accurate billing, coding, and RCM solutions to maximize revenue and reduce denials.',
     sectionOrder: [
       'why-choose',

@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import { Menu, X, ChevronDown } from 'lucide-react'
-import logo from '../Images/ALPHA-MEDI-ASSIST-LOGO-PNG.png'
+import logo from '../Images/alpha-medi-assist-logo-480.webp'
 import { specialties } from '../data/specialties'
 
 const Header: React.FC = () => {
@@ -38,6 +38,9 @@ const Header: React.FC = () => {
   }, [])
 
   const services = [
+    { id: 'medical-billing', name: 'Medical Billing Services', path: '/medical-billing-services' },
+    { id: 'rcm', name: 'Revenue Cycle Management', path: '/revenue-cycle-management-services' },
+    { id: 'denials', name: 'Denial Management', path: '/denial-management-services' },
     { id: 'medical-billing-specialties', name: 'Medical Billing Specialties', path: '/medical-billing-specialities' },
     { id: 'virtual-assistant', name: 'Virtual Medical Assistant', path: '/virtual-medical-assistant-services' },
     { id: 'medical-coding', name: 'Medical Coding Services', path: '/medical-coding-services' },

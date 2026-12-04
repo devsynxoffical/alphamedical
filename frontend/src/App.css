@@ -725,9 +725,15 @@ header.header.scrolled,
 
 .footer-content {
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr;
+  grid-template-columns: 1.6fr 1fr 1fr 1.3fr;
   gap: 3rem;
   margin-bottom: 2rem;
+}
+
+@media (min-width: 769px) and (max-width: 1100px) {
+  .footer-content {
+    grid-template-columns: 1fr 1fr;
+  }
 }
 
 .footer-section h4 {
@@ -11766,4 +11772,14 @@ header.header.scrolled,
   .testimonial-card-enhanced {
     padding: 1rem;
   }
+}
+/* Service pages: hero photo and infographic */
+.service-hero-photo { flex: 0 0 42%; max-width: 520px; }
+.service-hero-photo img { width: 100%; height: auto; border-radius: 18px; box-shadow: 0 12px 32px rgba(15, 23, 42, 0.15); display: block; }
+.service-figure { margin: 2rem auto 0; max-width: 1200px; }
+.service-figure img { width: 100%; height: auto; border-radius: 16px; display: block; }
+.service-figure figcaption { text-align: center; color: #475569; font-size: 0.95rem; margin-top: 0.85rem; }
+.service-description a { color: #1d4ed8; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+@media (max-width: 768px) {
+  .service-hero-photo { flex: none; max-width: 100%; width: 100%; }
 }

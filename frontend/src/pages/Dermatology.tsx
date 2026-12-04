@@ -2,6 +2,10 @@ import React, { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { CheckCircle, Shield, TrendingUp, Users, Activity, FileText, Settings, ChevronDown, ChevronUp, Star, Database, DollarSign, ArrowLeft } from 'lucide-react'
 import PageTitle from '../components/PageTitle'
+import RelatedLinks from '../components/RelatedLinks'
+import LeadSection from '../components/LeadSection'
+import SpecialtyInsights from '../components/SpecialtyInsights'
+import { specialtyRelatedLinks } from '../data/relatedLinks'
 import drJohn from '../Images/doc lessa jenn.jpg'
 import '../App.css'
 
@@ -21,8 +25,8 @@ const Dermatology: React.FC = () => {
     return (
         <div className="internal-medicine-page">
             <PageTitle
-                title="Dermatology Medical Billing Services | AlphaMedi Assist"
-                description="Expert dermatology medical billing services by AlphaMedi Assist. Accurate coding, faster claims, and optimized revenue cycle management."
+                title="Dermatology Medical Billing Services | Alpha Medi Assist"
+                description="Dermatology medical billing for general, surgical and cosmetic practices: biopsy, excision and Mohs coding, modifier 25, cosmetic vs. covered, denials."
             />
 
             <div className="specialty-detail-page internal-medicine-page">
@@ -30,7 +34,7 @@ const Dermatology: React.FC = () => {
                 <section className="specialty-hero-enhanced">
                     <div className="container">
                         <div className="specialty-hero-content">
-                            <Link to="/specialties" className="back-link-enhanced">
+                            <Link to="/medical-billing-specialities" className="back-link-enhanced">
                                 <ArrowLeft size={16} />
                                 Back to Specialties
                             </Link>
@@ -39,12 +43,12 @@ const Dermatology: React.FC = () => {
                                 <div className="specialty-hero-text">
                                     <h1 className="specialty-title">Dermatology Medical Billing Services</h1>
                                     <p className="specialty-description">
-                                        Efficient billing is essential for dermatology practices to maintain steady cash flow and focus on patient care. At Alpha Medi Assist, we specialize in dermatology medical billing services to manage claims, accurate coding, and complete revenue cycle management workflows. Our solutions reduce administrative pressure, improve reimbursement accuracy, and ensure HIPAA-compliant billing for dermatology and aesthetic practices.
+                                        Alpha Medi Assist provides dermatology medical billing for general, surgical and cosmetic dermatology practices. We code biopsies, excisions, Mohs surgery and destruction procedures with the right modifiers, separate cosmetic from covered services before the visit is billed, and follow up on every denial.
                                     </p>
 
                                     <div className="testimonial-badge">
                                         <div className="doctor-image">
-                                            <img src={drJohn} alt="Dr. John" />
+                                            <img loading="lazy" decoding="async" src={drJohn} alt="Dr. John" />
                                         </div>
                                         <div className="rating">
                                             <Star size={20} fill="#ffc107" color="#ffc107" />
@@ -62,6 +66,10 @@ const Dermatology: React.FC = () => {
                     </div>
                 </section>
 
+                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
+
+                <SpecialtyInsights id="dermatology" name="Dermatology" />
+
                 {/* About Section - Redesigned Layout */}
                 <section className="section bg-white">
                     <div className="container">
@@ -72,7 +80,7 @@ const Dermatology: React.FC = () => {
                                     Alpha Medi Assist is a trusted provider of specialty medical billing solutions for dermatology practices across the United States. We deliver end-to-end billing, coding, and revenue cycle support for private dermatology clinics, cosmetic dermatology centers, medical spas, and multi-provider practices.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 
@@ -387,33 +395,35 @@ const Dermatology: React.FC = () => {
                         <div className="faq-container" style={{ maxWidth: '800px', margin: '0 auto' }}>
                             {[
                                 {
-                                    q: "1. What are dermatology medical billing services?",
+                                    q: "What are dermatology medical billing services?",
                                     a: "They include coding, claims submission, patient billing, and revenue cycle management for dermatology practices."
                                 },
                                 {
-                                    q: "2. Do you support cosmetic and aesthetic billing?",
+                                    q: "Do you support cosmetic and aesthetic billing?",
                                     a: "Yes, we manage billings dermatology & aesthetics and medical dermatology services."
                                 },
                                 {
-                                    q: "3. Are your services HIPAA-compliant?",
+                                    q: "Are your services HIPAA-compliant?",
                                     a: "Yes, all workflows meet strict HIPAA guidelines."
                                 },
                                 {
-                                    q: "4. Can you support multi-provider dermatology clinics?",
+                                    q: "Can you support multi-provider dermatology clinics?",
                                     a: "Absolutely. Our services scale to any practice size."
                                 },
                                 {
-                                    q: "5. How quickly can services start?",
+                                    q: "How quickly can services start?",
                                     a: "Most practices are onboarded within a few days."
                                 },
                                 {
-                                    q: "6. Do you provide detailed reporting?",
+                                    q: "Do you provide detailed reporting?",
                                     a: "Yes, we provide transparent financial and performance reports."
                                 }
                             ].map((item, index) => (
                                 <div key={index} className="faq-item" style={{ marginBottom: '1rem', border: '1px solid #e0e0e0', borderRadius: '8px', overflow: 'hidden', background: 'white' }}>
                                     <button
                                         onClick={() => toggleFaq(index)}
+                                        aria-expanded={openFaq === index}
+                                        data-faq-q
                                         style={{
                                             width: '100%',
                                             display: 'flex',
@@ -432,8 +442,8 @@ const Dermatology: React.FC = () => {
                                         {item.q}
                                         {openFaq === index ? <ChevronUp size={20} /> : <ChevronDown size={20} />}
                                     </button>
-                                    {openFaq === index && (
-                                        <div style={{ padding: '0 1.5rem 1.5rem', color: '#666', lineHeight: '1.6' }}>
+                                    {(
+                                        <div data-faq-a hidden={openFaq !== index} style={{ padding: '0 1.5rem 1.5rem', color: '#666', lineHeight: '1.6' }}>
                                             {item.a}
                                         </div>
                                     )}
@@ -442,6 +452,10 @@ const Dermatology: React.FC = () => {
                         </div>
                     </div>
                 </section>
+
+                <LeadSection title="Get a free Dermatology billing assessment" />
+
+                <RelatedLinks links={specialtyRelatedLinks} />
 
                 {/* Final CTA */}
                 <section className="specialties-cta-enhanced">
