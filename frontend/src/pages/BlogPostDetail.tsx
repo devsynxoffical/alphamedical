@@ -43,6 +43,7 @@ const BlogPostDetail: React.FC = () => {
       <PageTitle
         title={post.seoTitle}
         description={post.seoDescription}
+        image={`/images/covers/blog/${post.slug}.jpg`}
         article={{
           headline: post.title,
           datePublished: post.datePublished,
@@ -72,6 +73,10 @@ const BlogPostDetail: React.FC = () => {
 
         <div className="container bp-layout">
           <article className="bp-article">
+            <picture className="bp-cover">
+              <source type="image/webp" srcSet={`/images/covers/blog/${post.slug}.webp`} />
+              <img src={`/images/covers/blog/${post.slug}.jpg`} alt={`${post.title}: Alpha Medi Assist medical billing guide`} width={1200} height={630} fetchPriority="high" decoding="async" />
+            </picture>
             <div className="bp-lead">
               {post.intro.map((paragraph, index) => (
                 <p key={`intro-${index}`}>{renderInline(paragraph)}</p>

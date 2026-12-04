@@ -37,6 +37,7 @@ const DenialCodePage: React.FC = () => {
       <PageTitle
         title={d.seoTitle}
         description={d.seoDescription}
+        image={`/images/covers/denial-codes/${d.slug}.jpg`}
         article={{
           headline: `${d.code} Denial Code: ${d.name}`,
           datePublished: UPDATED,
@@ -68,6 +69,10 @@ const DenialCodePage: React.FC = () => {
 
         <div className="container bp-layout">
           <article className="bp-article">
+            <picture className="bp-cover">
+              <source type="image/webp" srcSet={`/images/covers/denial-codes/${d.slug}.webp`} />
+              <img src={`/images/covers/denial-codes/${d.slug}.jpg`} alt={`${d.code} denial code: ${d.name}. Meaning and how to fix it`} width={1200} height={630} loading="lazy" decoding="async" />
+            </picture>
             <section className="bp-section">
               <h2>What {d.code} means</h2>
               <blockquote className="dc-official">
@@ -138,6 +143,12 @@ const DenialCodePage: React.FC = () => {
                   ))}
                   . See how our <Link to="/denial-management-services">denial management service</Link> works these denials end to end.
                   {extra.guide && (<> For payer rules and timelines, read our guide to <Link to={extra.guide.path}>{extra.guide.label}</Link>.</>)}
+                </p>
+                <p>
+                  Most {d.code} denials are prevented before the claim goes out: certified coders in our{' '}
+                  <Link to="/medical-coding-services">medical coding services</Link> check codes and modifiers, our{' '}
+                  <Link to="/medical-billing-services">outsourced medical billing</Link> team scrubs every claim against payer rules, and our{' '}
+                  <Link to="/revenue-cycle-management-services">revenue cycle management</Link> service fixes the front-end causes, such as eligibility and authorization.
                 </p>
               </section>
             )}

@@ -94,3 +94,7 @@
 /* Contextual service link after the article introduction */
 .bp-service-callout { margin: 0 0 1.5rem; padding: 0.9rem 1.1rem; border-left: 4px solid #2563eb; background: #f1f6ff; border-radius: 0 10px 10px 0; color: #1e293b; line-height: 1.6; }
 .bp-service-callout a { color: #1d4ed8; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+
+/* Featured cover image at the top of articles and denial code guides */
+.bp-cover { display: block; margin: 0 0 1.75rem; }
+.bp-cover img { width: 100%; height: auto; border-radius: 16px; display: block; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12); }
