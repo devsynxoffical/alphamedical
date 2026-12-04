@@ -4,6 +4,7 @@ import { AlertTriangle, ClipboardCheck, ArrowRight, Landmark, FileWarning } from
 import { specialtyInsights } from '../data/specialtyInsights'
 import { denialCodes, DENIAL_HUB_PATH } from '../data/denialCodes'
 import { renderInline } from '../utils/inlineLinks'
+import { specialtyMedia } from '../data/specialtyMedia'
 import '../styles/landing.css'
 
 // Keyword anchors back to the core service pages. The variant is picked per
@@ -31,7 +32,29 @@ const SpecialtyInsights: React.FC<{ id: string; name: string }> = ({ id, name })
       <div className="container si-inner">
         <p className="lp-eyebrow">Billing guide</p>
         <h2 id={`si-${id}`}>{name} billing at a glance</h2>
-        <p className="si-intro">{data.intro}</p>
+        {specialtyMedia[id] ? (
+          <div className="si-lead">
+            <p className="si-intro">{data.intro}</p>
+            <img src={specialtyMedia[id].photo} alt={specialtyMedia[id].photoAlt} width={720} height={480} loading="lazy" decoding="async" className="si-photo" />
+          </div>
+        ) : (
+          <p className="si-intro">{data.intro}</p>
+        )}
+        {specialtyMedia[id] && data.denialCodes && (
+          <figure className="si-figure">
+            <picture>
+              <source media="(max-width: 640px)" srcSet={`/images/infographics/specialty/${id}-denials-mobile.svg`} />
+              <img
+                src={`/images/infographics/specialty/${id}-denials.svg`}
+                alt={`${name} billing: ${data.denialCodes.length} denial codes to prevent (${data.denialCodes.map((c) => c.toUpperCase()).join(', ')}) and how to stop each one`}
+                width={1200}
+                height={specialtyMedia[id].infographicHeight}
+                loading="lazy"
+                decoding="async"
+              />
+            </picture>
+          </figure>
+        )}
 
         <div className="si-grid">
           <div className="si-card si-card-wide">

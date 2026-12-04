@@ -203,3 +203,11 @@
 /* Contextual links from specialty guides to core services */
 .si-services { margin: 1.5rem 0 0; padding: 1.1rem 1.3rem; border-radius: 14px; background: #eff6ff; border: 1px solid #bfdbfe; color: #1e293b; line-height: 1.65; }
 .si-services a { color: #1d4ed8; font-weight: 600; }
+
+/* Specialty billing guide: photo beside the intro, denials infographic below */
+.si-lead { display: grid; grid-template-columns: 1.4fr 1fr; gap: 2rem; align-items: center; margin-bottom: 1.75rem; }
+.si-lead .si-intro { margin: 0; }
+.si-photo { width: 100%; height: auto; border-radius: 16px; box-shadow: 0 10px 28px rgba(15, 23, 42, 0.12); display: block; }
+.si-figure { margin: 0 0 2rem; }
+.si-figure img { width: 100%; height: auto; border-radius: 16px; display: block; }
+@media (max-width: 900px) { .si-lead { grid-template-columns: 1fr; } }

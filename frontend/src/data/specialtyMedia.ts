@@ -1,0 +1,23 @@
+// Photo and "denials to prevent" infographic per specialty page, shown in the
+// billing guide (src/components/SpecialtyInsights.tsx). Infographics are built
+// from denialCodes in specialtyInsights.ts and live in
+// public/images/infographics/specialty/<id>-denials(-mobile).svg.
+// Specialties are added in batches; a specialty without an entry shows neither.
+import radiology from '../Images/specialty/radiology.webp'
+import gastroenterology from '../Images/specialty/gastroenterology.webp'
+import painManagement from '../Images/specialty/pain-management.webp'
+import rheumatology from '../Images/specialty/rheumatology.webp'
+
+export interface SpecialtyMedia {
+  photo: string
+  photoAlt: string
+  /** Height of the desktop infographic (all are 1200 wide). */
+  infographicHeight: number
+}
+
+export const specialtyMedia: Record<string, SpecialtyMedia> = {
+  radiology: { photo: radiology, photoAlt: 'Radiology technologist reviewing an X-ray film for radiology billing and coding', infographicHeight: 406 },
+  gastroenterology: { photo: gastroenterology, photoAlt: 'Gastroenterologist explaining a stomach model, supported by gastroenterology billing', infographicHeight: 406 },
+  'pain-management': { photo: painManagement, photoAlt: 'Illustration of joint and back pain treated by pain management practices', infographicHeight: 406 },
+  rheumatology: { photo: rheumatology, photoAlt: 'Rheumatologist examining a patient hand for arthritis, supported by rheumatology billing', infographicHeight: 406 },
+}
