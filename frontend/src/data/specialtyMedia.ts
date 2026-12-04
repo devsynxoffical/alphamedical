@@ -16,6 +16,15 @@ import mentalHealth from '../Images/specialty/mental-health-counseling.webp'
 import urology from '../Images/specialty/urology.webp'
 import anesthesiology from '../Images/specialty/anesthesiology.webp'
 import internalMedicine from '../Images/specialty/internal-medicine.webp'
+import plasticSurgery from '../Images/specialty/plastic-surgery.webp'
+import pediatrics from '../Images/specialty/pediatrics.webp'
+import allergy from '../Images/specialty/allergy-immunology.webp'
+import generalSurgery from '../Images/specialty/general-surgery.webp'
+import hemOnc from '../Images/specialty/hematology-oncology.webp'
+import nursePractitioner from '../Images/specialty/nurse-practitioner.webp'
+import emergencyMedicine from '../Images/specialty/emergency-medicine.webp'
+import reproEndo from '../Images/specialty/reproductive-endocrinology.webp'
+import obgyn from '../Images/specialty/gynecology-obstetrics.webp'
 
 export interface SpecialtyMedia {
   photo: string
@@ -37,5 +46,14 @@ export const specialtyMedia: Record<string, SpecialtyMedia> = {
   urology: { photo: urology, photoAlt: 'Urologist holding a kidney model, supported by urology medical billing', infographicHeight: 406 },
   anesthesiology: { photo: anesthesiology, photoAlt: 'Anesthesia provider preparing a syringe, supported by anesthesia billing and coding', infographicHeight: 406 },
   'internal-medicine': { photo: internalMedicine, photoAlt: 'Internal medicine physician with anatomical organ models, supported by internal medicine billing', infographicHeight: 406 },
+  'plastic-surgery': { photo: plasticSurgery, photoAlt: 'Surgical team examining a patient before rhinoplasty, supported by plastic surgery billing', infographicHeight: 406 },
+  'pediatrics': { photo: pediatrics, photoAlt: 'Pediatrician holding a toddler during a consultation, supported by pediatrics billing', infographicHeight: 406 },
+  'allergy-immunology': { photo: allergy, photoAlt: 'Clinician examining a skin reaction on a patient arm, supported by allergy and immunology billing', infographicHeight: 406 },
+  'general-surgery': { photo: generalSurgery, photoAlt: 'Surgeons passing surgical instruments in the operating room, supported by general surgery billing', infographicHeight: 406 },
+  'hematology-oncology': { photo: hemOnc, photoAlt: 'Clinician labeling blood samples for testing, supported by hematology and oncology billing', infographicHeight: 406 },
+  'nurse-practitioner': { photo: nursePractitioner, photoAlt: 'Nurse practitioner entering a visit into the computer, supported by nurse practitioner billing', infographicHeight: 406 },
+  'emergency-medicine': { photo: emergencyMedicine, photoAlt: 'Emergency physician with a stethoscope, supported by emergency medicine billing', infographicHeight: 406 },
+  'reproductive-endocrinology': { photo: reproEndo, photoAlt: 'Two clinicians reviewing patient information on a laptop, supported by reproductive endocrinology billing', infographicHeight: 406 },
+  'gynecology-obstetrics': { photo: obgyn, photoAlt: 'OB/GYN clinician at a clinic desk, supported by OB/GYN medical billing', infographicHeight: 406 },
   rheumatology: { photo: rheumatology, photoAlt: 'Rheumatologist examining a patient hand for arthritis, supported by rheumatology billing', infographicHeight: 406 },
 }
