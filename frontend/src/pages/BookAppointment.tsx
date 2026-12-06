@@ -113,6 +113,7 @@ const BookAppointment: React.FC = () => {
             <div className="booking-title">
               <h1>Consultation Phone Call</h1>
               <p>30 minutes</p>
+              <p className="booking-intro">A free, no-obligation phone call with an Alpha Medi Assist medical billing specialist. We go through your current billing, denials, A/R, coding or credentialing questions, and if outsourcing is a fit, you get clear next steps and a fixed quote. Pick a date and time below.</p>
             </div>
             <div className="timezone-display">
               {isEditingTimezone ? (

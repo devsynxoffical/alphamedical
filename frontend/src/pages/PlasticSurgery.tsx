@@ -48,7 +48,7 @@ const PlasticSurgery: React.FC = () => {
 
                                     <div className="testimonial-badge">
                                         <div className="doctor-image">
-                                            <img loading="lazy" decoding="async" src={drJoe} alt="Dr. Joe" />
+                                            <img loading="lazy" decoding="async" width="474" height="474" src={drJoe} alt="Dr. Joe" />
                                         </div>
                                         <div className="rating">
                                             <Star size={20} fill="#ffc107" color="#ffc107" />
@@ -138,43 +138,43 @@ const PlasticSurgery: React.FC = () => {
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Certified billing specialists experienced in plastic surgery medical billing services</h4>
+                                    <h3>Certified billing specialists experienced in plastic surgery medical billing services</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Activity size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Deep expertise in cosmetic and reconstructive procedure billing</h4>
+                                    <h3>Deep expertise in cosmetic and reconstructive procedure billing</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Settings size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Comprehensive plastic surgery billing services covering coding, claims, and RCM</h4>
+                                    <h3>Comprehensive plastic surgery billing services covering coding, claims, and RCM</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Shield size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>HIPAA-compliant workflows to safeguard sensitive patient data</h4>
+                                    <h3>HIPAA-compliant workflows to safeguard sensitive patient data</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><TrendingUp size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Faster reimbursements with reduced claim denials</h4>
+                                    <h3>Faster reimbursements with reduced claim denials</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><FileText size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Scalable solutions for solo surgeons, med spas, and multi-location clinics</h4>
+                                    <h3>Scalable solutions for solo surgeons, med spas, and multi-location clinics</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Transparent reporting with dedicated account support</h4>
+                                    <h3>Transparent reporting with dedicated account support</h3>
                                 </div>
                             </div>
                         </div>

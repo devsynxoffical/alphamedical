@@ -48,7 +48,7 @@ const NursePractitioner: React.FC = () => {
 
                                     <div className="testimonial-badge">
                                         <div className="doctor-image">
-                                            <img loading="lazy" decoding="async" src={drJoe} alt="Sarah Mitchell, NP" />
+                                            <img loading="lazy" decoding="async" width="474" height="474" src={drJoe} alt="Sarah Mitchell, NP" />
                                         </div>
                                         <div className="rating">
                                             <Star size={20} fill="#ffc107" color="#ffc107" />
@@ -138,43 +138,43 @@ const NursePractitioner: React.FC = () => {
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Experienced specialists in nurse practitioner billing regulations</h4>
+                                    <h3>Experienced specialists in nurse practitioner billing regulations</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Activity size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Expertise in medical billing and coding for nurse practitioners</h4>
+                                    <h3>Expertise in medical billing and coding for nurse practitioners</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><TrendingUp size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Comprehensive revenue cycle management solutions</h4>
+                                    <h3>Comprehensive revenue cycle management solutions</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Shield size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>HIPAA-compliant processes to protect patient data</h4>
+                                    <h3>HIPAA-compliant processes to protect patient data</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><CheckCircle size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Reduced claim denials and faster reimbursements</h4>
+                                    <h3>Reduced claim denials and faster reimbursements</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Settings size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Scalable services for independent and group NP practices</h4>
+                                    <h3>Scalable services for independent and group NP practices</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Transparent reporting and dedicated account managers</h4>
+                                    <h3>Transparent reporting and dedicated account managers</h3>
                                 </div>
                             </div>
                         </div>

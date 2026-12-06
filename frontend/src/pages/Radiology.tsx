@@ -48,7 +48,7 @@ const Radiology: React.FC = () => {
 
                                     <div className="testimonial-badge">
                                         <div className="doctor-image">
-                                            <img loading="lazy" decoding="async" src={drJoe} alt="Dr. Samuel" />
+                                            <img loading="lazy" decoding="async" width="474" height="474" src={drJoe} alt="Dr. Samuel" />
                                         </div>
                                         <div className="rating">
                                             <Star size={20} fill="#ffc107" color="#ffc107" />
@@ -139,43 +139,43 @@ const Radiology: React.FC = () => {
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Certified specialists experienced in radiology billing and payer guidelines</h4>
+                                    <h3>Certified specialists experienced in radiology billing and payer guidelines</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Settings size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>End-to-end radiology revenue cycle management solutions</h4>
+                                    <h3>End-to-end radiology revenue cycle management solutions</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Activity size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Expertise in professional, technical, and global billing components</h4>
+                                    <h3>Expertise in professional, technical, and global billing components</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Shield size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>HIPAA-compliant systems protecting patient and imaging data</h4>
+                                    <h3>HIPAA-compliant systems protecting patient and imaging data</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><TrendingUp size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Faster reimbursements and reduced claim rejections</h4>
+                                    <h3>Faster reimbursements and reduced claim rejections</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Settings size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Scalable services for imaging centers of all sizes</h4>
+                                    <h3>Scalable services for imaging centers of all sizes</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Transparent reporting and dedicated account management</h4>
+                                    <h3>Transparent reporting and dedicated account management</h3>
                                 </div>
                             </div>
                         </div>

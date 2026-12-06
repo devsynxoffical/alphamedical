@@ -48,7 +48,7 @@ const HematologyOncology: React.FC = () => {
 
                                     <div className="testimonial-badge">
                                         <div className="doctor-image">
-                                            <img loading="lazy" decoding="async" src={drWilliam} alt="Dr. William" />
+                                            <img loading="lazy" decoding="async" width="474" height="474" src={drWilliam} alt="Dr. William" />
                                         </div>
                                         <div className="rating">
                                             <Star size={20} fill="#ffc107" color="#ffc107" />
@@ -138,37 +138,37 @@ const HematologyOncology: React.FC = () => {
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Experienced specialists trained in hematology oncology coding billing and oncology billing standards</h4>
+                                    <h3>Experienced specialists trained in hematology oncology coding billing and oncology billing standards</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Settings size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Comprehensive oncology revenue cycle management solutions covering claims, coding, and reporting</h4>
+                                    <h3>Comprehensive oncology revenue cycle management solutions covering claims, coding, and reporting</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Shield size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>HIPAA-compliant workflows to safeguard sensitive patient data</h4>
+                                    <h3>HIPAA-compliant workflows to safeguard sensitive patient data</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><TrendingUp size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Faster reimbursements and reduced claim denials</h4>
+                                    <h3>Faster reimbursements and reduced claim denials</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Activity size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Scalable services for solo practitioners and large multi-provider hematology/oncology clinics</h4>
+                                    <h3>Scalable services for solo practitioners and large multi-provider hematology/oncology clinics</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><FileText size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Transparent reporting and dedicated support for better financial insights</h4>
+                                    <h3>Transparent reporting and dedicated support for better financial insights</h3>
                                 </div>
                             </div>
                         </div>

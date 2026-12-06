@@ -48,7 +48,7 @@ const EmergencyMedicine: React.FC = () => {
 
                                     <div className="testimonial-badge">
                                         <div className="doctor-image">
-                                            <img loading="lazy" decoding="async" src={drMichal} alt="Dr. Michal" />
+                                            <img loading="lazy" decoding="async" width="474" height="474" src={drMichal} alt="Dr. Michal" />
                                         </div>
                                         <div className="rating">
                                             <Star size={20} fill="#ffc107" color="#ffc107" />
@@ -132,37 +132,37 @@ const EmergencyMedicine: React.FC = () => {
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Certified specialists experienced in emergency medicine coding and documentation</h4>
+                                    <h3>Certified specialists experienced in emergency medicine coding and documentation</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Settings size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Comprehensive emergency medicine revenue cycle management solutions</h4>
+                                    <h3>Comprehensive emergency medicine revenue cycle management solutions</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Shield size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>HIPAA-compliant workflows protecting sensitive patient data</h4>
+                                    <h3>HIPAA-compliant workflows protecting sensitive patient data</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><TrendingUp size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Faster reimbursements with reduced claim denials</h4>
+                                    <h3>Faster reimbursements with reduced claim denials</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Activity size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Scalable services for single-site and multi-facility emergency departments</h4>
+                                    <h3>Scalable services for single-site and multi-facility emergency departments</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><FileText size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Dedicated support and clear performance reporting</h4>
+                                    <h3>Dedicated support and clear performance reporting</h3>
                                 </div>
                             </div>
                         </div>

@@ -48,7 +48,7 @@ const Anesthesiology: React.FC = () => {
 
                                     <div className="testimonial-badge">
                                         <div className="doctor-image">
-                                            <img loading="lazy" decoding="async" src={drEmma} alt="Dr. Emma Jenn" />
+                                            <img loading="lazy" decoding="async" width="474" height="474" src={drEmma} alt="Dr. Emma Jenn" />
                                         </div>
                                         <div className="rating">
                                             <Star size={20} fill="#ffc107" color="#ffc107" />
@@ -132,37 +132,37 @@ const Anesthesiology: React.FC = () => {
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Specialists trained in anesthesia billing and compliance</h4>
+                                    <h3>Specialists trained in anesthesia billing and compliance</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Settings size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Comprehensive anesthesiology revenue cycle management support</h4>
+                                    <h3>Comprehensive anesthesiology revenue cycle management support</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Shield size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>HIPAA-compliant systems protecting patient and provider data</h4>
+                                    <h3>HIPAA-compliant systems protecting patient and provider data</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><TrendingUp size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Faster reimbursements with reduced denials</h4>
+                                    <h3>Faster reimbursements with reduced denials</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Activity size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Scalable support for solo anesthesiologists and anesthesia groups</h4>
+                                    <h3>Scalable support for solo anesthesiologists and anesthesia groups</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><FileText size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Transparent reporting and dedicated account management</h4>
+                                    <h3>Transparent reporting and dedicated account management</h3>
                                 </div>
                             </div>
                         </div>

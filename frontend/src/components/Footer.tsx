@@ -13,7 +13,7 @@ const Footer: React.FC = () => {
         <div className="footer-content">
           <div className="footer-section">
             <Link to="/" className="footer-logo">
-              <img loading="lazy" decoding="async" src={logo} alt="Alpha Medi Assist" className="footer-logo-img" />
+              <img loading="lazy" decoding="async" src={logo} alt="Alpha Medi Assist" className="footer-logo-img" width="480" height="171" />
             </Link>
             <p className="footer-mission">
               Alpha Medi Assist empowers healthcare providers with innovative billing solutions
@@ -115,11 +115,15 @@ const Footer: React.FC = () => {
           <div className="footer-badges">
             <img loading="lazy" decoding="async"
               src={hipaaIcon}
+              width="768"
+              height="296"
               alt="HIPAA Compliant"
               className="footer-badge-image"
             />
             <img loading="lazy" decoding="async"
               src={accreditedIcon}
+              width="712"
+              height="270"
               alt="BBB Accredited"
               className="footer-badge-image"
             />

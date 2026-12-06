@@ -48,7 +48,7 @@ const ReproductiveEndocrinology: React.FC = () => {
 
                                     <div className="testimonial-badge">
                                         <div className="doctor-image">
-                                            <img loading="lazy" decoding="async" src={drJoe} alt="Dr. Amanda Lewis" />
+                                            <img loading="lazy" decoding="async" width="474" height="474" src={drJoe} alt="Dr. Amanda Lewis" />
                                         </div>
                                         <div className="rating">
                                             <Star size={20} fill="#ffc107" color="#ffc107" />
@@ -138,43 +138,43 @@ const ReproductiveEndocrinology: React.FC = () => {
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Certified billing specialists trained in endocrinology billing services</h4>
+                                    <h3>Certified billing specialists trained in endocrinology billing services</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Activity size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Deep experience in fertility clinic billing and insurance protocols</h4>
+                                    <h3>Deep experience in fertility clinic billing and insurance protocols</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><TrendingUp size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>End-to-end revenue cycle management for reproductive endocrinology</h4>
+                                    <h3>End-to-end revenue cycle management for reproductive endocrinology</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Shield size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>HIPAA-compliant processes to safeguard sensitive patient data</h4>
+                                    <h3>HIPAA-compliant processes to safeguard sensitive patient data</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><CheckCircle size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Reduced claim denials and faster reimbursements</h4>
+                                    <h3>Reduced claim denials and faster reimbursements</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Settings size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Scalable services for growing fertility practices</h4>
+                                    <h3>Scalable services for growing fertility practices</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Transparent reporting with dedicated account support</h4>
+                                    <h3>Transparent reporting with dedicated account support</h3>
                                 </div>
                             </div>
                         </div>

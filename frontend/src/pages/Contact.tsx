@@ -80,7 +80,7 @@ const Contact: React.FC = () => {
                 or want to discuss how Alpha Medi Assist can support your practice, we’re ready to connect.
               </p>
               <Link to="/about-us" className="btn btn-primary split-btn">
-                Learn More <ArrowRight size={18} />
+                About Alpha Medi Assist <ArrowRight size={18} />
               </Link>
             </div>
             <div className="contact-hero-right">

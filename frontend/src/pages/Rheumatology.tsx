@@ -48,7 +48,7 @@ const Rheumatology: React.FC = () => {
 
                                     <div className="testimonial-badge">
                                         <div className="doctor-image">
-                                            <img loading="lazy" decoding="async" src={drJoe} alt="Dr. Sophia Reynolds" />
+                                            <img loading="lazy" decoding="async" width="474" height="474" src={drJoe} alt="Dr. Sophia Reynolds" />
                                         </div>
                                         <div className="rating">
                                             <Star size={20} fill="#ffc107" color="#ffc107" />
@@ -139,43 +139,43 @@ const Rheumatology: React.FC = () => {
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Certified billing specialists trained in rheumatology billing and coding</h4>
+                                    <h3>Certified billing specialists trained in rheumatology billing and coding</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Activity size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Deep expertise in rheumatology coding for chronic and complex conditions</h4>
+                                    <h3>Deep expertise in rheumatology coding for chronic and complex conditions</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><TrendingUp size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Complete rheumatology RCM solutions covering the full revenue cycle</h4>
+                                    <h3>Complete rheumatology RCM solutions covering the full revenue cycle</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Shield size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>HIPAA-compliant workflows to protect sensitive patient data</h4>
+                                    <h3>HIPAA-compliant workflows to protect sensitive patient data</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><CheckCircle size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Faster reimbursements and reduced claim denials</h4>
+                                    <h3>Faster reimbursements and reduced claim denials</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Settings size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Scalable services for solo rheumatologists and large clinics</h4>
+                                    <h3>Scalable services for solo rheumatologists and large clinics</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Transparent reporting with dedicated account management</h4>
+                                    <h3>Transparent reporting with dedicated account management</h3>
                                 </div>
                             </div>
                         </div>

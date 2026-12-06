@@ -16,7 +16,7 @@ const GROUPS: { title: string; kinds: RouteKind[]; filter?: (path: string) => bo
 /** HTML sitemap: every indexable page, grouped, generated from the route registry. */
 const HtmlSitemap: React.FC = () => (
   <>
-    <PageTitle title="Sitemap | Alpha Medi Assist" description="All pages on Alpha Medi Assist: medical billing services, locations, specialty billing, denial code guides, articles and company pages." />
+    <PageTitle title="Sitemap: All Pages | Alpha Medi Assist" description="All pages on Alpha Medi Assist: medical billing services, locations, specialty billing, denial code guides, articles and company pages." />
     <div className="lp">
       <section className="lp-hero" style={{ paddingBottom: '2rem' }}>
         <div className="container">
@@ -25,7 +25,7 @@ const HtmlSitemap: React.FC = () => (
             <span aria-current="page">Sitemap</span>
           </nav>
           <h1>Sitemap</h1>
-          <p className="lp-answer">Every page on the site, grouped by topic.</p>
+          <p className="lp-answer">All pages on the Alpha Medi Assist site, grouped by topic.</p>
         </div>
       </section>
       <div className="container lp-body">

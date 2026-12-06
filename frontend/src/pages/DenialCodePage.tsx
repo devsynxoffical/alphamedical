@@ -71,7 +71,7 @@ const DenialCodePage: React.FC = () => {
           <article className="bp-article">
             <picture className="bp-cover">
               <source type="image/webp" srcSet={`/images/covers/denial-codes/${d.slug}.webp`} />
-              <img src={`/images/covers/denial-codes/${d.slug}.jpg`} alt={`${d.code} denial code: ${d.name}. Meaning and how to fix it`} width={1200} height={630} loading="lazy" decoding="async" />
+              <img src={`/images/covers/denial-codes/${d.slug}.jpg`} alt={`${d.code} denial code: ${d.name}. Meaning and how to fix it`} width={1200} height={630} fetchPriority="high" decoding="async" />
             </picture>
             <section className="bp-section">
               <h2>What {d.code} means</h2>

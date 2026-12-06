@@ -493,7 +493,7 @@ const Home: React.FC = () => {
               </div>
               <div className="specialty-card">
                 <div className="specialty-icon">
-                  <img loading="lazy" decoding="async" src={generalSurgeryGif} alt="General Surgery" style={{ width: '60px', height: '60px', objectFit: 'cover', borderRadius: '50%' }} />
+                  <img loading="lazy" decoding="async" width="120" height="120" src={generalSurgeryGif} alt="General Surgery" style={{ width: '60px', height: '60px', objectFit: 'cover', borderRadius: '50%' }} />
                 </div>
                 <h3>General Surgery</h3>
                 <p>Precise coding for surgical procedures, including minimally invasive surgeries, laparoscopic procedures, and complex inpatient surgeries. We reduce claim errors and improve reimbursement rates for surgical practices.</p>

@@ -64,7 +64,7 @@ const Header: React.FC = () => {
       <div className="container">
         <div className="header-content">
           <Link to="/" className="logo">
-            <img src={logo} alt="Alpha Medi Assist" className="logo-img" />
+            <img src={logo} alt="Alpha Medi Assist" className="logo-img" width="480" height="171" />
           </Link>
 
           <nav className={`nav ${isMenuOpen ? 'nav-open' : ''}`}>

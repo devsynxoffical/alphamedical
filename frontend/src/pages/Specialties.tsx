@@ -59,7 +59,7 @@ const SpecialtyCard = memo(({ specialty, getSpecialtyIcon, getSpecialtyImage, pr
       <p className="specialty-description">{specialty.heroDescription}</p>
 
       <Link to={`/specialties/${specialty.id}`} className="btn btn-primary specialty-btn">
-        Learn More <ArrowRight size={16} />
+        {specialty.name} billing <ArrowRight size={16} />
       </Link>
     </div>
   </div>

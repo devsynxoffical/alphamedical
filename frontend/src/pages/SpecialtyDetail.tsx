@@ -35,7 +35,7 @@ const SpecialtyDetail: React.FC = () => {
                 
                 <div className="testimonial-badge">
                   <div className="doctor-image">
-                    <img loading="lazy" decoding="async" src={drLissaJenn} alt="Dr. Lissa Jenn" />
+                    <img loading="lazy" decoding="async" width="474" height="474" src={drLissaJenn} alt="Dr. Lissa Jenn" />
                   </div>
                   <div className="rating">
                     <Star size={20} />

@@ -1005,3 +1005,35 @@ What changed:
 - 5 FAQs.
 
 The ServiceDetail template now supports guideSections.
+
+## 2026-12-06: Claude SEO plugin audit and fixes
+
+The full audit is in the owner report (6 Dec).
+
+**Search Console**
+- Impressions went from 40–90 a day (mid-Nov) to 830–1,025 a day (30 Nov – 4 Dec).
+- 9 clicks in the last 8 days, at an average position of about 30–38.
+
+**Root causes of the low clicks**
+- Most impressions sit on pages 3–5.
+- Commercial queries rank at 40–80.
+- Low domain authority: the RCM and denial management pages are still "Discovered, not indexed" and credentialing is "unknown to Google". Brand searches are near zero.
+- Hack history.
+- The traffic is informational, not buyers.
+
+**Plugin page checks before the fixes (95 pages):** no high-severity issues; content quality 94–95.
+
+**Fixes (verified with zero visual change: computed heading styles and rendered image sizes compared against the previous build)**
+
+| Issue | Before | After |
+|---|---|---|
+| Images missing width/height (logo, footer badges, specialty photos) | 95 pages | 4 |
+| Denial guide cover image | lazy-loaded | fetchpriority high (first-image-lazy 54 → 31; the rest are below-fold specialty photos) |
+| Heading skips (service template cards and FAQ, testimonial names, 140 specialty "why choose" headings now H3) | 33 pages | 5 |
+| Generic "Learn More" anchors (now descriptive) | 9 pages | 0 |
+
+- /book-appointment: added a prerendered intro paragraph.
+- /sitemap: title and intro mention the brand.
+- Credentialing page enhancement merged onto main (with the other contributor's hero, infographic and timeline FAQ).
+
+**Flagged for the owner, not changed:** one stock photo appears on 22 specialty pages labelled with about 20 different doctor names (Dr. Samuel, Dr. Joe, Dr. Lissa Jenn and others). This is a trust and E-E-A-T risk; it needs real photos and names, or the names removed.

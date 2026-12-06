@@ -48,7 +48,7 @@ const Cardiology: React.FC = () => {
 
                                     <div className="testimonial-badge">
                                         <div className="doctor-image">
-                                            <img loading="lazy" decoding="async" src={drAdam} alt="Dr. Adam" />
+                                            <img loading="lazy" decoding="async" width="474" height="474" src={drAdam} alt="Dr. Adam" />
                                         </div>
                                         <div className="rating">
                                             <Star size={20} fill="#ffc107" color="#ffc107" />
@@ -132,37 +132,37 @@ const Cardiology: React.FC = () => {
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Certified specialists trained in cardiology billing and compliance</h4>
+                                    <h3>Certified specialists trained in cardiology billing and compliance</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Settings size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>End-to-end cardiology billing solutions covering coding, claims, and reporting</h4>
+                                    <h3>End-to-end cardiology billing solutions covering coding, claims, and reporting</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Shield size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>HIPAA-compliant systems protecting sensitive patient data</h4>
+                                    <h3>HIPAA-compliant systems protecting sensitive patient data</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><TrendingUp size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Faster reimbursements with reduced denials and underpayments</h4>
+                                    <h3>Faster reimbursements with reduced denials and underpayments</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Activity size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Scalable services for solo cardiologists and large cardiology groups</h4>
+                                    <h3>Scalable services for solo cardiologists and large cardiology groups</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><FileText size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Transparent reporting with dedicated account support</h4>
+                                    <h3>Transparent reporting with dedicated account support</h3>
                                 </div>
                             </div>
                         </div>

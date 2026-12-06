@@ -48,7 +48,7 @@ const OBGYN: React.FC = () => {
 
                                     <div className="testimonial-badge">
                                         <div className="doctor-image">
-                                            <img loading="lazy" decoding="async" src={drEmily} alt="Dr. Emily" />
+                                            <img loading="lazy" decoding="async" width="474" height="474" src={drEmily} alt="Dr. Emily" />
                                         </div>
                                         <div className="rating">
                                             <Star size={20} fill="#ffc107" color="#ffc107" />
@@ -138,37 +138,37 @@ const OBGYN: React.FC = () => {
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Skilled specialists trained in OB/GYN billing services and coding standards</h4>
+                                    <h3>Skilled specialists trained in OB/GYN billing services and coding standards</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Settings size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Comprehensive OB‑GYN revenue cycle management solutions, covering claims, coding, and reporting</h4>
+                                    <h3>Comprehensive OB‑GYN revenue cycle management solutions, covering claims, coding, and reporting</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Shield size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>HIPAA-compliant workflows to protect sensitive patient information</h4>
+                                    <h3>HIPAA-compliant workflows to protect sensitive patient information</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><TrendingUp size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Faster reimbursements and reduced claim denials</h4>
+                                    <h3>Faster reimbursements and reduced claim denials</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Activity size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Scalable services for solo practitioners, multi-provider clinics, and hospital-affiliated OB-GYN offices</h4>
+                                    <h3>Scalable services for solo practitioners, multi-provider clinics, and hospital-affiliated OB-GYN offices</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><FileText size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Transparent reporting and dedicated support to guide financial decisions</h4>
+                                    <h3>Transparent reporting and dedicated support to guide financial decisions</h3>
                                 </div>
                             </div>
                         </div>

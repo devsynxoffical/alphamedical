@@ -48,7 +48,7 @@ const Psychiatry: React.FC = () => {
 
                                     <div className="testimonial-badge">
                                         <div className="doctor-image">
-                                            <img loading="lazy" decoding="async" src={drLissa} alt="Dr. Lissa Jenn" />
+                                            <img loading="lazy" decoding="async" width="474" height="474" src={drLissa} alt="Dr. Lissa Jenn" />
                                         </div>
                                         <div className="rating">
                                             <Star size={20} fill="#ffc107" color="#ffc107" />
@@ -138,43 +138,43 @@ const Psychiatry: React.FC = () => {
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Certified specialists experienced in psychiatric medical billing</h4>
+                                    <h3>Certified specialists experienced in psychiatric medical billing</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Activity size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>In-depth expertise in mental health billing and payer regulations</h4>
+                                    <h3>In-depth expertise in mental health billing and payer regulations</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Settings size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>End-to-end psychiatry billing services covering claims, coding, and RCM</h4>
+                                    <h3>End-to-end psychiatry billing services covering claims, coding, and RCM</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Shield size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>HIPAA-compliant processes protecting sensitive patient data</h4>
+                                    <h3>HIPAA-compliant processes protecting sensitive patient data</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><TrendingUp size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Faster reimbursements with fewer claim denials</h4>
+                                    <h3>Faster reimbursements with fewer claim denials</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><FileText size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Scalable solutions for solo psychiatrists and large behavioral health groups</h4>
+                                    <h3>Scalable solutions for solo psychiatrists and large behavioral health groups</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Transparent reporting and dedicated account management</h4>
+                                    <h3>Transparent reporting and dedicated account management</h3>
                                 </div>
                             </div>
                         </div>

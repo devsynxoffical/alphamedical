@@ -11783,3 +11783,10 @@ header.header.scrolled,
 @media (max-width: 768px) {
   .service-hero-photo { flex: none; max-width: 100%; width: 100%; }
 }
+
+/* Service template card titles are h3 (correct heading order); keep the former h4 look. */
+.feature-card-enhanced h3 { font-size: 1.3rem !important; margin-bottom: 0 !important; line-height: 1.3 !important; }
+.step-details h3 { font-size: 1.3rem; font-weight: 600; color: #1A1A1A; margin-bottom: 0.5rem; }
+.service-faqs h3[data-faq-q] { font-size: 1.5rem; }
+.booking-intro { max-width: 640px; margin: 0.5rem auto 0; line-height: 1.6; font-size: 0.95rem; opacity: 0.9; }
+.why-choose-content h3 { font-size: 1.2rem; font-weight: 600; color: #1A1A1A; margin-bottom: 0.5rem; line-height: 1.2; }

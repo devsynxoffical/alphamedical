@@ -48,7 +48,7 @@ const PainManagement: React.FC = () => {
 
                                     <div className="testimonial-badge">
                                         <div className="doctor-image">
-                                            <img loading="lazy" decoding="async" src={drLissa} alt="Dr. Lissa" />
+                                            <img loading="lazy" decoding="async" width="474" height="474" src={drLissa} alt="Dr. Lissa" />
                                         </div>
                                         <div className="rating">
                                             <Star size={20} fill="#ffc107" color="#ffc107" />
@@ -136,37 +136,37 @@ const PainManagement: React.FC = () => {
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Experienced specialists trained in pain management billing and coding</h4>
+                                    <h3>Experienced specialists trained in pain management billing and coding</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Settings size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Comprehensive revenue cycle solutions tailored to pain practices</h4>
+                                    <h3>Comprehensive revenue cycle solutions tailored to pain practices</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Shield size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Strict HIPAA-compliant processes to safeguard patient data</h4>
+                                    <h3>Strict HIPAA-compliant processes to safeguard patient data</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><TrendingUp size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Faster reimbursements with reduced denials and rework</h4>
+                                    <h3>Faster reimbursements with reduced denials and rework</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Activity size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Scalable services for growing pain management clinics</h4>
+                                    <h3>Scalable services for growing pain management clinics</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><FileText size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Transparent reporting with dedicated account support</h4>
+                                    <h3>Transparent reporting with dedicated account support</h3>
                                 </div>
                             </div>
                         </div>

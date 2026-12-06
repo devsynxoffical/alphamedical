@@ -37,7 +37,7 @@ const InternalMedicine: React.FC = () => {
 
                                     <div className="testimonial-badge">
                                         <div className="doctor-image">
-                                            <img loading="lazy" decoding="async" src={drLissaJenn} alt="Dr. Lissa Jenn" />
+                                            <img loading="lazy" decoding="async" width="474" height="474" src={drLissaJenn} alt="Dr. Lissa Jenn" />
                                         </div>
                                         <div className="rating">
                                             <Star size={20} fill="#ffc107" color="#ffc107" />
@@ -255,37 +255,37 @@ const InternalMedicine: React.FC = () => {
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><CheckCircle size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Experienced billing specialists trained for internal medicine practices</h4>
+                                    <h3>Experienced billing specialists trained for internal medicine practices</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><CheckCircle size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Comprehensive medical billing for internal medicine covering all aspects of RCM</h4>
+                                    <h3>Comprehensive medical billing for internal medicine covering all aspects of RCM</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Shield size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>HIPAA-compliant processes to protect patient data</h4>
+                                    <h3>HIPAA-compliant processes to protect patient data</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><TrendingUp size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Faster reimbursements and reduced claim denials</h4>
+                                    <h3>Faster reimbursements and reduced claim denials</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Scalable solutions for practices of any size</h4>
+                                    <h3>Scalable solutions for practices of any size</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><HeadphonesIcon size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Dedicated 24/7 support and transparent reporting</h4>
+                                    <h3>Dedicated 24/7 support and transparent reporting</h3>
                                 </div>
                             </div>
                         </div>

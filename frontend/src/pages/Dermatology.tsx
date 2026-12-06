@@ -48,7 +48,7 @@ const Dermatology: React.FC = () => {
 
                                     <div className="testimonial-badge">
                                         <div className="doctor-image">
-                                            <img loading="lazy" decoding="async" src={drJohn} alt="Dr. John" />
+                                            <img loading="lazy" decoding="async" width="474" height="474" src={drJohn} alt="Dr. John" />
                                         </div>
                                         <div className="rating">
                                             <Star size={20} fill="#ffc107" color="#ffc107" />
@@ -133,37 +133,37 @@ const Dermatology: React.FC = () => {
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Certified specialists experienced in medical billing for dermatology</h4>
+                                    <h3>Certified specialists experienced in medical billing for dermatology</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Settings size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Comprehensive dermatology billing solutions covering coding, claims, and reporting</h4>
+                                    <h3>Comprehensive dermatology billing solutions covering coding, claims, and reporting</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Shield size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>HIPAA-compliant workflows protecting patient and financial data</h4>
+                                    <h3>HIPAA-compliant workflows protecting patient and financial data</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><TrendingUp size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Faster reimbursements with reduced denials</h4>
+                                    <h3>Faster reimbursements with reduced denials</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Activity size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Scalable support for solo providers and multi-location clinics</h4>
+                                    <h3>Scalable support for solo providers and multi-location clinics</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><FileText size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Dedicated account managers and clear reporting</h4>
+                                    <h3>Dedicated account managers and clear reporting</h3>
                                 </div>
                             </div>
                         </div>

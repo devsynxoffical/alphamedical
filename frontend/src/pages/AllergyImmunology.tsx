@@ -51,7 +51,7 @@ const AllergyImmunology: React.FC = () => {
 
                                     <div className="testimonial-badge">
                                         <div className="doctor-image">
-                                            <img loading="lazy" decoding="async" src={drWilliam} alt="Dr. William" />
+                                            <img loading="lazy" decoding="async" width="1920" height="1280" src={drWilliam} alt="Dr. William" />
                                         </div>
                                         <div className="rating">
                                             <Star size={20} fill="#ffc107" color="#ffc107" />
@@ -132,37 +132,37 @@ const AllergyImmunology: React.FC = () => {
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><CheckCircle size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Experienced specialists trained in allergy and immunology billing</h4>
+                                    <h3>Experienced specialists trained in allergy and immunology billing</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Settings size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Comprehensive allergy medical billing solutions including RCM and reporting</h4>
+                                    <h3>Comprehensive allergy medical billing solutions including RCM and reporting</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Shield size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>HIPAA-compliant processes to protect patient data</h4>
+                                    <h3>HIPAA-compliant processes to protect patient data</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><TrendingUp size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Faster reimbursements and reduced claim denials</h4>
+                                    <h3>Faster reimbursements and reduced claim denials</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Scalable services for solo practitioners and multi-provider clinics</h4>
+                                    <h3>Scalable services for solo practitioners and multi-provider clinics</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><FileText size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Transparent reporting and dedicated support</h4>
+                                    <h3>Transparent reporting and dedicated support</h3>
                                 </div>
                             </div>
                         </div>

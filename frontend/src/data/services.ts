@@ -1106,7 +1106,7 @@ export const services: Service[] = [
           'Identification of SEO errors and broken links',
           'Recommendations for on-page and off-page improvements'
         ],
-        ctaText: 'Learn More'
+        ctaText: 'Get a free consultation'
       },
       {
         title: '2. On-Page SEO Services Healthcare',
@@ -1117,7 +1117,7 @@ export const services: Service[] = [
           'Structured data and schema markup for enhanced search results',
           'Internal linking strategy and URL optimization'
         ],
-        ctaText: 'Learn More'
+        ctaText: 'Get a free consultation'
       },
       {
         title: '3. Local SEO for Healthcare Providers',
@@ -1128,7 +1128,7 @@ export const services: Service[] = [
           'Reviews and reputation management',
           'Geo-targeted keyword strategies'
         ],
-        ctaText: 'Learn More'
+        ctaText: 'Get a free consultation'
       },
       {
         title: '4. Content Creation and Marketing',
@@ -1139,7 +1139,7 @@ export const services: Service[] = [
           'Educational resources and FAQs',
           'Patient-focused content to boost engagement'
         ],
-        ctaText: 'Learn More'
+        ctaText: 'Get a free consultation'
       },
       {
         title: '5. Link Building and Authority Development',
@@ -1149,7 +1149,7 @@ export const services: Service[] = [
           'Guest posting and backlinks from industry sources',
           'Citation management and business listings'
         ],
-        ctaText: 'Learn More'
+        ctaText: 'Get a free consultation'
       },
       {
         title: '6. Performance Tracking and Reporting',
@@ -1159,7 +1159,7 @@ export const services: Service[] = [
           'Patient acquisition and lead generation',
           'Keyword performance and conversion tracking'
         ],
-        ctaText: 'Learn More'
+        ctaText: 'Get a free consultation'
       }
     ],
     processTitle: 'How Our Healthcare SEO Services Work',
@@ -1387,42 +1387,42 @@ export const services: Service[] = [
         items: [
           'We handle initial applications and renewals with all major insurance companies, ensuring that providers are fully authorized to deliver care and receive reimbursements.'
         ],
-        ctaText: 'Learn More'
+        ctaText: 'Get a free consultation'
       },
       {
         title: '2. Medical Insurance Credentialing Services',
         items: [
           'Our team manages communications with insurance carriers, verifies provider eligibility, and ensures timely enrollment to prevent payment delays.'
         ],
-        ctaText: 'Learn More'
+        ctaText: 'Get a free consultation'
       },
       {
         title: '3. Verification of Licenses and Certifications',
         items: [
           'We check and confirm all necessary licenses, certifications, and board approvals to meet state and federal regulations.'
         ],
-        ctaText: 'Learn More'
+        ctaText: 'Get a free consultation'
       },
       {
         title: '4. Ongoing Credentialing Maintenance',
         items: [
           'Credentialing is not a one-time task. We provide continuous monitoring of provider status, license renewals, and insurance requirements to keep your practice compliant.'
         ],
-        ctaText: 'Learn More'
+        ctaText: 'Get a free consultation'
       },
       {
         title: '5. Credentialing Documentation Management',
         items: [
           'We organize and maintain all credentialing documents, applications, and communication records for easy access and audit readiness.'
         ],
-        ctaText: 'Learn More'
+        ctaText: 'Get a free consultation'
       },
       {
         title: '6. Medical Billing Credentialing Services',
         items: [
           'In addition to credentialing, we coordinate with your billing team to ensure claims are submitted accurately and efficiently, integrating credentialing and billing workflows seamlessly.'
         ],
-        ctaText: 'Learn More'
+        ctaText: 'Get a free consultation'
       }
     ],
     processTitle: 'How Our Medical Credentialing Process Works',
