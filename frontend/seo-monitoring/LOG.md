@@ -987,3 +987,21 @@ What changed:
 **Published (calendar day 2)**
 - /blog/what-is-the-icd-10-code-for-insomnia: G47.00/.01/.09 vs F51.01–F51.09, how to choose, the Excludes2 cross-notes (checked via AAPC tabular summaries; the CDC files cannot be reached from the sandbox), DSM-5-TR F51.01, related sleep codes, documentation, denials, and 6 FAQs.
 - The site now has 94 pages.
+
+## Run #25: 2026-11-30 12:40 UTC (evening, landing page)
+
+**Repo:** another contributor pushed 10 commits (deploys #74 to #80, all successful).
+- CLAUDE.md now sets the commit author to ranarehan77736-hash.
+- Committing under that identity was blocked by the session's permission check, so this run's work is saved on branch claude/dazzling-volta-zpa78h and is NOT deployed until the owner confirms the commit identity.
+
+**Search Console:** 29 Nov had 651 impressions (record), 0 clicks. ADHD 140 at #29.2, anxiety 72 at #40.8.
+
+**Enhanced (roadmap #5):** /medical-credentialing-service went from 1,355 to 2,242 words and from 6 to 11 FAQs. Added:
+- an enrollment vs credentialing vs privileging table;
+- 8 enrollment steps;
+- a documents checklist;
+- a maintenance table (CAQH 120 days, Medicare revalidation 5 years or 3 for DMEPOS);
+- denial causes (CARC B7);
+- 5 FAQs.
+
+The ServiceDetail template now supports guideSections.

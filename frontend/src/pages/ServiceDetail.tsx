@@ -14,6 +14,7 @@ import credentialingPhoto from '../Images/lp/credentialing-specialist.webp'
 const HERO_PHOTOS: Record<string, string> = {
   credentialing: credentialingPhoto,
 }
+import '../styles/landing.css'
 
 interface ServiceDetailProps {
   serviceId?: string
@@ -420,6 +421,48 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceId: propServiceId 
                         </div>
                       ))}
                     </div>
+                  </div>
+                </section>
+              )
+
+            case 'guide':
+              return service.guideSections && (
+                <section key="guide" className="service-guide section" style={{ backgroundColor: '#fff' }}>
+                  <div className="container" style={{ maxWidth: '960px' }}>
+                    {service.guideSections.map((g) => (
+                      <div key={g.heading} className="lp-section" style={{ marginBottom: '3rem' }}>
+                        <h2>{g.heading}</h2>
+                        {g.paragraphs?.map((p) => <p key={p}>{p}</p>)}
+                        {g.bullets && (
+                          <ul className="lp-list">
+                            {g.bullets.map((b) => <li key={b}><CheckCircle size={18} aria-hidden="true" /> <span>{b}</span></li>)}
+                          </ul>
+                        )}
+                        {g.steps && (
+                          <ol className="lp-timeline">
+                            {g.steps.map((st, i) => (
+                              <li key={st.title}>
+                                <span className="lp-timeline-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+                                <h3>{st.title}</h3>
+                                <p>{st.text}</p>
+                              </li>
+                            ))}
+                          </ol>
+                        )}
+                        {g.table && (
+                          <div className="lp-table-wrap">
+                            <table className="lp-table">
+                              <thead><tr>{g.table.head.map((h) => <th key={h} scope="col">{h}</th>)}</tr></thead>
+                              <tbody>
+                                {g.table.rows.map((row, r) => (
+                                  <tr key={r}>{row.map((cell, c) => (c === 0 ? <th key={c} scope="row">{cell}</th> : <td key={c}>{cell}</td>))}</tr>
+                                ))}
+                              </tbody>
+                            </table>
+                          </div>
+                        )}
+                      </div>
+                    ))}
                   </div>
                 </section>
               )

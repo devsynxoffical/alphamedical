@@ -92,6 +92,14 @@ export interface Service {
   }[]
   hideSpecialtiesButton?: boolean
   sectionOrder?: string[]
+  /** In-depth reference sections (rendered by the 'guide' entry in sectionOrder). */
+  guideSections?: {
+    heading: string
+    paragraphs?: string[]
+    bullets?: string[]
+    steps?: { title: string; text: string }[]
+    table?: { head: string[]; rows: string[][] }
+  }[]
 }
 
 export const services: Service[] = [
@@ -1321,6 +1329,7 @@ export const services: Service[] = [
       'detailed-services',
       'process',
       'figure',
+      'guide',
       'specialties',
       'why-choose',
       'testimonials',
@@ -1491,6 +1500,75 @@ export const services: Service[] = [
         description: 'Our team is available to answer questions and resolve credentialing challenges promptly.'
       }
     ],
+    guideSections: [
+      {
+        heading: 'Credentialing, payer enrollment and privileging: what is the difference?',
+        paragraphs: [
+          'The three terms are often used interchangeably, but they are different steps, and a provider usually needs all of them before claims are paid:',
+        ],
+        table: {
+          head: ['Step', 'What it means', 'Who does it'],
+          rows: [
+            ['Credentialing', 'Verifying a provider\'s qualifications with the original sources: education, training, licenses, board certification, work history and malpractice history', 'Health plans, hospitals and credentialing organizations'],
+            ['Payer enrollment', 'Applying to and contracting with each insurance plan so the provider is assigned an effective date and can bill as in-network', 'Medicare, Medicaid and each commercial payer'],
+            ['Privileging', 'A hospital or facility granting a provider permission to perform specific services there', 'The facility\'s medical staff office'],
+          ],
+        },
+      },
+      {
+        heading: 'Credentialing and enrollment, step by step',
+        steps: [
+          { title: 'Collect provider documents', text: 'We gather licenses, certifications, education and training records, work history, malpractice coverage and practice details once, in one secure file.' },
+          { title: 'Confirm the NPI', text: 'Each provider needs an individual (Type 1) NPI, and a group billing under its own name needs an organization (Type 2) NPI, both from NPPES, with the right taxonomy codes.' },
+          { title: 'Build or update the CAQH ProView profile', text: 'Most commercial plans pull provider data from CAQH ProView. The profile must be complete, attested and authorized for each plan that will review it.' },
+          { title: 'Enroll in Medicare through PECOS', text: 'Individual providers and groups enroll online in PECOS, including reassigning the provider\'s benefits to the group that bills for their services.' },
+          { title: 'Enroll in Medicaid', text: 'Each state Medicaid program, and each Medicaid managed care plan, has its own provider enrollment process.' },
+          { title: 'Apply to commercial payers', text: 'We submit applications to each target plan, answer their requests and review contracts and fee schedules before signing.' },
+          { title: 'Follow up until approval', text: 'We track every application until the payer issues an effective date and provider ID, and escalate stalled files.' },
+          { title: 'Set up billing', text: 'Effective dates and IDs are loaded into the practice management system and clearinghouse, and ERA and EFT enrollment is completed, so the first claims are paid.' },
+        ],
+      },
+      {
+        heading: 'Documents checklist for provider credentialing',
+        bullets: [
+          'State medical or professional license for every state of practice',
+          'DEA registration and state controlled-substance registration, where applicable',
+          'Board certification, or board eligibility details',
+          'Education and training records: degree, internship, residency and fellowship',
+          'Curriculum vitae with month and year work history, with any gaps explained',
+          'Professional liability (malpractice) insurance certificate and claims history',
+          'Individual NPI, and group NPI and tax ID (with W-9) for the billing entity',
+          'CAQH ProView ID and login, or the details to create a profile',
+          'Practice locations, office hours and contact details',
+          'Hospital privileges or hospital admitting arrangements, if required by the payer',
+          'Government-issued photo ID',
+        ],
+      },
+      {
+        heading: 'Keeping credentials active',
+        table: {
+          head: ['Requirement', 'How often', 'What happens if it lapses'],
+          rows: [
+            ['CAQH ProView re-attestation', 'Every 120 days', 'Plans cannot pull current data, and applications or recredentialing stall'],
+            ['Medicare revalidation', 'Every 5 years for most providers and suppliers (every 3 years for DMEPOS suppliers), when CMS requests it', 'Medicare billing privileges can be deactivated'],
+            ['Payer recredentialing', 'Typically every 3 years, set by each plan', 'The provider can be removed from the network'],
+            ['License, DEA and board certification renewals', 'On each document\'s own renewal cycle', 'Expired documents can stop credentialing and payment'],
+            ['Practice changes (new location, address, tax ID, provider joining or leaving)', 'Each time they happen', 'Claims can deny for provider or location mismatches'],
+          ],
+        },
+      },
+      {
+        heading: 'Credentialing problems that cause claim denials',
+        bullets: [
+          'Billing for services before the payer\'s effective date, which leads to provider eligibility denials such as CARC B7 (provider not certified or eligible to be paid for this service on this date)',
+          'A rendering provider who is not linked (reassigned) to the billing group with the payer',
+          'An expired CAQH attestation that stops a commercial application or recredentialing',
+          'Missed Medicare revalidation requests that lead to deactivation',
+          'New locations or tax IDs not reported to payers before claims are billed under them',
+          'Out-of-network processing because a contract was never finalized after credentialing',
+        ],
+      },
+    ],
     testimonials: [
       {
         name: 'Dr. Emily S.',
@@ -1530,29 +1608,49 @@ export const services: Service[] = [
     ],
     faqs: [
       {
-        question: '1. What are medical credentialing services?',
+        question: 'What are medical credentialing services?',
         answer: 'They involve verifying a healthcare provider’s qualifications, submitting applications to insurance companies, and maintaining active credentials for claims and compliance purposes.'
       },
       {
-        question: '2. Are your credentialing services HIPAA compliant?',
+        question: 'Are your credentialing services HIPAA compliant?',
         answer: 'Yes, all processes follow strict HIPAA guidelines to ensure patient and provider information is secure.'
       },
       {
-        question: '3. How long does credentialing take?',
+        question: 'How long does credentialing take?',
         answer: 'Most payers take 60 to 180 days from a complete application to the effective date: Medicare is often 30 to 90 days, Medicaid 45 to 120 days and commercial payers up to 180 days. See our guide on [how long medical credentialing takes](/blog/how-long-does-medical-credentialing-take) for each payer type.'
       },
       {
-        question: '4. Do you provide ongoing credentialing maintenance?',
+        question: 'Do you provide ongoing credentialing maintenance?',
         answer: 'Yes, we manage renewals, license updates, and ongoing compliance for all providers.'
       },
       {
-        question: '5. Can you handle credentialing for multi-specialty practices?',
+        question: 'Can you handle credentialing for multi-specialty practices?',
         answer: 'Absolutely. We support practices of any size and specialty, coordinating applications across multiple providers.'
       },
       {
-        question: '6. How does medical credentialing benefit my practice?',
+        question: 'How does medical credentialing benefit my practice?',
         answer: 'Proper credentialing ensures insurance reimbursements are processed efficiently, reduces claim denials, and keeps your practice compliant with payer and regulatory requirements.'
-      }
+      },
+      {
+        question: 'What is the difference between credentialing and payer enrollment?',
+        answer: 'Credentialing verifies a provider\'s qualifications, such as licenses, education, board certification and work history. Payer enrollment is the application and contract with each insurance plan that gives the provider an effective date and lets them bill as in-network. Most providers need both.'
+      },
+      {
+        question: 'What is CAQH ProView and how often must it be updated?',
+        answer: 'CAQH ProView is the online provider data profile that most commercial health plans use for credentialing. Providers must re-attest that their profile is accurate every 120 days and keep documents such as licenses and malpractice certificates current.'
+      },
+      {
+        question: 'How often does Medicare require revalidation?',
+        answer: 'Most Medicare providers and suppliers must revalidate their enrollment every 5 years, and DMEPOS suppliers every 3 years. CMS posts revalidation due dates, and missing one can lead to deactivation of Medicare billing privileges.'
+      },
+      {
+        question: 'Can a provider bill insurance before credentialing is complete?',
+        answer: 'Generally not as an in-network provider. Payers pay from the effective date they assign. Medicare can allow billing for services up to 30 days before the effective date in limited circumstances, and other payers set their own rules, so hold or track claims until approval is confirmed.'
+      },
+      {
+        question: 'What documents are needed for provider credentialing?',
+        answer: 'Typically state licenses, DEA and state controlled-substance registrations, board certification, education and training records, a CV with work history, malpractice insurance and claims history, NPIs, the CAQH ProView profile, practice location details and a W-9 for the billing entity.'
+      },
     ],
     ctaSection: {
       title: 'Get Started Today',

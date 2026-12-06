@@ -93,7 +93,7 @@ The 7-day rule is waived by the owner (29 Nov 2026). Recently edited pages may b
 | 2 | /medical-billing-for-small-practices | **Done 29 Nov** (737 → 1,168 words, 4 → 7 FAQs) | Cost-to-collect worksheet, how we work, what to look for |
 | 3 | Homepage | **Done 29 Nov** | 8 visible FAQs with FAQPage schema, entity definition ("What is Alpha Medi Assist?") |
 | 4 | /denial-management-services | Next | Denial workflow by CARC group, top 10 codes table linking all 22 guides, appeal levels (Medicare 5 levels), prevention checklist |
-| 5 | /medical-credentialing-service | Next | CAQH, PECOS, Medicaid and commercial enrollment steps; documents checklist; FAQs on timelines (no invented durations) |
+| 5 | /medical-credentialing-service | **Done 30 Nov** (1,355 → 2,242 words, 6 → 11 FAQs) | Credentialing vs enrollment vs privileging table, 8-step enrollment process, documents checklist, maintenance table, denial causes; template now supports guide sections |
 | 6 | /medical-coding-services | Next | Code sets table, audit process, E/M MDM vs time, modifier links (25, 59), coding accuracy FAQs |
 | 7 | /medical-payment-posting-services | Next | ERA vs EOB, CARC/RARC posting rules, underpayment detection, credit balances |
 | 8 | /medical-billing-services | Next | Comparison table vs in-house, pricing models, specialty table |
