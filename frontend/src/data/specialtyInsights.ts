@@ -520,6 +520,19 @@ export const specialtyInsights: Record<string, SpecialtyInsight> = {
       'Medicare applies a multiple procedure payment reduction to certain advanced imaging services performed for the same patient in the same session.',
       'Diagnostic studies need a signed order from the treating practitioner and a diagnosis that supports medical necessity.',
     ],
+    extraSection: {
+      title: 'Outsourced radiology billing and imaging prior authorization workflow',
+      intro:
+        'As a radiology billing outsourcing company, we manage the claim rules that separate imaging centers, hospital-based radiology groups and teleradiology practices from general physician billing. See [what prior authorization means in medical billing](/blog/what-is-authorization-in-medical-billing).',
+      steps: [
+        { title: '26/TC and place-of-service setup', text: 'We map modifier 26 (professional), TC (technical) and global billing to equipment ownership, site of service and payer contracts so claims never double-bill or miss a component.' },
+        { title: 'Advanced imaging prior authorization', text: 'We verify radiology benefit manager (RBM) rules for CT, MRI, PET and nuclear studies and match the approved CPT code, contrast level and date range before the scan.' },
+        { title: 'Contrast, views and laterality coding', text: 'Coders verify signed radiology reports for views, contrast phase (with, without, or without followed by with) and bilateral or anatomic modifiers.' },
+        { title: 'MPPR and NCCI edit checks', text: 'Same-session studies are screened against multiple procedure payment reduction (MPPR) rules and bundling edits before submission.' },
+        { title: 'Denial recovery and ordering NPI validation', text: 'We fix missing referring/ordering PECOS enrollments (CO-16), authorization mismatches (CO-197) and LCD medical-necessity denials (CO-11 and CO-50).' },
+      ],
+      note: 'Radiology claims work seamlessly with our [outsourced medical billing services](/medical-billing-services) and [provider credentialing services](/medical-credentialing-service) for multi-state teleradiology groups.',
+    },
     denialCodes: ['co-197', 'co-16', 'co-11', 'co-50'],
     denialWhy: {
       'co-197': 'CT, MRI or PET performed without the authorization, or with a different code than approved',
@@ -528,6 +541,8 @@ export const specialtyInsights: Record<string, SpecialtyInsight> = {
       'co-50': 'The study does not meet the payer coverage criteria',
     },
     faqs: [
+      { question: 'What does a radiology billing outsourcing company handle?', answer: 'An outsourced radiology billing partner handles CPT and ICD-10-CM coding from signed reports, professional/technical (26/TC) and global claim splits, CT/MRI/PET prior authorizations, ordering-provider NPI checks, daily payment posting and denial appeals.' },
+      { question: 'How do outpatient imaging centers prevent CO-197 prior authorization denials?', answer: 'Verify whether the payer routes approvals through a radiology benefit manager before scheduling, attach clinical indications that match coverage criteria, and update the authorization whenever contrast or scan type changes before billing.' },
       { question: "How is teleradiology billed?", answer: "The remote radiologist bills only the professional component (modifier 26) under their own NPI, while the facility that performed the scan bills the technical component. The radiologist must be credentialed with the patient's payers and licensed where the payer and state require it." },
       { question: "Who bills the technical component when a radiologist reads at a hospital?", answer: "The hospital or imaging facility that owns the equipment bills the technical component (TC). The reading radiologist bills the professional component with modifier 26. Global billing is only used when the same entity owns the equipment and provides the read." },
       { question: 'What do modifiers 26 and TC mean in radiology billing?', answer: 'Modifier 26 bills only the professional component (the radiologist\'s interpretation). Modifier TC bills only the technical component (equipment and staff). When one entity performs both, the study is billed globally without either modifier.' },

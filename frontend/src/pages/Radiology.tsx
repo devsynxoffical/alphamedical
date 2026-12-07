@@ -25,8 +25,8 @@ const Radiology: React.FC = () => {
     return (
         <div className="internal-medicine-page">
             <PageTitle
-                title="Radiology Billing Services | Imaging Center Billing Company"
-                description="Radiology billing company for radiologists, teleradiology groups and imaging centers: 26/TC split billing, CT and MRI prior authorization, coding, denials."
+                title="Radiology Billing Outsourcing Company | Alpha Medi Assist"
+                description="Radiology billing outsourcing company for imaging centers and teleradiology groups: 26/TC split billing, CT/MRI prior auth, coding and denial appeals."
             />
 
             <div className="specialty-detail-page internal-medicine-page">
@@ -43,7 +43,7 @@ const Radiology: React.FC = () => {
                                 <div className="specialty-hero-text">
                                     <h1 className="specialty-title">Radiology Billing Services for Radiologists and Imaging Centers</h1>
                                     <p className="specialty-description">
-                                        Alpha Medi Assist is a radiology billing company for radiology groups, teleradiology providers and imaging centers. We handle professional and technical component (26/TC) billing, prior authorizations for CT, MRI and PET, coding, claim follow-up and denials, so your radiologists can focus on reading studies.
+                                        Alpha Medi Assist is a radiology billing outsourcing company for radiology groups, teleradiology providers and imaging centers. We handle professional and technical component (26/TC) billing, prior authorizations for CT, MRI and PET, coding, claim follow-up and denials, so your radiologists can focus on reading studies.
                                     </p>
 
                                     <div className="testimonial-badge">

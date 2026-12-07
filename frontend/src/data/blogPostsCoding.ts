@@ -599,4 +599,109 @@ export const codingPosts: BlogPost[] = [
     ],
     references: [X12_835, X12_CARC, X12_RARC, CMS_MREP],
   },
+  {
+    slug: 'corrected-claim-frequency-code-7',
+    category: 'Claims & A/R',
+    datePublished: '2026-12-07',
+    dateModified: '2026-12-07',
+    title: 'Corrected Claim in Medical Billing: When and How to Use Frequency Code 7',
+    seoTitle: 'Corrected Claim (Frequency Code 7): When & How to Bill',
+    seoDescription:
+      'When to send a corrected claim (frequency code 7) vs. void (code 8) or appeal: CMS-1500 Box 22, 837P CLM05-3, payer ICN/DCN, and common rejection fixes.',
+    excerpt:
+      'How to submit a corrected claim using claim frequency code 7, where to put the payer ICN/DCN, and when to send a replacement claim instead of a void or appeal.',
+    intro: [
+      'Short answer: a corrected claim (also called a replacement claim) uses claim frequency code 7 to replace a previously processed claim when the service was still performed, the same payer is responsible, and one or more claim details need fixing. Sending frequency code 7 with the original payer claim number (ICN or DCN) tells the payer to reprocess the claim instead of denying it as a CO-18 duplicate.',
+      'Corrected claims fix many front-end and coding denials faster than a formal appeal, including wrong modifiers (CO-4), missing claim fields (CO-16), wrong units (CO-151) or incorrect diagnosis codes (CO-11). This guide explains when to use frequency code 7 instead of code 8 (void) or an appeal, where the fields go on CMS-1500 and 837P, and the mistakes that trigger rejections.',
+    ],
+    sections: [
+      {
+        heading: 'Claim frequency codes at a glance',
+        paragraphs: [
+          'The National Uniform Claim Committee (NUCC) and X12 837 standards use three core claim frequency codes in Box 22 of the CMS-1500 form and CLM05-3 of the 837P transaction:',
+        ],
+        table: {
+          caption: 'Claim frequency codes 1, 7 and 8 compared',
+          head: ['Code', 'Meaning', 'When to use it', 'Original claim number (ICN/DCN)'],
+          rows: [
+            ['1', 'Original claim', 'First-time submission of a claim, or rebilling after a prior claim was voided', 'Leave blank'],
+            ['7', 'Replacement of prior claim (corrected claim)', 'The prior claim should still be paid by the same payer, but a CPT, modifier, diagnosis, units, place of service or provider field was wrong', 'Required in Box 22 / REF*F8'],
+            ['8', 'Void / cancel of prior claim', 'The whole claim should not have been billed (wrong patient, wrong insurance or service not rendered)', 'Required in Box 22 / REF*F8'],
+          ],
+        },
+      },
+      {
+        heading: 'Corrected claim vs. void claim vs. appeal',
+        paragraphs: [
+          'Choosing the wrong path delays payment or triggers duplicate denials:',
+        ],
+        table: {
+          caption: 'Deciding between a corrected claim (code 7), void (code 8) and an appeal',
+          head: ['Situation', 'Right action', 'Why'],
+          rows: [
+            ['Modifier, diagnosis, units, POS or NPI error on a processed claim', 'Corrected claim (frequency code 7)', 'Replaces the processed claim with updated data so the payer adjudicates it cleanly'],
+            ['Claim sent to the wrong payer or wrong patient, or service never occurred', 'Void claim (frequency code 8), then bill code 1 if another payer owes', 'Cancels the wrong claim entirely before a new original claim goes out'],
+            ['Claim was coded and billed accurately, but denied for medical necessity (CO-50) or review findings (CO-216)', 'Appeal / reconsideration with records', 'A replacement claim with identical data will deny the same way unless payer instructions ask for records on a corrected claim'],
+            ['Original claim is still pending in adjudication', 'Wait for final ERA/EOB', 'Resubmitting while pending creates an OA-18/CO-18 duplicate'],
+          ],
+        },
+      },
+      {
+        heading: 'Where frequency code 7 goes on CMS-1500, 837P and UB-04',
+        bullets: [
+          'CMS-1500 Item 22 (Resubmission): enter "7" in the left-hand Code box and the payer\'s original claim control number (ICN or DCN from the remittance) in Original Ref. No. on the right.',
+          'Electronic 837P: enter "7" in loop 2300, segment CLM05-3 (Claim Frequency Type Code), and enter the payer\'s ICN/DCN in loop 2300, segment REF*F8 (Original Reference Number).',
+          'Institutional UB-04 / 837I: the frequency code is the final digit of the 4-digit Type of Bill (for example, changing 0131 original outpatient hospital bill to 0137 replacement), paired with the payer\'s Document Control Number.',
+          'Some payers also expect an explanation note in Item 19 (CMS-1500) or NTE segment briefly stating what changed, such as "Added modifier 25 to line 1".',
+        ],
+      },
+      {
+        heading: 'How to submit a corrected claim, step by step',
+        bullets: [
+          'Confirm the original claim is finalized on an ERA or EOB and copy the exact payer claim number (ICN/DCN).',
+          'Check the payer\'s corrected-claim deadline and portal rules. Some payers accept electronic 837P frequency code 7 claims, while others require corrected claims through their provider portal.',
+          'Include all service lines from the original claim, not only the line you are changing. Because code 7 is a full replacement, sending only one line can cause the payer to take back payments on the lines you left off.',
+          'Verify that the rendering provider, billing NPI, dates of service and patient ID match the original claim unless one of those fields is what you are correcting.',
+          'Track the replacement claim until the new remittance posts and confirm the prior claim adjustment reconciles cleanly.',
+        ],
+      },
+      {
+        heading: 'Illustrative example: fixing a CO-4 modifier denial',
+        paragraphs: [
+          'Illustrative example, not a specific client case: an outpatient clinic bills a preventive visit and a separate problem-oriented E/M visit on the same day, but leaves off modifier 25. The payer denies the problem visit with CO-4. The biller waits for the ERA, copies the payer ICN, adds modifier 25 to the problem E/M line while keeping all original lines intact, sets frequency code 7 in CLM05-3 with REF*F8 set to the ICN, and transmits the replacement claim. The payer reprocesses the claim and pays the separate E/M visit.',
+        ],
+      },
+      {
+        heading: 'Common mistakes that cause CO-18 duplicate denials',
+        bullets: [
+          'Leaving frequency code set to 1 (original) when fixing a processed claim, which triggers CO-18 / OA-18 duplicate claim.',
+          'Omitting or mistyping the original payer ICN/DCN in Box 22 or REF*F8.',
+          'Submitting only the corrected line on a multi-line claim, wiping out payment for the other lines.',
+          'Sending a corrected claim after the payer\'s timely filing limit without proof of original timely submission (999/277CA).',
+          'Sending a corrected claim when the claim was rejected by the clearinghouse before reaching the payer. Clearinghouse rejections are never adjudicated, so fix and send as frequency code 1.',
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'What is frequency code 7 on a medical claim?', answer: 'Claim frequency code 7 means replacement of a prior claim, commonly called a corrected claim. It tells the payer to replace a previously processed claim with updated information such as a corrected modifier, diagnosis, units or provider NPI.' },
+      { question: 'Where do you put frequency code 7 on a CMS-1500 form?', answer: 'Enter 7 in Item 22 under Resubmission Code, and enter the payer\'s original claim number (ICN or DCN from the remittance) in Original Ref. No. next to it.' },
+      { question: 'Should I send a corrected claim or a void and rebill?', answer: 'Send a corrected claim (frequency code 7) when the same payer should pay the claim and only details like a modifier, diagnosis or units need fixing. Void (code 8) only when the entire claim should not have been billed to that payer or patient.' },
+      { question: 'Do I resubmit all lines on a corrected claim or only the changed line?', answer: 'Include all service lines from the original claim unless the payer explicitly instructs line-level adjustment. A frequency code 7 claim replaces the entire prior claim, so omitting already-paid lines can trigger reversals.' },
+      { question: 'Why was my corrected claim denied as a duplicate (CO-18)?', answer: 'Duplicate denials usually happen when the claim went out with frequency code 1 instead of 7, the original payer ICN/DCN was missing or wrong in REF*F8 / Box 22, or the original claim was still pending.' },
+      { question: 'Is a corrected claim the same as an appeal?', answer: 'No. A corrected claim fixes billing or coding data on the claim itself using frequency code 7. An appeal asks the payer to reconsider a denial when the original claim data was right and medical records or policy rules support payment.' },
+    ],
+    closing: [
+      'Using frequency code 7 properly keeps claim corrections fast and prevents unnecessary appeals or CO-18 duplicate cycles.',
+      'Alpha Medi Assist reviews denials by CARC and RARC, submits clean replacement claims with exact payer ICNs, and tracks every correction through final posting.',
+    ],
+    related: [
+      { label: 'What is a void claim in medical billing?', path: '/blog/what-is-void-claim-in-medical-billing' },
+      { label: 'CMS-1500 claim form box-by-box guide', path: '/blog/cms-1500-claim-form-box-by-box-guide' },
+      { label: 'CO-16: missing information or billing error', path: '/denial-codes/co-16' },
+      { label: 'CO-18: duplicate claim or service', path: '/denial-codes/co-18' },
+      { label: 'Denial management services', path: '/denial-management-services' },
+      { label: 'Outsourced medical billing services', path: '/medical-billing-services' },
+    ],
+    references: [NUCC_1500, CMS_CLM01, CMS_CLM26, X12_CARC],
+  },
 ]

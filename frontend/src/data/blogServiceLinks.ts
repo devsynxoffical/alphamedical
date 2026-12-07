@@ -17,6 +17,8 @@ export const blogServiceLinks: Record<string, string> = {
   // Claims and A/R
   'what-is-void-claim-in-medical-billing':
     'Voids, corrected claims and resubmissions are part of our [outsourced medical billing services](/medical-billing-services) and [denial management services](/denial-management-services), so each correction goes out with the right frequency code and original claim number.',
+  'corrected-claim-frequency-code-7':
+    'Need clean claim corrections without duplicate denials? Our [outsourced medical billing services](/medical-billing-services) and [denial management services](/denial-management-services) fix, rebill and track every claim to payment.',
   'rendering-vs-referring-provider':
     'Provider NPIs have to match on the claim and in payer enrollment. Our [medical billing services](/medical-billing-services), [provider credentialing services](/medical-credentialing-service) and [revenue cycle management](/revenue-cycle-management-services) teams keep claims and enrollments in step.',
   'timely-filing-limits-in-medical-billing':

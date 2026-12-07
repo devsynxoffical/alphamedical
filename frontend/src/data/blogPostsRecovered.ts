@@ -177,6 +177,7 @@ export const recoveredPosts: BlogPost[] = [
       'Alpha Medi Assist handles corrected claims, voids and follow-up as part of full-service billing.',
     ],
     related: [
+      { label: 'Corrected claim (frequency code 7) guide', path: '/blog/corrected-claim-frequency-code-7' },
       { label: 'Outsourced medical billing services', path: '/medical-billing-services' },
       { label: 'Denial management services', path: '/denial-management-services' },
       { label: 'Revenue cycle management services', path: '/revenue-cycle-management-services' },

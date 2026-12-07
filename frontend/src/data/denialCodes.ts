@@ -60,6 +60,7 @@ export const denialCodeSources: Record<string, { label: string; url: string }[]>
   'co-27': [X12_CARC, CMS_MANUAL],
   'co-23': [X12_CARC, CMS_MANUAL],
   'co-252': [X12_CARC, X12_RARC],
+  'co-216': [X12_CARC, X12_RARC, CMS_MANUAL],
 }
 
 export const denialCodes: DenialCode[] = [
@@ -1414,6 +1415,63 @@ export const denialCodes: DenialCode[] = [
     ],
     relatedCodes: ['co-45', 'pr-2', 'pr-1'],
   },
+
+  // ------------------------------------------------------------------ CO-216
+  {
+    slug: 'co-216',
+    code: 'CO-216',
+    carc: '216',
+    group: 'CO',
+    name: 'Based on the findings of a review organization',
+    official: 'Based on the findings of a review organization.',
+    definition:
+      'Denial code CO-216 ("Based on the findings of a review organization.") means the payer adjusted or denied the claim after an evaluation or audit by a Quality Improvement Organization (QIO), Utilization Review (UR) body, or medical review contractor; the fix is to obtain the review findings, check the clinical rationale, and appeal with supporting records if the service met coverage rules.',
+    seoTitle: 'CO-216 Denial Code: Review Organization Findings & Fix',
+    seoDescription:
+      'CO-216 means the payer adjusted or denied the claim based on a review organization finding. How to get the audit report, check RARCs, appeal, and prevent.',
+    glance: [
+      { label: 'Group code', value: 'CO (Contractual Obligation)' },
+      { label: 'Bill the patient?', value: 'No' },
+      { label: 'Usual fix', value: 'Obtain review findings and appeal with records' },
+      { label: 'Appeal needed?', value: 'Yes, if records support the service' },
+    ],
+    intro: [
+      'CARC 216 appears when a claim or service line is denied or reduced because of a determination made by an internal or external review organization, such as a Quality Improvement Organization (QIO), Utilization Management/Utilization Review (UM/UR) contractor, Recovery Audit Contractor (RAC), or independent medical review vendor.',
+      'Unlike simple clerical denials, CO-216 cannot be fixed just by changing a field and resending the claim. You must read the paired remark code (RARC) and the review organization\'s determination notice first so your appeal addresses the exact clinical or documentation gap cited.',
+    ],
+    causes: [
+      { title: 'Medical necessity determination', text: 'A utilization review or QIO reviewer concluded the level of care, inpatient stay or procedure did not meet clinical criteria.' },
+      { title: 'Missing or incomplete documentation', text: 'Requested progress notes, operative reports, imaging results or therapy logs were not received or did not substantiate the billed service.' },
+      { title: 'Retrospective or concurrent audit finding', text: 'A post-payment or pre-payment review flagged coding, unit frequency or setting (such as inpatient vs. observation) discrepancies.' },
+      { title: 'Unsupported length of stay or level of care', text: 'Continued stay days or higher-intensity visits lacked documented clinical updates supporting continued necessity.' },
+    ],
+    fix: [
+      { title: 'Read the RARC and review notice', text: 'Check the Remittance Advice Remark Code paired with CO-216 and pull the review organization\'s determination letter or portal audit notes.' },
+      { title: 'Compare findings against the chart', text: 'Match the reviewer\'s rationale against the complete clinical record to see whether records were missing or whether clinical criteria were actually met.' },
+      { title: 'Gather missing records and clinical rationale', text: 'Collect signed notes, test results, orders and payer medical-policy citations that directly answer each point in the review finding.' },
+      { title: 'File a timely appeal or reconsideration', text: 'Submit the appeal within the payer or Medicare review deadline, referencing the claim number, audit reference ID and attached documentation.' },
+      { title: 'Correct coding if the review finding is valid', text: 'If the audit correctly found a coding or level-of-care error and payer rules allow, submit a corrected claim or post the contractual adjustment.' },
+    ],
+    appeal: [
+      'Appeal whenever the complete chart proves medical necessity, the review organization missed submitted pages, or the cited criteria were misapplied.',
+      'Include a concise clinical summary letter pointing to the exact dates, test findings and guideline thresholds inside the attached medical records, and watch shorter QIO/redetermination deadlines.',
+    ],
+    prevent: [
+      'Respond promptly and completely to every payer or review-contractor ADR (Additional Documentation Request) before the deadline.',
+      'Ensure clinical notes clearly document medical necessity, severity, prior treatments tried and level-of-care justification.',
+      'Audit high-scrutiny services such as inpatient admissions, high-level E/M visits, imaging and specialty therapies regularly.',
+      'Verify payer utilization review and prior-authorization criteria before scheduled procedures or continued stays.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-216 mean?', answer: 'CO-216 means "Based on the findings of a review organization." The payer denied or adjusted the claim after an evaluation or audit by a utilization review, QIO or independent medical review body.' },
+      { question: 'Can I bill the patient for a CO-216 denial?', answer: 'No. CO-216 uses the Contractual Obligation (CO) group code, so the provider cannot bill the patient for the denied or reduced amount unless a valid advance beneficiary notice (ABN) or non-coverage agreement applies under payer rules.' },
+      { question: 'How do you fix or appeal a CO-216 denial?', answer: 'Obtain the review organization\'s written determination and check any paired RARC codes. If the chart supports medical necessity or records were missing from the review, submit a formal appeal with a cover summary and the supporting clinical documentation.' },
+      { question: 'Should I send a corrected claim or an appeal for CO-216?', answer: 'Usually an appeal. Resubmitting the exact same claim with frequency code 7 will not overturn a clinical review determination unless a coding error caused the audit finding or the payer instructs a corrected claim.' },
+      { question: 'What is a review organization in CO-216 denials?', answer: 'It refers to an internal payer utilization review team or an external body such as a Medicare Quality Improvement Organization (QIO), Recovery Audit Contractor (RAC), or independent medical review vendor.' },
+      { question: 'What is the difference between CO-216 and CO-50?', answer: 'CO-50 is a general medical necessity denial from the payer\'s claim adjudication rules. CO-216 specifically indicates the adjustment resulted from a formal evaluation or audit finding by a review organization.' },
+    ],
+    relatedCodes: ['co-50', 'co-252', 'co-151'],
+  },
 ]
 
 /** Codes summarised on the hub that do not have their own page yet (meaning paraphrased, plus the usual next step). */
@@ -1423,7 +1481,6 @@ export const otherCodes: { code: string; meaning: string; action: string }[] = [
   { code: 'CO-107', meaning: 'The related or qualifying claim or service is not on this claim.', action: 'Common with add-on codes billed without their primary code. Bill the primary service and resubmit them together.' },
   { code: 'CO-167', meaning: 'The diagnosis is not covered.', action: 'Check diagnosis specificity and the payer coverage policy. Correct the code or appeal with clinical records.' },
   { code: 'CO-198', meaning: 'The authorization was exceeded (more units, visits or days than approved).', action: 'Ask the payer to update or extend the authorization, then resubmit or appeal.' },
-  { code: 'CO-216', meaning: 'Adjusted based on the findings of a review organization.', action: 'Request the review findings and appeal with supporting records if you disagree.' },
   { code: 'CO-226', meaning: 'Information the payer requested from the provider was not sent, was late or was incomplete.', action: 'Send the requested records with the claim number before the payer deadline.' },
   { code: 'CO-A1', meaning: 'Claim or service denied; the remark code gives the reason.', action: 'Read the remark code (RARC) on the line and fix what it names.' },
   { code: 'OA-133', meaning: 'The service line is pending further review.', action: 'No action yet. Wait for the final decision; resubmitting now creates a duplicate.' },
@@ -1534,5 +1591,9 @@ export const denialCodeExtras: Record<string, { example: string; specialties: { 
   'co-253': {
     example: 'Medicare allows $100 for an office visit after the deductible is met. The patient owes 20% coinsurance ($20), so Medicare\'s share is $80. The 2% sequestration reduction is $1.60, shown as CO-253, and Medicare pays $78.40. The biller posts $1.60 as a sequestration adjustment and bills the $20 coinsurance to the patient or their secondary plan.',
     specialties: [{ label: 'Internal medicine billing', path: '/specialties/internal-medicine' }, { label: 'Cardiology billing', path: '/specialties/cardiology' }],
+  },
+  'co-216': {
+    example: 'An inpatient hospital claim is downgraded and adjusted with CO-216 after a utilization review contractor flags missing daily progress notes for two stay days. The billing team pulls the determination letter, compiles the signed physician progress notes and lab trends showing ongoing acute care need, and wins reversal on appeal.',
+    specialties: [{ label: 'Internal medicine billing', path: '/specialties/internal-medicine' }, { label: 'General surgery billing', path: '/specialties/general-surgery' }],
   },
 }
