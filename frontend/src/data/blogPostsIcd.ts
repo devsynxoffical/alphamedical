@@ -631,12 +631,12 @@ export const icdPosts: BlogPost[] = [
   {
     slug: 'what-is-the-icd-10-code-for-insomnia',
     datePublished: '2026-11-30',
-    dateModified: '2026-12-03',
+    dateModified: '2026-12-07',
     category: 'Coding',
     title: 'What Is the ICD-10 Code for Insomnia? G47.00, F51.01 and Related Codes',
-    seoTitle: 'ICD-10 Code for Insomnia: G47.00, G47.01, F51.01 & More',
+    seoTitle: 'Insomnia ICD-10 Code: G47.00, F51.01 & Chronic Insomnia',
     seoDescription:
-      'Insomnia ICD-10-CM codes explained: G47.00, G47.01 and G47.09 vs. F51.01 to F51.09, DSM-5-TR insomnia disorder, sleep codes, documentation and denials.',
+      'Insomnia ICD-10 codes: G47.00 unspecified, G47.01 due to a medical condition, F51.01 primary insomnia and DSM-5 insomnia disorder. How to code chronic insomnia.',
     excerpt:
       'Insomnia is coded in two places: G47.0- (organic or unspecified) and F51.0- (not due to a substance or known physiological condition). How to pick the right one.',
     intro: [
@@ -662,6 +662,25 @@ export const icdPosts: BlogPost[] = [
             ['F51.04', 'Psychophysiologic insomnia', 'Mental and behavioral (F)', 'Conditioned or learned insomnia'],
             ['F51.05', 'Insomnia due to other mental disorder', 'Mental and behavioral (F)', 'Code also the associated mental disorder'],
             ['F51.09', 'Other insomnia not due to a substance or known physiological condition', 'Mental and behavioral (F)', 'Other specified nonorganic insomnia'],
+          ],
+        },
+      },
+      {
+        heading: 'Which insomnia code to use: quick picker',
+        paragraphs: [
+          'Start from what the provider documented. ICD-10-CM has no separate code for chronic or acute insomnia: duration belongs in the note, and the code follows the cause.',
+        ],
+        table: {
+          caption: 'Choosing the insomnia ICD-10 code from the documentation',
+          head: ['What the provider documents', 'ICD-10-CM code', 'Also code'],
+          rows: [
+            ['Insomnia, no type or cause stated', 'G47.00', 'Nothing else needed'],
+            ['Chronic insomnia or insomnia disorder, no other cause (DSM-5-TR)', 'F51.01', 'Any comorbid conditions being treated'],
+            ['Chronic insomnia due to pain, reflux, menopause or another physical condition', 'G47.01', 'The medical condition'],
+            ['Short-term insomnia after a stressor (acute or adjustment insomnia)', 'F51.02', 'Nothing else needed'],
+            ['Insomnia due to anxiety, depression or another mental disorder', 'F51.05', 'The mental disorder, such as F41.1'],
+            ['Learned or conditioned insomnia', 'F51.04', 'Nothing else needed'],
+            ['Insomnia caused by alcohol, drugs or medication', 'F10 to F19 sleep disorder codes', 'Not G47.0- or F51.0-'],
           ],
         },
       },
@@ -728,6 +747,8 @@ export const icdPosts: BlogPost[] = [
       { question: 'What ICD-10 code is used for DSM-5-TR insomnia disorder?', answer: 'DSM-5-TR lists insomnia disorder with ICD-10-CM code F51.01. Comorbid mental or medical conditions are coded separately.' },
       { question: 'What is the ICD-10 code for insomnia due to anxiety or depression?', answer: 'Insomnia due to another mental disorder is F51.05. Code also the mental disorder itself, such as F41.1 for generalized anxiety disorder or the appropriate F32 or F33 code for depression.' },
       { question: 'Can G47.00 and F51.01 be billed together?', answer: 'The two subcategories have Excludes2 notes, so both can be reported only if the patient has two different documented conditions. For a single insomnia problem, report the one code that matches the documented cause.' },
+      { question: 'What is the ICD-10 code for chronic insomnia?', answer: 'ICD-10-CM has no code just for chronic insomnia. Code the cause: F51.01 for chronic insomnia or insomnia disorder with no other cause, G47.01 when a medical condition causes it, F51.05 when a mental disorder causes it, and G47.00 when no cause is documented. Record the duration in the note.' },
+      { question: 'What is the ICD-10 code for insomnia, unspecified?', answer: 'Insomnia, unspecified is G47.00. Use it only when the record does not state a type or cause, and update the code once the provider documents one.' },
       { question: 'Is G47.0 a billable code?', answer: 'No. G47.0 is a subcategory heading. Use a complete code such as G47.00, G47.01 or G47.09.' },
     ],
     closing: [

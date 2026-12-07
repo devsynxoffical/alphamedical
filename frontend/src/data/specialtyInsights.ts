@@ -22,6 +22,8 @@ export interface SpecialtyInsight {
   denialCodes?: string[]
   /** Why each of those codes shows up in this specialty (keyed by slug) */
   denialWhy?: Record<string, string>
+  /** Optional extra section (e.g. a service the specialty searches for), rendered after payer rules */
+  extraSection?: { title: string; intro: string; steps: { title: string; text: string }[]; note?: string }
   /** Optional cross-link to a closely related specialty page (avoids cannibalization) */
   seeAlso?: { label: string; path: string; note: string }
 }
@@ -368,6 +370,19 @@ export const specialtyInsights: Record<string, SpecialtyInsight> = {
       'Excision codes are selected by the excised diameter including margins and by the pathology result, so final coding often waits for the pathology report.',
       'Many commercial plans require prior authorization for biologics and phototherapy; the approved drug, dose and dates must match the claim.',
     ],
+    extraSection: {
+      title: 'Dermatology prior authorization and predetermination service',
+      intro:
+        'Our dermatology prior authorization service handles the approvals payers require before treatment: biologics and other specialty drugs for psoriasis, atopic dermatitis and hidradenitis suppurativa, phototherapy courses, and procedures a plan may treat as cosmetic. For those procedures we request a predetermination so the practice and the patient know what the plan will cover before the visit. See [what authorization means in medical billing](/blog/what-is-authorization-in-medical-billing).',
+      steps: [
+        { title: 'Check the requirement', text: 'For each plan, we check whether the drug, CPT code or procedure needs prior authorization or a predetermination, and which form or portal the payer uses.' },
+        { title: 'Build the clinical case', text: 'We collect what the payer policy asks for: diagnosis, disease severity and affected body surface area, photos when required, and the topical or systemic treatments already tried for step-therapy rules.' },
+        { title: 'Submit and follow up', text: 'We submit the request, follow it to a decision, and set up a peer-to-peer review or appeal with the provider if the request is denied.' },
+        { title: 'Match the claim to the approval', text: 'We record the approval number, approved drug, dose, units, visit count and dates, so the claim matches the approval and does not deny for missing or expired authorization.' },
+        { title: 'Track renewals', text: 'Biologic and phototherapy approvals expire. We track end dates and request renewals with the treatment-response notes payers look for, before the approval runs out.' },
+      ],
+      note: 'Prior authorization is part of our [outsourced medical billing](/medical-billing-services) and [dermatology credentialing](/medical-credentialing-service) support, so the provider is enrolled with the plan before the request goes in.',
+    },
     denialCodes: ['co-97', 'co-11', 'co-4', 'co-16'],
     denialWhy: {
       'co-97': 'Biopsy and destruction of the same lesion, or an E/M visit on a procedure day, bundled together',
@@ -376,6 +391,8 @@ export const specialtyInsights: Record<string, SpecialtyInsight> = {
       'co-16': 'Excision size, lesion count or pathology details missing from the claim',
     },
     faqs: [
+      { question: 'Do you offer a dermatology prior authorization service?', answer: 'Yes. We request and track prior authorizations for dermatology biologics, specialty drugs, phototherapy and procedures that need approval, follow up to a decision, handle peer-to-peer and appeal requests, and track renewals before approvals expire.' },
+      { question: 'What is a predetermination in dermatology?', answer: 'A predetermination is a request asking the plan to review a planned procedure and confirm whether it is covered, before it is done. Dermatology practices use it for procedures a plan may treat as cosmetic, such as removing benign lesions or certain laser treatments. It is not a guarantee of payment, but it shows the patient and the practice where coverage stands.' },
       { question: 'Should excisions be coded before or after pathology?', answer: 'Wait for pathology. Benign (11400–11446) and malignant (11600–11646) excision codes differ, and the code also depends on the excised diameter including margins.' },
       { question: 'When is lesion removal considered cosmetic?', answer: 'Removing a benign lesion without symptoms (such as bleeding, itching, inflammation or a suspicious change) is generally considered cosmetic and not covered. Documenting the clinical reason is essential.' },
       { question: 'How are multiple biopsies billed?', answer: 'Bill the primary biopsy code for the first lesion and the matching add-on code for each additional lesion. When different biopsy techniques are used, follow the CPT hierarchy for which code is primary.' },

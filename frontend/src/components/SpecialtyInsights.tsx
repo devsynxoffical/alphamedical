@@ -109,6 +109,19 @@ const SpecialtyInsights: React.FC<{ id: string; name: string }> = ({ id, name })
           </div>
         )}
 
+        {data.extraSection && (
+          <div className="si-card si-card-wide si-extra">
+            <h3><ClipboardCheck size={18} aria-hidden="true" /> {data.extraSection.title}</h3>
+            <p>{renderInline(data.extraSection.intro)}</p>
+            <ol className="si-steps">
+              {data.extraSection.steps.map((st) => (
+                <li key={st.title}><strong>{st.title}.</strong> {st.text}</li>
+              ))}
+            </ol>
+            {data.extraSection.note && <p className="si-extra-note">{renderInline(data.extraSection.note)}</p>}
+          </div>
+        )}
+
         {data.denialCodes && (
           <div className="si-card si-card-wide si-denials-table">
             <h3><FileWarning size={18} aria-hidden="true" /> Common denials in {name.toLowerCase()} billing</h3>

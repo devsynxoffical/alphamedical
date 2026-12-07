@@ -211,3 +211,10 @@
 .si-figure { margin: 0 0 2rem; }
 .si-figure img { width: 100%; height: auto; border-radius: 16px; display: block; }
 @media (max-width: 900px) { .si-lead { grid-template-columns: 1fr; } }
+
+/* Specialty guide: optional extra section (e.g. dermatology prior authorization) */
+.si-extra p { margin: 0 0 0.75rem; line-height: 1.65; color: #334155; }
+.si-steps { margin: 0 0 0.75rem; padding-left: 1.4rem; display: grid; gap: 0.55rem; }
+.si-steps li { line-height: 1.6; color: #334155; }
+.si-steps strong { color: #0f172a; }
+.si-extra-note { font-size: 0.95rem; color: #475569; }

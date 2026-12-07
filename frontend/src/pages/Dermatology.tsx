@@ -26,7 +26,7 @@ const Dermatology: React.FC = () => {
         <div className="internal-medicine-page">
             <PageTitle
                 title="Dermatology Medical Billing Services | Alpha Medi Assist"
-                description="Dermatology medical billing for general, surgical and cosmetic practices: biopsy, excision and Mohs coding, modifier 25, cosmetic vs. covered, denials."
+                description="Dermatology medical billing: biopsy, excision and Mohs coding, modifier 25, cosmetic vs. covered rules, prior authorization for biologics, and denials."
             />
 
             <div className="specialty-detail-page internal-medicine-page">

@@ -260,9 +260,9 @@ export const denialCodes: DenialCode[] = [
     official: 'Deductible Amount.',
     definition:
       'Code PR-1 means the payer applied the allowed amount to the patient\'s deductible, so the patient owes that amount; it is not a denial, and the practice should bill the patient rather than appeal.',
-    seoTitle: 'PR-1 Denial Code: Deductible Amount Explained',
+    seoTitle: 'PR-1 Denial Code: Deductible Meaning & How to Bill It',
     seoDescription:
-      'PR-1 means the amount was applied to the patient\u2019s deductible. What it means, how to post it, how to bill the patient and how to collect up front.',
+      'PR-1 means the allowed amount went to the patient’s deductible, so the patient owes it. It is not a denial: how to post PR-1, bill secondary and collect.',
     glance: [
       { label: 'Group code', value: 'PR (Patient Responsibility)' },
       { label: 'Bill the patient?', value: 'Yes' },
@@ -299,6 +299,8 @@ export const denialCodes: DenialCode[] = [
       { question: 'Can I bill the patient for PR-1?', answer: 'Yes. PR stands for Patient Responsibility. Bill any secondary insurance first, then send the patient a statement for the remaining amount.' },
       { question: 'What are PR-2 and PR-3?', answer: 'PR-2 is coinsurance and PR-3 is copayment. Like PR-1, both are patient responsibility amounts.' },
       { question: 'How can a practice reduce unpaid PR-1 balances?', answer: 'Verify remaining deductibles before the visit, give patients an estimate, and collect at the time of service with easy payment options.' },
+      { question: 'Does secondary insurance pay a PR-1 deductible?', answer: 'Sometimes. Depending on the secondary plan, it may pay some or all of the primary deductible. Send the secondary claim with the primary remittance and bill the patient only for what is left.' },
+      { question: 'Can a practice write off a PR-1 deductible?', answer: 'Not as a routine practice. Waiving deductibles as a habit can break payer contracts and, for federal programs, raise fraud and abuse concerns. Bill the patient and use a written financial hardship policy for exceptions.' },
     ],
     relatedCodes: ['pr-2', 'pr-3', 'co-45'],
   },
@@ -784,9 +786,9 @@ export const denialCodes: DenialCode[] = [
     official: 'Coinsurance Amount.',
     definition:
       'Code PR-2 means the payer applied the patient\'s coinsurance, the percentage of the allowed amount the patient shares under the plan, so the patient owes that amount; it is not a denial, and the practice should bill the patient or a secondary payer rather than appeal.',
-    seoTitle: 'PR-2 Denial Code: Coinsurance Amount Explained',
+    seoTitle: 'PR-2 Denial Code in Medical Billing: Coinsurance Meaning',
     seoDescription:
-      'PR-2 means the amount is the patient\'s coinsurance. What it means, how it differs from deductible and copay, and how to bill secondary insurance first.',
+      'PR-2 in medical billing means coinsurance: the patient’s percentage of the allowed amount. It is not a denial. How to bill secondary first, then the patient.',
     glance: [
       { label: 'Group code', value: 'PR (Patient Responsibility)' },
       { label: 'Bill the patient?', value: 'Yes (after any secondary payer)' },
@@ -826,6 +828,8 @@ export const denialCodes: DenialCode[] = [
       { question: 'Can I bill the patient for PR-2?', answer: 'Yes. PR stands for Patient Responsibility. Bill any secondary insurance first, then send the patient a statement for the remaining amount.' },
       { question: 'What is the difference between PR-1, PR-2 and PR-3?', answer: 'PR-1 is the deductible, PR-2 is coinsurance (a percentage of the allowed amount) and PR-3 is a copayment (a fixed dollar amount). All three are patient responsibility.' },
       { question: 'Does a Medicare supplement pay PR-2 amounts?', answer: 'Often, yes. Many Medigap plans cover some or all of the Part B coinsurance, so bill the supplement, or confirm the claim crossed over, before billing the patient.' },
+      { question: 'What does PR 2 mean in medical billing?', answer: 'In medical billing, PR 2 is group code PR (Patient Responsibility) with reason code 2 (coinsurance amount). It tells you the payer paid its share and the remaining percentage belongs to the patient or a secondary plan.' },
+      { question: 'Can coinsurance be collected before the claim is paid?', answer: 'Yes, as an estimate. Use the coinsurance percentage, remaining deductible and out-of-pocket maximum from the eligibility check, collect a deposit if your financial policy allows it, and settle the difference when the PR-2 remittance arrives.' },
     ],
     relatedCodes: ['pr-1', 'pr-3', 'co-45'],
   },
@@ -840,9 +844,9 @@ export const denialCodes: DenialCode[] = [
     official: 'Co-payment Amount.',
     definition:
       'Code PR-3 means the payer subtracted the patient\'s copayment, a fixed dollar amount set by the plan, from its payment, so the patient owes that amount; it is not a denial, and it is best collected at check-in.',
-    seoTitle: 'PR-3 Denial Code: Copayment Amount Explained',
+    seoTitle: 'PR-3 Denial Code: Copay Meaning, Posting & Collection',
     seoDescription:
-      'PR-3 means the amount is the patient\'s copayment. What it means, how it differs from coinsurance, how to post it and how to collect copays at check-in.',
+      'PR-3 means copayment: a fixed amount the patient owes under the plan. It is not a denial. How to post PR-3, match it to the copay collected and avoid rebilling.',
     glance: [
       { label: 'Group code', value: 'PR (Patient Responsibility)' },
       { label: 'Bill the patient?', value: 'Yes (if not collected at the visit)' },
@@ -879,6 +883,8 @@ export const denialCodes: DenialCode[] = [
       { question: 'Is PR-3 a denial?', answer: 'No. The claim was processed and paid, minus the copay the plan requires the patient to pay.' },
       { question: 'Can I bill the patient for PR-3?', answer: 'Yes. PR stands for Patient Responsibility. If the copay was already collected at the visit, apply it instead of billing again.' },
       { question: 'What is the difference between a copay and coinsurance?', answer: 'A copay (PR-3) is a fixed dollar amount. Coinsurance (PR-2) is a percentage of the allowed amount, so it changes with the cost of the service.' },
+      { question: 'Why does PR-3 appear if the copay was paid at the visit?', answer: 'The payer always reports the copay on the remittance, even when the patient already paid it. Match the PR-3 amount to the payment collected at check-in instead of sending a new bill.' },
+      { question: 'What if the PR-3 amount differs from the copay collected?', answer: 'If the patient paid more than the PR-3 amount, refund or credit the difference. If they paid less, bill the remaining balance. If the copay itself looks wrong for the visit type, ask the payer to reprocess.' },
     ],
     relatedCodes: ['pr-1', 'pr-2', 'co-45'],
   },
@@ -893,9 +899,9 @@ export const denialCodes: DenialCode[] = [
     official: 'Charges are covered under a capitation agreement/managed care plan.',
     definition:
       'Denial code CO-24 means the payer will not pay the service fee-for-service because it is covered by a capitation agreement or a managed care plan; if you are paid by capitation the line is written off, and if the patient belongs to a different plan the claim must be sent there.',
-    seoTitle: 'CO-24 Denial Code: Capitation and Managed Care Plans',
+    seoTitle: 'CO-24 Denial Code: Meaning, Capitation & How to Fix It',
     seoDescription:
-      'CO-24 means charges are covered under a capitation agreement or managed care plan. When to write it off, when to rebill another plan, and prevention.',
+      'CO-24 means the service is covered by a capitation agreement or managed care plan. When to write it off, when to bill the Medicare Advantage plan, and how to appeal.',
     glance: [
       { label: 'Group code', value: 'CO (Contractual Obligation)' },
       { label: 'Bill the patient?', value: 'No' },
@@ -936,6 +942,8 @@ export const denialCodes: DenialCode[] = [
       { question: 'Can I bill the patient for CO-24?', answer: 'No. CO-24 uses the Contractual Obligation group code, so the amount cannot be billed to the patient. Any copay the plan requires is reported separately.' },
       { question: 'Why do capitated claims still need to be submitted?', answer: 'Payers use encounter data from these claims to track care, quality measures and risk adjustment, and many capitated contracts require it even though the lines pay zero.' },
       { question: 'What is the difference between CO-24 and CO-109?', answer: 'CO-24 says the service is covered under a capitation agreement or managed care plan. CO-109 says the claim must go to a different payer or contractor. Both can appear when a patient is in a managed care plan and the claim went to the wrong payer.' },
+      { question: 'What does CO-24 mean on a Medicare remittance?', answer: 'On an Original Medicare remittance, CO-24 usually means the patient was enrolled in a Medicare Advantage plan on the date of service. Check eligibility and send the claim to the Medicare Advantage plan instead.' },
+      { question: 'Can a CO-24 denial be appealed?', answer: 'Only in two cases: the service is carved out of your capitation contract, or the patient was not enrolled in the managed care plan on the date of service. Attach the contract language or the eligibility response.' },
     ],
     relatedCodes: ['co-109', 'co-45', 'co-22'],
   },
@@ -950,9 +958,9 @@ export const denialCodes: DenialCode[] = [
     official: 'Processed based on multiple or concurrent procedure rules. (For example multiple surgery or diagnostic imaging, concurrent anesthesia.)',
     definition:
       'Code CO-59 means the payer reduced payment for a procedure under its multiple-procedure or concurrent-procedure rules, such as paying the second surgery or imaging study at a lower rate; it is usually a correct contractual reduction, and only worth disputing when the codes were ranked or reduced incorrectly.',
-    seoTitle: 'CO-59 Denial Code: Multiple Procedure Reductions Explained',
+    seoTitle: 'CO-59 Denial Code: Multiple Procedure Reduction Meaning',
     seoDescription:
-      'CO-59 means payment was reduced under multiple or concurrent procedure rules. How surgery and imaging reductions work and when to dispute.',
+      'CO-59 (“59-Rdcd/denied, mult concurrnt px rules”) means payment was reduced under multiple or concurrent procedure rules. How the reduction works and when to dispute.',
     glance: [
       { label: 'Group code', value: 'CO (Contractual Obligation)' },
       { label: 'Bill the patient?', value: 'No' },
@@ -995,6 +1003,8 @@ export const denialCodes: DenialCode[] = [
       { question: 'Is CARC 59 the same as modifier 59?', answer: 'No. Modifier 59 tells the payer a procedure was distinct from another service. CARC 59 is a reason code that explains a payment reduction under multiple or concurrent procedure rules.' },
       { question: 'Can I bill the patient for CO-59?', answer: 'No. CO-59 uses the Contractual Obligation group code, so the reduction is written off.' },
       { question: 'When should I dispute a CO-59 reduction?', answer: 'When the reduction does not match the fee schedule or payer policy, for example when the highest-valued procedure was reduced instead of a lower-valued one, or an exempt code was reduced.' },
+      { question: 'What does “59-Rdcd/denied, mult concurrnt px rules” mean?', answer: 'It is the shortened text many billing systems show for reason code 59: the charge was reduced or denied under multiple or concurrent procedure rules. It is the same as CO-59 on the remittance.' },
+      { question: 'How much does Medicare reduce under multiple procedure rules?', answer: 'For surgery, Medicare usually pays the highest-valued procedure at 100% of the fee schedule and other eligible procedures in the same session at 50%. For imaging, the technical component of additional studies is reduced. The multiple-procedure indicator on the fee schedule shows which rule applies to each code.' },
     ],
     relatedCodes: ['co-45', 'co-97', 'co-4'],
   },
@@ -1069,9 +1079,9 @@ export const denialCodes: DenialCode[] = [
     official: 'Payment adjusted because the payer deems the information submitted does not support this many/frequency of services.',
     definition:
       'Denial code CO-151 means the payer decided the claim does not support the number of units or the frequency of the service billed, often because of a Medicare Medically Unlikely Edit (MUE) or a payer frequency limit; it is fixed by correcting the units, or by appealing with records that support the extra units.',
-    seoTitle: 'CO-151 Denial Code: Units or Frequency Not Supported',
+    seoTitle: 'CO-151 Denial Code: Meaning, MUE Units & How to Fix It',
     seoDescription:
-      'CO-151 means the payer does not accept the units or frequency billed. How MUEs and frequency limits work, correcting units, and appeals.',
+      'CO-151 means the payer does not accept the units or frequency billed, often because of a Medicare MUE. How to correct units, when modifiers apply, and how to appeal.',
     glance: [
       { label: 'Group code', value: 'CO (Contractual Obligation)' },
       { label: 'Bill the patient?', value: 'No' },
@@ -1115,6 +1125,8 @@ export const denialCodes: DenialCode[] = [
       { question: 'Is CO-151 related to Medically Unlikely Edits?', answer: 'Often, yes. For Medicare claims, services that exceed an MUE are commonly denied with CARC 151. Commercial payers also use it for their own unit and frequency limits.' },
       { question: 'How do I fix a CO-151 denial?', answer: 'Check the units against the documentation and the code rules. Send a corrected claim if the units were wrong, or appeal with records if the extra units were truly provided and necessary.' },
       { question: 'Can I bill the patient for CO-151?', answer: 'No. CO-151 uses the Contractual Obligation group code. For Medicare MUE denials, CMS has said an ABN does not shift liability to the patient.' },
+      { question: 'Can a modifier fix a CO-151 denial?', answer: 'Only when the services were truly separate. For MUEs applied per claim line, units performed on different sites or sessions can be reported on separate lines with the right anatomic modifiers or modifier 59/XS. For MUEs applied per date of service, a modifier does not help; correct the units or appeal with records.' },
+      { question: 'What is the difference between CO-151 and CO-119?', answer: 'CO-151 means the units or frequency on this claim are not supported. CO-119 means the patient has reached the benefit maximum for the time period, such as a yearly visit limit.' },
     ],
     relatedCodes: ['co-50', 'co-4', 'co-97'],
   },
