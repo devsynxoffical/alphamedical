@@ -25,8 +25,8 @@ const Dermatology: React.FC = () => {
     return (
         <div className="internal-medicine-page">
             <PageTitle
-                title="Dermatology Medical Billing Services | Alpha Medi Assist"
-                description="Dermatology medical billing: biopsy, excision and Mohs coding, modifier 25, cosmetic vs. covered rules, prior authorization for biologics, and denials."
+                title="Dermatology Billing Services Company | Alpha Medi Assist"
+                description="Dermatology billing services company for medical, surgical & Mohs practices: coding, modifier 25, cosmetic vs. covered rules, prior auth & denials."
             />
 
             <div className="specialty-detail-page internal-medicine-page">
@@ -43,7 +43,7 @@ const Dermatology: React.FC = () => {
                                 <div className="specialty-hero-text">
                                     <h1 className="specialty-title">Dermatology Medical Billing Services</h1>
                                     <p className="specialty-description">
-                                        Alpha Medi Assist provides dermatology medical billing for general, surgical and cosmetic dermatology practices. We code biopsies, excisions, Mohs surgery and destruction procedures with the right modifiers, separate cosmetic from covered services before the visit is billed, and follow up on every denial.
+                                        Alpha Medi Assist is a dermatology billing services company serving general, surgical, Mohs and cosmetic dermatology practices. We code biopsies, excisions, Mohs surgery and destruction procedures with the right modifiers, separate cosmetic from covered services before the visit is billed, manage biologic prior authorizations, and follow up on every denial.
                                     </p>
 
                                     <div className="testimonial-badge">

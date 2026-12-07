@@ -1258,10 +1258,10 @@ export const denialCodes: DenialCode[] = [
     name: 'Expenses incurred after coverage terminated',
     official: 'Expenses incurred after coverage terminated.',
     definition:
-      'Denial code CO-27 means the patient’s coverage with this payer had ended before the date of service (its twin, CO-26, means coverage had not started yet); the fix is to find the coverage that was active on that date and bill it, or bill the patient if they had none.',
-    seoTitle: 'CO-27 Denial Code: Coverage Terminated (and CO-26)',
+      'Denial code CO-27 ("Expenses incurred after coverage terminated.") means the patient’s coverage with this payer had ended before the date of service (its twin, CO-26, means coverage had not started yet); the fix is to find the coverage that was active on that date and bill it, or bill the patient if they had none.',
+    seoTitle: 'CO-27 Denial Code Description: Coverage Terminated & Fix',
     seoDescription:
-      'CO-27 means coverage ended before the date of service; CO-26 means it had not started. How to find the right coverage, rebill, and prevent both denials.',
+      'CO-27 denial code description: expenses incurred after coverage terminated (CO-26 is prior to coverage). How to check eligibility, rebill, and prevent.',
     glance: [
       { label: 'Group code', value: 'Usually CO (sometimes PR)' },
       { label: 'Bill the patient?', value: 'Only if no other coverage applied on that date' },
@@ -1297,10 +1297,13 @@ export const denialCodes: DenialCode[] = [
       'Watch for Medicaid redetermination and marketplace premium grace-period notices in eligibility responses.',
     ],
     faqs: [
+      { question: 'What is the CO-27 denial code description?', answer: 'The official X12 CARC 27 description is "Expenses incurred after coverage terminated." It tells the practice the patient’s plan with that payer had already ended before the date of service.' },
       { question: 'What does denial code CO-27 mean?', answer: 'CO-27 means expenses incurred after coverage terminated: the patient’s coverage with this payer had ended before the date of service.' },
       { question: 'What does CO-26 mean?', answer: 'CO-26 means expenses incurred prior to coverage: the patient’s coverage had not started yet on the date of service.' },
       { question: 'How do I fix a CO-27 denial?', answer: 'Check eligibility for the exact date of service, find the coverage that was active then, update the registration and bill that payer. If the patient had no coverage, bill the patient.' },
       { question: 'Can I bill the patient for CO-27?', answer: 'Not for the denied amount as such. First look for other coverage on that date. If there was none, the visit is self-pay and can be billed to the patient under your financial policy.' },
+      { question: 'What is the difference between CO-27 and PR-27?', answer: 'Both use reason code 27 ("Expenses incurred after coverage terminated"). PR-27 assigns patient responsibility when coverage had ended and no other plan applied; CO-27 uses the Contractual Obligation group code and still prompts the same step: check for active coverage on the date of service before billing the patient as self-pay.' },
+      { question: 'What is the difference between CO-27 and CO-109?', answer: 'CO-27 means the patient did have coverage with this payer, but it ended before the date of service. CO-109 means the claim went to a payer or contractor that is not responsible for the patient or service at all, such as a commercial plan billed for a Medicare Advantage patient.' },
     ],
     relatedCodes: ['co-109', 'co-22', 'co-29'],
   },

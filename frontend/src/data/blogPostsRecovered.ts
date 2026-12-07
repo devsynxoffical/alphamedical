@@ -178,6 +178,8 @@ export const recoveredPosts: BlogPost[] = [
     ],
     related: [
       { label: 'Outsourced medical billing services', path: '/medical-billing-services' },
+      { label: 'Denial management services', path: '/denial-management-services' },
+      { label: 'Revenue cycle management services', path: '/revenue-cycle-management-services' },
       { label: 'Can an insurer reverse a paid claim?', path: '/blog/can-an-health-insurance-company-reverse-a-paid-claim' },
       { label: 'Denial codes: meanings and fixes', path: '/denial-codes' },
     ],
@@ -347,6 +349,7 @@ export const recoveredPosts: BlogPost[] = [
     related: [
       { label: 'CMS-1500 claim form box-by-box guide', path: '/blog/cms-1500-claim-form-box-by-box-guide' },
       { label: 'Medical credentialing services', path: '/medical-credentialing-service' },
+      { label: 'Revenue cycle management services', path: '/revenue-cycle-management-services' },
       { label: 'How long does credentialing take?', path: '/blog/how-long-does-medical-credentialing-take' },
       { label: 'Outsourced medical billing services', path: '/medical-billing-services' },
     ],

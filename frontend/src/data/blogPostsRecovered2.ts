@@ -24,7 +24,7 @@ export const recoveredPosts2: BlogPost[] = [
     datePublished: '2026-11-19',
     category: 'Coding',
     title: 'What Is the ICD-10 Code for ADHD? F90.0 to F90.9 Explained',
-    dateModified: '2026-11-30',
+    dateModified: '2026-12-07',
     seoTitle: 'ADHD ICD-10: F90.0 Inattentive, F90.2 Combined Presentation',
     seoDescription:
       'ADHD ICD-10-CM codes by DSM-5-TR presentation: F90.0 inattentive, F90.1 hyperactive-impulsive, F90.2 combined, F90.8, F90.9 (NOS), adult ADHD.',
@@ -67,6 +67,24 @@ export const recoveredPosts2: BlogPost[] = [
         ],
       },
       {
+        heading: 'ADHD clinical documentation examples',
+        paragraphs: [
+          'Matching the exact chart language to the code prevents months of unspecified F90.9 claims and Excludes1 rejections:',
+        ],
+        table: {
+          caption: 'Clinical documentation scenarios and the matching ICD-10-CM code',
+          head: ['Documented clinical scenario', 'Code', 'Coding rule'],
+          rows: [
+            ['Adult patient with 5+ inattentive symptoms before age 12 impairing work and home, no hyperactivity', 'F90.0', 'Use F90.0 regardless of age; no separate adult ADD code exists'],
+            ['Child with hyperactivity and impulsivity in school and at home, minimal inattention', 'F90.1', 'Predominantly hyperactive type'],
+            ['Patient meeting both inattention and hyperactivity-impulsivity criteria', 'F90.2', 'Combined type; verify DSM-5-TR criteria in the intake note'],
+            ['Impairing ADHD symptoms that fall short of full criteria, with clinician reason noted', 'F90.8', 'Document why full criteria were not met'],
+            ['ADHD noted from prior history or intake form before evaluation is complete', 'F90.9', 'Update to F90.0, F90.1 or F90.2 once evaluation confirms presentation'],
+            ['Attention difficulty under evaluation, ADHD not yet diagnosed', 'R41.840', 'Do not report alongside any F90.- code (Excludes1)'],
+          ],
+        },
+      },
+      {
         heading: 'When F90.9 (unspecified) is appropriate, and when it is not',
         paragraphs: [
           'The ICD-10-CM Official Guidelines allow unspecified codes when the documentation does not support a more specific one. F90.9 is therefore legitimate at an initial visit, or in a primary care note where ADHD is listed without the presentation.',
@@ -97,6 +115,22 @@ export const recoveredPosts2: BlogPost[] = [
           'Z13.39 (encounter for screening examination for other mental health and behavioral disorders) applies to screening a patient without signs or symptoms, for example a routine questionnaire at a well visit. If the screen leads to a diagnosis at the same visit, code the diagnosis.',
           'If an evaluation for suspected ADHD ends without a diagnosis, code the presenting symptoms or reason for the evaluation rather than an F90 code.',
         ],
+      },
+      {
+        heading: 'CPT codes commonly billed with ADHD diagnoses',
+        paragraphs: [
+          'Claims fail when the diagnosis code does not support the CPT service or when payer testing rules are missed:',
+        ],
+        table: {
+          caption: 'Common CPT services paired with F90.- ADHD diagnoses',
+          head: ['CPT code(s)', 'Service', 'Documentation and payer rule'],
+          rows: [
+            ['99202 to 99215', 'Outpatient E/M visit or medication management', 'Code by medical decision making (MDM) or total time on the date of service'],
+            ['96130, 96131, 96136, 96137', 'Psychological or neuropsychological testing and test administration', 'Often requires prior authorization and medical necessity documentation beyond a routine rating scale'],
+            ['90832, 90834, 90837', 'Individual psychotherapy (30, 45 or 60 minutes)', 'Record exact psychotherapy minutes or start/stop times; use 90833/90836/90838 when billed as an add-on to E/M'],
+            ['96127', 'Brief emotional/behavioral assessment (standardized rating scale)', 'Use with Z13.39 when screening without a diagnosis, or with F90.- when tracking symptom response if payer covers it'],
+          ],
+        },
       },
       {
         heading: 'Documentation that supports an ADHD code',
@@ -133,6 +167,8 @@ export const recoveredPosts2: BlogPost[] = [
       { question: 'What is the ICD-10 code for ADHD combined presentation?', answer: 'F90.2. DSM-5-TR "combined presentation" corresponds to ICD-10-CM F90.2, attention-deficit hyperactivity disorder, combined type: both inattention and hyperactivity-impulsivity criteria are met.' },
       { question: 'What is the ICD-10 code for ADHD predominantly inattentive presentation?', answer: 'F90.0. DSM-5-TR "predominantly inattentive presentation" corresponds to ICD-10-CM F90.0, attention-deficit hyperactivity disorder, predominantly inattentive type.' },
       { question: 'What is the ICD-10 code for other specified ADHD?', answer: 'F90.8, attention-deficit hyperactivity disorder, other type. DSM-5-TR uses "other specified ADHD" when symptoms cause impairment but do not meet full criteria and the clinician records the reason.' },
+      { question: 'What CPT codes are billed with an ADHD diagnosis?', answer: 'Outpatient medication management and evaluations use E/M codes 99202 to 99215, psychotherapy uses 90832, 90834 or 90837 (or add-on codes 90833, 90836, 90838 with E/M), standardized rating scales use 96127, and formal psychological testing uses 96130 to 96139, which often requires prior authorization.' },
+      { question: 'How do you sequence ADHD with comorbid anxiety or depression?', answer: 'Sequence first the diagnosis chiefly responsible for the encounter. If the visit focuses on ADHD medication titration, list the F90 code first and the comorbid F41.1 or F32/F33 code second; if the visit primarily addresses anxiety or depression, sequence that disorder first.' },
     ],
     closing: [
       'ADHD coding is simple on paper, five codes, but denials usually come from the gaps around it: unspecified codes, truncated codes, missing authorizations for testing, and notes that do not show how criteria were met.',
@@ -143,6 +179,8 @@ export const recoveredPosts2: BlogPost[] = [
       { label: 'ICD-10 code for depression', path: '/blog/what-is-the-icd-10-code-for-depression' },
       { label: 'ICD-10 code for PTSD', path: '/blog/what-is-the-icd-10-code-for-ptsd' },
       { label: 'Medical coding services', path: '/medical-coding-services' },
+      { label: 'Denial management services', path: '/denial-management-services' },
+      { label: 'Revenue cycle management services', path: '/revenue-cycle-management-services' },
       { label: 'Psychiatry billing services', path: '/specialties/psychiatry' },
       { label: 'Mental health counseling billing', path: '/specialties/mental-health-counseling' },
       { label: 'ICD-10 codes for anxiety', path: '/blog/what-is-the-icd-10-code-for-anxiety' },
@@ -161,7 +199,7 @@ export const recoveredPosts2: BlogPost[] = [
     // Old URL kept exactly (about 2.6k impressions on the previous site).
     slug: 'what-is-the-icd-10-code-for-anxiety',
     datePublished: '2026-11-19',
-    dateModified: '2026-11-30',
+    dateModified: '2026-12-07',
     category: 'Coding',
     title: 'What Is the ICD-10 Code for Anxiety? F41.9, F41.1 and Related Codes',
     seoTitle: 'Anxiety ICD-10 Code: F41.9 Unspecified, F41.1 GAD & More',
@@ -224,6 +262,25 @@ export const recoveredPosts2: BlogPost[] = [
         ],
       },
       {
+        heading: 'Which anxiety code to use: clinical documentation examples',
+        paragraphs: [
+          'Use the chart assessment to choose between F41, F40, adjustment disorder and screening codes:',
+        ],
+        table: {
+          caption: 'Clinical documentation examples mapped to anxiety ICD-10-CM codes',
+          head: ['What the clinician documents', 'ICD-10-CM code', 'Coding note'],
+          rows: [
+            ['Excessive worry most days for 6+ months with restlessness and sleep issues (GAD-7 recorded)', 'F41.1', 'Generalized anxiety disorder; update from F41.9 after evaluation'],
+            ['Recurrent unexpected panic attacks without agoraphobia', 'F41.0', 'Panic disorder; use F40.01 if agoraphobia is also present'],
+            ['Fear of social scrutiny or performance situations causing avoidance', 'F40.10', 'Social anxiety disorder (social phobia, unspecified)'],
+            ['Anxiety starting within 3 months of a divorce or job loss, diagnosed as adjustment reaction', 'F43.22', 'Adjustment disorder with anxiety; use F43.23 if depressed mood is also present'],
+            ['Mild subthreshold anxiety and depressive symptoms, neither meeting full disorder criteria', 'F41.8', 'Do not use F41.2 (WHO code, invalid in U.S. ICD-10-CM)'],
+            ['Both full generalized anxiety disorder and recurrent moderate major depression', 'F41.1 and F33.1', 'Code both disorders separately; sequence the primary focus of the visit first'],
+            ['Routine GAD-7 screening in an asymptomatic patient with no anxiety diagnosis', 'Z13.39', 'Switch to the F41/F40 diagnosis code if a disorder is diagnosed at the visit'],
+          ],
+        },
+      },
+      {
         heading: 'Conditions that look like anxiety but are coded elsewhere',
         paragraphs: [
           'Category F41 carries an Excludes2 note for anxiety in acute stress reaction (F43.0), transient adjustment reaction (F43.2-), neurasthenia (F48.8), psychophysiologic disorders (F45.-) and separation anxiety (F93.0). When anxiety is a feature of one of these conditions, the other condition is coded instead of, or in addition to, an F41 code depending on what the provider documents.',
@@ -259,6 +316,22 @@ export const recoveredPosts2: BlogPost[] = [
         ],
       },
       {
+        heading: 'CPT codes and denial traps for anxiety billing',
+        paragraphs: [
+          'Linking the right anxiety ICD-10-CM code to the right behavioral health or medical CPT code prevents avoidable rejections and payer audits:',
+        ],
+        table: {
+          caption: 'Common CPT codes paired with anxiety diagnoses and denial triggers',
+          head: ['CPT code(s)', 'Service', 'Time / documentation rule and denial risk'],
+          rows: [
+            ['90791', 'Psychiatric diagnostic evaluation', 'Requires full biopsychosocial intake and specific diagnosis; some plans require prior authorization'],
+            ['90832, 90834, 90837', 'Psychotherapy (30, 45 or 60 minutes)', 'Time ranges: 90832 (16-37 min), 90834 (38-52 min), 90837 (53+ min). Under-documented minutes trigger downcoding or recoupment'],
+            ['99202 to 99215 with 90833/90836/90838', 'E/M medication visit plus add-on psychotherapy', 'Only prescribing/E/M-eligible clinicians can bill; therapy time must be documented separately from E/M'],
+            ['96127', 'Brief standardized emotional/behavioral instrument (e.g., GAD-7)', 'Pair with Z13.39 for preventive screening; check payer frequency limits and separate-payment rules'],
+          ],
+        },
+      },
+      {
         heading: 'Documentation and billing tips for anxiety claims',
         bullets: [
           'Name the specific disorder in the assessment and state how criteria were met; record measurement scores (such as GAD-7) at intake and follow-up.',
@@ -284,6 +357,8 @@ export const recoveredPosts2: BlogPost[] = [
       { question: 'What is the ICD-10 code for unspecified anxiety disorder?', answer: 'F41.9, anxiety disorder, unspecified (anxiety NOS). It matches the DSM-5-TR diagnosis "unspecified anxiety disorder". Use a more specific code, such as F41.1 for generalized anxiety disorder, when the documentation supports it.' },
       { question: 'What is the ICD-10 code for other specified anxiety disorder?', answer: 'F41.8, other specified anxiety disorders. DSM-5-TR "other specified anxiety disorder" maps here, and F41.8 also includes mixed anxiety and depressive disorder.' },
       { question: 'What is the ICD-10 code for panic attacks?', answer: 'Panic attacks are included in F41.0, panic disorder [episodic paroxysmal anxiety]. If the panic disorder occurs with agoraphobia, use F40.01 instead.' },
+      { question: 'How do you code GAD-7 anxiety screening in ICD-10 and CPT?', answer: 'Report ICD-10-CM code Z13.39 when screening an asymptomatic patient without an anxiety diagnosis, paired with CPT 96127 if your payer reimburses standardized behavioral screening separately. If the screening leads to a confirmed diagnosis during the visit, report the specific F41 or F40 diagnosis code.' },
+      { question: 'Can you bill F41.9 for ongoing therapy?', answer: 'F41.9 is valid when no specific disorder is documented yet, such as an initial primary care or urgent care visit. For ongoing psychotherapy, payers expect the clinician to establish and document a specific diagnosis like F41.1 or F41.0 after intake; staying on F41.9 long-term increases medical-necessity denials.' },
     ],
     closing: [
       'Anxiety coding errors are rarely about knowing F41.9. They come from staying on an unspecified code after the record supports something more specific, confusing adjustment disorder with an anxiety disorder, and time documentation that does not support the psychotherapy code.',
@@ -296,6 +371,8 @@ export const recoveredPosts2: BlogPost[] = [
       { label: 'Mental health counseling billing', path: '/specialties/mental-health-counseling' },
       { label: 'Psychiatry billing services', path: '/specialties/psychiatry' },
       { label: 'Medical coding services', path: '/medical-coding-services' },
+      { label: 'Denial management services', path: '/denial-management-services' },
+      { label: 'Revenue cycle management services', path: '/revenue-cycle-management-services' },
       { label: 'ICD-10 codes for ADHD', path: '/blog/what-is-the-icd-10-code-for-adhd' },
       { label: 'Top 10 reasons for claim denials', path: '/blog/top-10-reasons-for-medical-claim-denials-and-how-to-fix-them' },
     ],

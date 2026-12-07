@@ -704,6 +704,7 @@ const Home: React.FC = () => {
             <h2 id="home-explore">Explore our billing services</h2>
             <ul>
               <li><Link to="/medical-billing-services">Medical billing services</Link></li>
+              <li><Link to="/revenue-cycle-management-services">Revenue cycle management services</Link></li>
               <li><Link to="/denial-management-services">Denial management services</Link></li>
               <li><Link to="/medical-credentialing-service">Medical credentialing services</Link></li>
               <li><Link to="/denial-codes">Denial codes: meanings and fixes</Link></li>

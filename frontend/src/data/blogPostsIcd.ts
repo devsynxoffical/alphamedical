@@ -705,10 +705,20 @@ export const icdPosts: BlogPost[] = [
         ],
       },
       {
-        heading: 'DSM-5-TR insomnia disorder',
+        heading: 'DSM-5 and DSM-5-TR insomnia disorder codes',
         paragraphs: [
-          'Behavioral health clinicians who diagnose using DSM-5-TR will find insomnia disorder listed with ICD-10-CM code F51.01. DSM-5-TR specifiers, such as episodic, persistent or recurrent, and comorbid mental or medical conditions, belong in the note; the comorbid conditions are coded separately.',
+          'Behavioral health clinicians who diagnose using DSM-5 or DSM-5-TR will find insomnia disorder listed with ICD-10-CM code F51.01 (primary insomnia). DSM-5-TR specifiers, such as episodic, persistent or recurrent, and comorbid mental or medical conditions, belong in the clinical note; any comorbid disorders are coded separately.',
         ],
+        table: {
+          caption: 'DSM-5 and DSM-5-TR insomnia diagnoses mapped to ICD-10-CM claim codes',
+          head: ['DSM-5 / DSM-5-TR diagnosis', 'ICD-10-CM code', 'Billing and documentation note'],
+          rows: [
+            ['Insomnia disorder (episodic, persistent or recurrent)', 'F51.01', 'Record duration/course specifier in the note; code comorbid conditions separately'],
+            ['Other specified insomnia disorder', 'F51.09', 'Document the reason full insomnia disorder criteria are not met'],
+            ['Unspecified insomnia disorder', 'G47.00', 'Use when criteria are not met and no cause or reason is specified'],
+            ['Substance/medication-induced sleep disorder, insomnia type', 'F10 to F19 sleep disorder codes', 'Use the substance-specific code rather than G47.0- or F51.0-'],
+          ],
+        },
       },
       {
         heading: 'Related sleep codes that are often confused with insomnia',
@@ -744,6 +754,7 @@ export const icdPosts: BlogPost[] = [
     faqs: [
       { question: 'What is the ICD-10 code for insomnia?', answer: 'Unspecified insomnia is G47.00. Insomnia due to a medical condition is G47.01 and other insomnia is G47.09. Insomnia not due to a substance or known physiological condition is coded in F51.0-, such as F51.01 primary insomnia.' },
       { question: 'What is the difference between G47.00 and F51.01?', answer: 'G47.00 is insomnia, unspecified, in the nervous system chapter. F51.01 is primary insomnia, in the mental and behavioral chapter, for insomnia not due to a substance or known physiological condition. Choose the code that matches the provider\'s documented cause.' },
+      { question: 'What is the DSM-5 code for insomnia?', answer: 'In DSM-5 and DSM-5-TR, insomnia disorder maps to ICD-10-CM code F51.01 (primary insomnia). Other specified insomnia disorder maps to F51.09, and unspecified insomnia disorder maps to G47.00. Record DSM-5 specifiers such as episodic, persistent or recurrent in the note, and code comorbid mental or medical conditions separately.' },
       { question: 'What ICD-10 code is used for DSM-5-TR insomnia disorder?', answer: 'DSM-5-TR lists insomnia disorder with ICD-10-CM code F51.01. Comorbid mental or medical conditions are coded separately.' },
       { question: 'What is the ICD-10 code for insomnia due to anxiety or depression?', answer: 'Insomnia due to another mental disorder is F51.05. Code also the mental disorder itself, such as F41.1 for generalized anxiety disorder or the appropriate F32 or F33 code for depression.' },
       { question: 'Can G47.00 and F51.01 be billed together?', answer: 'The two subcategories have Excludes2 notes, so both can be reported only if the patient has two different documented conditions. For a single insomnia problem, report the one code that matches the documented cause.' },

@@ -16,6 +16,7 @@ import '../styles/blog.css'
 const defaultRelated = [
   { label: 'Outsourced medical billing services', path: '/medical-billing-services' },
   { label: 'Revenue cycle management services', path: '/revenue-cycle-management-services' },
+  { label: 'Denial management services', path: '/denial-management-services' },
   { label: 'Medical coding services', path: '/medical-coding-services' },
 ]
 

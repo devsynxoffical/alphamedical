@@ -16,9 +16,9 @@ export const blogServiceLinks: Record<string, string> = {
 
   // Claims and A/R
   'what-is-void-claim-in-medical-billing':
-    'Voids, corrected claims and resubmissions are part of our [outsourced medical billing services](/medical-billing-services), so each correction goes out with the right frequency code and original claim number.',
+    'Voids, corrected claims and resubmissions are part of our [outsourced medical billing services](/medical-billing-services) and [denial management services](/denial-management-services), so each correction goes out with the right frequency code and original claim number.',
   'rendering-vs-referring-provider':
-    'Provider NPIs have to match on the claim and in payer enrollment. Our [medical billing services](/medical-billing-services) and [provider credentialing services](/medical-credentialing-service) keep both in step.',
+    'Provider NPIs have to match on the claim and in payer enrollment. Our [medical billing services](/medical-billing-services), [provider credentialing services](/medical-credentialing-service) and [revenue cycle management](/revenue-cycle-management-services) teams keep claims and enrollments in step.',
   'timely-filing-limits-in-medical-billing':
     'Our [outsourced medical billing services](/medical-billing-services) track each payer’s filing deadline, and our [revenue cycle management](/revenue-cycle-management-services) team works aging claims before they expire.',
   'cms-1500-claim-form-box-by-box-guide':
@@ -26,7 +26,7 @@ export const blogServiceLinks: Record<string, string> = {
   'era-vs-eob-how-to-read-a-remittance':
     'Our [medical payment posting services](/medical-payment-posting-services) post every ERA and EOB line, flag underpayments and route denials to [denial management](/denial-management-services).',
   'difference-between-reversal-and-recoupment-in-medical-billing':
-    'Our [medical payment posting services](/medical-payment-posting-services) reconcile reversals, recoupments and offsets against the original claims, so your A/R stays accurate.',
+    'Our [medical payment posting services](/medical-payment-posting-services) reconcile reversals, recoupments and offsets against the original claims, and route improper takebacks to [denial management](/denial-management-services).',
 
   // Revenue cycle
   'what-is-authorization-in-medical-billing':
@@ -44,19 +44,19 @@ export const blogServiceLinks: Record<string, string> = {
   'annual-cpt-code-updates-how-practices-should-prepare':
     'Our [medical coding services](/medical-coding-services) update code sets, templates and claim edits for each annual release, so January claims go out clean.',
   'what-is-the-icd-10-code-for-adhd':
-    `Billing for behavioral health? Our ${MH} teams code ADHD and related diagnoses to the documentation and follow up on denials.`,
+    `Billing for behavioral health? Our ${MH} teams code ADHD and related diagnoses to the documentation, while our [denial management](/denial-management-services) and [revenue cycle management](/revenue-cycle-management-services) teams resolve testing and authorization denials.`,
   'what-is-the-icd-10-code-for-anxiety':
-    `Billing for behavioral health? Our ${MH} teams code anxiety diagnoses to the documentation and follow up on denials.`,
+    `Billing for behavioral health? Our ${MH} teams code anxiety diagnoses to the documentation, and our [denial management](/denial-management-services) and [revenue cycle management](/revenue-cycle-management-services) teams follow up on unpaid or underpaid claims.`,
   'what-is-the-icd-10-code-for-depression':
-    `Billing for behavioral health? Our ${MH} teams code depressive disorders to the documentation and follow up on denials.`,
+    `Billing for behavioral health? Our ${MH} teams code depressive disorders to the documentation, and our [denial management](/denial-management-services) team follows up on denials.`,
   'what-is-the-icd-10-code-for-ptsd':
-    `Billing for behavioral health? Our ${MH} teams code trauma-related diagnoses to the documentation and follow up on denials.`,
+    `Billing for behavioral health? Our ${MH} teams code trauma-related diagnoses to the documentation, and our [denial management](/denial-management-services) team follows up on denials.`,
   'what-is-the-icd-10-code-for-bipolar-disorder':
-    `Billing for behavioral health? Our ${MH} teams code bipolar disorder to the documentation and follow up on denials.`,
+    `Billing for behavioral health? Our ${MH} teams code bipolar disorder to the documentation and coordinate with [revenue cycle management](/revenue-cycle-management-services) on denials.`,
   'what-is-the-icd-10-code-for-autism':
-    `Billing for autism services? Our ${MH} teams code these diagnoses to the documentation and follow up on denials.`,
+    `Billing for autism services? Our ${MH} teams code these diagnoses to the documentation, backed by [revenue cycle management](/revenue-cycle-management-services) and denial follow-up.`,
   'what-is-the-icd-10-code-for-insomnia':
-    'Our [medical coding services](/medical-coding-services) code sleep diagnoses to the documentation, and our [psychiatry billing](/specialties/psychiatry) team handles behavioral sleep care claims.',
+    'Our [medical coding services](/medical-coding-services) code sleep diagnoses to the documentation, and our [psychiatry billing](/specialties/psychiatry) and [denial management](/denial-management-services) teams handle behavioral sleep care claims and denials.',
 
   // Pricing, outsourcing, credentialing
   'how-much-does-medical-billing-cost':
