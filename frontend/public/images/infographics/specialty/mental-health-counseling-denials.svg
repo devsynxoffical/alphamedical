@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 406" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img">
+<title>Mental health billing: 4 denials to prevent: CO-197 authorization missing (prevent it: check prior auth at scheduling); CO-151 units or frequency (prevent it: match units to the record and payer limits); CO-252 records requested (prevent it: send records with the claim number); CO-16 missing information (prevent it: scrub claims for every required field).</title>
+<rect width="1200" height="406" fill="#eff6ff"/>
+<text x="600.0" y="60" text-anchor="middle" font-size="34" font-weight="800" fill="#0f172a">Mental health billing: 4 denials to prevent</text>
+<text x="600.0" y="96" text-anchor="middle" font-size="20" fill="#475569">The denial codes we see most in mental health billing, and how we stop them</text>
+<g><rect x="40.0" y="130" width="262" height="236" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+<rect x="109.0" y="154.0" width="124.0" height="42.0" rx="21.0" fill="#2563eb"/>
+<text x="171.0" y="182.0" text-anchor="middle" font-size="22.0" font-weight="800" fill="#fff">CO-197</text>
+<text x="171.0" y="234.0" text-anchor="middle" font-size="21.0" font-weight="700" fill="#0f172a">Authorization missing</text>
+<line x1="70.0" y1="254.0" x2="272.0" y2="254.0" stroke="#bfdbfe" stroke-width="2"/>
+<text x="171.0" y="282.0" text-anchor="middle" font-size="16.0" font-weight="700" fill="#2563eb">PREVENT IT</text>
+<text x="171.0" y="310.0" text-anchor="middle" font-size="18.0" fill="#475569">Check prior auth</text>
+<text x="171.0" y="335.0" text-anchor="middle" font-size="18.0" fill="#475569">at scheduling</text>
+</g>
+<g><rect x="326.0" y="130" width="262" height="236" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+<rect x="395.0" y="154.0" width="124.0" height="42.0" rx="21.0" fill="#2563eb"/>
+<text x="457.0" y="182.0" text-anchor="middle" font-size="22.0" font-weight="800" fill="#fff">CO-151</text>
+<text x="457.0" y="234.0" text-anchor="middle" font-size="21.0" font-weight="700" fill="#0f172a">Units or frequency</text>
+<line x1="356.0" y1="254.0" x2="558.0" y2="254.0" stroke="#bfdbfe" stroke-width="2"/>
+<text x="457.0" y="282.0" text-anchor="middle" font-size="16.0" font-weight="700" fill="#2563eb">PREVENT IT</text>
+<text x="457.0" y="310.0" text-anchor="middle" font-size="18.0" fill="#475569">Match units to the</text>
+<text x="457.0" y="335.0" text-anchor="middle" font-size="18.0" fill="#475569">record and payer limits</text>
+</g>
+<g><rect x="612.0" y="130" width="262" height="236" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+<rect x="681.0" y="154.0" width="124.0" height="42.0" rx="21.0" fill="#2563eb"/>
+<text x="743.0" y="182.0" text-anchor="middle" font-size="22.0" font-weight="800" fill="#fff">CO-252</text>
+<text x="743.0" y="234.0" text-anchor="middle" font-size="21.0" font-weight="700" fill="#0f172a">Records requested</text>
+<line x1="642.0" y1="254.0" x2="844.0" y2="254.0" stroke="#bfdbfe" stroke-width="2"/>
+<text x="743.0" y="282.0" text-anchor="middle" font-size="16.0" font-weight="700" fill="#2563eb">PREVENT IT</text>
+<text x="743.0" y="310.0" text-anchor="middle" font-size="18.0" fill="#475569">Send records with</text>
+<text x="743.0" y="335.0" text-anchor="middle" font-size="18.0" fill="#475569">the claim number</text>
+</g>
+<g><rect x="898.0" y="130" width="262" height="236" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+<rect x="974.5" y="154.0" width="109.0" height="42.0" rx="21.0" fill="#2563eb"/>
+<text x="1029.0" y="182.0" text-anchor="middle" font-size="22.0" font-weight="800" fill="#fff">CO-16</text>
+<text x="1029.0" y="234.0" text-anchor="middle" font-size="21.0" font-weight="700" fill="#0f172a">Missing information</text>
+<line x1="928.0" y1="254.0" x2="1130.0" y2="254.0" stroke="#bfdbfe" stroke-width="2"/>
+<text x="1029.0" y="282.0" text-anchor="middle" font-size="16.0" font-weight="700" fill="#2563eb">PREVENT IT</text>
+<text x="1029.0" y="310.0" text-anchor="middle" font-size="18.0" fill="#475569">Scrub claims for</text>
+<text x="1029.0" y="335.0" text-anchor="middle" font-size="18.0" fill="#475569">every required field</text>
+</g>
+</svg>

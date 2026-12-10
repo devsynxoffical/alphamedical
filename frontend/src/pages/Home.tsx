@@ -30,7 +30,20 @@ import heartbeatVideo from '../Images/heartbeat.mp4'
 import brokenBoneVideo from '../Images/broken-bone.mp4'
 import healthcareVideo from '../Images/healthcare.mp4'
 import experimentVideo from '../Images/experiment.mp4'
-import generalSurgeryGif from '../Images/tools_17405975.gif'
+import generalSurgeryGif from '../Images/tools_17405975.webp'
+
+// Visible FAQ (also emitted as FAQPage schema at build time from data-faq-q / data-faq-a).
+// Company facts here must match those used elsewhere on the site.
+const HOME_FAQS = [
+  { q: 'What is Alpha Medi Assist?', a: 'Alpha Medi Assist is a U.S. medical billing and revenue cycle management (RCM) company with offices in Spotsylvania, Virginia and St. Petersburg, Florida. It provides outsourced medical billing, medical coding, payment posting, denial management, provider credentialing, virtual medical assistants and virtual medical receptionists for physician practices in 90+ specialties.' },
+  { q: 'What does a medical billing company do?', a: 'A medical billing company turns patient visits into payments. It verifies insurance eligibility, reviews coding, submits clean claims, posts payments from ERAs and EOBs, works denials and unpaid claims (A/R follow-up), and sends patient statements, so the practice is paid fully and on time.' },
+  { q: 'How much does outsourced medical billing cost?', a: 'Most medical billing companies charge a percentage of net collections, commonly 4% to 10% depending on specialty, claim volume, payer mix and scope. Per-claim and flat monthly pricing also exist. Alpha Medi Assist gives a fixed quote after a free review of your claim volume and payer mix.' },
+  { q: 'What is the difference between medical billing and revenue cycle management?', a: 'Medical billing is the part of the revenue cycle that prepares, submits and follows up on claims. Revenue cycle management covers the whole process: eligibility and prior authorization before the visit, coding and charge capture, claims, payment posting, denials, patient collections and reporting.' },
+  { q: 'Can Alpha Medi Assist handle multiple specialties?', a: 'Yes. Alpha Medi Assist provides specialty medical billing and coding for 90+ specialties, including internal medicine, cardiology, orthopedics, radiology, psychiatry, mental health, pain management, gastroenterology and urology.' },
+  { q: 'Do we have to change our EHR or practice management system?', a: 'No. Alpha Medi Assist works inside the EHR and practice management system your practice already uses.' },
+  { q: 'Is outsourced medical billing HIPAA compliant?', a: 'It is when the billing company signs a HIPAA Business Associate Agreement (BAA) and protects patient data with access controls. Alpha Medi Assist signs a BAA with every client and uses role-based access to client systems.' },
+  { q: 'How quickly are claims submitted?', a: 'Alpha Medi Assist submits most claims within 72 hours of receiving charges, with a 92% first-pass claim acceptance rate, and works clearinghouse rejections daily so clean claims reach payers quickly.' },
+]
 
 const Home: React.FC = () => {
   const [currentSlide, setCurrentSlide] = useState(0)
@@ -48,6 +61,19 @@ const Home: React.FC = () => {
     setCurrentSlide(index)
   }
 
+  // Load the 1 MB hero video only after the page has finished loading, so it
+  // does not compete with critical resources (the poster frame paints first).
+  const [heroSrc, setHeroSrc] = useState<string | undefined>(undefined)
+  useEffect(() => {
+    const start = () => setHeroSrc(heroVideo)
+    if (document.readyState === 'complete') {
+      const t = window.setTimeout(start, 200)
+      return () => window.clearTimeout(t)
+    }
+    window.addEventListener('load', start, { once: true })
+    return () => window.removeEventListener('load', start)
+  }, [])
+
   // Auto-slide functionality
   useEffect(() => {
     const interval = setInterval(() => {
@@ -60,8 +86,8 @@ const Home: React.FC = () => {
   return (
     <>
       <PageTitle
-        title="Medical Billing Services & Healthcare Virtual Assistants"
-        description="Boost revenue with AlphaMedi Assist’s medical billing, coding, and virtual healthcare solutions. Streamline operations and maximize efficiency."
+        title="Medical Billing Company for US Practices | Alpha Medi Assist"
+        description="Outsourced medical billing, coding, credentialing and RCM for US practices in 90+ specialties. HIPAA-compliant, 98% net collection rate. Free consultation."
       />
       <div className="home">
         {/* Split-Screen Hero Section */}
@@ -72,10 +98,12 @@ const Home: React.FC = () => {
               <div className="hero-content-left">
                 <h1 className="hero-title-split">
                   Medical Billing<br />
-                  <span className="highlight-split">Services</span> for Healthcare Practices
+                  <span className="highlight-split">Company</span> for Healthcare Practices
                 </h1>
                 <p className="hero-subtext-split">
-                  Maximize revenue and streamline operations with expert medical billing services and medical coding services.
+                  Maximize revenue and streamline operations with expert{' '}
+                  <Link to="/medical-billing-services" className="hero-inline-link">medical billing services</Link> and{' '}
+                  <Link to="/medical-coding-services" className="hero-inline-link">medical coding services</Link>.
                 </p>
                 <p className="hero-description-split">
                   Focus on patient care while our specialists handle claims and payments efficiently.
@@ -90,7 +118,9 @@ const Home: React.FC = () => {
             <div className="hero-right-side">
               <div className="doctor-image-container">
                 <video
-                  src={heroVideo}
+                  src={heroSrc}
+                  poster="/hero-poster.jpg"
+                  aria-label="Medical billing specialist working at a laptop"
                   autoPlay
                   muted
                   loop
@@ -145,7 +175,7 @@ const Home: React.FC = () => {
               {/* 1. Medical Billing Services */}
               <div className="service-card">
                 <div className="service-icon">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={medicalExpanseIcon}
                     alt="Medical Billing"
                     style={{ width: '45px', height: '45px', objectFit: 'contain' }}
@@ -171,7 +201,7 @@ const Home: React.FC = () => {
               {/* 3. Payment Posting */}
               <div className="service-card">
                 <div className="service-icon">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={cardPaymentIcon}
                     alt="Payment Posting"
                     style={{ width: '45px', height: '45px', objectFit: 'contain' }}
@@ -197,7 +227,7 @@ const Home: React.FC = () => {
               {/* 6. Healthcare SEO */}
               <div className="service-card">
                 <div className="service-icon">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={growthIcon}
                     alt="Healthcare SEO"
                     style={{ width: '45px', height: '45px', objectFit: 'contain' }}
@@ -223,7 +253,7 @@ const Home: React.FC = () => {
               {/* 2. Medical Coding Services */}
               <div className="service-card">
                 <div className="service-icon">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={brainIcon}
                     alt="Medical Coding"
                     style={{ width: '45px', height: '45px', objectFit: 'contain' }}
@@ -249,7 +279,7 @@ const Home: React.FC = () => {
               {/* 4. Credentialing Services */}
               <div className="service-card">
                 <div className="service-icon">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={credentialIcon}
                     alt="Credentialing"
                     style={{ width: '45px', height: '45px', objectFit: 'contain' }}
@@ -275,7 +305,7 @@ const Home: React.FC = () => {
               {/* 5. Virtual Medical Receptionist Services */}
               <div className="service-card">
                 <div className="service-icon">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={efficiencyIcon}
                     alt="Virtual Medical Receptionist"
                     style={{ width: '45px', height: '45px', objectFit: 'contain' }}
@@ -435,43 +465,35 @@ const Home: React.FC = () => {
             <div className="specialties-grid">
               <div className="specialty-card">
                 <div className="specialty-icon">
-                  <video autoPlay muted loop playsInline style={{ width: '60px', height: '60px', objectFit: 'contain' }}>
-                    <source src={heartbeatVideo} type="video/mp4" />
-                  </video>
+                  <video autoPlay muted loop playsInline preload="none" src={heroSrc ? heartbeatVideo : undefined} aria-hidden="true" style={{ width: '60px', height: '60px', objectFit: 'contain' }} />
                 </div>
                 <h3>Cardiology</h3>
                 <p>Accurate billing for complex cardiac procedures, including EKGs, echocardiograms, interventional cardiology, and electrophysiology services. Our medical billing specialists ensure timely reimbursements while reducing claim denials for cardiac care providers.</p>
               </div>
               <div className="specialty-card">
                 <div className="specialty-icon">
-                  <video autoPlay muted loop playsInline style={{ width: '60px', height: '60px', objectFit: 'contain' }}>
-                    <source src={brokenBoneVideo} type="video/mp4" />
-                  </video>
+                  <video autoPlay muted loop playsInline preload="none" src={heroSrc ? brokenBoneVideo : undefined} aria-hidden="true" style={{ width: '60px', height: '60px', objectFit: 'contain' }} />
                 </div>
                 <h3>Orthopedics</h3>
                 <p>Efficient coding for musculoskeletal treatments such as joint replacements, arthroscopy, fracture care, and spinal surgeries. Our medical coding services optimize revenue by applying precise CPT, ICD-10, and HCPCS codes.</p>
               </div>
               <div className="specialty-card">
                 <div className="specialty-icon">
-                  <video autoPlay muted loop playsInline style={{ width: '60px', height: '60px', objectFit: 'contain' }}>
-                    <source src={healthcareVideo} type="video/mp4" />
-                  </video>
+                  <video autoPlay muted loop playsInline preload="none" src={heroSrc ? healthcareVideo : undefined} aria-hidden="true" style={{ width: '60px', height: '60px', objectFit: 'contain' }} />
                 </div>
                 <h3>Urology</h3>
                 <p>Streamlined claims for urological care including kidney, bladder, and prostate procedures. Our specialty medical billing handles complex procedures like lithotripsy, cystoscopy, and robotic surgeries with high accuracy.</p>
               </div>
               <div className="specialty-card">
                 <div className="specialty-icon">
-                  <video autoPlay muted loop playsInline style={{ width: '60px', height: '60px', objectFit: 'contain' }}>
-                    <source src={experimentVideo} type="video/mp4" />
-                  </video>
+                  <video autoPlay muted loop playsInline preload="none" src={heroSrc ? experimentVideo : undefined} aria-hidden="true" style={{ width: '60px', height: '60px', objectFit: 'contain' }} />
                 </div>
                 <h3>Laboratory Billing</h3>
                 <p>Customized solutions for lab testing requirements including blood tests, pathology, microbiology, and molecular diagnostics. Our team ensures proper coding, accurate claims, and timely reimbursement for laboratories of all sizes.</p>
               </div>
               <div className="specialty-card">
                 <div className="specialty-icon">
-                  <img src={generalSurgeryGif} alt="General Surgery" style={{ width: '60px', height: '60px', objectFit: 'cover', borderRadius: '50%' }} />
+                  <img loading="lazy" decoding="async" width="120" height="120" src={generalSurgeryGif} alt="General Surgery" style={{ width: '60px', height: '60px', objectFit: 'cover', borderRadius: '50%' }} />
                 </div>
                 <h3>General Surgery</h3>
                 <p>Precise coding for surgical procedures, including minimally invasive surgeries, laparoscopic procedures, and complex inpatient surgeries. We reduce claim errors and improve reimbursement rates for surgical practices.</p>
@@ -493,7 +515,7 @@ const Home: React.FC = () => {
             <div className="benefits-grid">
               <div className="benefit-card">
                 <div className="benefit-icon">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={growthIcon}
                     alt="Maximize Revenue"
                     style={{ width: '60px', height: '60px', objectFit: 'contain' }}
@@ -504,7 +526,7 @@ const Home: React.FC = () => {
               </div>
               <div className="benefit-card">
                 <div className="benefit-icon">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={performanceIcon}
                     alt="Faster Reimbursements"
                     style={{ width: '60px', height: '60px', objectFit: 'contain' }}
@@ -515,7 +537,7 @@ const Home: React.FC = () => {
               </div>
               <div className="benefit-card">
                 <div className="benefit-icon">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={leftRightArrowsIcon}
                     alt="Minimize Denials"
                     style={{ width: '60px', height: '60px', objectFit: 'contain' }}
@@ -526,7 +548,7 @@ const Home: React.FC = () => {
               </div>
               <div className="benefit-card">
                 <div className="benefit-icon">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={efficiencyIcon}
                     alt="Operational Efficiency"
                     style={{ width: '60px', height: '60px', objectFit: 'contain' }}
@@ -537,7 +559,7 @@ const Home: React.FC = () => {
               </div>
               <div className="benefit-card">
                 <div className="benefit-icon">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={governanceIcon}
                     alt="Compliance & Accuracy"
                     style={{ width: '60px', height: '60px', objectFit: 'contain' }}
@@ -548,7 +570,7 @@ const Home: React.FC = () => {
               </div>
               <div className="benefit-card">
                 <div className="benefit-icon">
-                  <img
+                  <img loading="lazy" decoding="async"
                     src={scalableIcon}
                     alt="Scalability"
                     style={{ width: '60px', height: '60px', objectFit: 'contain' }}
@@ -677,33 +699,42 @@ const Home: React.FC = () => {
         </section>
 
         {/* FAQs Section */}
+        <section className="related-links" aria-labelledby="home-explore">
+          <div className="container">
+            <h2 id="home-explore">Explore our billing services</h2>
+            <ul>
+              <li><Link to="/medical-billing-services">Medical billing services</Link></li>
+              <li><Link to="/revenue-cycle-management-services">Revenue cycle management services</Link></li>
+              <li><Link to="/denial-management-services">Denial management services</Link></li>
+              <li><Link to="/medical-credentialing-service">Medical credentialing services</Link></li>
+              <li><Link to="/denial-codes">Denial codes: meanings and fixes</Link></li>
+              <li><Link to="/specialties/radiology">Radiology billing</Link></li>
+              <li><Link to="/specialties/pain-management">Pain management billing</Link></li>
+              <li><Link to="/specialties/anesthesiology">Anesthesia billing</Link></li>
+              <li><Link to="/specialties/dermatology">Dermatology billing</Link></li>
+              <li><Link to="/specialties/orthopedics">Orthopedic billing</Link></li>
+              <li><Link to="/specialties/rheumatology">Rheumatology billing</Link></li>
+              <li><Link to="/specialties/internal-medicine">Internal medicine billing</Link></li>
+              <li><Link to="/specialties/mental-health-counseling">Mental health billing</Link></li>
+              <li><Link to="/medical-billing-services-florida">Medical billing in Florida</Link></li>
+              <li><Link to="/medical-billing-services-virginia">Medical billing in Virginia</Link></li>
+            </ul>
+          </div>
+        </section>
+
         <section className="faq-section" style={{ padding: '4rem 0', background: '#f9f9f9' }}>
           <div className="container">
             <div className="section-header">
-              <h2>FAQs</h2>
-              <p>Common questions about our medical billing and coding services</p>
+              <h2>Medical billing FAQs</h2>
+              <p>Straight answers about outsourced medical billing, coding and revenue cycle management</p>
             </div>
             <div className="faq-grid" style={{ maxWidth: '800px', margin: '0 auto', display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
-              <div className="faq-item" style={{ background: '#fff', padding: '1.5rem', borderRadius: '10px', boxShadow: '0 2px 10px rgba(0,0,0,0.05)' }}>
-                <h3 style={{ fontSize: '1.1rem', marginBottom: '0.5rem', color: '#0b3d91' }}>Q1: What are medical billing services?</h3>
-                <p style={{ color: '#555' }}>A: Medical billing services manage claims and reimbursements with insurance companies to ensure accurate, timely revenue.</p>
-              </div>
-              <div className="faq-item" style={{ background: '#fff', padding: '1.5rem', borderRadius: '10px', boxShadow: '0 2px 10px rgba(0,0,0,0.05)' }}>
-                <h3 style={{ fontSize: '1.1rem', marginBottom: '0.5rem', color: '#0b3d91' }}>Q2: How do medical coding services help my practice?</h3>
-                <p style={{ color: '#555' }}>A: Certified medical coding services ensure proper coding, regulatory compliance, and optimal reimbursement.</p>
-              </div>
-              <div className="faq-item" style={{ background: '#fff', padding: '1.5rem', borderRadius: '10px', boxShadow: '0 2px 10px rgba(0,0,0,0.05)' }}>
-                <h3 style={{ fontSize: '1.1rem', marginBottom: '0.5rem', color: '#0b3d91' }}>Q3: Can Alpha Medi Assist handle multiple specialties?</h3>
-                <p style={{ color: '#555' }}>A: Yes, we provide specialty medical billing and coding services for 90+ specialties, including cardiology, orthopedics, urology, radiology, and more.</p>
-              </div>
-              <div className="faq-item" style={{ background: '#fff', padding: '1.5rem', borderRadius: '10px', boxShadow: '0 2px 10px rgba(0,0,0,0.05)' }}>
-                <h3 style={{ fontSize: '1.1rem', marginBottom: '0.5rem', color: '#0b3d91' }}>Q4: What is the advantage of virtual medical services?</h3>
-                <p style={{ color: '#555' }}>A: Remote medical billing services reduce overhead, improve workflow, and allow staff to focus on patient care.</p>
-              </div>
-              <div className="faq-item" style={{ background: '#fff', padding: '1.5rem', borderRadius: '10px', boxShadow: '0 2px 10px rgba(0,0,0,0.05)' }}>
-                <h3 style={{ fontSize: '1.1rem', marginBottom: '0.5rem', color: '#0b3d91' }}>Q5: How fast are claims processed?</h3>
-                <p style={{ color: '#555' }}>A: Most claims are processed within 72 hours with a 92% first-submission pass rate.</p>
-              </div>
+              {HOME_FAQS.map((f) => (
+                <div key={f.q} className="faq-item" style={{ background: '#fff', padding: '1.5rem', borderRadius: '10px', boxShadow: '0 2px 10px rgba(0,0,0,0.05)' }}>
+                  <h3 data-faq-q style={{ fontSize: '1.1rem', marginBottom: '0.5rem', color: '#0b3d91' }}>{f.q}</h3>
+                  <p data-faq-a style={{ color: '#555' }}>{f.a}</p>
+                </div>
+              ))}
             </div>
           </div>
         </section>
@@ -754,7 +785,7 @@ const Home: React.FC = () => {
                     <span className="stat-desc">Clean Claim Rate</span>
                   </div>
                 </div>
-                <img
+                <img loading="lazy" decoding="async"
                   src={ctaImage}
                   alt="Professional billing support"
                   className="cta-main-img"
