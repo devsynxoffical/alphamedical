@@ -1,5 +1,8 @@
-// GA4 lead tracking. Inactive until VITE_GA_MEASUREMENT_ID is set (GitHub
-// Actions variable), so no third-party script loads without a property.
+// GA4 lead tracking (property 568975037, stream alphamediassist.com).
+// The measurement ID is public (it appears in every page's HTML once gtag loads).
+// VITE_GA_MEASUREMENT_ID (GitHub Actions variable) overrides the default below.
+// Tracking runs only on the production host, so local builds and test runs
+// never send hits.
 //
 // Events sent:
 //   page_view       on every route change (SPA navigation)
@@ -16,10 +19,12 @@ declare global {
   }
 }
 
-const GA_ID = (import.meta.env.VITE_GA_MEASUREMENT_ID as string | undefined)?.trim() || ''
+const GA_ID = (import.meta.env.VITE_GA_MEASUREMENT_ID as string | undefined)?.trim() || 'G-CDL5DDZ9QQ'
+const PRODUCTION_HOST = /(^|\.)alphamediassist\.com$/
 let started = false
 
-export const analyticsEnabled = () => GA_ID !== '' && typeof window !== 'undefined'
+export const analyticsEnabled = () =>
+  GA_ID !== '' && typeof window !== 'undefined' && PRODUCTION_HOST.test(window.location.hostname)
 
 export function initAnalytics() {
   if (!analyticsEnabled() || started) return
