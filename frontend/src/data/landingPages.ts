@@ -542,7 +542,7 @@ export const landingPages: LandingPageData[] = [
       'Office in St. Petersburg, serving Tampa Bay and all of Florida',
       'Experience with Florida Medicare, Medicaid SMMC plans and commercial payers',
       'Credentialing and payer enrollment for new Florida providers',
-      'HIPAA-compliant remote team that works in your EHR',
+      'HIPAA-compliant team working from our St. Petersburg office, connected securely to your EHR',
     ],
     stats: coreStats,
     sections: [
@@ -592,7 +592,7 @@ export const landingPages: LandingPageData[] = [
       { question: 'Do you have a medical billing office in Florida?', answer: 'Yes. Alpha Medi Assist has an office at 7901 4th St N, Ste 23684, St. Petersburg, FL 33702, and serves practices throughout Tampa Bay and the rest of Florida.' },
       { question: 'Who processes Medicare claims in Florida?', answer: 'Medicare Part A and Part B claims for Florida are processed by First Coast Service Options, the Medicare Administrative Contractor for Jurisdiction N.' },
       { question: 'Can you bill Florida Medicaid managed care plans?', answer: 'Yes. We bill Florida Medicaid, which is delivered largely through Statewide Medicaid Managed Care (SMMC) plans, and handle enrollment with those plans for new providers.' },
-      { question: 'Do you only work with practices in Tampa Bay?', answer: 'No. Our team works remotely in your EHR, so we serve practices anywhere in Florida, including Orlando, Jacksonville, Miami and Fort Lauderdale.' },
+      { question: 'Do you only work with practices in Tampa Bay?', answer: 'No. Our team works from our office in St. Petersburg and connects securely to your EHR, so we serve practices anywhere in Florida, including Orlando, Jacksonville, Miami and Fort Lauderdale.' },
       { question: 'Can you credential new providers in Florida?', answer: 'Yes. We handle CAQH profiles, Medicare enrollment through PECOS, Florida Medicaid enrollment and commercial payer credentialing for new providers and locations.' },
     ],
     related: [
@@ -678,7 +678,7 @@ export const landingPages: LandingPageData[] = [
       { question: 'Where is your Virginia office?', answer: 'Alpha Medi Assist is located at 7313 Cloverhill Road, Spotsylvania, VA 22551, near Fredericksburg, and serves practices throughout Virginia.' },
       { question: 'Who processes Medicare claims in Virginia?', answer: 'Medicare Part B claims for Virginia are processed by Palmetto GBA, the Medicare Administrative Contractor for Jurisdiction M.' },
       { question: 'Do you bill Virginia Medicaid?', answer: 'Yes. We bill Virginia Medicaid (Cardinal Care) and its managed care plans and handle provider enrollment with DMAS and the plans.' },
-      { question: 'Do you serve practices outside Fredericksburg?', answer: 'Yes. We work remotely inside your EHR and serve practices in Richmond, Northern Virginia, Charlottesville, Hampton Roads and across Virginia.' },
+      { question: 'Do you serve practices outside Fredericksburg?', answer: 'Yes. Our team works from our office in Spotsylvania and connects securely to your EHR, serving practices in Richmond, Northern Virginia, Charlottesville, Hampton Roads and across Virginia.' },
     ],
     related: [
       { label: 'Outsourced medical billing services', path: '/medical-billing-services' },

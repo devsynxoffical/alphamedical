@@ -171,7 +171,7 @@ Key facts:
 - Services: medical billing, medical coding (ICD-10-CM, CPT, HCPCS), denial management, A/R follow-up, payment posting, provider credentialing and payer enrollment, virtual medical assistants, virtual medical receptionists, healthcare SEO
 - Specialties: billing support for 90+ specialties, with dedicated pages for ${pages.filter((p) => p.route.kind === 'specialty').length} specialties
 - Compliance: HIPAA-compliant workflows
-- Service area: all 50 U.S. states (remote), offices in Virginia and Florida
+- Service area: practices across the United States, served from our own offices in Spotsylvania, Virginia and St. Petersburg, Florida
 - Phone: ${BRAND.telephoneDisplay}
 - Email: ${BRAND.email}
 - Offices:

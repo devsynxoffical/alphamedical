@@ -154,8 +154,8 @@ export const services: Service[] = [
   {
     id: 'virtual-assistant',
     name: 'Virtual Medical Assistant Services',
-    shortDescription: 'Remote staff for scheduling, claims follow-up, and documentation.',
-    description: 'At Alpha Medi Assist, we provide expert virtual medical assistant services designed to support healthcare practices of all sizes. Our remote assistants streamline administrative tasks, handle patient communications, and manage scheduling, all while maintaining full HIPAA compliance. With our healthcare virtual assistant solutions, your practice can operate more efficiently, reduce overhead costs, and improve patient satisfaction. \n\nWhether you operate a small clinic, a large hospital, or a specialty practice, our virtual medical assistance services are tailored to meet your unique requirements.',
+    shortDescription: 'Dedicated staff for scheduling, claims follow-up, and documentation.',
+    description: 'At Alpha Medi Assist, we provide expert virtual medical assistant services designed to support healthcare practices of all sizes. Our virtual assistants, working from our own offices, streamline administrative tasks, handle patient communications, and manage scheduling, all while maintaining full HIPAA compliance. With our healthcare virtual assistant solutions, your practice can operate more efficiently, reduce overhead costs, and improve patient satisfaction. \n\nWhether you operate a small clinic, a large hospital, or a specialty practice, our virtual medical assistance services are tailored to meet your unique requirements.',
     features: [], // Left empty to prioritise detailedServices rendering
     heroCtaText: 'Get Started',
     aboutSection: {
@@ -167,7 +167,7 @@ export const services: Service[] = [
         'Efficient patient scheduling and communication services',
         'Claims follow-up and documentation management',
         'Customized virtual medical assistance solutions tailored to your practice',
-        'Reliable, cost-effective remote staffing'
+        'Reliable, cost-effective staffing from our own offices in Virginia and Florida'
       ]
     },
     keyBenefitsTitle: 'Key Benefits of Our Virtual Medical Assistant Services',
@@ -959,7 +959,7 @@ export const services: Service[] = [
     id: 'virtual-receptionist',
     name: 'Virtual Medical Receptionist Services',
     shortDescription: 'Professional virtual reception and patient coordination.',
-    description: 'A virtual medical receptionist is a remote front-desk team member who answers your practice’s phone calls, schedules and confirms appointments in your system, takes patient intake details and handles insurance and billing questions, so patients reach a person instead of voicemail.\n\nAlpha Medi Assist provides virtual medical receptionist services for clinics, private practices and multi-specialty groups across the United States. Our receptionists work inside your scheduling and phone systems, follow your call scripts, and hand clinical questions to your staff, so your in-office team can focus on the patients in front of them.',
+    description: 'A virtual medical receptionist is a dedicated front-desk team member, working from our office instead of yours, who answers your practice’s phone calls, schedules and confirms appointments in your system, takes patient intake details and handles insurance and billing questions, so patients reach a person instead of voicemail.\n\nAlpha Medi Assist provides virtual medical receptionist services for clinics, private practices and multi-specialty groups across the United States. Our receptionists work inside your scheduling and phone systems, follow your call scripts, and hand clinical questions to your staff, so your in-office team can focus on the patients in front of them.',
     icon: '/src/Images/efficiency-management.png',
     metaTitle: 'Virtual Medical Receptionist Services | Alpha Medi Assist',
     metaDescription: 'HIPAA-compliant virtual medical receptionist services for US and Florida practices: live call answering, EHR scheduling, intake and eligibility checks.',
@@ -977,7 +977,7 @@ export const services: Service[] = [
     ],
     aboutSection: {
       title: 'About Alpha Medi Assist',
-      content: 'Alpha Medi Assist is a trusted healthcare support company specializing in remote administrative services for medical practices nationwide. We help providers streamline front desk operations through dependable medical virtual receptionist solutions that improve patient engagement and operational efficiency. Our team consists of experienced professionals trained in medical communication, appointment scheduling, and patient support. Every virtual receptionist follows strict HIPAA guidelines and works seamlessly within your existing systems. Healthcare organizations choose Alpha Medi Assist because we provide:',
+      content: 'Alpha Medi Assist is a trusted healthcare support company specializing in administrative support services for medical practices nationwide, delivered from our offices in Spotsylvania, Virginia and St. Petersburg, Florida. We help providers streamline front desk operations through dependable medical virtual receptionist solutions that improve patient engagement and operational efficiency. Our team consists of experienced professionals trained in medical communication, appointment scheduling, and patient support. Every virtual receptionist follows strict HIPAA guidelines and works seamlessly within your existing systems. Healthcare organizations choose Alpha Medi Assist because we provide:',
       bulletPoints: [
         'Skilled virtual receptionists trained for healthcare environments',
         'Reliable virtual front desk for medical practice operations',
@@ -1145,7 +1145,7 @@ export const services: Service[] = [
       {
         heading: 'Virtual medical receptionist vs. answering service vs. in-house front desk',
         paragraphs: [
-          'Practices often compare remote front-desk support against a standard call center or adding another onsite hire:',
+          'Practices often compare a dedicated virtual front desk run from our office against a standard call center or adding another onsite hire:',
         ],
         table: {
           head: ['Capability', 'Virtual medical receptionist', 'Traditional answering service', 'In-house front desk'],
@@ -1181,7 +1181,7 @@ export const services: Service[] = [
       },
       {
         question: 'What are virtual medical receptionist services?',
-        answer: 'They involve remote professionals managing calls, scheduling, and patient communication for medical practices.'
+        answer: 'They involve trained professionals at our office managing calls, scheduling, and patient communication for medical practices.'
       },
       {
         question: 'Are your virtual receptionists HIPAA compliant?',
@@ -1205,7 +1205,7 @@ export const services: Service[] = [
       },
       {
         question: 'What does a virtual medical receptionist do?',
-        answer: 'A virtual medical receptionist answers and routes patient calls, schedules, reschedules and confirms appointments, collects intake and insurance details, answers billing and general questions, and passes clinical questions to your staff. They work remotely inside your scheduling and phone systems.'
+        answer: 'A virtual medical receptionist answers and routes patient calls, schedules, reschedules and confirms appointments, collects intake and insurance details, answers billing and general questions, and passes clinical questions to your staff. They work from our office, connected securely to your scheduling and phone systems.'
       },
       {
         question: 'What is the difference between a virtual medical receptionist and an answering service?',
@@ -1245,7 +1245,7 @@ export const services: Service[] = [
     metaDescription: 'Boost your medical practice online with expert Healthcare SEO Services. Improve visibility, attract patients, and grow your practice with AlphaMedi Assist.',
     aboutSection: {
       title: 'About AlphaMedi Assist',
-      content: 'AlphaMedi Assist is a trusted healthcare support company specializing in remote administrative and digital marketing services for medical practices nationwide. Alongside our virtual medical assistant services, we provide comprehensive Healthcare SEO Services to ensure your practice gets noticed by the right audience. Our team consists of experienced digital marketing professionals with extensive knowledge of the healthcare industry. We combine medical expertise with SEO strategies, including keyword research, on-page optimization, content creation, and local SEO, to deliver measurable results. Healthcare organizations choose AlphaMedi Assist because we provide:',
+      content: 'AlphaMedi Assist is a trusted healthcare support company specializing in administrative support and digital marketing services for medical practices nationwide. Alongside our virtual medical assistant services, we provide comprehensive Healthcare SEO Services to ensure your practice gets noticed by the right audience. Our team consists of experienced digital marketing professionals with extensive knowledge of the healthcare industry. We combine medical expertise with SEO strategies, including keyword research, on-page optimization, content creation, and local SEO, to deliver measurable results. Healthcare organizations choose AlphaMedi Assist because we provide:',
       bulletPoints: [
         'Proven seo services for healthcare to improve website visibility',
         'Expert guidance in seo for healthcare services and digital strategy',
