@@ -704,4 +704,97 @@ export const codingPosts: BlogPost[] = [
     ],
     references: [NUCC_1500, CMS_CLM01, CMS_CLM26, X12_CARC],
   },
+  {
+    slug: 'modifier-26-and-tc-professional-vs-technical-component',
+    category: 'Coding',
+    datePublished: '2026-12-17',
+    dateModified: '2026-12-17',
+    title: 'Modifier 26 and Modifier TC: Professional vs. Technical Component Billing',
+    seoTitle: 'Modifier 26 and TC: Professional vs. Technical Component',
+    seoDescription:
+      'When to bill modifier 26 (professional component), modifier TC (technical component) or globally: CMS PC/TC indicators, place of service, and CO-4 fixes.',
+    excerpt:
+      'How to split diagnostic radiology, cardiology and pathology claims with modifiers 26 and TC, read CMS PC/TC indicators, and avoid global double-billing denials.',
+    intro: [
+      'Short answer: modifier 26 bills only the professional component (the physician\'s interpretation and written report), while modifier TC bills only the technical component (the equipment, supplies and technologist work). When the same entity owns the equipment, employs the staff and interprets the test, bill the CPT code globally without either modifier.',
+      'Split billing errors are one of the top denial and audit risks in radiology, cardiology, neurology and outpatient diagnostic testing. This guide explains when to use modifier 26, modifier TC or global billing, how CMS PC/TC indicators work, how Place of Service affects split claims, and how to fix CO-4 and CO-97 denials.',
+    ],
+    sections: [
+      {
+        heading: 'Global vs. modifier 26 vs. modifier TC at a glance',
+        paragraphs: [
+          'Who owns the equipment and employs the technologist decides which modifier goes on the claim:',
+        ],
+        table: {
+          caption: 'Comparison of global billing, modifier 26 and modifier TC',
+          head: ['Billing method', 'What it pays for', 'Who bills it', 'Typical Place of Service'],
+          rows: [
+            ['Global (no modifier)', 'Both technical and professional work', 'Practice or clinic that owns the equipment and interprets the test', 'POS 11 (office) or freestanding clinic'],
+            ['Modifier 26 (Professional component)', 'Physician supervision, interpretation and signed diagnostic report', 'Radiologist, cardiologist or neurologist reading a study on outside/hospital equipment', 'POS 21 (inpatient), POS 22 (outpatient hospital), POS 11 (outside read)'],
+            ['Modifier TC (Technical component)', 'Equipment, room overhead, supplies and technologist performing the scan', 'Hospital or Independent Diagnostic Testing Facility (IDTF) providing the equipment', 'Facility / IDTF claim'],
+          ],
+        },
+      },
+      {
+        heading: 'Understanding CMS Medicare PC/TC indicators',
+        paragraphs: [
+          'Not every CPT code can be split with modifiers 26 and TC. The Medicare Physician Fee Schedule assigns a Professional Component / Technical Component (PC/TC) indicator to each code:',
+        ],
+        table: {
+          caption: 'Key CMS Medicare Physician Fee Schedule PC/TC indicators',
+          head: ['PC/TC indicator', 'Meaning', 'Can you use 26 or TC?'],
+          rows: [
+            ['0', 'Physician service codes (such as office E/M visits)', 'No: modifiers 26 and TC do not apply'],
+            ['1', 'Diagnostic tests with separate professional and technical components', 'Yes: bill 26, TC or globally with no modifier'],
+            ['2', 'Professional component only codes (26 work is built into the descriptor)', 'No: do not append modifier 26 or TC'],
+            ['3', 'Technical component only codes (TC work is built into the descriptor)', 'No: do not append modifier TC or 26'],
+          ],
+        },
+      },
+      {
+        heading: 'Place of Service (POS) rules for diagnostic tests',
+        bullets: [
+          'Hospital inpatient (POS 21) or outpatient (POS 22): the hospital provides the equipment and staff, so the reading physician must bill with modifier 26. Billing globally at POS 21 or 22 triggers rejections or post-payment recoupment.',
+          'Physician office (POS 11): if the practice owns the X-ray, ultrasound, ECG or EEG equipment and interprets the test, bill globally with no modifier. If an outside reading specialist interprets an office-acquired study under arrangement, one entity bills TC and the other bills 26.',
+          'Purchased diagnostic tests and anti-markup rules: when a practice bills globally for a test performed or interpreted by an outside contractor, check Medicare anti-markup and reference-lab rules before billing.',
+        ],
+      },
+      {
+        heading: 'Illustrative example: echocardiogram and chest X-ray split',
+        paragraphs: [
+          'Illustrative example, not a specific client case: a patient has a transthoracic echocardiogram (CPT 93306) at an outpatient hospital department (POS 22), and an independent cardiologist reads the study and signs the report. The hospital bills 93306-TC for the ultrasound equipment and sonographer, while the cardiologist\'s practice bills 93306-26. If the cardiologist\'s practice accidentally submits 93306 without modifier 26 at POS 22, the claim denies CO-4 (procedure code inconsistent with modifier/POS) or duplicates the hospital\'s technical component.',
+        ],
+      },
+      {
+        heading: 'Common modifier 26 and TC errors that cause denials',
+        bullets: [
+          'CO-4 denial: billing globally at a hospital POS, or appending modifier 26/TC to a code with PC/TC indicator 0, 2 or 3.',
+          'CO-18 duplicate or recoupment: both the imaging facility and the reading group accidentally bill globally for the same date of service.',
+          'Missing signed interpretation report: modifier 26 requires a separate, written, signed report in the chart, not just a one-line mention in an office visit note.',
+          'Confusion with modifier 59 or 25: modifier 26 separates professional vs. technical components; it does not unbundle two distinct procedures or justify a same-day E/M visit.',
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'What is the difference between modifier 26 and modifier TC?', answer: 'Modifier 26 bills only the professional component (the physician\'s interpretation and signed report). Modifier TC bills only the technical component (equipment, supplies and technologist). When one entity performs both, bill globally without either modifier.' },
+      { question: 'When should you NOT use modifier 26?', answer: 'Do not use modifier 26 when your practice owns the equipment and employs the staff performing the test (bill globally instead), or when the CPT code already describes a professional-only or physician-only service (CMS PC/TC indicator 0 or 2).' },
+      { question: 'Can a physician bill globally at a hospital (POS 21 or 22)?', answer: 'No. In a hospital inpatient (POS 21) or outpatient (POS 22) setting, the hospital owns the equipment and staff, so the physician bills only the professional component using modifier 26.' },
+      { question: 'Can modifier 26 and modifier 59 be billed together?', answer: 'Yes, when appropriate. For example, if a physician interprets two distinct diagnostic studies on the same day that normally bundle under NCCI edits, modifier 26 identifies the professional read and modifier 59 (or XS) identifies the distinct service.' },
+      { question: 'How do you fix a CO-4 denial on a diagnostic test?', answer: 'Check the Place of Service, who owned the equipment and the code\'s CMS PC/TC indicator. If modifier 26 was omitted at a facility POS or wrongly added to a global/indicator-2 code, send a corrected claim (frequency code 7).' },
+      { question: 'Does teleradiology use modifier 26?', answer: 'Yes. A teleradiology group interpreting scans acquired by an outside hospital or imaging center bills the professional component with modifier 26 under the reading radiologist\'s NPI.' },
+    ],
+    closing: [
+      'Clean component billing prevents both CO-4 front-end rejections and costly post-payment double-billing audits.',
+      'Alpha Medi Assist verifies equipment ownership, Place of Service and CMS PC/TC indicators on every radiology, cardiology and neurology claim before submission.',
+    ],
+    related: [
+      { label: 'Radiology billing services', path: '/specialties/radiology' },
+      { label: 'Cardiology billing services', path: '/specialties/cardiology' },
+      { label: 'Neurology billing services', path: '/specialties/neurology' },
+      { label: 'Corrected claim (frequency code 7) guide', path: '/blog/corrected-claim-frequency-code-7' },
+      { label: 'CO-4: modifier error denial code', path: '/denial-codes/co-4' },
+      { label: 'Medical coding services', path: '/medical-coding-services' },
+    ],
+    references: [AMA_CPT, CMS_CLM12, CMS_NCCI, X12_CARC],
+  },
 ]

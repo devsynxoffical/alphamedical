@@ -26,7 +26,7 @@ const Cardiology: React.FC = () => {
         <div className="internal-medicine-page">
             <PageTitle
                 title="Cardiology Medical Billing Services | Alpha Medi Assist"
-                description="Expert cardiology medical billing services by AlphaMedi Assist. Accurate coding, faster claims, and optimized revenue cycle management."
+                description="Cardiology medical billing & RCM services: 26/TC split billing, echo and nuclear stress prior auth, LCD medical necessity, coding and denial appeals."
             />
 
             <div className="specialty-detail-page internal-medicine-page">
@@ -43,7 +43,7 @@ const Cardiology: React.FC = () => {
                                 <div className="specialty-hero-text">
                                     <h1 className="specialty-title">Cardiology Medical Billing Services</h1>
                                     <p className="specialty-description">
-                                        Efficient billing is essential for cardiology practices to maintain financial stability and uninterrupted patient care. At AlphaMedi Assist, we specialize in cardiology medical billing services to manage complex claims, precise coding, and complete revenue cycle management workflows. Our solutions reduce administrative workload, improve reimbursement accuracy, and ensure HIPAA-compliant billing for cardiology providers.
+                                        Alpha Medi Assist provides cardiology medical billing and RCM services for interventional, diagnostic and clinical cardiology practices. We handle 26/TC split vs. global testing claims, prior authorizations for echocardiography and nuclear studies, catheterization and stent coding, LCD medical-necessity checks, and denial appeals.
                                     </p>
 
                                     <div className="testimonial-badge">

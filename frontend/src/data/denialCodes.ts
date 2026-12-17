@@ -61,6 +61,7 @@ export const denialCodeSources: Record<string, { label: string; url: string }[]>
   'co-23': [X12_CARC, CMS_MANUAL],
   'co-252': [X12_CARC, X12_RARC],
   'co-216': [X12_CARC, X12_RARC, CMS_MANUAL],
+  'co-204': [X12_CARC, X12_RARC, CMS_MANUAL],
 }
 
 export const denialCodes: DenialCode[] = [
@@ -1472,6 +1473,62 @@ export const denialCodes: DenialCode[] = [
     ],
     relatedCodes: ['co-50', 'co-252', 'co-151'],
   },
+
+  // ------------------------------------------------------------------ CO-204
+  {
+    slug: 'co-204',
+    code: 'CO-204',
+    carc: '204',
+    group: 'CO',
+    name: 'Service not covered under patient benefit plan',
+    official: 'This service/equipment/drug is not covered under the patient\'s current benefit plan.',
+    definition:
+      'Denial code CO-204 (often reported as PR-204) means the service, equipment or drug billed is excluded from coverage under the patient\'s current insurance benefit plan; first verify coding and prior authorization to ensure a covered service was not misbilled, then bill the patient under signed waiver/policy rules if PR-204 applies or write off under contract if CO-204.',
+    seoTitle: 'CO-204 Denial Code: Service Not Covered Under Benefit Plan',
+    seoDescription:
+      'CO-204 (or PR-204) means the service, equipment or drug is excluded from the patient\'s benefit plan. How to verify benefits, bill the patient, or appeal.',
+    glance: [
+      { label: 'Group code', value: 'PR or CO (check remittance)' },
+      { label: 'Bill the patient?', value: 'If PR and allowed by waiver/contract; no if CO' },
+      { label: 'Usual fix', value: 'Verify benefits/coding; rebill or bill patient' },
+      { label: 'Appeal needed?', value: 'Only if a covered benefit was misprocessed' },
+    ],
+    intro: [
+      'CARC 204 tells the practice that the specific procedure, piece of durable medical equipment (DME) or medication is excluded under the patient\'s benefit plan design. It appears frequently with Remittance Advice Remark Code N130 (consult plan benefit documents/guidelines) and is often billed under group code PR (Patient Responsibility) rather than CO.',
+      'Before moving a 204 balance to patient statements or writing it off, always check two things: whether a coding typo made a covered service look like a non-covered item, and whether the payer processed the claim under an out-of-network or missing-authorization rule.',
+    ],
+    causes: [
+      { title: 'Plan benefit exclusion', text: 'The patient\'s policy excludes the specific service, drug tier or DME item (for example, cosmetic procedures, certain therapies or non-formulary drugs).' },
+      { title: 'Incorrect CPT, HCPCS or diagnosis code', text: 'A miscoded procedure, unlisted code or wrong J-code made a covered service appear excluded.' },
+      { title: 'Missing prior authorization or referral', text: 'Some plans treat services performed without required authorization as non-covered under the benefit plan.' },
+      { title: 'Out-of-network coverage gap', text: 'The provider was out-of-network on a plan without out-of-network benefits for non-emergency care.' },
+    ],
+    fix: [
+      { title: 'Check the group code and RARC', text: 'Confirm whether the remittance reports PR-204 or CO-204 and read any paired remark code (such as N130) to see what policy rule triggered it.' },
+      { title: 'Verify coding and modifiers', text: 'Review the CPT, HCPCS and ICD-10-CM codes against the chart. If a wrong code caused the denial, send a corrected claim (frequency code 7).' },
+      { title: 'Confirm plan benefits and authorization', text: 'Check the benefit summary for the exact date of service and verify whether a required authorization or secondary insurance plan applies.' },
+      { title: 'Bill the patient or write off per group code', text: 'If PR-204 applies and a valid financial waiver or Medicare ABN is on file where required, bill the patient. If CO-204 applies without valid patient liability shift, post the contractual write-off.' },
+      { title: 'Appeal covered-benefit errors', text: 'If the plan clearly covers the service under the patient\'s benefits, appeal with the summary of benefits and clinical records.' },
+    ],
+    appeal: [
+      'Appeal when the patient\'s benefit summary explicitly covers the service, or when clinical records prove it met an exception criteria (such as reconstructive vs. cosmetic care).',
+      'Do not appeal true benefit exclusions (such as excluded weight-loss or cosmetic items) without a contractual basis.',
+    ],
+    prevent: [
+      'Verify service-specific benefits, carve-outs and network status during eligibility checks before high-cost visits, DME or infusions.',
+      'Obtain a signed Advance Beneficiary Notice (ABN) for Original Medicare or a written financial waiver for commercial plans before rendering potentially non-covered services.',
+      'Check formulary and step-therapy coverage before administering in-office specialty drugs.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-204 mean?', answer: 'CO-204 means "This service/equipment/drug is not covered under the patient\'s current benefit plan." The patient\'s insurance policy excludes that specific service, device or medication.' },
+      { question: 'Can I bill the patient for CO-204 or PR-204?', answer: 'If the remittance uses group code PR (PR-204), the balance is generally patient responsibility, provided payer rules and any required ABN or financial waiver were followed. If it uses CO (CO-204), contractual rules usually prohibit billing the patient.' },
+      { question: 'What is the difference between CO-204 and CO-96?', answer: 'Both relate to non-covered services. CO-96 is the general non-covered charge code, while CO-204 specifically states the service, equipment or drug is not covered under the patient\'s current benefit plan.' },
+      { question: 'What is the difference between CO-204 and CO-50?', answer: 'CO-50 means the payer judged the service not medically necessary for the diagnosis billed. CO-204 means the benefit plan itself excludes the service, equipment or drug regardless of medical necessity.' },
+      { question: 'Why did a covered service deny with CO-204?', answer: 'Common reasons are a miscoded CPT or HCPCS code, an out-of-network claim on an HMO/EPO plan, or a benefit carve-out (such as behavioral health or vision billed to the medical plan instead of the carve-out payer).' },
+      { question: 'Should I send a corrected claim or appeal for CO-204?', answer: 'Send a corrected claim (frequency code 7) if a wrong CPT, HCPCS or modifier caused the exclusion. Appeal only if the benefit plan actually covers the service and the payer processed it incorrectly.' },
+    ],
+    relatedCodes: ['co-96', 'co-50', 'co-119'],
+  },
 ]
 
 /** Codes summarised on the hub that do not have their own page yet (meaning paraphrased, plus the usual next step). */
@@ -1595,5 +1652,9 @@ export const denialCodeExtras: Record<string, { example: string; specialties: { 
   'co-216': {
     example: 'An inpatient hospital claim is downgraded and adjusted with CO-216 after a utilization review contractor flags missing daily progress notes for two stay days. The billing team pulls the determination letter, compiles the signed physician progress notes and lab trends showing ongoing acute care need, and wins reversal on appeal.',
     specialties: [{ label: 'Internal medicine billing', path: '/specialties/internal-medicine' }, { label: 'General surgery billing', path: '/specialties/general-surgery' }],
+  },
+  'co-204': {
+    example: 'A dermatology clinic bills a benign lesion removal without documented medical necessity symptoms, and the commercial payer returns PR-204 with remark N130. Because the practice checked benefits beforehand and had a signed patient financial agreement on file for the elective removal, the balance transfers cleanly to the patient.',
+    specialties: [{ label: 'Dermatology billing', path: '/specialties/dermatology' }, { label: 'Orthopedic billing', path: '/specialties/orthopedics' }],
   },
 }

@@ -41,6 +41,8 @@ export const blogServiceLinks: Record<string, string> = {
     'Our [medical coding services](/medical-coding-services) review E/M visits with same-day procedures, so modifier 25 is used only when the note supports it.',
   'modifier-59-vs-x-modifiers':
     'Our [medical coding services](/medical-coding-services) check NCCI edits before claims go out and choose between 59 and the X modifiers based on the documentation.',
+  'modifier-26-and-tc-professional-vs-technical-component':
+    'Our [medical coding services](/medical-coding-services) verify Place of Service, equipment ownership and CMS PC/TC rules for [radiology](/specialties/radiology) and [cardiology](/specialties/cardiology) claims before submission.',
   'medical-billing-vs-medical-coding':
     'We offer both: [medical coding services](/medical-coding-services) by certified coders and [outsourced medical billing services](/medical-billing-services), together or separately.',
   'annual-cpt-code-updates-how-practices-should-prepare':
@@ -49,6 +51,8 @@ export const blogServiceLinks: Record<string, string> = {
     `Billing for behavioral health? Our ${MH} teams code ADHD and related diagnoses to the documentation, while our [denial management](/denial-management-services) and [revenue cycle management](/revenue-cycle-management-services) teams resolve testing and authorization denials.`,
   'what-is-the-icd-10-code-for-anxiety':
     `Billing for behavioral health? Our ${MH} teams code anxiety diagnoses to the documentation, and our [denial management](/denial-management-services) and [revenue cycle management](/revenue-cycle-management-services) teams follow up on unpaid or underpaid claims.`,
+  'what-is-the-icd-10-code-for-ocd':
+    `Billing for behavioral health? Our ${MH} teams code OCD (F42.2-F42.9) and related diagnoses to the documentation and coordinate with [denial management](/denial-management-services).`,
   'what-is-the-icd-10-code-for-depression':
     `Billing for behavioral health? Our ${MH} teams code depressive disorders to the documentation, and our [denial management](/denial-management-services) team follows up on denials.`,
   'what-is-the-icd-10-code-for-ptsd':

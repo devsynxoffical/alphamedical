@@ -103,6 +103,19 @@ export const specialtyInsights: Record<string, SpecialtyInsight> = {
       'Diagnosis codes that match coverage policy for the test (symptoms, findings, or condition being monitored)',
       'Clear separation of the E/M note from the procedure note when modifier 25 is used',
     ],
+    extraSection: {
+      title: 'Cardiology RCM, diagnostic testing and prior authorization workflow',
+      intro:
+        'Our cardiology [revenue cycle management](/revenue-cycle-management-services) workflow protects diagnostic testing and procedural revenue from the pre-visit authorization check through final payment posting.',
+      steps: [
+        { title: '26/TC split and global billing setup', text: 'We map equipment ownership and place of service so office studies bill globally while hospital-based reads bill with modifier 26 only.' },
+        { title: 'Cardiac imaging prior authorization', text: 'We check radiology benefit manager and payer rules for echocardiography, nuclear SPECT, cardiac CT and MRI before testing so claims avoid CO-197.' },
+        { title: 'NCD/LCD medical-necessity linkage', text: 'Coders confirm diagnosis codes match payer coverage criteria and repeat-testing frequency limits before submission.' },
+        { title: 'Cath, stent and E/M bundling review', text: 'Interventional procedures and same-day office visits (modifier 25) are screened against NCCI bundling edits and signed reports.' },
+        { title: 'MPPR and denial follow-up', text: 'We verify Medicare multiple procedure payment reductions (CO-59) against contracted rates and appeal CO-50 and CO-151 denials with clinical records.' },
+      ],
+      note: 'Cardiology billing connects directly with our [medical coding services](/medical-coding-services) and [denial management services](/denial-management-services).',
+    },
     denialCodes: ['co-197', 'co-50', 'co-59', 'co-151'],
     denialWhy: {
       'co-197': 'Nuclear stress tests, echocardiograms, cardiac CT or MRI, or catheterizations done without the payer\'s required prior authorization',
@@ -114,6 +127,8 @@ export const specialtyInsights: Record<string, SpecialtyInsight> = {
       { question: 'When should cardiology practices bill the professional component (modifier 26)?', answer: 'Bill with modifier 26 when the cardiologist only interprets a test performed on equipment owned by a hospital or another facility. The facility bills the technical component (TC). Bill globally, without either modifier, only when the practice owns the equipment and performs both parts.' },
       { question: 'Why are echocardiograms denied for medical necessity?', answer: 'Most echo denials come from diagnosis codes that do not support the test under the payer\'s coverage policy, or from repeat studies without a documented change in clinical status. Linking the right diagnosis and documenting the reason for a repeat study prevents most of them.' },
       { question: 'Do cardiology tests need prior authorization?', answer: 'Many commercial and Medicare Advantage plans require prior authorization for nuclear stress tests, echocardiograms, cardiac CT and MRI, often through a radiology benefit manager. Requirements differ by plan, so authorization should be checked at scheduling.' },
+      { question: 'How does cardiology RCM prevent echo and nuclear stress denials?', answer: 'By verifying payer authorization rules before the test, matching the ICD-10 diagnosis to Medicare NCD/LCD coverage criteria, checking repeat-study frequency limits and ensuring signed interpretation reports are complete before billing.' },
+      { question: 'What modifiers apply to cardiac catheterization and stent procedures?', answer: 'Common modifiers include 26/TC for split imaging or diagnostic supervision, 59 or XS when distinct vascular territories or procedures are performed, coronary artery modifiers (LD, LC, RC, LM, RI) where required, and 25 when a separate E/M visit is documented.' },
     ],
   },
 
@@ -237,6 +252,19 @@ export const specialtyInsights: Record<string, SpecialtyInsight> = {
       'Fluoroscopic or CT guidance is included in many spinal injection codes and cannot be billed separately for them.',
       'Commercial payers often require prior authorization for radiofrequency ablation and spinal cord stimulator trials.',
     ],
+    extraSection: {
+      title: 'Interventional pain billing, LCD compliance and prior authorization workflow',
+      intro:
+        'Pain management claims face heavy pre-payment review and post-payment audits. Our team builds payer coverage criteria directly into pre-visit authorization and coding checks.',
+      steps: [
+        { title: 'Conservative care and block verification', text: 'Before scheduling epidurals, facet blocks or RFA, we verify the clinical note records failed conservative care, pain scores and prior block relief.' },
+        { title: 'Hospital outpatient and commercial prior auth', text: 'We secure prior authorizations for hospital outpatient facet interventions, RFA and spinal cord stimulator trials and match approved spinal levels to the claim.' },
+        { title: 'Multi-level, bilateral and guidance coding', text: 'Coders verify primary vs. add-on level codes, RT/LT/50 laterality modifiers and ensure included fluoroscopic guidance is never unbundled.' },
+        { title: 'Urine drug testing frequency control', text: 'Presumptive (80305-80307) and definitive (G0480-G0483) drug tests are checked against payer medical-necessity and frequency rules.' },
+        { title: 'CO-50 and CO-197 denial recovery', text: 'When claims deny for [medical necessity (CO-50)](/denial-codes/co-50) or [missing authorization (CO-197)](/denial-codes/co-197), we appeal with procedure notes and LCD criteria.' },
+      ],
+      note: 'Supported by our [denial management services](/denial-management-services) and [outsourced medical billing services](/medical-billing-services).',
+    },
     denialCodes: ['co-50', 'co-197', 'co-97', 'co-11'],
     denialWhy: {
       'co-50': 'Repeat injections or RFA without the documented response the coverage policy requires',
@@ -250,6 +278,7 @@ export const specialtyInsights: Record<string, SpecialtyInsight> = {
       { question: 'Why are facet joint and RFA procedures denied so often?', answer: 'Coverage policies for facet interventions require specific steps, typically documented diagnostic medial branch blocks with a significant percentage of pain relief before ablation, plus limits on how often procedures can be repeated. Missing pain-relief documentation is the most common cause of denial.' },
       { question: 'Is fluoroscopic guidance billed separately for epidural injections?', answer: 'For most current epidural and facet injection codes, imaging guidance is included in the procedure code and is not billed separately.' },
       { question: 'Do pain management procedures need prior authorization?', answer: 'Commercial and Medicare Advantage plans frequently require authorization for epidurals, facet procedures, RFA and spinal cord stimulator trials and implants. We verify requirements at scheduling for every payer.' },
+      { question: 'What do Medicare LCDs require before radiofrequency ablation (RFA)?', answer: 'Medicare LCDs and most commercial policies require documented diagnostic medial branch blocks showing significant, timed pain relief and functional improvement before proceeding to RFA, along with conservative care history and session frequency limits.' },
     ],
   },
 
@@ -474,6 +503,19 @@ export const specialtyInsights: Record<string, SpecialtyInsight> = {
       'Each lesion\'s location, size and removal technique',
       'Pathology linked to procedure lines',
     ],
+    extraSection: {
+      title: 'Screening vs. diagnostic endoscopy and GI billing workflow',
+      intro:
+        'Gastroenterology billing protects practice revenue and patient preventive benefits by separating screening, surveillance and diagnostic procedures before claims go out.',
+      steps: [
+        { title: 'Pre-procedure indication and benefit check', text: 'We verify whether the colonoscopy or EGD is preventive screening, high-risk surveillance or diagnostic, and check payer frequency intervals.' },
+        { title: 'Modifier PT and modifier 33 assignment', text: 'When a screening colonoscopy becomes therapeutic (biopsy or snare polypectomy), we apply modifier PT for Medicare or modifier 33 for commercial plans so preventive benefits apply.' },
+        { title: 'Multi-lesion technique and NCCI checks', text: 'Coders link pathology to each lesion and apply modifier 59 or XS only when distinct lesions are treated by different techniques.' },
+        { title: 'Endoscopy multiple-procedure reduction review', text: 'When multiple endoscopies occur in one session, we verify [CO-59](/denial-codes/co-59) base-endoscopy calculations against payer fee schedules.' },
+        { title: 'Capsule endoscopy and GI biologic authorizations', text: 'We secure prior authorizations for capsule studies, motility testing and infused GI biologics and resolve [CO-197](/denial-codes/co-197) denials.' },
+      ],
+      note: 'Backed by our [medical coding services](/medical-coding-services) and [revenue cycle management services](/revenue-cycle-management-services).',
+    },
     denialCodes: ['co-59', 'co-50', 'co-197', 'co-11'],
     denialWhy: {
       'co-59': 'Several endoscopies in one session, where Medicare\'s endoscopy family rule reduces payment for the additional procedures',
@@ -485,6 +527,8 @@ export const specialtyInsights: Record<string, SpecialtyInsight> = {
       { question: 'What happens when a screening colonoscopy turns into a polypectomy?', answer: 'The procedure is billed with the therapeutic code (for example 45385) and the screening diagnosis listed first. Medicare requires modifier PT; commercial payers typically use modifier 33 so the service is processed under preventive benefits.' },
       { question: 'What is the difference between G0121 and G0105?', answer: 'Both are Medicare screening colonoscopy codes. G0105 is for patients at high risk for colorectal cancer, and G0121 is for patients not at high risk. They have different frequency limits.' },
       { question: 'Can biopsy and snare removal be billed in the same colonoscopy?', answer: 'Yes, when they are performed on different lesions, typically with modifier 59 or XS. They cannot both be billed for the same lesion.' },
+      { question: 'What is the difference between modifier PT and modifier 33 on a colonoscopy?', answer: 'Modifier PT tells Medicare a scheduled colorectal screening colonoscopy turned into a diagnostic or therapeutic procedure (such as polypectomy). Modifier 33 serves the preventive-service signal for commercial payers.' },
+      { question: 'How does Medicare pay multiple endoscopies performed in the same session?', answer: 'Under Medicare endoscopy family rules, the highest-valued endoscopy is paid at 100% of the fee schedule and additional endoscopies in the same family are reduced by the value of the base endoscopy code (often shown as CO-59).' },
     ],
   },
 
@@ -618,6 +662,19 @@ export const specialtyInsights: Record<string, SpecialtyInsight> = {
       'Delivery method and complications',
       'Medical indication for each ultrasound and non-stress test',
     ],
+    extraSection: {
+      title: 'Global OB package tracking and gynecologic surgery billing workflow',
+      intro:
+        'OB-GYN revenue leaks when prenatal packages, mid-pregnancy insurance changes and separate gynecologic procedures are not tracked together from the first visit through postpartum care.',
+      steps: [
+        { title: 'Prenatal registration and visit tracking', text: 'We log the initial OB visit date, track antepartum visit counts and verify maternity benefits at intake.' },
+        { title: 'Mid-pregnancy transfer and coverage splits', text: 'When a patient changes insurance or transfers care mid-pregnancy, we split billing into antepartum-only (59425/59426), delivery-only and postpartum-only codes.' },
+        { title: 'Separate ultrasound, NST and problem E/M claims', text: 'Medically indicated ultrasounds, fetal non-stress tests and unrelated problem visits (modifier 25) are billed outside the global package with clear indications.' },
+        { title: 'Delivery-date verification and global filing', text: 'We re-verify eligibility at delivery and submit the global code (59400, 59510 or 59610) or follow payer interim-billing rules.' },
+        { title: 'GYN surgery authorizations and modifier checks', text: 'Hysterectomies, hysteroscopies and inpatient/outpatient surgeries receive prior authorization checks and global-period modifier review (24, 25, 57, 79).' },
+      ],
+      note: 'Integrated with our [outsourced medical billing services](/medical-billing-services) and [denial management services](/denial-management-services) to prevent [CO-97 bundling denials](/denial-codes/co-97).',
+    },
     denialCodes: ['co-97', 'co-197', 'co-96', 'co-4'],
     denialWhy: {
       'co-97': 'Prenatal visits billed separately when they are included in the global obstetric package (59400, 59510, 59610)',
@@ -629,6 +686,8 @@ export const specialtyInsights: Record<string, SpecialtyInsight> = {
       { question: 'What is included in the global obstetric package?', answer: 'Global codes such as 59400 and 59510 include routine antepartum visits, the delivery and routine postpartum care. Ultrasounds, non-stress tests, labs and visits for unrelated problems are billed separately.' },
       { question: 'How do you bill when a patient transfers care mid-pregnancy?', answer: 'Bill only the components your practice provided: antepartum-only codes based on the number of visits (59425 or 59426), delivery-only codes, or postpartum-only care, instead of the global package.' },
       { question: 'When is the global obstetric code submitted?', answer: 'The global package is billed after the delivery, using the delivery date as the date of service. Some payers allow or require interim billing, so check the payer\'s policy.' },
+      { question: 'How do you bill OB care when a patient changes insurance mid-pregnancy?', answer: 'Track exact visit counts under each plan. Depending on payer rules, bill antepartum-only codes (59425 or 59426) or individual E/M visits to the earlier plan, and delivery plus postpartum or the appropriate component to the coverage active at delivery.' },
+      { question: 'Are prenatal ultrasounds and non-stress tests included in the global OB package?', answer: 'No. Diagnostic obstetric ultrasounds (such as 76805) and fetal non-stress tests (59025) are separately billable outside the global obstetric package when supported by documented medical indications.' },
     ],
   },
 
@@ -661,6 +720,19 @@ export const specialtyInsights: Record<string, SpecialtyInsight> = {
       'Infusion start and stop times for each drug',
       'Diagnosis, disease activity and prior therapies supporting the biologic and authorization',
     ],
+    extraSection: {
+      title: 'Biologic infusion, buy-and-bill and JW/JZ wastage workflow',
+      intro:
+        'A single missed biologic authorization or unit-conversion mistake on an infusion claim can cost thousands of dollars. We audit every drug claim before and after administration.',
+      steps: [
+        { title: 'Biologic prior auth and step therapy', text: 'We collect disease-activity scores and prior DMARD/step-therapy documentation to secure timely approvals and track expiration dates for renewals.' },
+        { title: 'HCPCS J-code unit and NDC conversion', text: 'Coders convert administered milligrams into exact HCPCS billing units and validate 11-digit NDC formatting to prevent [CO-151 unit denials](/denial-codes/co-151).' },
+        { title: 'Infusion hierarchy and time verification', text: 'Start/stop times are checked to sequence complex biologic administration (96413/96415) vs. therapeutic infusions (96365) and separate modifier-25 E/M visits.' },
+        { title: 'Single-dose vial JW and JZ reporting', text: 'Every Medicare Part B single-dose biologic line is verified for JW (discarded wastage) or JZ (zero waste) modifier compliance.' },
+        { title: 'Underpayment and CO-197 denial appeals', text: 'We reconcile ERA drug payments against acquisition and fee-schedule rates and appeal [CO-197](/denial-codes/co-197) or CO-50 denials with infusion logs.' },
+      ],
+      note: 'Supported by our [medical payment posting services](/medical-payment-posting-services) and [revenue cycle management services](/revenue-cycle-management-services).',
+    },
     denialCodes: ['co-197', 'co-151', 'co-4', 'co-50'],
     denialWhy: {
       'co-197': 'Biologic infusions or injections given without a current prior authorization',
@@ -674,6 +746,7 @@ export const specialtyInsights: Record<string, SpecialtyInsight> = {
       { question: 'Which administration code is used for biologic infusions like infliximab?', answer: 'Complex biologic infusions such as infliximab are commonly reported with the chemotherapy administration code 96413 (first hour) plus 96415 for each additional hour, rather than 96365, when the drug requires that level of monitoring under payer policy. Check each payer\'s policy for the specific drug.' },
       { question: 'What are the JW and JZ modifiers?', answer: 'For Medicare, drugs from single-dose containers must report wastage: JW on a separate line for the amount discarded, or JZ when no drug was discarded. Missing these modifiers can lead to claim rejections.' },
       { question: 'Why are biologic claims denied even when the infusion was given?', answer: 'The most common reasons are missing or expired prior authorization, step-therapy requirements not documented, and drug units that do not match the HCPCS dosage descriptor. Verifying authorization before each infusion prevents most of these denials.' },
+      { question: 'How do you convert biologic drug doses into HCPCS billing units?', answer: 'Divide the total milligrams administered (and any wasted amount billed on a JW line) by the milligram amount defined in the HCPCS J-code descriptor, rather than billing total milligrams as units.' },
     ],
   },
 

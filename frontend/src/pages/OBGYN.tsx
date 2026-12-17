@@ -26,7 +26,7 @@ const OBGYN: React.FC = () => {
         <div className="internal-medicine-page">
             <PageTitle
                 title="OB-GYN Medical Billing Services | Alpha Medi Assist"
-                description="OB-GYN medical billing services from Alpha Medi Assist: coding, claims and revenue cycle management for obstetrics and gynecology practices."
+                description="OB-GYN medical billing services: global obstetric packages (59400, 59510), split-care coding, high-risk ultrasounds, GYN surgery and denial follow-up."
             />
 
             <div className="specialty-detail-page internal-medicine-page">
@@ -43,7 +43,7 @@ const OBGYN: React.FC = () => {
                                 <div className="specialty-hero-text">
                                     <h1 className="specialty-title">OB-GYN Medical Billing Services</h1>
                                     <p className="specialty-description">
-                                        Efficient billing is crucial for OB-GYN practices to maintain smooth operations, maximize revenue, and focus on patient care. At AlphaMedi Assist, we specialize in OB-GYN medical billing services that streamline claims, coding, and revenue cycle management (RCM) for gynecology and obstetrics practices. Our expert solutions reduce administrative burdens, improve reimbursements, and ensure HIPAA-compliant processes, allowing your team to concentrate on delivering exceptional patient care.
+                                        Alpha Medi Assist provides OB-GYN medical billing and RCM services for obstetrics and gynecology practices. We track global maternity packages (59400, 59510, 59610), bill split-care transfers and mid-pregnancy coverage changes accurately, separate high-risk ultrasounds and GYN procedures with the right modifiers, and work every denial to payment.
                                     </p>
 
                                     <div className="testimonial-badge">

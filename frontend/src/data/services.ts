@@ -349,6 +349,18 @@ export const services: Service[] = [
         quote: 'From claims follow-up to appointment management, their virtual medical assistant services are outstanding and cost-effective.'
       }
     ],
+    sectionOrder: [
+      'about',
+      'key-benefits',
+      'detailed-services',
+      'guide',
+      'process',
+      'specialties',
+      'why-choose',
+      'testimonials',
+      'industries',
+      'faqs'
+    ],
     industriesServed: [
       'Private medical practices and clinics',
       'Multi-specialty hospital systems',
@@ -356,6 +368,42 @@ export const services: Service[] = [
       'Behavioral health providers',
       'Rehabilitation and therapy centers',
       'Ambulatory surgical centers'
+    ],
+    guideSections: [
+      {
+        heading: 'Tasks a virtual medical assistant handles across your workflow',
+        paragraphs: [
+          'Our virtual medical assistants work inside your EHR and practice-management system from our offices in Spotsylvania, Virginia and St. Petersburg, Florida, taking administrative pressure off your clinical staff:',
+        ],
+        table: {
+          head: ['Workflow area', 'Daily tasks handled', 'Operational outcome'],
+          rows: [
+            ['Front-office and scheduling', 'Appointment booking, recall outreach, cancellation backfills and intake verification', 'Fewer scheduling gaps and shorter check-in lines'],
+            ['Insurance and prior authorization', 'Real-time eligibility checks, benefit verification and prior authorization submissions', 'Fewer CO-27 and CO-197 denials before visits happen'],
+            ['Clinical documentation support', 'Chart prep, lab/imaging tracking, referral coordination and scribing support', 'Providers spend less after-hours time charting'],
+            ['Billing and A/R follow-up', 'Claim status checks, payer follow-up calls, portal updates and patient balance reminders', 'Cleaner handoff between front office and billing'],
+          ],
+        },
+      },
+      {
+        heading: 'Virtual medical assistant vs. virtual medical receptionist',
+        paragraphs: [
+          'Practices choose one or both depending on where bottlenecks sit:',
+        ],
+        table: {
+          head: ['Role', 'Primary focus', 'Best fit when'],
+          rows: [
+            ['Virtual medical assistant', 'EHR chart prep, prior authorizations, referral tracking, insurance follow-up and scheduling support', 'Providers and clinical staff are overloaded with back-office EHR and payer work'],
+            ['Virtual medical receptionist', 'Live inbound call answering, appointment booking, patient intake and routing messages', 'Patients are hitting voicemail or front-desk phones overwhelm check-in staff'],
+          ],
+        },
+      },
+      {
+        heading: 'Office-based HIPAA security and EHR integration',
+        paragraphs: [
+          'Unlike unsupervised freelancers working from home, our virtual medical assistants work from Alpha Medi Assist offices in Spotsylvania, VA and St. Petersburg, FL under role-based access controls, signed HIPAA Business Associate Agreements and standardized QA oversight. Your practice keeps full ownership of EHR credentials and audit logs.',
+        ],
+      },
     ],
     faqs: [
       {
@@ -381,6 +429,18 @@ export const services: Service[] = [
       {
         question: 'How do virtual medical assistants improve patient satisfaction?',
         answer: 'By ensuring timely communication, accurate documentation, and efficient scheduling, patient interactions are smooth and professional.'
+      },
+      {
+        question: 'What is the difference between a virtual medical assistant and a virtual medical receptionist?',
+        answer: 'A [virtual medical receptionist](/virtual-medical-receptionist-services) focuses on live inbound patient calls, appointment booking and front-desk intake. A virtual medical assistant covers broader EHR chart prep, prior authorizations, referral tracking and insurance follow-up.'
+      },
+      {
+        question: 'Do your virtual medical assistants work from home or from your offices?',
+        answer: 'Our team works from Alpha Medi Assist offices in Spotsylvania, Virginia and St. Petersburg, Florida, connecting securely to your EHR and phone systems under HIPAA-compliant controls.'
+      },
+      {
+        question: 'Can a virtual medical assistant handle prior authorizations and insurance follow-up?',
+        answer: 'Yes. Checking eligibility, submitting [prior authorizations](/blog/what-is-authorization-in-medical-billing) and following up on pending claims with payers are core tasks our virtual assistants manage inside your existing systems.'
       }
     ],
     ctaSection: {
@@ -389,7 +449,7 @@ export const services: Service[] = [
       buttonText: 'Get Free Consultation'
     },
     metaTitle: 'Virtual Medical Assistant Services | Alpha Medi Assist',
-    metaDescription: 'Professional virtual medical assistant services for healthcare practices. Accurate, HIPAA-compliant support from Alpha Medi Assist to improve efficiency.',
+    metaDescription: 'HIPAA-compliant virtual medical assistant services from our US offices: EHR scheduling, claims follow-up, prior authorization and charting support.',
     benefits: [],
     icon: '/src/Images/virtual-support.png'
   },

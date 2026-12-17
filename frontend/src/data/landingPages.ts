@@ -185,6 +185,21 @@ export const landingPages: LandingPageData[] = [
         ],
       },
       {
+        heading: 'Billing services by practice setting',
+        paragraphs: [
+          'Workflows, claim complexity and payer requirements differ by practice model. We assign coders and billers matched to your setting and specialty:',
+        ],
+        table: {
+          head: ['Practice setting', 'Key billing priorities', 'How Alpha Medi Assist supports you'],
+          rows: [
+            ['Solo and [small independent practices](/medical-billing-for-small-practices)', 'Eliminating single-person bottlenecks, front-end eligibility checks and patient balances', 'Full claim cycle, daily clearinghouse cleanup and patient statements without extra payroll'],
+            ['Multi-provider and surgical groups', 'Global surgical packages, modifiers 25, 57, 59/X, [credentialing](/medical-credentialing-service) and prior authorization', 'Specialty coders, pre-submission NCCI scrubbing and [denial management](/denial-management-services) by provider'],
+            ['Diagnostic and hospital-based groups', 'Professional/technical (26/TC) splits, PECOS ordering-NPI checks and RBM authorizations', 'Accurate component splits, authorization tracking and [ERA payment posting](/medical-payment-posting-services)'],
+            ['Behavioral health and therapy clinics', 'DSM-5-TR / ICD-10-CM specificity, time-based CPT documentation and visit limits', 'Dedicated psychiatry and counseling billing teams and testing authorization follow-up'],
+          ],
+        },
+      },
+      {
         heading: 'Billing for 90+ specialties',
         paragraphs: [
           'Coding rules, modifiers and payer policies differ by specialty. Our billers are assigned by specialty, so your claims are handled by people who know your CPT codes and your most common denial reasons, from E/M levels in internal medicine to time-based psychotherapy codes in behavioral health and global surgical packages in orthopedics.',
@@ -217,10 +232,13 @@ export const landingPages: LandingPageData[] = [
     related: [
       { label: 'Revenue cycle management services', path: '/revenue-cycle-management-services' },
       { label: 'Denial management services', path: '/denial-management-services' },
+      { label: 'Medical payment posting services', path: '/medical-payment-posting-services' },
+      { label: 'Virtual medical receptionist services', path: '/virtual-medical-receptionist-services' },
       { label: 'Denial codes: meanings and fixes', path: '/denial-codes' },
       { label: 'Medical coding services', path: '/medical-coding-services' },
       { label: 'Medical billing by specialty', path: '/medical-billing-specialities' },
       { label: 'How much does medical billing cost?', path: '/blog/how-much-does-medical-billing-cost' },
+      { label: 'Corrected claim (frequency code 7) guide', path: '/blog/corrected-claim-frequency-code-7' },
       { label: 'Medical billing for small practices', path: '/medical-billing-for-small-practices' },
     ],
     references: [
@@ -764,6 +782,18 @@ export const landingPages: LandingPageData[] = [
         },
       },
       {
+        heading: 'Additional denial, patient-responsibility and audit codes we handle',
+        paragraphs: [
+          'Alongside the top 10 codes above, our denial team works every remaining CARC and patient-responsibility adjustment across your remittances, using [corrected claims (frequency code 7)](/blog/corrected-claim-frequency-code-7) or formal appeals as appropriate:',
+        ],
+        bullets: [
+          'Duplicate, payer-mismatch and authorization/unit denials: [CO-18 duplicate claim](/denial-codes/co-18), [CO-109 wrong payer or contractor](/denial-codes/co-109) and [CO-151 units or MUE exceeded](/denial-codes/co-151)',
+          'Benefit limits, exclusions and non-covered services: [CO-96 non-covered charges](/denial-codes/co-96), [CO-119 benefit maximum reached](/denial-codes/co-119), [CO-204 not covered under benefit plan](/denial-codes/co-204) and [CO-24 capitation](/denial-codes/co-24)',
+          'Review organization, records and reduction codes: [CO-216 review organization findings](/denial-codes/co-216), [CO-252 missing attachment or records](/denial-codes/co-252), [CO-59 multiple procedure reduction](/denial-codes/co-59) and [CO-253 Medicare sequestration](/denial-codes/co-253)',
+          'Coordination and patient responsibility posting: [OA-23 prior payer adjudication](/denial-codes/co-23), [PR-1 deductible](/denial-codes/pr-1), [PR-2 coinsurance](/denial-codes/pr-2) and [PR-3 copayment](/denial-codes/pr-3)',
+        ],
+      },
+      {
         heading: 'How to read a denial: group codes, CARCs and RARCs',
         paragraphs: [
           'Every denied or adjusted line on an ERA carries three pieces of information. Reading all three tells you who owes the balance and what to fix:',
@@ -856,7 +886,11 @@ export const landingPages: LandingPageData[] = [
     related: [
       { label: 'Outsourced medical billing services', path: '/medical-billing-services' },
       { label: 'Revenue cycle management services', path: '/revenue-cycle-management-services' },
+      { label: 'Medical payment posting services', path: '/medical-payment-posting-services' },
+      { label: 'Medical coding services', path: '/medical-coding-services' },
       { label: 'Denial codes: meanings and fixes', path: '/denial-codes' },
+      { label: 'Corrected claim (frequency code 7) guide', path: '/blog/corrected-claim-frequency-code-7' },
+      { label: 'ERA vs. EOB: how to read a remittance', path: '/blog/era-vs-eob-how-to-read-a-remittance' },
       { label: 'Top 10 reasons for claim denials', path: '/blog/top-10-reasons-for-medical-claim-denials-and-how-to-fix-them' },
       { label: 'What is a void claim in medical billing?', path: '/blog/what-is-void-claim-in-medical-billing' },
     ],

@@ -776,4 +776,94 @@ export const icdPosts: BlogPost[] = [
     ],
     references: [CDC_ICD10CM_GUIDELINES, CMS_ICD10, APA_DSM, NHLBI_INSOMNIA, X12_CARC],
   },
+  {
+    slug: 'what-is-the-icd-10-code-for-ocd',
+    datePublished: '2026-12-17',
+    dateModified: '2026-12-17',
+    category: 'Coding',
+    title: 'What Is the ICD-10 Code for OCD? F42.2 to F42.9 Explained',
+    seoTitle: 'OCD ICD-10 Code: F42.2, F42.8, F42.9 & Hoarding Disorder',
+    seoDescription:
+      'ICD-10-CM codes for obsessive-compulsive disorder (OCD): F42.2 mixed obsessional thoughts and acts, F42.3 hoarding, F42.4 skin picking, F42.8 and F42.9.',
+    excerpt:
+      'Category F42 covers OCD and related disorders in ICD-10-CM: F42.2, F42.3, F42.4, F42.8 and F42.9, how to separate OCD from OCPD and anxiety, and claim rules.',
+    intro: [
+      'Short answer: obsessive-compulsive disorder (OCD) is coded in ICD-10-CM category F42. F42.2 (mixed obsessional thoughts and acts) is the primary billable code for OCD when both obsessions and compulsions are present. Category F42 also includes F42.3 (hoarding disorder), F42.4 (excoriation / skin-picking disorder), F42.8 (other obsessive-compulsive disorder) and F42.9 (obsessive-compulsive disorder, unspecified). F42 alone is a category header and is not billable.',
+      'In DSM-5-TR, OCD and related disorders sit in their own chapter separate from anxiety disorders (category F41). This guide covers each F42 code, how to distinguish OCD from obsessive-compulsive personality disorder (F60.5) and related conditions, psychotherapy CPT pairing, and the claim errors that trigger rejections.',
+    ],
+    sections: [
+      {
+        heading: 'OCD ICD-10-CM codes at a glance',
+        paragraphs: [
+          'All five billable codes in category F42 require the fourth character on claims:',
+        ],
+        table: {
+          caption: 'Obsessive-compulsive and related disorder codes in ICD-10-CM category F42',
+          head: ['Code', 'ICD-10-CM description', 'DSM-5-TR match', 'When to report'],
+          rows: [
+            ['F42.2', 'Mixed obsessional thoughts and acts', 'Obsessive-compulsive disorder', 'Intrusive obsessions and repetitive compulsions/rituals are both documented'],
+            ['F42.3', 'Hoarding disorder', 'Hoarding disorder', 'Persistent difficulty discarding possessions causing distress or impairment'],
+            ['F42.4', 'Excoriation (skin-picking) disorder', 'Excoriation (skin-picking) disorder', 'Recurrent skin picking resulting in skin lesions despite attempts to stop'],
+            ['F42.8', 'Other obsessive-compulsive disorder', 'Other specified obsessive-compulsive and related disorder', 'Documented OCD-spectrum presentation not classified in F42.2-F42.4 (note: BDD and hair-pulling have their own codes)'],
+            ['F42.9', 'Obsessive-compulsive disorder, unspecified', 'Unspecified obsessive-compulsive and related disorder', 'OCD symptoms documented without detail supporting a more specific F42 code'],
+          ],
+        },
+      },
+      {
+        heading: 'Related conditions often confused with category F42',
+        paragraphs: [
+          'Several conditions look similar clinically or appear in the same DSM-5-TR chapter, yet belong in different ICD-10-CM categories:',
+        ],
+        table: {
+          caption: 'Conditions related to or confused with OCD and their ICD-10-CM codes',
+          head: ['Condition', 'ICD-10-CM code', 'Coding rule'],
+          rows: [
+            ['Obsessive-compulsive personality disorder (OCPD)', 'F60.5', 'Personality disorder marked by perfectionism and rigidity rather than ego-dystonic obsessions and compulsions'],
+            ['Body dysmorphic disorder (BDD)', 'F45.22', 'Coded under somatoform disorders in ICD-10-CM, not F42'],
+            ['Trichotillomania (hair-pulling disorder)', 'F63.3', 'Coded under impulse disorders in ICD-10-CM, not F42'],
+            ['Generalized anxiety disorder', 'F41.1', 'Excessive everyday worry without true obsessions/compulsions; code both F42.2 and F41.1 when both disorders are diagnosed'],
+            ['Major depressive disorder', 'F32.- / F33.-', 'Often co-occurs with OCD; sequence the primary focus of the visit first'],
+          ],
+        },
+      },
+      {
+        heading: 'F42.2 vs. F42.9: avoiding unspecified denials',
+        paragraphs: [
+          'F42.9 is valid at an initial urgent or primary care evaluation before a full diagnostic intake is finished. Once a psychiatrist, psychologist or therapist completes an evaluation documenting obsessions, compulsions or both, update the diagnosis to F42.2, F42.3, F42.4 or F42.8.',
+          'Long-term psychotherapy claims (such as exposure and response prevention under CPT 90834 or 90837) billed indefinitely under F42.9 draw more payer medical-necessity scrutiny than claims carrying a specific diagnosis.',
+        ],
+      },
+      {
+        heading: 'Documentation and CPT pairing for OCD claims',
+        bullets: [
+          'Document the specific obsessions, compulsions or hoarding/skin-picking behaviors and functional impairment in the assessment.',
+          'Record DSM-5-TR insight specifiers (good/fair insight, poor insight, absent insight/delusional beliefs) and tic-related status in the note; they do not change the F42.2 code.',
+          'Pair F42.- codes with the appropriate behavioral health CPT code: 90791 for psychiatric diagnostic evaluation, 90832/90834/90837 for individual psychotherapy with exact session minutes, or E/M codes (99202-99215) for medication management.',
+          'Watch for truncated header code "F42" (rejected as CARC 146) and missing prior authorizations for high-frequency outpatient therapy (CARC 197).',
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'What is the ICD-10 code for OCD?', answer: 'Obsessive-compulsive disorder is coded in category F42. F42.2 (mixed obsessional thoughts and acts) is the primary billable code for OCD, while F42.8 covers other specified OCD and F42.9 covers unspecified OCD.' },
+      { question: 'What is the difference between F42.2 and F42.9?', answer: 'F42.2 specifies mixed obsessional thoughts and acts and is the standard billable code for confirmed OCD with obsessions and compulsions. F42.9 is obsessive-compulsive disorder, unspecified, reserved for cases where documentation does not yet support a specific F42 code.' },
+      { question: 'What are the ICD-10 codes for hoarding and skin-picking disorder?', answer: 'Hoarding disorder is F42.3, and excoriation (skin-picking) disorder is F42.4. Both sit inside category F42.' },
+      { question: 'Is OCD coded under F41 anxiety disorders?', answer: 'No. OCD is coded in category F42, not F41. If a patient has both OCD and generalized anxiety disorder, report both F42.2 and F41.1 when both are documented.' },
+      { question: 'What is the difference between OCD (F42.2) and OCPD (F60.5)?', answer: 'OCD (F42.2) involves intrusive obsessions and compulsions, whereas obsessive-compulsive personality disorder (F60.5) is a pervasive pattern of preoccupation with orderliness, perfectionism and control.' },
+      { question: 'Is F42 a billable ICD-10-CM code?', answer: 'No. F42 is a category heading. Claims require a fourth character such as F42.2, F42.3, F42.4, F42.8 or F42.9.' },
+    ],
+    closing: [
+      'Clean OCD coding starts with moving off header code F42 and unspecified F42.9 as soon as the diagnostic evaluation establishes the presentation.',
+      'Alpha Medi Assist bills and codes for behavioral health clinics, psychiatrists and counselors, matching DSM-5-TR assessments to billable ICD-10-CM and CPT codes.',
+    ],
+    related: [
+      { label: 'ICD-10 codes for anxiety', path: '/blog/what-is-the-icd-10-code-for-anxiety' },
+      { label: 'ICD-10 codes for depression', path: '/blog/what-is-the-icd-10-code-for-depression' },
+      { label: 'ICD-10 codes for ADHD', path: '/blog/what-is-the-icd-10-code-for-adhd' },
+      { label: 'Psychiatry billing services', path: '/specialties/psychiatry' },
+      { label: 'Mental health counseling billing', path: '/specialties/mental-health-counseling' },
+      { label: 'Medical coding services', path: '/medical-coding-services' },
+      { label: 'Denial management services', path: '/denial-management-services' },
+    ],
+    references: [CDC_ICD10CM_GUIDELINES, CMS_ICD10, APA_DSM, X12_CARC],
+  },
 ]
