@@ -2,6 +2,10 @@ import React, { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { CheckCircle, Shield, TrendingUp, Users, Activity, FileText, Settings, ChevronDown, ChevronUp, Star, Database, DollarSign, ArrowLeft } from 'lucide-react'
 import PageTitle from '../components/PageTitle'
+import RelatedLinks from '../components/RelatedLinks'
+import SpecialtyInsights from '../components/SpecialtyInsights'
+import LeadSection from '../components/LeadSection'
+import { specialtyRelatedLinks } from '../data/relatedLinks'
 import drEmma from '../Images/doc lessa jenn.jpg'
 import '../App.css'
 
@@ -21,8 +25,8 @@ const Pediatrics: React.FC = () => {
     return (
         <div className="internal-medicine-page">
             <PageTitle
-                title="Pediatrics Medical Billing Services | AlphaMedi Assist"
-                description="Streamline pediatrics medical billing services with AlphaMedi Assist. Expert pediatric coding, claims, and revenue cycle management for pediatric practices."
+                title="Pediatrics Medical Billing Services | Alpha Medi Assist"
+                description="Pediatric medical billing services from Alpha Medi Assist: pediatric coding, claims and revenue cycle management for pediatric practices."
             />
 
             <div className="specialty-detail-page internal-medicine-page">
@@ -30,7 +34,7 @@ const Pediatrics: React.FC = () => {
                 <section className="specialty-hero-enhanced">
                     <div className="container">
                         <div className="specialty-hero-content">
-                            <Link to="/specialties" className="back-link-enhanced">
+                            <Link to="/medical-billing-specialities" className="back-link-enhanced">
                                 <ArrowLeft size={16} />
                                 Back to Specialties
                             </Link>
@@ -44,7 +48,7 @@ const Pediatrics: React.FC = () => {
 
                                     <div className="testimonial-badge">
                                         <div className="doctor-image">
-                                            <img src={drEmma} alt="Dr. Emma Joe" />
+                                            <img loading="lazy" decoding="async" width="474" height="474" src={drEmma} alt="Dr. Emma Joe" />
                                         </div>
                                         <div className="rating">
                                             <Star size={20} fill="#ffc107" color="#ffc107" />
@@ -62,6 +66,9 @@ const Pediatrics: React.FC = () => {
                     </div>
                 </section>
 
+                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
+                <SpecialtyInsights id="pediatrics" name="Pediatrics" />
+
                 {/* About Section - Redesigned Layout */}
                 <section className="section bg-white">
                     <div className="container">
@@ -72,7 +79,7 @@ const Pediatrics: React.FC = () => {
                                     AlphaMedi Assist is a trusted provider of pediatric medical billing services across the United States. Our team of experts delivers end-to-end billing, coding, and pediatric revenue cycle management solutions tailored specifically for pediatric clinics, including private practices, multi-provider offices, and hospital-affiliated pediatric centers.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 
@@ -131,37 +138,37 @@ const Pediatrics: React.FC = () => {
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Experienced specialists trained in pediatric medical billing and coding standards</h4>
+                                    <h3>Experienced specialists trained in pediatric medical billing and coding standards</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Settings size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Comprehensive pediatrics RCM solutions covering claims, coding, and reporting</h4>
+                                    <h3>Comprehensive pediatrics RCM solutions covering claims, coding, and reporting</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Shield size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>HIPAA-compliant workflows to safeguard sensitive patient data</h4>
+                                    <h3>HIPAA-compliant workflows to safeguard sensitive patient data</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><TrendingUp size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Faster reimbursements and reduced claim denials</h4>
+                                    <h3>Faster reimbursements and reduced claim denials</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Activity size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Scalable services for solo pediatricians and multi-provider pediatric clinics</h4>
+                                    <h3>Scalable services for solo pediatricians and multi-provider pediatric clinics</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><FileText size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Transparent reporting and dedicated support for better financial insights</h4>
+                                    <h3>Transparent reporting and dedicated support for better financial insights</h3>
                                 </div>
                             </div>
                         </div>
@@ -412,6 +419,8 @@ const Pediatrics: React.FC = () => {
                                 <div key={index} className="faq-item" style={{ marginBottom: '1rem', border: '1px solid #e0e0e0', borderRadius: '8px', overflow: 'hidden', background: 'white' }}>
                                     <button
                                         onClick={() => toggleFaq(index)}
+                                        aria-expanded={openFaq === index}
+                                        data-faq-q
                                         style={{
                                             width: '100%',
                                             display: 'flex',
@@ -430,8 +439,8 @@ const Pediatrics: React.FC = () => {
                                         {item.q}
                                         {openFaq === index ? <ChevronUp size={20} /> : <ChevronDown size={20} />}
                                     </button>
-                                    {openFaq === index && (
-                                        <div style={{ padding: '0 1.5rem 1.5rem', color: '#666', lineHeight: '1.6' }}>
+                                    {(
+                                        <div data-faq-a hidden={openFaq !== index} style={{ padding: '0 1.5rem 1.5rem', color: '#666', lineHeight: '1.6' }}>
                                             {item.a}
                                         </div>
                                     )}
@@ -440,6 +449,10 @@ const Pediatrics: React.FC = () => {
                         </div>
                     </div>
                 </section>
+
+                <LeadSection title="Get a free Pediatrics billing assessment" />
+
+                <RelatedLinks links={specialtyRelatedLinks} />
 
                 {/* Final CTA */}
                 <section className="specialties-cta-enhanced">

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1098" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img">
+<title>How to work out your cost to collect: add up 12 months of billing staff, benefits and taxes, software and clearinghouse, training, turnover and gaps, and lost revenue, then divide by total collections for the same 12 months and multiply by 100.</title>
+<rect width="600" height="1098" fill="#eff6ff"/>
+<text x="300.0" y="58" text-anchor="middle" font-size="31" font-weight="800" fill="#0f172a">Work out your cost to collect</text>
+<text x="300.0" y="92" text-anchor="middle" font-size="20" fill="#475569">A year of billing costs ÷ what you collected</text>
+<rect x="40" y="120" width="520" height="382" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+<text x="300.0" y="162" text-anchor="middle" font-size="23" font-weight="700" fill="#0f172a">12 months of billing costs</text>
+<g><rect x="64" y="182" width="472" height="42" rx="14" fill="#fff" stroke="#bfdbfe" stroke-width="2"/><circle cx="92.0" cy="203.0" r="10.0" fill="#2563eb"/><text x="114.0" y="210.0" font-size="20.0" font-weight="600" fill="#0f172a">Billing staff</text></g>
+<g><rect x="64" y="234" width="472" height="42" rx="14" fill="#fff" stroke="#bfdbfe" stroke-width="2"/><circle cx="92.0" cy="255.0" r="10.0" fill="#2563eb"/><text x="114.0" y="262.0" font-size="20.0" font-weight="600" fill="#0f172a">Benefits and taxes</text></g>
+<g><rect x="64" y="286" width="472" height="42" rx="14" fill="#fff" stroke="#bfdbfe" stroke-width="2"/><circle cx="92.0" cy="307.0" r="10.0" fill="#2563eb"/><text x="114.0" y="314.0" font-size="20.0" font-weight="600" fill="#0f172a">Software and clearinghouse</text></g>
+<g><rect x="64" y="338" width="472" height="42" rx="14" fill="#fff" stroke="#bfdbfe" stroke-width="2"/><circle cx="92.0" cy="359.0" r="10.0" fill="#2563eb"/><text x="114.0" y="366.0" font-size="20.0" font-weight="600" fill="#0f172a">Training</text></g>
+<g><rect x="64" y="390" width="472" height="42" rx="14" fill="#fff" stroke="#bfdbfe" stroke-width="2"/><circle cx="92.0" cy="411.0" r="10.0" fill="#2563eb"/><text x="114.0" y="418.0" font-size="20.0" font-weight="600" fill="#0f172a">Turnover and gaps</text></g>
+<g><rect x="64" y="442" width="472" height="42" rx="14" fill="#fff" stroke="#bfdbfe" stroke-width="2"/><circle cx="92.0" cy="463.0" r="10.0" fill="#2563eb"/><text x="114.0" y="470.0" font-size="20.0" font-weight="600" fill="#0f172a">Lost revenue</text></g>
+<circle cx="300.0" cy="552" r="27.3" fill="#2563eb"/><text x="300.0" y="564.6" text-anchor="middle" font-size="35.7" font-weight="800" fill="#fff">÷</text>
+<g><rect x="40" y="597" width="520" height="150" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/><text x="300.0" y="643.0" text-anchor="middle" font-size="19.0" fill="#0f172a">Divide by</text><text x="300.0" y="689.0" text-anchor="middle" font-size="30.0" font-weight="800" fill="#0f172a">Collections</text><text x="300.0" y="725.0" text-anchor="middle" font-size="18.0" fill="#0f172a">same 12 months</text></g>
+<circle cx="300.0" cy="797" r="27.3" fill="#2563eb"/><text x="300.0" y="809.6" text-anchor="middle" font-size="35.7" font-weight="800" fill="#fff">=</text>
+<g><rect x="40" y="842" width="520" height="150" rx="18" fill="#2563eb" stroke="#bfdbfe" stroke-width="2"/><text x="300.0" y="888.0" text-anchor="middle" font-size="19.0" fill="#fff">Your</text><text x="300.0" y="934.0" text-anchor="middle" font-size="30.0" font-weight="800" fill="#fff">Cost to collect</text><text x="300.0" y="970.0" text-anchor="middle" font-size="18.0" fill="#fff">x 100 = a percentage</text></g>
+<text x="300.0" y="1042" text-anchor="middle" font-size="18" fill="#475569">Compare it with an outsourcing quote</text>
+<text x="300.0" y="1068" text-anchor="middle" font-size="18" fill="#475569">that includes the same services.</text>
+</svg>

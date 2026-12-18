@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1250" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img">
+<title>The medical billing cycle: 8 steps from eligibility check to A/R follow-up</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2563eb"/></marker></defs>
+<rect width="600" height="100%" fill="#eff6ff"/>
+<text x="300.0" y="60" text-anchor="middle" font-size="36" font-weight="800" fill="#0f172a">The medical billing cycle</text>
+<text x="300.0" y="97.4" text-anchor="middle" font-size="22" fill="#475569">8 steps from patient visit to paid claim</text>
+<g><rect x="30.0" y="120" width="250" height="230" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+<circle cx="155.0" cy="169.75" r="33.75" fill="#2563eb"/><text x="155.0" y="179.47" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">1</text>
+<text x="155.0" y="245.35" text-anchor="middle" font-size="23.22" font-weight="700" fill="#0f172a">Eligibility check</text>
+<text x="155.0" y="277.75" text-anchor="middle" font-size="21.060000000000002" fill="#475569">Coverage verified</text>
+<text x="155.0" y="304.75" text-anchor="middle" font-size="21.060000000000002" fill="#475569">before the visit</text></g>
+<g><rect x="320.0" y="120" width="250" height="230" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+<circle cx="445.0" cy="169.75" r="33.75" fill="#2563eb"/><text x="445.0" y="179.47" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">2</text>
+<text x="445.0" y="245.35" text-anchor="middle" font-size="23.22" font-weight="700" fill="#0f172a">Charge entry</text>
+<text x="445.0" y="277.75" text-anchor="middle" font-size="21.060000000000002" fill="#475569">Every service</text>
+<text x="445.0" y="304.75" text-anchor="middle" font-size="21.060000000000002" fill="#475569">captured</text></g>
+<line x1="284.0" y1="235.0" x2="314.0" y2="235.0" stroke="#2563eb" stroke-width="4" marker-end="url(#a)"/>
+<line x1="445.0" y1="354" x2="445.0" y2="386" stroke="#2563eb" stroke-width="4" marker-end="url(#a)"/>
+<g><rect x="30.0" y="392" width="250" height="230" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+<circle cx="155.0" cy="441.75" r="33.75" fill="#2563eb"/><text x="155.0" y="451.47" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">4</text>
+<text x="155.0" y="517.35" text-anchor="middle" font-size="23.22" font-weight="700" fill="#0f172a">Claim scrubbing</text>
+<text x="155.0" y="549.75" text-anchor="middle" font-size="21.060000000000002" fill="#475569">Errors caught</text>
+<text x="155.0" y="576.75" text-anchor="middle" font-size="21.060000000000002" fill="#475569">before submission</text></g>
+<g><rect x="320.0" y="392" width="250" height="230" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+<circle cx="445.0" cy="441.75" r="33.75" fill="#2563eb"/><text x="445.0" y="451.47" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">3</text>
+<text x="445.0" y="517.35" text-anchor="middle" font-size="23.22" font-weight="700" fill="#0f172a">Coding review</text>
+<text x="445.0" y="549.75" text-anchor="middle" font-size="21.060000000000002" fill="#475569">ICD-10, CPT, HCPCS</text>
+<text x="445.0" y="576.75" text-anchor="middle" font-size="21.060000000000002" fill="#475569">and modifiers</text></g>
+<line x1="316.0" y1="507.0" x2="286.0" y2="507.0" stroke="#2563eb" stroke-width="4" marker-end="url(#a)"/>
+<line x1="155.0" y1="626" x2="155.0" y2="658" stroke="#2563eb" stroke-width="4" marker-end="url(#a)"/>
+<g><rect x="30.0" y="664" width="250" height="230" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+<circle cx="155.0" cy="713.75" r="33.75" fill="#2563eb"/><text x="155.0" y="723.47" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">5</text>
+<text x="155.0" y="789.35" text-anchor="middle" font-size="23.22" font-weight="700" fill="#0f172a">Claim submission</text>
+<text x="155.0" y="821.75" text-anchor="middle" font-size="21.060000000000002" fill="#475569">Clean claims sent</text>
+<text x="155.0" y="848.75" text-anchor="middle" font-size="21.060000000000002" fill="#475569">within 72 hours</text></g>
+<g><rect x="320.0" y="664" width="250" height="230" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+<circle cx="445.0" cy="713.75" r="33.75" fill="#2563eb"/><text x="445.0" y="723.47" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">6</text>
+<text x="445.0" y="789.35" text-anchor="middle" font-size="23.22" font-weight="700" fill="#0f172a">Payment posting</text>
+<text x="445.0" y="821.75" text-anchor="middle" font-size="21.060000000000002" fill="#475569">ERAs and EOBs</text>
+<text x="445.0" y="848.75" text-anchor="middle" font-size="21.060000000000002" fill="#475569">reconciled</text></g>
+<line x1="284.0" y1="779.0" x2="314.0" y2="779.0" stroke="#2563eb" stroke-width="4" marker-end="url(#a)"/>
+<line x1="445.0" y1="898" x2="445.0" y2="930" stroke="#2563eb" stroke-width="4" marker-end="url(#a)"/>
+<g><rect x="30.0" y="936" width="250" height="230" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+<circle cx="155.0" cy="985.75" r="33.75" fill="#16a34a"/><text x="155.0" y="995.47" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">8</text>
+<text x="155.0" y="1061.35" text-anchor="middle" font-size="23.22" font-weight="700" fill="#0f172a">A/R follow-up</text>
+<text x="155.0" y="1093.75" text-anchor="middle" font-size="21.060000000000002" fill="#475569">Unpaid claims worked</text>
+<text x="155.0" y="1120.75" text-anchor="middle" font-size="21.060000000000002" fill="#475569">+ monthly report</text></g>
+<g><rect x="320.0" y="936" width="250" height="230" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+<circle cx="445.0" cy="985.75" r="33.75" fill="#2563eb"/><text x="445.0" y="995.47" text-anchor="middle" font-size="27" font-weight="700" fill="#fff">7</text>
+<text x="445.0" y="1061.35" text-anchor="middle" font-size="23.22" font-weight="700" fill="#0f172a">Denial management</text>
+<text x="445.0" y="1093.75" text-anchor="middle" font-size="21.060000000000002" fill="#475569">Corrected, resubmitted</text>
+<text x="445.0" y="1120.75" text-anchor="middle" font-size="21.060000000000002" fill="#475569">or appealed</text></g>
+<line x1="316.0" y1="1051.0" x2="286.0" y2="1051.0" stroke="#2563eb" stroke-width="4" marker-end="url(#a)"/>
+<text x="300.0" y="1226" text-anchor="middle" font-size="19" fill="#475569">alphamediassist.com</text></svg>

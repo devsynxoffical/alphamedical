@@ -2,6 +2,10 @@ import React, { useEffect } from 'react'
 import { Link } from 'react-router-dom'
 import { CheckCircle, Shield, TrendingUp, Users, Activity, FileText, Settings, ChevronDown, ChevronUp, Star, Database, DollarSign, ArrowLeft } from 'lucide-react'
 import PageTitle from '../components/PageTitle'
+import RelatedLinks from '../components/RelatedLinks'
+import LeadSection from '../components/LeadSection'
+import SpecialtyInsights from '../components/SpecialtyInsights'
+import { specialtyRelatedLinks } from '../data/relatedLinks'
 import drJoe from '../Images/doc lessa jenn.jpg'
 import '../App.css'
 
@@ -21,8 +25,8 @@ const Radiology: React.FC = () => {
     return (
         <div className="internal-medicine-page">
             <PageTitle
-                title="Radiology Medical Billing Services | AlphaMedi Assist"
-                description="Expert radiology medical billing services by AlphaMedi Assist. Accurate coding, faster claims, and optimized RCM for imaging practices."
+                title="Radiology Billing Outsourcing Company | Alpha Medi Assist"
+                description="Radiology billing outsourcing company for imaging centers and teleradiology groups: 26/TC split billing, CT/MRI prior auth, coding and denial appeals."
             />
 
             <div className="specialty-detail-page internal-medicine-page">
@@ -30,21 +34,21 @@ const Radiology: React.FC = () => {
                 <section className="specialty-hero-enhanced">
                     <div className="container">
                         <div className="specialty-hero-content">
-                            <Link to="/specialties" className="back-link-enhanced">
+                            <Link to="/medical-billing-specialities" className="back-link-enhanced">
                                 <ArrowLeft size={16} />
                                 Back to Specialties
                             </Link>
 
                             <div className="specialty-hero-main">
                                 <div className="specialty-hero-text">
-                                    <h1 className="specialty-title">Radiology Medical Billing Services</h1>
+                                    <h1 className="specialty-title">Radiology Billing Services for Radiologists and Imaging Centers</h1>
                                     <p className="specialty-description">
-                                        Efficient billing is essential for radiology practices to maintain operational efficiency, reduce claim denials, and ensure consistent revenue flow. At AlphaMedi Assist, we provide specialized radiology medical billing services that streamline claims processing, improve coding accuracy, and strengthen revenue cycle management (RCM). Our solutions reduce administrative workload, accelerate reimbursements, and maintain full HIPAA compliance so radiologists can focus on delivering accurate diagnostic care.
+                                        Alpha Medi Assist is a radiology billing outsourcing company for radiology groups, teleradiology providers and imaging centers. We handle professional and technical component (26/TC) billing, prior authorizations for CT, MRI and PET, coding, claim follow-up and denials, so your radiologists can focus on reading studies.
                                     </p>
 
                                     <div className="testimonial-badge">
                                         <div className="doctor-image">
-                                            <img src={drJoe} alt="Dr. Samuel" />
+                                            <img loading="lazy" decoding="async" width="474" height="474" src={drJoe} alt="Dr. Samuel" />
                                         </div>
                                         <div className="rating">
                                             <Star size={20} fill="#ffc107" color="#ffc107" />
@@ -62,6 +66,10 @@ const Radiology: React.FC = () => {
                     </div>
                 </section>
 
+                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
+
+                <SpecialtyInsights id="radiology" name="Radiology" />
+
                 {/* About Section - Redesigned Layout */}
                 <section className="section bg-white">
                     <div className="container">
@@ -72,7 +80,7 @@ const Radiology: React.FC = () => {
                                     AlphaMedi Assist is a trusted provider of radiology billing solutions for imaging centers, hospital-based radiology departments, and independent diagnostic facilities across the United States. Our experienced billing professionals deliver end-to-end services designed specifically for radiology workflows, high-volume imaging environments, and complex payer requirements.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 
@@ -131,43 +139,43 @@ const Radiology: React.FC = () => {
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Certified specialists experienced in radiology billing and payer guidelines</h4>
+                                    <h3>Certified specialists experienced in radiology billing and payer guidelines</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Settings size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>End-to-end radiology revenue cycle management solutions</h4>
+                                    <h3>End-to-end radiology revenue cycle management solutions</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Activity size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Expertise in professional, technical, and global billing components</h4>
+                                    <h3>Expertise in professional, technical, and global billing components</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Shield size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>HIPAA-compliant systems protecting patient and imaging data</h4>
+                                    <h3>HIPAA-compliant systems protecting patient and imaging data</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><TrendingUp size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Faster reimbursements and reduced claim rejections</h4>
+                                    <h3>Faster reimbursements and reduced claim rejections</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Settings size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Scalable services for imaging centers of all sizes</h4>
+                                    <h3>Scalable services for imaging centers of all sizes</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Transparent reporting and dedicated account management</h4>
+                                    <h3>Transparent reporting and dedicated account management</h3>
                                 </div>
                             </div>
                         </div>
@@ -391,33 +399,35 @@ const Radiology: React.FC = () => {
                         <div className="faq-container" style={{ maxWidth: '800px', margin: '0 auto' }}>
                             {[
                                 {
-                                    q: "1 What are radiology medical billing services",
+                                    q: "What are radiology medical billing services?",
                                     a: "They include coding, claims submission, insurance verification, denial management, patient billing, and revenue cycle management for radiology practices."
                                 },
                                 {
-                                    q: "2 Do you support imaging centers and hospital radiology departments",
+                                    q: "Do you support imaging centers and hospital radiology departments?",
                                     a: "Yes, our services scale for independent imaging centers and hospital-based radiology groups."
                                 },
                                 {
-                                    q: "3 Are your services HIPAA-compliant",
+                                    q: "Are your services HIPAA-compliant?",
                                     a: "Yes, all radiology medical billing services strictly follow HIPAA regulations."
                                 },
                                 {
-                                    q: "4 Can you manage interventional and diagnostic radiology billing",
+                                    q: "Can you manage interventional and diagnostic radiology billing?",
                                     a: "Yes, we specialize in both diagnostic imaging and interventional radiology billing."
                                 },
                                 {
-                                    q: "5 How quickly can services be implemented",
+                                    q: "How quickly can services be implemented?",
                                     a: "Most practices onboard within a few days after assessment and system integration."
                                 },
                                 {
-                                    q: "6 Do you provide detailed reporting",
+                                    q: "Do you provide detailed reporting?",
                                     a: "Yes, we deliver comprehensive financial and performance reports."
                                 }
                             ].map((item, index) => (
                                 <div key={index} className="faq-item" style={{ marginBottom: '1rem', border: '1px solid #e0e0e0', borderRadius: '8px', overflow: 'hidden', background: 'white' }}>
                                     <button
                                         onClick={() => toggleFaq(index)}
+                                        aria-expanded={openFaq === index}
+                                        data-faq-q
                                         style={{
                                             width: '100%',
                                             display: 'flex',
@@ -436,8 +446,8 @@ const Radiology: React.FC = () => {
                                         {item.q}
                                         {openFaq === index ? <ChevronUp size={20} /> : <ChevronDown size={20} />}
                                     </button>
-                                    {openFaq === index && (
-                                        <div style={{ padding: '0 1.5rem 1.5rem', color: '#666', lineHeight: '1.6' }}>
+                                    {(
+                                        <div data-faq-a hidden={openFaq !== index} style={{ padding: '0 1.5rem 1.5rem', color: '#666', lineHeight: '1.6' }}>
                                             {item.a}
                                         </div>
                                     )}
@@ -446,6 +456,10 @@ const Radiology: React.FC = () => {
                         </div>
                     </div>
                 </section>
+
+                <LeadSection title="Get a free Radiology billing assessment" />
+
+                <RelatedLinks links={specialtyRelatedLinks} />
 
                 {/* Final CTA */}
                 <section className="specialties-cta-enhanced">

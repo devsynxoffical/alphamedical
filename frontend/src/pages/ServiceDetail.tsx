@@ -3,6 +3,18 @@ import { useParams, Link } from 'react-router-dom'
 import { ArrowLeft, TrendingUp, Star, Shield, Clock, Users, Target, Zap, Award, CheckCircle } from 'lucide-react'
 import { services } from '../data/services'
 import PageTitle from '../components/PageTitle'
+import NotFound from './NotFound'
+import RelatedLinks from '../components/RelatedLinks'
+import LeadSection from '../components/LeadSection'
+import { serviceRelatedLinks } from '../data/relatedLinks'
+import { renderInline } from '../utils/inlineLinks'
+import credentialingPhoto from '../Images/lp/credentialing-specialist.webp'
+
+// Photos a service can request with `heroPhoto` in src/data/services.ts
+const HERO_PHOTOS: Record<string, string> = {
+  credentialing: credentialingPhoto,
+}
+import '../styles/landing.css'
 
 interface ServiceDetailProps {
   serviceId?: string
@@ -14,17 +26,7 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceId: propServiceId 
   const service = services.find(s => s.id === serviceId)
 
   if (!service) {
-    return (
-      <div className="container">
-        <div className="error-page">
-          <h1>Service Not Found</h1>
-          <p>The service you're looking for doesn't exist.</p>
-          <Link to="/services" className="btn btn-primary">
-            View All Services
-          </Link>
-        </div>
-      </div>
-    )
+    return <NotFound />
   }
 
   // Get service-specific icon and color scheme
@@ -66,9 +68,11 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceId: propServiceId 
               </Link>
 
               <div className="service-hero-main">
-                <div className="service-icon-large" style={{ color: serviceColor }}>
-                  {serviceIcon}
-                </div>
+                {!service.heroPhoto && (
+                  <div className="service-icon-large" style={{ color: serviceColor }}>
+                    {serviceIcon}
+                  </div>
+                )}
                 <div className="service-hero-text">
                   <h1 className="service-title">{service.name}</h1>
                   {service.shortDescription && (
@@ -82,7 +86,9 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceId: propServiceId 
                       {service.shortDescription}
                     </p>
                   )}
-                  <p className="service-description">{service.description}</p>
+                  {service.description.split('\n').filter(Boolean).map((para, i) => (
+                    <p key={i} className="service-description">{renderInline(para)}</p>
+                  ))}
 
                   <div style={{ marginTop: '2rem' }}>
                     <Link to="/contact" className="btn btn-primary" style={{ backgroundColor: serviceColor }}>
@@ -90,6 +96,11 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceId: propServiceId 
                     </Link>
                   </div>
                 </div>
+                {service.heroPhoto && HERO_PHOTOS[service.heroPhoto] && (
+                  <div className="service-hero-photo">
+                    <img src={HERO_PHOTOS[service.heroPhoto]} alt={service.heroPhotoAlt ?? service.name} width={960} height={663} fetchPriority="high" decoding="async" />
+                  </div>
+                )}
               </div>
             </div>
           </div>
@@ -117,7 +128,7 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceId: propServiceId 
                       <div>
                         <h2 style={{ fontSize: '2.5rem', marginBottom: '1.5rem', lineHeight: '1.2' }}>{service.aboutSection.title}</h2>
                         <p className="about-description" style={{ fontSize: '1.1rem', lineHeight: '1.8', color: '#4b5563', marginBottom: '1.5rem' }}>
-                          {service.aboutSection.content}
+                          {renderInline(service.aboutSection.content)}
                         </p>
                         {service.aboutSection.contentAfter && (
                           <p style={{ fontSize: '1.1rem', lineHeight: '1.8', color: '#4b5563', marginBottom: '2rem' }}>
@@ -125,7 +136,7 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceId: propServiceId 
                           </p>
                         )}
                         <Link to="/free-consultation" className="btn btn-primary" style={{ backgroundColor: serviceColor }}>
-                          Learn More
+                          Get a free consultation
                         </Link>
                       </div>
                       {service.aboutSection.bulletPoints && (
@@ -164,7 +175,7 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceId: propServiceId 
                     <div className="features-grid-enhanced" style={{ marginTop: '3rem' }}>
                       {service.whyChooseDetail.map((item, index) => (
                         <div key={index} className="feature-card-enhanced" style={{ borderLeftColor: serviceColor }}>
-                          <h4 style={{ color: serviceColor }}>{item.title}</h4>
+                          <h3 style={{ color: serviceColor }}>{item.title}</h3>
                           <p>{item.description}</p>
                         </div>
                       ))}
@@ -197,12 +208,12 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceId: propServiceId 
                     <div className="features-grid-enhanced" style={{ marginTop: '3rem' }}>
                       {service.detailedServices.map((serviceGroup, index) => (
                         <div key={index} className="feature-card-enhanced" style={{ borderLeftColor: serviceColor }}>
-                          <h4 style={{ marginBottom: '1rem', color: serviceColor }}>{serviceGroup.title}</h4>
+                          <h3 style={{ marginBottom: '1rem', color: serviceColor }}>{serviceGroup.title}</h3>
                           <ul style={{ listStyle: 'none', padding: 0, margin: 0 }}>
                             {serviceGroup.items.map((item, idx) => (
                               <li key={idx} style={{ marginBottom: '0.5rem', fontSize: '0.95rem', display: 'flex', alignItems: 'flex-start', gap: '0.5rem' }}>
                                 <span style={{ color: serviceColor, marginTop: '5px' }}>•</span>
-                                <span>{item}</span>
+                                <span>{renderInline(item)}</span>
                               </li>
                             ))}
                           </ul>
@@ -256,7 +267,7 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceId: propServiceId 
                           alignItems: 'center',
                           padding: '1.5rem'
                         }}>
-                          <h4 style={{ margin: 0, fontSize: '1.1rem' }}>{item}</h4>
+                          <h3 style={{ margin: 0, fontSize: '1.1rem' }}>{item}</h3>
                         </div>
                       ))}
                     </div>
@@ -264,6 +275,26 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceId: propServiceId 
                 </section>
               )
 
+            case 'figure':
+              return service.figure ? (
+                <section key="figure" className="section service-figure-section">
+                  <div className="container">
+                    {service.figure.title && (
+                      <div className="features-header">
+                        <h2>{service.figure.title}</h2>
+                        {service.figure.intro && <p>{service.figure.intro}</p>}
+                      </div>
+                    )}
+                    <figure className="service-figure">
+                      <picture>
+                        {service.figure.mobileSrc && <source media="(max-width: 640px)" srcSet={service.figure.mobileSrc} />}
+                        <img src={service.figure.src} alt={service.figure.alt} width={service.figure.width} height={service.figure.height} loading="lazy" decoding="async" />
+                      </picture>
+                      {service.figure.caption && <figcaption>{service.figure.caption}</figcaption>}
+                    </figure>
+                  </div>
+                </section>
+              ) : null
             case 'process':
               return service.process && (
                 <section key="process" className="service-process section" style={{ backgroundColor: '#f8f9fa' }}>
@@ -279,7 +310,7 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceId: propServiceId 
                           <div className="step-connector" style={{ backgroundColor: serviceColor, opacity: 0.2 }}></div>
                           <div className="step-content-enhanced">
                             <div className="step-details">
-                              <h4>{step.title}</h4>
+                              <h3>{step.title}</h3>
                               <p>{step.description}</p>
                             </div>
                           </div>
@@ -306,7 +337,7 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceId: propServiceId 
                     <div className="features-grid-enhanced" style={{ marginTop: '3rem' }}>
                       {service.keyBenefitsDetail.map((benefit, index) => (
                         <div key={index} className="feature-card-enhanced" style={{ borderLeftColor: serviceColor }}>
-                          <h4 style={{ color: serviceColor }}>{benefit.title}</h4>
+                          <h3 style={{ color: serviceColor }}>{benefit.title}</h3>
                           <p>{benefit.description}</p>
                         </div>
                       ))}
@@ -342,7 +373,7 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceId: propServiceId 
                     <div className="features-grid-enhanced" style={{ marginTop: '3rem' }}>
                       {service.specialtiesExpertise.map((specialty, index) => (
                         <div key={index} className="feature-card-enhanced" style={{ borderLeftColor: serviceColor }}>
-                          <h4 style={{ color: serviceColor }}>{specialty.name}</h4>
+                          <h3 style={{ color: serviceColor }}>{specialty.name}</h3>
                           <p>{specialty.description}</p>
                         </div>
                       ))}
@@ -362,7 +393,7 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceId: propServiceId 
                     <div className="features-grid-enhanced" style={{ marginTop: '3rem' }}>
                       {service.industriesServed.map((industry, index) => (
                         <div key={index} className="feature-card-enhanced" style={{ borderLeft: `4px solid ${serviceColor}`, display: 'flex', alignItems: 'center', padding: '1.5rem' }}>
-                          <h4 style={{ margin: 0, fontSize: '1.2rem' }}>{industry}</h4>
+                          <h3 style={{ margin: 0, fontSize: '1.2rem' }}>{industry}</h3>
                         </div>
                       ))}
                     </div>
@@ -384,12 +415,54 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceId: propServiceId 
                           <div style={{ color: serviceColor, fontSize: '3rem', position: 'absolute', top: '1rem', left: '1.5rem', opacity: 0.1, fontFamily: 'serif' }}>"</div>
                           <p style={{ fontStyle: 'italic', marginBottom: '2rem', lineHeight: '1.8', fontSize: '1.05rem', position: 'relative', zIndex: 1 }}>{testi.quote}</p>
                           <div style={{ borderTop: '1px solid #f1f5f9', paddingTop: '1.5rem' }}>
-                            <h5 style={{ margin: 0, fontSize: '1.1rem' }}>{testi.name}</h5>
+                            <p style={{ margin: 0, fontSize: '1.1rem', fontWeight: 600 }}>{testi.name}</p>
                             <p style={{ margin: 0, color: '#64748b', fontSize: '0.9rem' }}>{testi.location}</p>
                           </div>
                         </div>
                       ))}
                     </div>
+                  </div>
+                </section>
+              )
+
+            case 'guide':
+              return service.guideSections && (
+                <section key="guide" className="service-guide section" style={{ backgroundColor: '#fff' }}>
+                  <div className="container" style={{ maxWidth: '960px' }}>
+                    {service.guideSections.map((g) => (
+                      <div key={g.heading} className="lp-section" style={{ marginBottom: '3rem' }}>
+                        <h2>{g.heading}</h2>
+                        {g.paragraphs?.map((p) => <p key={p}>{p}</p>)}
+                        {g.bullets && (
+                          <ul className="lp-list">
+                            {g.bullets.map((b) => <li key={b}><CheckCircle size={18} aria-hidden="true" /> <span>{b}</span></li>)}
+                          </ul>
+                        )}
+                        {g.steps && (
+                          <ol className="lp-timeline">
+                            {g.steps.map((st, i) => (
+                              <li key={st.title}>
+                                <span className="lp-timeline-num" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+                                <h3>{st.title}</h3>
+                                <p>{st.text}</p>
+                              </li>
+                            ))}
+                          </ol>
+                        )}
+                        {g.table && (
+                          <div className="lp-table-wrap">
+                            <table className="lp-table">
+                              <thead><tr>{g.table.head.map((h) => <th key={h} scope="col">{h}</th>)}</tr></thead>
+                              <tbody>
+                                {g.table.rows.map((row, r) => (
+                                  <tr key={r}>{row.map((cell, c) => (c === 0 ? <th key={c} scope="row">{cell}</th> : <td key={c}>{cell}</td>))}</tr>
+                                ))}
+                              </tbody>
+                            </table>
+                          </div>
+                        )}
+                      </div>
+                    ))}
                   </div>
                 </section>
               )
@@ -405,10 +478,10 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceId: propServiceId 
                     <div style={{ marginTop: '4rem', display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
                       {service.faqs.map((faq, index) => (
                         <div key={index} style={{ background: '#f8fafc', padding: '2rem', borderRadius: '16px', border: '1px solid #f1f5f9' }}>
-                          <h4 style={{ marginBottom: '1rem', display: 'flex', gap: '1rem', color: '#0f172a' }}>
+                          <h3 data-faq-q style={{ marginBottom: '1rem', display: 'flex', gap: '1rem', color: '#0f172a' }}>
                             <span style={{ color: serviceColor }}>Q:</span> {faq.question}
-                          </h4>
-                          <p style={{ margin: 0, color: '#64748b', lineHeight: '1.7', paddingLeft: '2.4rem' }}>{faq.answer}</p>
+                          </h3>
+                          <p data-faq-a style={{ margin: 0, color: '#64748b', lineHeight: '1.7', paddingLeft: '2.4rem' }}>{renderInline(faq.answer)}</p>
                         </div>
                       ))}
                     </div>
@@ -420,6 +493,10 @@ const ServiceDetail: React.FC<ServiceDetailProps> = ({ serviceId: propServiceId 
               return null
           }
         })}
+
+        <LeadSection />
+
+        <RelatedLinks links={serviceRelatedLinks.filter((l) => !l.path.includes(serviceId ?? '__'))} />
 
         {/* 11. Enhanced CTA Section (Always Last) */}
         <section className="service-cta-enhanced section" style={{ background: `linear-gradient(135deg, ${serviceColor} 0%, ${serviceColor}CC 100%)` }}>
