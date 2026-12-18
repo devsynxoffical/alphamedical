@@ -62,6 +62,7 @@ export const denialCodeSources: Record<string, { label: string; url: string }[]>
   'co-252': [X12_CARC, X12_RARC],
   'co-216': [X12_CARC, X12_RARC, CMS_MANUAL],
   'co-204': [X12_CARC, X12_RARC, CMS_MANUAL],
+  'co-167': [X12_CARC, X12_RARC, CMS_MANUAL],
 }
 
 export const denialCodes: DenialCode[] = [
@@ -1529,6 +1530,62 @@ export const denialCodes: DenialCode[] = [
     ],
     relatedCodes: ['co-96', 'co-50', 'co-119'],
   },
+
+  // ------------------------------------------------------------------ CO-167
+  {
+    slug: 'co-167',
+    code: 'CO-167',
+    carc: '167',
+    group: 'CO',
+    name: 'Diagnosis is not covered',
+    official: 'This (these) diagnosis(es) is (are) not covered. Note: Refer to the 835 Healthcare Policy Identification Segment (loop 2110 Service Payment Information REF), if present.',
+    definition:
+      'Denial code CO-167 ("This (these) diagnosis(es) is (are) not covered.") means the payer denied the service because the ICD-10-CM diagnosis code billed does not meet coverage rules or is excluded by the plan; check any Loop 2110 policy reference on the 835, review the chart for a more specific supported diagnosis, and submit a corrected claim or appeal with records.',
+    seoTitle: 'CO-167 Denial Code: Diagnosis Not Covered & How to Fix It',
+    seoDescription:
+      'CO-167 means the diagnosis code is not covered for the billed service. How to check Loop 2110 LCD/NCD rules, update ICD-10 specificity, appeal, or bill PR.',
+    glance: [
+      { label: 'Group code', value: 'Usually CO (sometimes PR)' },
+      { label: 'Bill the patient?', value: 'Only if PR applies with valid ABN/waiver' },
+      { label: 'Usual fix', value: 'Check LCD/policy, update diagnosis or appeal' },
+      { label: 'Appeal needed?', value: 'Yes, if chart supports medical necessity' },
+    ],
+    intro: [
+      'CARC 167 appears when a payer determines the diagnosis code on the claim does not justify coverage for the procedure, test or visit billed, or when the patient\'s plan excludes coverage for that diagnosis. X12 specifically notes to check the 835 Healthcare Policy Identification Segment (Loop 2110 REF), where Medicare and many commercial payers cite the exact Local Coverage Determination (LCD) or National Coverage Determination (NCD) policy ID.',
+      'Unlike CO-11 (where diagnosis and procedure conflict structurally, such as gender or age mismatches), CO-167 is a diagnosis coverage rejection. Fixing it means checking whether a more specific ICD-10-CM code was documented in the chart or whether the policy requires clinical records on appeal.',
+    ],
+    causes: [
+      { title: 'Diagnosis omitted from LCD or NCD list', text: 'For labs, imaging, injections or screenings, the billed ICD-10-CM code is not on the payer\'s covered diagnosis list for that CPT code.' },
+      { title: 'Unspecified or secondary diagnosis linked first', text: 'An unspecified code (or a routine/history code) was placed as the primary pointer instead of the specific acute or chronic condition documented in the assessment.' },
+      { title: 'Benefit plan diagnosis exclusion', text: 'The patient\'s policy excludes treatment tied to that diagnosis category (such as certain lifestyle, cosmetic or routine codes).' },
+      { title: 'ICD-10-CM coding typo or diagnosis pointer error', text: 'The wrong ICD-10-CM code or wrong CMS-1500 Item 24E diagnosis pointer linked an unrelated diagnosis to the service line.' },
+    ],
+    fix: [
+      { title: 'Read the 835 Loop 2110 policy reference', text: 'Check the REF segment in Loop 2110 of the ERA and any paired RARC codes to identify the exact LCD, NCD or payer medical policy behind the denial.' },
+      { title: 'Audit diagnosis pointers and ICD-10 specificity', text: 'Verify the clinical note to see if the provider documented a more specific diagnosis or symptom that supports the test or procedure.' },
+      { title: 'Send a corrected claim if coding was incomplete', text: 'If the chart clearly supports a covered diagnosis or the diagnosis pointer was wrong, send a corrected claim (frequency code 7).' },
+      { title: 'Appeal with clinical records if diagnosis is right', text: 'When the documented diagnosis is accurate and the service was medically necessary, submit a formal appeal with progress notes, orders and policy citations.' },
+      { title: 'Check ABN / PR-167 rules before billing patient', text: 'Do not bill the patient for CO-167; bill only if PR-167 applies under a signed Advance Beneficiary Notice (ABN) or valid financial policy.' },
+    ],
+    appeal: [
+      'Appeal whenever the clinical record proves the procedure was medically necessary for the patient\'s documented condition, especially when a payer policy lists exceptions.',
+      'Include the signed order, relevant progress notes, prior conservative care or test results, and a brief cover note citing the Loop 2110 policy ID.',
+    ],
+    prevent: [
+      'Check Medicare LCDs, NCDs and payer coverage lists for high-volume diagnostic labs, imaging and procedures before submitting claims.',
+      'Encourage providers to document specific ICD-10-CM conditions rather than unspecified codes whenever clinical details are known.',
+      'Verify CMS-1500 Item 24E diagnosis pointers during claim scrubbing so each CPT line points to its supporting diagnosis first.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-167 mean?', answer: 'CO-167 means "This (these) diagnosis(es) is (are) not covered." The payer determined the ICD-10-CM diagnosis code billed does not cover the service under its coverage policy or the patient\'s plan.' },
+      { question: 'How do I fix a CO-167 denial?', answer: 'Check the 835 Loop 2110 policy reference (LCD/NCD ID) and compare it to the clinical chart. Send a corrected claim (frequency code 7) if a more specific documented diagnosis or diagnosis pointer applies, or appeal with supporting records.' },
+      { question: 'Can I bill the patient for a CO-167 denial?', answer: 'No when billed under Contractual Obligation (CO-167), unless a valid Advance Beneficiary Notice (ABN) or non-coverage waiver shifted liability under PR-167 and payer rules.' },
+      { question: 'What is the difference between CO-167 and CO-50?', answer: 'CO-50 means the payer judged the service not medically necessary. CO-167 specifically means the diagnosis code(s) submitted are not covered for that service or under that plan, often tied to an LCD/NCD diagnosis list.' },
+      { question: 'What is the difference between CO-167 and CO-11?', answer: 'CO-11 means the diagnosis is inconsistent with the procedure (such as an impossible age/gender or specialty mismatch). CO-167 means the diagnosis is not on the covered diagnosis list for the service.' },
+      { question: 'Should I change a diagnosis code just to get CO-167 paid?', answer: 'Never change a diagnosis code to one not documented by the clinician. Only update the code via a corrected claim when the medical record already documents a more specific condition or a diagnosis pointer was entered in error.' },
+    ],
+    relatedCodes: ['co-50', 'co-11', 'co-204'],
+  },
 ]
 
 /** Codes summarised on the hub that do not have their own page yet (meaning paraphrased, plus the usual next step). */
@@ -1536,7 +1593,6 @@ export const otherCodes: { code: string; meaning: string; action: string }[] = [
   { code: 'CO-5', meaning: 'The procedure code or bill type does not match the place of service.', action: 'Check the place of service code against the procedure, correct it and resubmit.' },
   { code: 'CO-58', meaning: 'The payer considers the place of service inappropriate or invalid for this service.', action: 'Confirm where the service was performed. Correct the claim if the code was wrong, or appeal with records if it was right.' },
   { code: 'CO-107', meaning: 'The related or qualifying claim or service is not on this claim.', action: 'Common with add-on codes billed without their primary code. Bill the primary service and resubmit them together.' },
-  { code: 'CO-167', meaning: 'The diagnosis is not covered.', action: 'Check diagnosis specificity and the payer coverage policy. Correct the code or appeal with clinical records.' },
   { code: 'CO-198', meaning: 'The authorization was exceeded (more units, visits or days than approved).', action: 'Ask the payer to update or extend the authorization, then resubmit or appeal.' },
   { code: 'CO-226', meaning: 'Information the payer requested from the provider was not sent, was late or was incomplete.', action: 'Send the requested records with the claim number before the payer deadline.' },
   { code: 'CO-A1', meaning: 'Claim or service denied; the remark code gives the reason.', action: 'Read the remark code (RARC) on the line and fix what it names.' },
@@ -1598,6 +1654,7 @@ export const denialCodeExtras: Record<string, { example: string; specialties: { 
   'co-22': {
     example: 'A 67-year-old patient who still works is billed to Medicare first, and Medicare denies with CO-22 because the employer plan is primary. The front desk completes the Medicare Secondary Payer questionnaire, the claim goes to the employer plan, and Medicare is billed second.',
     specialties: [{ label: 'Orthopedic billing', path: '/specialties/orthopedics' }, { label: 'Cardiology billing', path: '/specialties/cardiology' }],
+    guide: { label: 'coordination of benefits: primary vs. secondary insurance', path: '/blog/coordination-of-benefits-primary-vs-secondary-insurance' },
   },
   'co-29': {
     example: 'A batch of claims was rejected at the clearinghouse and never corrected, and months later the payer denies them CO-29. There is no acceptance report inside the filing limit, so the claims are written off and rejections are now worked every day.',
@@ -1656,5 +1713,9 @@ export const denialCodeExtras: Record<string, { example: string; specialties: { 
   'co-204': {
     example: 'A dermatology clinic bills a benign lesion removal without documented medical necessity symptoms, and the commercial payer returns PR-204 with remark N130. Because the practice checked benefits beforehand and had a signed patient financial agreement on file for the elective removal, the balance transfers cleanly to the patient.',
     specialties: [{ label: 'Dermatology billing', path: '/specialties/dermatology' }, { label: 'Orthopedic billing', path: '/specialties/orthopedics' }],
+  },
+  'co-167': {
+    example: 'A screening lab panel is billed with an unspecified fatigue diagnosis instead of the preventive or specific condition documented in the visit note, triggering CO-167 against a Medicare LCD. The coder verifies the documented diagnosis in the provider assessment, updates the diagnosis pointer and submits a corrected claim (frequency code 7).',
+    specialties: [{ label: 'Internal medicine billing', path: '/specialties/internal-medicine' }, { label: 'Gastroenterology billing', path: '/specialties/gastroenterology' }],
   },
 }

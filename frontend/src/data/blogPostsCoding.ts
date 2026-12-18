@@ -797,4 +797,188 @@ export const codingPosts: BlogPost[] = [
     ],
     references: [AMA_CPT, CMS_CLM12, CMS_NCCI, X12_CARC],
   },
+  {
+    slug: 'coordination-of-benefits-primary-vs-secondary-insurance',
+    category: 'Claims & A/R',
+    datePublished: '2026-12-18',
+    dateModified: '2026-12-18',
+    title: 'Coordination of Benefits: Primary vs. Secondary Insurance Billing',
+    seoTitle: 'Coordination of Benefits: Primary vs. Secondary Insurance',
+    seoDescription:
+      'How coordination of benefits (COB) works in medical billing: primary vs. secondary order, Medicare Secondary Payer rules, OA-23, CO-22 and secondary claims.',
+    excerpt:
+      'How primary and secondary payers are ordered, Medicare Secondary Payer rules, sending the primary EOB/ERA data with a secondary claim, and fixing CO-22 denials.',
+    intro: [
+      'Short answer: coordination of benefits (COB) decides which health plan pays first (primary) and which pays second (secondary) when a patient has more than one active policy. The practice bills the primary payer first, waits for its remittance (ERA or EOB), and then submits the secondary claim with the primary payer\'s payment and adjustment details attached so the secondary plan can process the remaining patient share.',
+      'Billing payers in the wrong order, or sending a secondary claim without the primary remittance data, causes CO-22 and CO-16 (MA04) denials across the revenue cycle. This guide explains the standard order-of-benefits rules, Medicare Secondary Payer (MSP) situations, secondary claim submission, and COB remittance codes.',
+    ],
+    sections: [
+      {
+        heading: 'Primary vs. secondary order-of-benefits rules',
+        paragraphs: [
+          'Standard COB rules follow employer sponsorship, subscriber status and federal payer-order rules:',
+        ],
+        table: {
+          caption: 'Common coverage combinations and which payer is primary',
+          head: ['Patient coverage situation', 'Primary payer', 'Secondary payer'],
+          rows: [
+            ['Own employer plan plus spouse\'s employer plan', 'Plan covering the patient as the employee/subscriber', 'Plan covering the patient as a dependent'],
+            ['Dependent child covered by both parents (birthday rule)', 'Parent whose birth month and day fall earlier in the calendar year', 'Parent whose birth month and day fall later in the year'],
+            ['Medicare plus active employer group plan (working aged, 20+ employees)', 'Employer group health plan', 'Medicare'],
+            ['Medicare plus retiree plan or Medigap supplement', 'Medicare', 'Retiree plan or Medigap policy'],
+            ['Medicaid plus commercial insurance or Medicare', 'Commercial insurance or Medicare', 'Medicaid (payer of last resort)'],
+            ['Workers\' compensation or auto no-fault injury', 'Workers\' compensation or auto liability carrier', 'Health insurance (only if denied/exhausted per plan rules)'],
+          ],
+        },
+      },
+      {
+        heading: 'Step-by-step: how to bill a secondary insurance claim',
+        bullets: [
+          'Verify both primary and secondary eligibility before the visit and record both subscriber IDs in the practice management system.',
+          'Submit the original claim to the primary payer only. Wait until the primary ERA or EOB finalizes.',
+          'Check whether Medicare or a commercial primary plan automatically crosses the claim over to the secondary payer (shown on an 835 ERA as claim status code 19, processed as primary and forwarded). Wait before manually billing secondary to avoid OA-18 duplicate denials.',
+          'If the claim does not cross over automatically, attach the primary payer\'s paid amount, allowed amount and claim adjustment reason codes (CAS segments on 837P or paper EOB copy) to the secondary claim.',
+          'Watch the secondary payer\'s timely filing limit. Many payers start the secondary filing clock from the date on the primary remittance advice rather than the original date of service.',
+        ],
+      },
+      {
+        heading: 'Remittance codes you will see in COB',
+        table: {
+          caption: 'Key CARC and RARC codes in coordination of benefits',
+          head: ['Code', 'Meaning', 'What the biller should do'],
+          rows: [
+            ['CO-22', 'Care may be covered by another payer per coordination of benefits', 'Confirm primary coverage with the patient, update payer order and bill the true primary payer'],
+            ['OA-23', 'Impact of prior payer(s) adjudication including payments and/or adjustments', 'Reconcile the primary payment and secondary payment; do not double-count contractual write-offs'],
+            ['CO-16 (with MA04)', 'Secondary payment cannot be considered without primary payer remittance information', 'Attach the primary EOB/ERA CAS adjustment details and resubmit as a corrected or secondary claim'],
+            ['PR-1 / PR-2 / PR-3', 'Deductible, coinsurance or copay from the primary remittance', 'Bill secondary first when active; bill the patient only for what remains after secondary adjudicates'],
+          ],
+        },
+      },
+      {
+        heading: 'Illustrative example: primary payment plus Medigap secondary',
+        paragraphs: [
+          'Illustrative example, not a specific client case: a Medicare patient has an outpatient specialist visit with a $200 charge and a $150 Medicare allowed amount after the annual Part B deductible is met. Medicare pays 80% ($120), adjusts $50 as CO-45 contractual write-off, and assigns $30 coinsurance as PR-2. The claim crosses over to the patient\'s Medigap secondary plan (ERA status code 19). The secondary plan pays the $30 coinsurance and reports OA-23 for the prior Medicare adjudication, leaving a $0 patient balance.',
+        ],
+      },
+      {
+        heading: 'Common COB mistakes that delay payment',
+        bullets: [
+          'Skipping the Medicare Secondary Payer (MSP) screening questionnaire for working patients age 65+ or patients on disability/ESRD.',
+          'Sending a secondary claim before the primary payer finishes processing, or right after a Medicare crossover already forwarded it.',
+          'Writing off the primary PR-1 deductible or PR-2 coinsurance instead of billing the active secondary plan.',
+          'Failing to update patient COB records with the payer when the patient loses secondary coverage, causing recurring CO-22 holds.',
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'What is coordination of benefits in medical billing?', answer: 'Coordination of benefits (COB) is the rule set insurers use to decide which plan pays first (primary) and which pays second (secondary) when a patient has more than one active health insurance policy.' },
+      { question: 'What is the birthday rule for dependents?', answer: 'When a child is covered under both parents\' employer plans, the plan of the parent whose birthday (month and day only, not birth year) falls earlier in the calendar year is primary. If both parents share the same birthday, the plan that has covered a parent longer is primary.' },
+      { question: 'When is Medicare primary vs. secondary?', answer: 'Medicare is primary when the patient has Medicare alone, Medicare with a Medigap supplement, or Medicare with a retiree plan, and for working-aged beneficiaries at employers with fewer than 20 employees. An employer group plan with 20 or more employees is primary while the beneficiary or spouse is actively working.' },
+      { question: 'How do you bill a secondary insurance claim?', answer: 'Bill the primary plan first, wait for its ERA or EOB, confirm it did not already cross over automatically, and submit the secondary claim with the primary payer\'s paid amount and CAS adjustment reason codes attached.' },
+      { question: 'What do CO-22 and OA-23 mean in COB?', answer: 'CO-22 means the payer believes another insurer is primary under coordination of benefits. OA-23 appears on a secondary remittance to reflect the impact of the prior payer\'s payment and adjustments.' },
+      { question: 'Can a provider collect more than the primary allowed amount?', answer: 'No. Across primary and secondary payments combined, an in-network provider generally cannot collect more than the contracted allowed amount; excess differences are posted as contractual adjustments.' },
+    ],
+    closing: [
+      'Clean COB starts at registration: confirming both plans and subscriber details before the visit prevents months of CO-22 back-and-forth.',
+      'Alpha Medi Assist verifies primary and secondary coverage order, reconciles crossovers and OA-23 adjustments, and submits clean secondary claims on time.',
+    ],
+    related: [
+      { label: 'CO-22: coordination of benefits denial', path: '/denial-codes/co-22' },
+      { label: 'OA-23: impact of prior payer adjudication', path: '/denial-codes/co-23' },
+      { label: 'ERA vs. EOB: how to read a remittance', path: '/blog/era-vs-eob-how-to-read-a-remittance' },
+      { label: 'Medical payment posting services', path: '/medical-payment-posting-services' },
+      { label: 'Denial management services', path: '/denial-management-services' },
+    ],
+    references: [CMS_CLM01, X12_CARC, X12_RARC],
+  },
+  {
+    slug: 'npi-type-1-vs-type-2',
+    category: 'Credentialing',
+    datePublished: '2026-12-18',
+    dateModified: '2026-12-18',
+    title: 'NPI Type 1 vs. Type 2: Individual vs. Organization Billing Rules',
+    seoTitle: 'NPI Type 1 vs. Type 2: Individual vs. Organization NPI',
+    seoDescription:
+      'NPI Type 1 (individual) vs. Type 2 (organization): sole proprietor rules, CMS-1500 Boxes 24J & 33a, 837P loops, PECOS reassignment, and CO-16 N290 fixes.',
+    excerpt:
+      'The difference between Type 1 (individual) and Type 2 (organization) NPIs, how sole proprietors vs. LLCs apply, and where each NPI goes on CMS-1500 and 837P claims.',
+    intro: [
+      'Short answer: a Type 1 NPI belongs to an individual healthcare clinician (such as a physician, nurse practitioner, physician assistant or therapist) and stays with that person for life, while a Type 2 NPI belongs to an organization or incorporated business entity (such as a group practice, LLC, clinic or hospital) tied to an Employer Identification Number (EIN).',
+      'Using the wrong NPI type in CMS-1500 Box 24J or Box 33a, or forgetting to reassign a clinician\'s Type 1 NPI to the group\'s Type 2 NPI in PECOS and payer contracts, causes immediate rejections and CO-16 (N290) or B7 denials.',
+    ],
+    sections: [
+      {
+        heading: 'NPI Type 1 vs. Type 2 at a glance',
+        table: {
+          caption: 'Individual (Type 1) vs. Organization (Type 2) National Provider Identifier',
+          head: ['Feature', 'Type 1 NPI (Individual)', 'Type 2 NPI (Organization)'],
+          rows: [
+            ['Issued to', 'Individual clinicians (MD, DO, NP, PA, LCSW, PT, etc.)', 'Healthcare organizations (group practices, LLCs, PLLCs, corporations, hospitals, ASCs)'],
+            ['Tax ID used', 'Individual SSN or ITIN (for sole proprietors) or linked via reassignment', 'Corporate Employer Identification Number (EIN)'],
+            ['Portability', 'Permanent for the clinician\'s career across jobs and states', 'Tied to the legal business entity / organization structure'],
+            ['CMS-1500 placement', 'Item 24J (rendering provider) and Item 17b (referring/ordering provider)', 'Item 33a (billing provider) for groups; Item 32a (service facility) when applicable'],
+            ['Electronic 837P loop', 'Loop 2310B / 2420A (rendering), Loop 2310A (referring), Loop 2420E (ordering)', 'Loop 2010AA (billing provider), Loop 2310C (service facility)'],
+          ],
+        },
+      },
+      {
+        heading: 'Sole proprietor vs. incorporated practice (LLC, PLLC or Corp)',
+        paragraphs: [
+          'Solo practitioners often ask whether they need one NPI or two. Under CMS NPPES rules, your legal and tax setup decides:',
+        ],
+        table: {
+          caption: 'Which NPI type solo and group practices need under CMS NPPES rules',
+          head: ['Practice structure', 'NPI(s) required', 'How claims are billed'],
+          rows: [
+            ['True sole proprietor (unincorporated, filing under SSN/ITIN, even with a DBA)', 'One Type 1 NPI only (designated as sole proprietor in NPPES)', 'Type 1 NPI goes in both Box 24J and Box 33a; cannot apply for a Type 2 NPI as an unincorporated sole proprietor'],
+            ['Single-member LLC, PLLC or S-Corp filing under an EIN', 'Both a Type 1 NPI for the clinician and a Type 2 NPI for the corporate entity', 'Type 2 NPI bills in Box 33a with the EIN; clinician\'s Type 1 NPI goes in Box 24J as rendering provider'],
+            ['Multi-provider group practice', 'One Type 2 NPI for the group (or per location/subpart where needed) plus a Type 1 NPI for each clinician', 'Group Type 2 NPI in Box 33a; each treating clinician\'s Type 1 NPI in Box 24J'],
+          ],
+        },
+      },
+      {
+        heading: 'PECOS reassignment and payer credentialing link',
+        bullets: [
+          'Having active Type 1 and Type 2 NPIs in NPPES is only step one. Before a group can bill Medicare for a clinician\'s services, the clinician\'s Type 1 NPI must be enrolled and reassigned to the group\'s Type 2 NPI in Medicare PECOS.',
+          'Commercial payers similarly require each rendering provider (Type 1) to be credentialed and linked under the group\'s Type 2 NPI and Tax ID.',
+          'Always match taxonomy codes in NPPES to the specialty under which the clinician or organization enrolls with payers.',
+        ],
+      },
+      {
+        heading: 'Common NPI errors that trigger claim rejections',
+        bullets: [
+          'Entering the group\'s Type 2 NPI in Box 24J (rendering provider) instead of the treating clinician\'s Type 1 NPI, triggering CO-16 with remark N290.',
+          'Billing under a newly formed LLC\'s Type 2 NPI before payers have enrolled the new Type 2 NPI and Tax ID (CARC B7 or CO-109).',
+          'Missing or non-PECOS-enrolled ordering/referring Type 1 NPI in Box 17b for lab, imaging or DME claims.',
+          'Mismatch between the NPPES address/taxonomy and the payer enrollment file during revalidation.',
+        ],
+      },
+    ],
+    faqs: [
+      { question: 'What is the difference between NPI Type 1 and Type 2?', answer: 'Type 1 is an individual provider NPI assigned to one human clinician for life. Type 2 is an organization NPI assigned to a legal healthcare entity such as a group practice, LLC, clinic or hospital.' },
+      { question: 'Does a sole proprietor need a Type 1 or Type 2 NPI?', answer: 'An unincorporated sole proprietor filing taxes under their SSN or ITIN needs only a Type 1 NPI (with the sole-proprietor indicator checked in NPPES). If you form an LLC, PLLC or corporation with an EIN, that entity needs a Type 2 NPI in addition to your individual Type 1 NPI.' },
+      { question: 'Can a solo provider have both Type 1 and Type 2 NPIs?', answer: 'Yes, if you practice through an incorporated entity (such as an LLC, PLLC or professional corporation) with an EIN. You hold a Type 1 NPI as the clinician and the corporation holds a Type 2 NPI as the billing entity.' },
+      { question: 'Where do Type 1 and Type 2 NPIs go on the CMS-1500 form?', answer: 'For an incorporated group, the Type 2 organization NPI goes in Item 33a (billing provider) and the treating clinician\'s Type 1 NPI goes in Item 24J (rendering provider). A referring or ordering provider\'s Type 1 NPI goes in Item 17b.' },
+      { question: 'How many Type 1 NPIs can one provider have?', answer: 'One. Under CMS rules, an individual clinician receives a single Type 1 NPI for life, even if they work in multiple states or change employers.' },
+      { question: 'Why did my claim deny CO-16 with remark N290?', answer: 'Remark N290 means missing or invalid rendering provider identifier. It commonly happens when Box 24J is blank, carries the group\'s Type 2 NPI instead of the individual clinician\'s Type 1 NPI, or the Type 1 NPI is not linked to the group in payer enrollment.' },
+    ],
+    closing: [
+      'Getting Type 1, Type 2, Tax ID and payer reassignments aligned up front stops provider-ID rejections before claims ever leave your system.',
+      'Alpha Medi Assist handles NPPES updates, PECOS reassignments, commercial payer enrollment and CMS-1500 NPI validation together.',
+    ],
+    related: [
+      { label: 'Medical credentialing services', path: '/medical-credentialing-service' },
+      { label: 'Rendering vs. referring provider NPIs', path: '/blog/rendering-vs-referring-provider' },
+      { label: 'CMS-1500 claim form box-by-box guide', path: '/blog/cms-1500-claim-form-box-by-box-guide' },
+      { label: 'How long does credentialing take?', path: '/blog/how-long-does-medical-credentialing-take' },
+      { label: 'CO-16: missing information or billing error', path: '/denial-codes/co-16' },
+    ],
+    references: [
+      { label: 'CMS: NPPES (National Plan and Provider Enumeration System)', url: 'https://nppes.cms.hhs.gov/' },
+      { label: 'CMS: PECOS Medicare enrollment', url: 'https://pecos.cms.hhs.gov/' },
+      NUCC_1500,
+      CMS_CLM26,
+      X12_CARC,
+    ],
+  },
 ]

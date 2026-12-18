@@ -19,6 +19,8 @@ export const blogServiceLinks: Record<string, string> = {
     'Voids, corrected claims and resubmissions are part of our [outsourced medical billing services](/medical-billing-services) and [denial management services](/denial-management-services), so each correction goes out with the right frequency code and original claim number.',
   'corrected-claim-frequency-code-7':
     'Need clean claim corrections without duplicate denials? Our [outsourced medical billing services](/medical-billing-services) and [denial management services](/denial-management-services) fix, rebill and track every claim to payment.',
+  'coordination-of-benefits-primary-vs-secondary-insurance':
+    'Primary and secondary claims take careful tracking. Our [outsourced medical billing services](/medical-billing-services), [payment posting](/medical-payment-posting-services) and [denial management](/denial-management-services) teams manage COB order, crossovers and secondary appeals.',
   'rendering-vs-referring-provider':
     'Provider NPIs have to match on the claim and in payer enrollment. Our [medical billing services](/medical-billing-services), [provider credentialing services](/medical-credentialing-service) and [revenue cycle management](/revenue-cycle-management-services) teams keep claims and enrollments in step.',
   'timely-filing-limits-in-medical-billing':
@@ -71,4 +73,6 @@ export const blogServiceLinks: Record<string, string> = {
     'If outsourcing fits, compare what our [outsourced medical billing services](/medical-billing-services) cover, or see our approach for [small practices](/medical-billing-for-small-practices).',
   'how-long-does-medical-credentialing-take':
     'Our [provider credentialing services](/medical-credentialing-service) handle CAQH, NPI, Medicare and commercial payer enrollment, and track each application until it is approved.',
+  'npi-type-1-vs-type-2':
+    'Need Type 1, Type 2 and payer reassignments set up cleanly? Our [provider credentialing services](/medical-credentialing-service) and [medical billing services](/medical-billing-services) align NPPES, PECOS and claim edits so provider-ID denials stop.',
 }

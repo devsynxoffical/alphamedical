@@ -348,6 +348,7 @@ export const recoveredPosts: BlogPost[] = [
       'Alpha Medi Assist sets up provider enrollment, credentialing and claim rules so the right NPIs go on every claim.',
     ],
     related: [
+      { label: 'NPI Type 1 vs. Type 2 rules', path: '/blog/npi-type-1-vs-type-2' },
       { label: 'CMS-1500 claim form box-by-box guide', path: '/blog/cms-1500-claim-form-box-by-box-guide' },
       { label: 'Medical credentialing services', path: '/medical-credentialing-service' },
       { label: 'Revenue cycle management services', path: '/revenue-cycle-management-services' },
