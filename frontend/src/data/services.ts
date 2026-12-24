@@ -459,7 +459,7 @@ export const services: Service[] = [
     shortDescription: 'ICD-10 and CPT coding compliance with accuracy guarantees.',
     description: 'At Alpha Medi Assist, we specialize in professional medical coding services designed to provide precise ICD-10 and CPT coding for healthcare providers of all sizes. Our mission is to help practices maximize reimbursement, minimize audit risks, and maintain full compliance with healthcare regulations. By accurately coding medical records, we enable smooth claims processing, optimize revenue cycles, and improve operational efficiency. Whether you are managing a small clinic, a multi-specialty practice, or a large hospital system, our healthcare coding services provide customized solutions to fit your unique requirements.',
     icon: '/src/Images/brain.png',
-    metaTitle: 'Medical Coding Services: ICD-10 & CPT | Alpha Medi Assist',
+    metaTitle: 'Outsourced Medical Coding Services: ICD-10 & CPT',
     metaDescription: 'Outsourced medical coding services for US practices: certified ICD-10-CM, CPT and HCPCS coding, modifier checks, E/M audits and compliance reviews.',
     sectionOrder: [
       'about',

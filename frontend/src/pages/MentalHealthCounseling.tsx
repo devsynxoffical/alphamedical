@@ -24,8 +24,8 @@ const MentalHealthCounseling: React.FC = () => {
     return (
         <div className="internal-medicine-page">
             <PageTitle
-                title="Mental Health & Therapy Billing Services | Alpha Medi Assist"
-                description="Billing for therapists and counseling practices (LCSW, LPC, LMFT, psychologists): psychotherapy time codes, telehealth, authorizations and credentialing."
+                title="Mental Health & Behavioral Health Billing Services"
+                description="Mental health and behavioral health billing for therapists and counseling practices (LCSW, LPC, LMFT, psychologists): psychotherapy time codes, telehealth, authorizations and credentialing."
             />
 
             <div className="specialty-detail-page internal-medicine-page">

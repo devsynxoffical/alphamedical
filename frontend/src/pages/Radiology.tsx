@@ -24,7 +24,7 @@ const Radiology: React.FC = () => {
     return (
         <div className="internal-medicine-page">
             <PageTitle
-                title="Radiology Billing Outsourcing Company | Alpha Medi Assist"
+                title="Radiology Billing Services & Outsourcing | Alpha Medi Assist"
                 description="Radiology billing outsourcing company for imaging centers and teleradiology groups: 26/TC split billing, CT/MRI prior auth, coding and denial appeals."
             />
 
