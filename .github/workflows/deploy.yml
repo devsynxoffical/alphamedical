@@ -127,6 +127,14 @@ jobs:
             echo "$code $u"
           done
 
+      - name: IndexNow (Bing, ChatGPT search, Copilot) for changed pages
+        if: success()
+        continue-on-error: true
+        env:
+          # Days of lastmod to send; set the repository variable INDEXNOW_DAYS=all once to send every URL.
+          INDEXNOW_DAYS: ${{ vars.INDEXNOW_DAYS || '3' }}
+        run: node scripts/indexnow.mjs
+
       - name: Search Console sync (sitemap submit + index status)
         if: success()
         continue-on-error: true

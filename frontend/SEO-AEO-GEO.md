@@ -121,3 +121,4 @@ Then link each article to the matching service or specialty page, and link back 
 - **New blog post:** add an object to `src/data/blogPosts.ts` with `datePublished` (and `author`). Everything else is automatic.
 - **Changed URL:** add `old: new` to `redirects` in `routes.ts`. The 301 rules are generated for every host.
 - **FAQs anywhere:** put `data-faq-q` on the question element and `data-faq-a` on the answer element, and FAQPage schema is generated.
+- **IndexNow (Bing, ChatGPT search, Copilot, DuckDuckGo, Yandex):** automatic. After each deploy, `scripts/indexnow.mjs` sends every sitemap URL whose `<lastmod>` is in the last 3 days. The key file `public/c89d9636854147c59b95ff08cb40c0e8.txt` must stay. To send every URL once, set the repository variable `INDEXNOW_DAYS=all`, run the workflow, then delete the variable. Test locally with `DRY_RUN=1 node scripts/indexnow.mjs`. Google does not use IndexNow.
