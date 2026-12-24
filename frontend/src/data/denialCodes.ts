@@ -70,6 +70,12 @@ export const denialCodeSources: Record<string, { label: string; url: string }[]>
   'co-234': [X12_CARC, X12_RARC],
   'co-236': [X12_CARC, X12_RARC, CMS_NCCI],
   'co-226': [X12_CARC, X12_RARC],
+  'co-129': [X12_CARC, X12_RARC],
+  'co-131': [X12_CARC],
+  'co-150': [X12_CARC, CMS_MANUAL],
+  'co-242': [X12_CARC],
+  'co-a1': [X12_CARC, X12_RARC],
+  'co-256': [X12_CARC],
 }
 
 export const denialCodes: DenialCode[] = [
@@ -137,7 +143,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'Should I appeal a CO-16 denial?', answer: 'Usually not. CO-16 is normally resolved with a corrected or new claim. Appeal only if the information was present and correct on the original claim and you can prove it.' },
       { question: 'What is the difference between CO-16 and a rejection?', answer: 'A rejection is stopped by clearinghouse or payer front-end edits before processing. CO-16 appears on the remittance after the payer received the claim and found information missing or invalid.' },
     ],
-    relatedCodes: ['co-97', 'co-45', 'pr-1'],
+    relatedCodes: ['co-97', 'co-45', 'pr-1', 'co-a1'],
   },
 
   // ------------------------------------------------------------------ CO-97
@@ -257,7 +263,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'When should I dispute a CO-45?', answer: 'Only when the payer paid less than your contracted or published rate. Compare the allowed amount with the contract and send the underpaid claims for reprocessing.' },
       { question: 'What is the difference between CO-45 and PR-45?', answer: 'With CO-45 the provider absorbs the reduction under its contract. With PR-45 the payer indicates the patient is liable for the amount above the allowance, which can occur for out-of-network services where balance billing is permitted.' },
     ],
-    relatedCodes: ['pr-1', 'co-97', 'co-16'],
+    relatedCodes: ['pr-1', 'co-97', 'co-16', 'co-131'],
   },
 
   // ------------------------------------------------------------------ PR-1
@@ -548,7 +554,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'Can I bill the patient for CO-22?', answer: 'Not for the denied amount itself. Ask the patient to update their coordination of benefits with the plan, and bill the correct primary payer.' },
       { question: 'What is the birthday rule?', answer: 'For children covered by both parents\' plans, many plans use the birthday rule: the plan of the parent whose birthday (month and day) falls earlier in the year is primary. Custody arrangements and plan rules can change this.' },
     ],
-    relatedCodes: ['co-16', 'co-18', 'pr-1'],
+    relatedCodes: ['co-16', 'co-18', 'pr-1', 'co-129'],
   },
 
   // ------------------------------------------------------------------ CO-29
@@ -783,7 +789,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'What is the difference between CO-197 and CO-198?', answer: 'CO-197 means the authorization is absent. CO-198 means an authorization exists but the service exceeded it, such as more units or visits than were approved.' },
       { question: 'Can I bill the patient for a missing authorization?', answer: 'No. CO-197 uses the Contractual Obligation group code, so the provider cannot transfer the amount to the patient.' },
     ],
-    relatedCodes: ['co-50', 'co-16', 'co-109'],
+    relatedCodes: ['co-50', 'co-16', 'co-109', 'co-242'],
   },
 
   // ------------------------------------------------------------------ PR-2
@@ -955,7 +961,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'What does CO-24 mean on a Medicare remittance?', answer: 'On an Original Medicare remittance, CO-24 usually means the patient was enrolled in a Medicare Advantage plan on the date of service. Check eligibility and send the claim to the Medicare Advantage plan instead.' },
       { question: 'Can a CO-24 denial be appealed?', answer: 'Only in two cases: the service is carved out of your capitation contract, or the patient was not enrolled in the managed care plan on the date of service. Attach the contract language or the eligibility response.' },
     ],
-    relatedCodes: ['co-109', 'co-45', 'co-22'],
+    relatedCodes: ['co-109', 'co-45', 'co-22', 'co-256'],
   },
 
   // ------------------------------------------------------------------ CO-59
@@ -1139,7 +1145,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'Can a modifier fix a CO-151 denial?', answer: 'Only when the services were truly separate. For MUEs applied per claim line, units performed on different sites or sessions can be reported on separate lines with the right anatomic modifiers or modifier 59/XS. For MUEs applied per date of service, a modifier does not help; correct the units or appeal with records.' },
       { question: 'What is the difference between CO-151 and CO-119?', answer: 'CO-151 means the units or frequency on this claim are not supported. CO-119 means the patient has reached the benefit maximum for the time period, such as a yearly visit limit.' },
     ],
-    relatedCodes: ['co-50', 'co-4', 'co-97'],
+    relatedCodes: ['co-50', 'co-4', 'co-97', 'co-150'],
   },
 
   // ------------------------------------------------------------------ CO-252
@@ -1970,6 +1976,321 @@ export const denialCodes: DenialCode[] = [
     ],
     relatedCodes: ['co-252', 'co-16', 'co-50'],
   },
+  {
+    slug: 'co-129',
+    code: 'CO-129',
+    carc: '129',
+    group: 'CO',
+    name: 'Prior processing information appears incorrect',
+    official: 'Prior processing information appears incorrect. At least one Remark Code must be provided (may be comprised of either the NCPDP Reject Reason Code, or Remittance Advice Remark Code that is not an ALERT.)',
+    definition:
+      'Denial code CO-129 ("Prior processing information appears incorrect.") means the payer believes the information about how an earlier payer processed the claim is wrong or does not match, most often on a secondary claim; check the primary payer\'s remittance, correct the prior payment data and resubmit.',
+    seoTitle: 'CO-129 Denial Code: Prior Processing Info Incorrect & Fix',
+    seoDescription:
+      'CO-129 means prior processing information appears incorrect, usually primary payer data on a secondary claim. How to match the primary EOB, correct it and resubmit.',
+    glance: [
+      { label: 'Group code', value: 'Usually CO' },
+      { label: 'Bill the patient?', value: 'No' },
+      { label: 'Usual fix', value: 'Match the primary remittance and resubmit' },
+      { label: 'Appeal needed?', value: 'Rarely; a corrected claim usually fixes it' },
+    ],
+    intro: [
+      'CARC 129 is a coordination of benefits code. When a claim goes to a secondary or tertiary payer, it must carry what the earlier payer allowed, paid and adjusted. CO-129 says that information looks wrong to the payer: amounts that do not add up, adjustments that do not match the primary remittance, or a prior payer that should not be there.',
+      'A remark code is required with CARC 129 and points to the data element in question. The fix is to rebuild the secondary claim from the primary payer\'s remittance, line by line.',
+    ],
+    causes: [
+      { title: 'Primary payment amounts do not balance', text: 'The billed amount does not equal the primary paid amount plus all adjustments on the claim or line.' },
+      { title: 'Adjustment group or reason codes changed', text: 'The primary payer\'s CAS segments were re-keyed with different group codes, reason codes or amounts.' },
+      { title: 'Line-level data does not match', text: 'Lines were split, combined or reordered, so the prior payment data no longer lines up with the services.' },
+      { title: 'Wrong or missing prior payer', text: 'The claim lists a primary payer that is not on file for the patient, or the primary payer\'s ID or adjudication date is wrong.' },
+    ],
+    fix: [
+      { title: 'Read the remark code', text: 'The RARC tells you which prior processing field the payer questioned.' },
+      { title: 'Pull the primary remittance', text: 'Get the primary ERA or EOB for the same dates of service and lines.' },
+      { title: 'Rebuild the COB data', text: 'Enter the primary allowed, paid and each adjustment exactly as reported, and check that every line balances.' },
+      { title: 'Confirm the order of payers', text: 'Verify coordination of benefits with both payers so the secondary has the same primary on file.' },
+      { title: 'Resubmit the secondary claim', text: 'Send the corrected claim within the secondary payer\'s filing limit.' },
+    ],
+    appeal: [
+      'Ask for reprocessing or appeal when the prior payment data on the claim already matches the primary remittance exactly.',
+      'Include the primary payer\'s remittance and the claim showing the matching amounts.',
+    ],
+    prevent: [
+      'Send secondary claims electronically from the primary ERA so COB data is not re-keyed by hand.',
+      'Add a scrubber edit that checks each line balances before a secondary claim is sent.',
+      'Update coordination of benefits at every visit.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-129 mean?', answer: 'CO-129 means "Prior processing information appears incorrect." The payer thinks the data about how an earlier payer processed the claim is wrong, usually on a secondary claim.' },
+      { question: 'How do I fix a CO-129 denial?', answer: 'Read the remark code, pull the primary payer\'s remittance, re-enter the primary allowed, paid and adjustment amounts exactly, check that every line balances, and resubmit the secondary claim.' },
+      { question: 'Can I bill the patient for CO-129?', answer: 'No. It is a claim data issue under group code CO. Correct the claim so the secondary payer can process it.' },
+      { question: 'What is the difference between CO-129 and CO-22?', answer: 'CO-22 says the care may be covered by another payer under coordination of benefits. CO-129 says the claim does show prior payer information, but that information appears incorrect.' },
+      { question: 'Why does a secondary claim need to balance?', answer: 'Payers check that the billed amount equals the prior payer\'s payment plus all adjustments. If it does not, they cannot tell what the secondary owes and deny the claim.' },
+    ],
+    relatedCodes: ['co-22', 'co-23', 'co-16'],
+  },
+  {
+    slug: 'co-131',
+    code: 'CO-131',
+    carc: '131',
+    group: 'CO',
+    name: 'Claim specific negotiated discount',
+    official: 'Claim specific negotiated discount.',
+    definition:
+      'Denial code CO-131 ("Claim specific negotiated discount.") means the payment was reduced by a discount negotiated for this particular claim, such as a single-case agreement or a repricing network agreement; confirm the agreement and rate, then post the amount as a contractual adjustment.',
+    seoTitle: 'CO-131 Denial Code: Claim Specific Negotiated Discount',
+    seoDescription:
+      'CO-131 means a claim-specific negotiated discount was applied, such as a single-case agreement or repricing. How to verify it, post it and dispute an unagreed discount.',
+    glance: [
+      { label: 'Group code', value: 'Usually CO' },
+      { label: 'Bill the patient?', value: 'No' },
+      { label: 'Usual fix', value: 'Verify the agreement, then post as an adjustment' },
+      { label: 'Appeal needed?', value: 'Only if no discount was agreed' },
+    ],
+    intro: [
+      'CARC 131 is a reduction, not a denial. It tells you the payer applied a discount that was negotiated for this specific claim, rather than the standard contract rate that CO-45 reflects.',
+      'It is common with single-case agreements for out-of-network services and with third-party repricing networks. Post it only after checking that a discount was actually agreed, and at that amount.',
+    ],
+    causes: [
+      { title: 'Single-case agreement', text: 'The practice agreed to a rate for one patient or episode of care, often for an out-of-network service.' },
+      { title: 'Repricing or rental network', text: 'A third-party network repriced the claim under an agreement the practice signed, or one the payer believes applies.' },
+      { title: 'Prompt-pay or negotiated settlement', text: 'A discount was agreed in exchange for faster payment or to settle a disputed claim.' },
+    ],
+    fix: [
+      { title: 'Find the agreement', text: 'Locate the single-case agreement, network contract or settlement the payer applied.' },
+      { title: 'Check the math', text: 'Confirm the paid amount matches the agreed rate or discount for each line.' },
+      { title: 'Post the adjustment', text: 'If the discount matches what was agreed, post the CO-131 amount as a contractual adjustment.' },
+      { title: 'Dispute an unagreed discount', text: 'If no agreement exists, or the rate is wrong, ask the payer or repricer to identify the contract and reprocess.' },
+    ],
+    appeal: [
+      'Dispute or appeal when the practice never agreed to the discount, or the payer applied the wrong rate.',
+      'Include the signed agreement (or a statement that none exists), the expected rate, and the remittance.',
+    ],
+    prevent: [
+      'Keep every single-case agreement in the payer file with the claim, rate and dates it covers.',
+      'Review which repricing networks your contracts allow, and track any you have not agreed to.',
+      'Compare payments with agreed rates during payment posting, not months later.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-131 mean?', answer: 'CO-131 means "Claim specific negotiated discount." The payer reduced the payment by a discount negotiated for this particular claim, such as a single-case agreement.' },
+      { question: 'Is CO-131 a denial?', answer: 'No. It is a payment reduction. If the discount was agreed, post it as a contractual adjustment.' },
+      { question: 'Can I bill the patient for CO-131?', answer: 'No. With group code CO the discount is a contractual adjustment and cannot be billed to the patient.' },
+      { question: 'What is the difference between CO-131 and CO-45?', answer: 'CO-45 reflects the standard contracted or fee schedule amount. CO-131 is a discount negotiated for a specific claim, such as a single-case agreement or repricing.' },
+      { question: 'What if I never agreed to the discount?', answer: 'Ask the payer or repricing network which agreement it applied. If there is none, dispute the reduction and ask for reprocessing at the correct rate.' },
+    ],
+    relatedCodes: ['co-45', 'co-24', 'co-242'],
+  },
+  {
+    slug: 'co-150',
+    code: 'CO-150',
+    carc: '150',
+    group: 'CO',
+    name: 'Information does not support this level of service',
+    official: 'Payer deems the information submitted does not support this level of service.',
+    definition:
+      'Denial code CO-150 ("Payer deems the information submitted does not support this level of service.") means the payer reviewed the claim or records and decided they do not support the level billed, most often a high-level E/M visit; compare the documentation with the level, then accept a lower level or appeal with the record.',
+    seoTitle: 'CO-150 Denial Code: Level of Service Not Supported & Fix',
+    seoDescription:
+      'CO-150 means the payer deems the information does not support the level of service billed, often an E/M level. How to review documentation, rebill or appeal.',
+    glance: [
+      { label: 'Group code', value: 'Usually CO' },
+      { label: 'Bill the patient?', value: 'No' },
+      { label: 'Usual fix', value: 'Review the note; rebill a supported level or appeal' },
+      { label: 'Appeal needed?', value: 'Yes, if the record supports the level billed' },
+    ],
+    intro: [
+      'CARC 150 is a level-of-service decision. The payer is not saying the service was not performed; it is saying the documentation does not support the level billed. It is most common on office and hospital E/M visits at levels 4 and 5, critical care and other services billed by level.',
+      'Its companion code CARC 151 is used when the payer says the information does not support the number or frequency of services, rather than the level.',
+    ],
+    causes: [
+      { title: 'Medical decision making not documented', text: 'The note does not show the problems, data and risk needed for the level billed.' },
+      { title: 'Time not documented', text: 'A time-based level was billed, but the total time on the date of the encounter is not recorded.' },
+      { title: 'Payer audit or downcoding program', text: 'The payer reviews high-level visits by algorithm or audit and reduces those it thinks are not supported.' },
+      { title: 'Cloned or template notes', text: 'Copied text makes visits look alike and does not show what was done for this patient on this date.' },
+    ],
+    fix: [
+      { title: 'Read the remark code and payer letter', text: 'Check whether the payer denied the line or paid it at a lower level.' },
+      { title: 'Review the note against the level', text: 'Score medical decision making or total time using the current CPT E/M guidelines.' },
+      { title: 'Rebill if the level was too high', text: 'If the record supports a lower level, send a corrected claim at that level.' },
+      { title: 'Appeal if the record supports the level', text: 'Send the note with a short summary of the problems, data, risk or time that meet the level billed.' },
+    ],
+    appeal: [
+      'Appeal when the documentation meets the level billed under the current CPT E/M guidelines.',
+      'Include the full note and a short table matching each element of medical decision making, or the documented time, to the level.',
+    ],
+    prevent: [
+      'Audit a sample of high-level visits for each provider every quarter.',
+      'Train providers on documenting medical decision making and total time.',
+      'Avoid cloned notes; document what is specific to the visit.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-150 mean?', answer: 'CO-150 means "Payer deems the information submitted does not support this level of service." The payer decided the documentation does not support the level billed, often an E/M level.' },
+      { question: 'How do I fix a CO-150 denial?', answer: 'Review the note against the level billed. If it supports a lower level, send a corrected claim. If it supports the level billed, appeal with the record and a summary of how it meets the level.' },
+      { question: 'Can I bill the patient for CO-150?', answer: 'No. With group code CO the reduction is the provider\'s responsibility.' },
+      { question: 'What is the difference between CO-150 and CO-151?', answer: 'CO-150 is about the level of service. CO-151 is about the number or frequency of services, such as units above a limit.' },
+      { question: 'Is CO-150 the same as downcoding?', answer: 'It is often how a payer reports downcoding: the claim is paid or denied based on a lower level than billed because the payer thinks the record does not support it.' },
+    ],
+    relatedCodes: ['co-151', 'co-50', 'co-11'],
+  },
+  {
+    slug: 'co-242',
+    code: 'CO-242',
+    carc: '242',
+    group: 'CO',
+    name: 'Services not provided by network or primary care providers',
+    official: 'Services not provided by network/primary care providers.',
+    definition:
+      'Denial code CO-242 ("Services not provided by network/primary care providers.") means the patient\'s plan pays only when the service is provided by an in-network or designated primary care provider, and the provider on the claim is not one; check network status and the patient\'s plan, then correct, appeal or ask about out-of-network rules.',
+    seoTitle: 'CO-242 Denial Code: Out-of-Network Provider Meaning & Fix',
+    seoDescription:
+      'CO-242 means services were not provided by network or primary care providers. How to check network status, PCP assignment and referrals, and fix or appeal it.',
+    glance: [
+      { label: 'Group code', value: 'Usually CO (PR in some cases)' },
+      { label: 'Bill the patient?', value: 'Only if the group code is PR and rules allow' },
+      { label: 'Usual fix', value: 'Check network status and PCP; correct or appeal' },
+      { label: 'Appeal needed?', value: 'Yes, if the provider was in network' },
+    ],
+    intro: [
+      'CARC 242 is a network rule. HMO, EPO and some Medicaid and Medicare Advantage plans pay only for services from network providers, or from the patient\'s assigned primary care provider (PCP). When the payer does not see the provider as in network or as the PCP, it uses CARC 242.',
+      'CARC 242 and its companion 243 (services not authorized by network/primary care providers) replaced the older CARC 38. Network denials are often fixable when the provider is in fact contracted, or when an exception applies.',
+    ],
+    causes: [
+      { title: 'Provider not in the plan\'s network', text: 'The practice is contracted with the payer, but not for the patient\'s specific plan or product.' },
+      { title: 'Rendering provider not credentialed', text: 'The group is in network, but the individual provider is not yet credentialed or linked.' },
+      { title: 'Patient assigned to a different PCP', text: 'The plan requires visits with the assigned primary care provider, and the claim came from another provider.' },
+      { title: 'Wrong plan or payer on the claim', text: 'The patient changed plans, and the claim went to a plan where the provider is not in network.' },
+    ],
+    fix: [
+      { title: 'Check network status for the date of service', text: 'Confirm the group and the rendering provider are in network for the patient\'s specific plan.' },
+      { title: 'Check the PCP assignment', text: 'If the plan requires a PCP, confirm who is assigned and whether a referral was needed.' },
+      { title: 'Correct the claim data', text: 'If the wrong NPI, tax ID or plan was billed, correct it and resubmit.' },
+      { title: 'Appeal with proof of participation', text: 'If the provider was in network, appeal with the contract or credentialing approval and effective date.' },
+      { title: 'Ask about exceptions', text: 'Emergency care, continuity of care and network adequacy gaps can allow payment; request the exception in writing.' },
+    ],
+    appeal: [
+      'Appeal when the provider was contracted and credentialed for the patient\'s plan on the date of service.',
+      'Include the participation agreement or approval letter with effective dates, or the emergency or continuity-of-care documentation.',
+    ],
+    prevent: [
+      'Verify network status for the patient\'s exact plan, not just the payer, before scheduling.',
+      'Check PCP assignment and referral rules for HMO and Medicaid plans at intake.',
+      'Do not schedule a new provider with a plan until credentialing and linkage are approved.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-242 mean?', answer: 'CO-242 means "Services not provided by network/primary care providers." The plan pays only for in-network or designated primary care providers, and the provider on the claim is not one of them.' },
+      { question: 'How do I fix a CO-242 denial?', answer: 'Confirm the group and rendering provider were in network for the patient\'s plan on the date of service, check PCP and referral rules, correct any claim data errors, and appeal with proof of participation if the provider was in network.' },
+      { question: 'Can I bill the patient for CO-242?', answer: 'Not when the group code is CO. Only when the payer assigns it as patient responsibility (PR), and federal and state rules such as the No Surprises Act allow, can the patient be billed.' },
+      { question: 'What is the difference between CO-242 and CO-243?', answer: 'CARC 242 means the services were not provided by network or primary care providers. CARC 243 means they were not authorized by network or primary care providers.' },
+      { question: 'Does CO-242 apply to emergency care?', answer: 'Emergency services usually have special protections. If emergency care was denied with CO-242, appeal with the emergency documentation and check the No Surprises Act and plan rules.' },
+    ],
+    relatedCodes: ['co-256', 'co-197', 'co-109'],
+  },
+  {
+    slug: 'co-a1',
+    code: 'CO-A1',
+    carc: 'A1',
+    group: 'CO',
+    name: 'Claim or service denied (see remark code)',
+    official: 'Claim/Service denied. At least one Remark Code must be provided (may be comprised of either the NCPDP Reject Reason Code, or Remittance Advice Remark Code that is not an ALERT.)',
+    definition:
+      'Denial code CO-A1 ("Claim/Service denied.") is a general denial: the reason is given only in the remark code (RARC) or NCPDP reject code sent with it; read that remark code, fix what it names and resubmit or appeal.',
+    seoTitle: 'CO-A1 Denial Code: Claim/Service Denied Meaning & Fix',
+    seoDescription:
+      'CO-A1 means claim or service denied, with the real reason in the remark code. How to read the RARC, fix the claim, and when to call the payer or appeal.',
+    glance: [
+      { label: 'Group code', value: 'Usually CO' },
+      { label: 'Bill the patient?', value: 'Not when CO' },
+      { label: 'Usual fix', value: 'Read the remark code and fix what it names' },
+      { label: 'Appeal needed?', value: 'Depends on the remark code' },
+    ],
+    intro: [
+      'CARC A1 is one of the most general reason codes. It says only that the claim or service was denied. X12 requires at least one remark code with it, and that remark code is where the actual reason is.',
+      'Treat CO-A1 as a pointer: the next step is always the remark code. If no remark code came with it, call the payer and ask for the specific reason before changing anything on the claim.',
+    ],
+    causes: [
+      { title: 'Payer-specific edit', text: 'The payer applied an internal rule that has no dedicated CARC, and explained it in a remark code.' },
+      { title: 'Missing or invalid claim data', text: 'The remark code points to a missing or invalid field, such as an identifier or code.' },
+      { title: 'Coverage or policy rule', text: 'The remark code points to a policy, benefit limit or documentation requirement.' },
+      { title: 'Remark code missing or unclear', text: 'The remittance carries A1 without a remark code, or with one that does not explain the denial.' },
+    ],
+    fix: [
+      { title: 'Read every remark code on the line', text: 'Look up each RARC or NCPDP reject code; it names what to fix.' },
+      { title: 'Check the claim against it', text: 'Compare the field, policy or document the remark code names with the claim and the record.' },
+      { title: 'Correct and resubmit', text: 'If the claim was wrong, send a corrected claim (frequency code 7).' },
+      { title: 'Appeal when the claim was right', text: 'If the claim met the rule the remark code names, appeal with the supporting records.' },
+      { title: 'Call the payer if no reason is given', text: 'Ask for the specific denial reason and note the call reference number.' },
+    ],
+    appeal: [
+      'Appeal when the remark code names a rule the claim already met, or when the denial reason is wrong.',
+      'Include the records and policy that answer the remark code, and the call reference if the payer explained the denial by phone.',
+    ],
+    prevent: [
+      'Track CO-A1 denials by payer and remark code to find the underlying edit.',
+      'Turn repeated remark codes into claim scrubber rules.',
+      'Keep payer bulletins and policy updates where billers can find them.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-A1 mean?', answer: 'CO-A1 means "Claim/Service denied." It is a general denial, and the specific reason is in the remark code (RARC) or NCPDP reject code sent with it.' },
+      { question: 'How do I fix a CO-A1 denial?', answer: 'Read the remark code on the line, fix the claim data, coding or documentation it names, and resubmit or appeal. If there is no remark code, call the payer for the reason.' },
+      { question: 'Can I bill the patient for CO-A1?', answer: 'Not when the group code is CO. The amount is the provider\'s responsibility unless the payer assigns it to the patient with group code PR.' },
+      { question: 'Why does CO-A1 need a remark code?', answer: 'Because A1 does not say why the claim was denied. X12 requires at least one remark code with it so the provider knows what to fix.' },
+      { question: 'What is the difference between CO-A1 and CO-16?', answer: 'CO-16 means the claim lacks information or has submission or billing errors. CO-A1 is a general denial whose reason can be anything the remark code names.' },
+    ],
+    relatedCodes: ['co-16', 'co-96', 'co-50'],
+  },
+  {
+    slug: 'co-256',
+    code: 'CO-256',
+    carc: '256',
+    group: 'CO',
+    name: 'Service not payable per managed care contract',
+    official: 'Service not payable per managed care contract.',
+    definition:
+      'Denial code CO-256 ("Service not payable per managed care contract.") means the payer will not pay the service under the terms of the managed care contract, for example because it is excluded, carved out, covered by capitation or needs authorization; check the contract and remark code, then write off, rebill the right entity or appeal.',
+    seoTitle: 'CO-256 Denial Code: Not Payable Per Managed Care Contract',
+    seoDescription:
+      'CO-256 means the service is not payable per the managed care contract. Common carve-outs, capitation and authorization causes, and how to fix, rebill or appeal.',
+    glance: [
+      { label: 'Group code', value: 'Usually CO' },
+      { label: 'Bill the patient?', value: 'No' },
+      { label: 'Usual fix', value: 'Check the contract; write off, rebill or appeal' },
+      { label: 'Appeal needed?', value: 'Yes, if the contract allows payment' },
+    ],
+    intro: [
+      'CARC 256 is a contract decision. Under a managed care contract (HMO, Medicaid managed care, Medicare Advantage or a delegated group), the payer has decided the service is not payable as billed. With group code CO, the provider agreed to these terms and cannot bill the patient.',
+      'The common reasons are a service the contract excludes, a service carved out to another entity (such as behavioral health or lab vendors), a service included in capitation, or a missing authorization the contract requires.',
+    ],
+    causes: [
+      { title: 'Service carved out', text: 'The plan sends certain services, such as lab, imaging or behavioral health, to a different vendor or entity.' },
+      { title: 'Included in capitation', text: 'The service is covered by a capitation payment to the practice or a delegated group, not paid per claim.' },
+      { title: 'Excluded by the contract', text: 'The contract does not include the service for that plan or provider type.' },
+      { title: 'Authorization required by the contract', text: 'The contract requires an authorization or referral that was not on file.' },
+    ],
+    fix: [
+      { title: 'Read the remark code', text: 'It often names the specific contract rule or carve-out.' },
+      { title: 'Check the managed care contract', text: 'Review covered services, carve-outs, capitation and authorization terms for the plan.' },
+      { title: 'Rebill the right entity', text: 'If the service is carved out, bill the vendor or delegated group responsible for it.' },
+      { title: 'Post a write-off when the contract applies', text: 'If the service is excluded or included in capitation, post the amount as a contractual adjustment.' },
+      { title: 'Appeal when the contract allows payment', text: 'Quote the contract section that covers the service and include any authorization.' },
+    ],
+    appeal: [
+      'Appeal when the contract covers the service for that plan and any required authorization was in place.',
+      'Include the relevant contract section, the authorization or referral, and the claim details.',
+    ],
+    prevent: [
+      'Keep a carve-out and capitation list for each managed care contract where schedulers and billers can see it.',
+      'Check authorization and referral rules for managed care plans before scheduling.',
+      'Review CO-256 trends by plan to catch contract changes early.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-256 mean?', answer: 'CO-256 means "Service not payable per managed care contract." The payer will not pay the service under the terms of the managed care contract.' },
+      { question: 'How do I fix a CO-256 denial?', answer: 'Read the remark code and review the contract. Rebill the responsible entity if the service is carved out, write it off if it is excluded or capitated, or appeal with the contract if it allows payment.' },
+      { question: 'Can I bill the patient for CO-256?', answer: 'No. With group code CO the provider agreed to the contract terms and cannot bill the patient.' },
+      { question: 'What is the difference between CO-256 and CO-24?', answer: 'CO-24 says the charges are covered under a capitation agreement or managed care plan. CO-256 is broader: the service is not payable under the managed care contract for any reason, including carve-outs and exclusions.' },
+      { question: 'What is a carve-out?', answer: 'A carve-out is a service the plan pays through a separate vendor or entity, such as a lab, radiology or behavioral health company, instead of through the main contract.' },
+    ],
+    relatedCodes: ['co-24', 'co-242', 'co-197'],
+  },
 ]
 
 /** Codes summarised on the hub that do not have their own page yet (meaning paraphrased, plus the usual next step). */
@@ -1977,7 +2298,6 @@ export const otherCodes: { code: string; meaning: string; action: string }[] = [
   { code: 'CO-5', meaning: 'The procedure code or bill type does not match the place of service.', action: 'Check the place of service code against the procedure, correct it and resubmit.' },
   { code: 'CO-58', meaning: 'The payer considers the place of service inappropriate or invalid for this service.', action: 'Confirm where the service was performed. Correct the claim if the code was wrong, or appeal with records if it was right.' },
   { code: 'CO-198', meaning: 'The authorization was exceeded (more units, visits or days than approved).', action: 'Ask the payer to update or extend the authorization, then resubmit or appeal.' },
-  { code: 'CO-A1', meaning: 'Claim or service denied; the remark code gives the reason.', action: 'Read the remark code (RARC) on the line and fix what it names.' },
   { code: 'OA-133', meaning: 'The service line is pending further review.', action: 'No action yet. Wait for the final decision; resubmitting now creates a duplicate.' },
 ]
 
@@ -2126,6 +2446,31 @@ export const denialCodeExtras: Record<string, { example: string; specialties: { 
   'co-226': {
     example: 'A payer mails a records request to a therapist who has left the practice, and the claim is denied CO-226 after the deadline. The practice finds the letter, sends the full notes with the claim number, and asks for reprocessing. Payer mail now goes to one tracked queue.',
     specialties: [{ label: 'Mental health billing', path: '/specialties/mental-health-counseling' }, { label: 'Internal medicine billing', path: '/specialties/internal-medicine' }],
+  },
+  'co-129': {
+    example: 'A secondary claim is keyed by hand from a paper EOB, and the coinsurance adjustment is entered on the wrong line. The secondary payer denies it CO-129 because the lines do not balance. The biller rebuilds the claim from the primary ERA and it is paid.',
+    specialties: [{ label: 'Internal medicine billing', path: '/specialties/internal-medicine' }, { label: 'Cardiology billing', path: '/specialties/cardiology' }],
+    guide: { label: 'coordination of benefits: primary vs. secondary insurance', path: '/blog/coordination-of-benefits-primary-vs-secondary-insurance' },
+  },
+  'co-131': {
+    example: 'An out-of-network surgeon signs a single-case agreement for one patient. The payment arrives below billed charges with CO-131. The biller checks the agreement, confirms the paid amount matches the agreed rate and posts the discount as a contractual adjustment.',
+    specialties: [{ label: 'General surgery billing', path: '/specialties/general-surgery' }, { label: 'Orthopedic billing', path: '/specialties/orthopedics' }],
+  },
+  'co-150': {
+    example: 'A level 5 office visit is paid as a level 4 with CO-150. The coder reviews the note: the problems and data support moderate, not high, medical decision making. The practice accepts the lower level and adds level 5 visits to its quarterly audit.',
+    specialties: [{ label: 'Internal medicine billing', path: '/specialties/internal-medicine' }, { label: 'Cardiology billing', path: '/specialties/cardiology' }],
+  },
+  'co-242': {
+    example: 'A new physician sees an HMO patient before being credentialed for that plan, and the claim is denied CO-242. The group is in network, so the credentialing team completes the individual enrollment and the practice holds similar visits until the effective date.',
+    specialties: [{ label: 'Pediatrics billing', path: '/specialties/pediatrics' }, { label: 'Mental health billing', path: '/specialties/mental-health-counseling' }],
+  },
+  'co-a1': {
+    example: 'A claim line is denied CO-A1 with a remark code saying the service requires a specific modifier under the payer\'s policy. The biller checks the record, adds the documented modifier and sends a corrected claim, then adds the rule to the scrubber.',
+    specialties: [{ label: 'Internal medicine billing', path: '/specialties/internal-medicine' }, { label: 'Radiology billing', path: '/specialties/radiology' }],
+  },
+  'co-256': {
+    example: 'A practice bills an in-office lab test for a Medicaid managed care patient, and it is denied CO-256 because the plan carves out lab services to a contracted lab. The practice writes off the line and now sends those specimens to the plan\'s lab vendor.',
+    specialties: [{ label: 'Internal medicine billing', path: '/specialties/internal-medicine' }, { label: 'Pediatrics billing', path: '/specialties/pediatrics' }],
   },
   'co-167': {
     example: 'A screening lab panel is billed with an unspecified fatigue diagnosis instead of the preventive or specific condition documented in the visit note, triggering CO-167 against a Medicare LCD. The coder verifies the documented diagnosis in the provider assessment, updates the diagnosis pointer and submits a corrected claim (frequency code 7).',
