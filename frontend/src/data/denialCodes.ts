@@ -66,6 +66,10 @@ export const denialCodeSources: Record<string, { label: string; url: string }[]>
   'co-107': [X12_CARC, X12_RARC],
   'co-272': [X12_CARC, X12_RARC],
   'co-299': [X12_CARC, CMS_MANUAL],
+  'pr-31': [X12_CARC, CMS_MANUAL],
+  'co-234': [X12_CARC, X12_RARC],
+  'co-236': [X12_CARC, X12_RARC, CMS_NCCI],
+  'co-226': [X12_CARC, X12_RARC],
 }
 
 export const denialCodes: DenialCode[] = [
@@ -196,7 +200,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'Does modifier 59 always fix CO-97?', answer: 'No. Modifier 59 or an X modifier only applies when the services were truly distinct (different site, session or encounter) and the edit allows a modifier. Using it without documentation support is a compliance risk.' },
       { question: 'What is the difference between CO-97 and CO-45?', answer: 'CO-97 means the whole service was bundled into another service and not paid separately. CO-45 means the service was paid, but the charge was reduced to the fee schedule or contracted amount.' },
     ],
-    relatedCodes: ['co-16', 'co-45', 'pr-1', 'co-107'],
+    relatedCodes: ['co-16', 'co-45', 'pr-1', 'co-107', 'co-236'],
   },
 
   // ------------------------------------------------------------------ CO-45
@@ -369,7 +373,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'Can I bill the patient for CO-4?', answer: 'No. CO-4 uses the Contractual Obligation group code, so the provider must correct the claim instead of billing the patient.' },
       { question: 'Which modifiers cause CO-4 most often?', answer: 'Common causes are 26 and TC on codes without a professional/technical split, missing laterality (RT, LT, 50), modifier 25 placed on the wrong line, and 59 or X modifiers on code pairs where a modifier is not allowed.' },
     ],
-    relatedCodes: ['co-97', 'co-11', 'co-16'],
+    relatedCodes: ['co-97', 'co-11', 'co-16', 'co-236'],
   },
 
   // ------------------------------------------------------------------ CO-11
@@ -1197,7 +1201,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'Can I bill the patient for CO-252?', answer: 'No. CO-252 uses the Contractual Obligation group code. Send the documentation so the payer can process the claim.' },
       { question: 'What is the difference between CO-252 and CO-16?', answer: 'CO-16 means the claim itself lacks information or has a billing error. CO-252 means the claim may be complete, but the payer needs separate documentation to decide it.' },
     ],
-    relatedCodes: ['co-16', 'co-50', 'co-197'],
+    relatedCodes: ['co-16', 'co-50', 'co-197', 'co-226'],
   },
 
   // ------------------------------------------------------------------ CO-119
@@ -1312,7 +1316,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'What is the difference between CO-27 and PR-27?', answer: 'Both use reason code 27 ("Expenses incurred after coverage terminated"). PR-27 assigns patient responsibility when coverage had ended and no other plan applied; CO-27 uses the Contractual Obligation group code and still prompts the same step: check for active coverage on the date of service before billing the patient as self-pay.' },
       { question: 'What is the difference between CO-27 and CO-109?', answer: 'CO-27 means the patient did have coverage with this payer, but it ended before the date of service. CO-109 means the claim went to a payer or contractor that is not responsible for the patient or service at all, such as a commercial plan billed for a Medicare Advantage patient.' },
     ],
-    relatedCodes: ['co-109', 'co-22', 'co-29'],
+    relatedCodes: ['co-109', 'co-22', 'co-29', 'pr-31'],
   },
 
   // ------------------------------------------------------------------ OA-23
@@ -1753,6 +1757,219 @@ export const denialCodes: DenialCode[] = [
     ],
     relatedCodes: ['co-16', 'co-29', 'co-109'],
   },
+  {
+    slug: 'pr-31',
+    code: 'PR-31',
+    carc: '31',
+    group: 'PR',
+    name: 'Patient cannot be identified as our insured',
+    official: 'Patient cannot be identified as our insured.',
+    definition:
+      'Denial code PR-31 ("Patient cannot be identified as our insured.") means the payer could not match the patient on the claim to a member in its records, usually because the member ID, name or date of birth does not match the card; verify eligibility, correct the patient details and resubmit.',
+    seoTitle: 'PR-31 Denial Code: Patient Cannot Be Identified & Fix',
+    seoDescription:
+      'PR-31 (also CO-31) means the patient cannot be identified as the payer\'s insured. Common ID, name and DOB mismatches, how to fix and resubmit, and prevention.',
+    glance: [
+      { label: 'Group code', value: 'PR or CO (same reason code 31)' },
+      { label: 'Bill the patient?', value: 'Not before eligibility is rechecked' },
+      { label: 'Usual fix', value: 'Verify eligibility, correct patient data, resubmit' },
+      { label: 'Appeal needed?', value: 'Rarely; a corrected claim usually fixes it' },
+    ],
+    intro: [
+      'CARC 31 is a front-end registration denial. The payer looked for the patient in its member files using the details on the claim and found no match. It does not mean the service was not covered; it means the payer cannot tell who the patient is.',
+      'The same reason code appears as PR-31 or CO-31 depending on the payer. Even when the group code is PR, check eligibility before sending a bill: most PR-31 denials are fixed by correcting a member ID, name or date of birth, not by billing the patient.',
+    ],
+    causes: [
+      { title: 'Wrong or old member ID', text: 'The member ID is mistyped, belongs to an old card, or is missing a prefix or suffix the payer needs.' },
+      { title: 'Name does not match the card', text: 'A nickname, hyphenated last name, name change or spelling difference means the claim does not match the payer\'s record.' },
+      { title: 'Wrong date of birth or gender', text: 'A typo in the date of birth or a mismatch in gender is enough for the payer\'s match to fail.' },
+      { title: 'Dependent billed under the subscriber', text: 'A child or spouse is billed with the subscriber\'s details, or the patient relationship code is wrong.' },
+      { title: 'Claim sent to the wrong payer', text: 'The patient\'s plan is administered by a different payer, a Medicaid managed care plan or a Medicare Advantage plan, so the payer billed has no record of them.' },
+    ],
+    fix: [
+      { title: 'Run an eligibility check for the date of service', text: 'Use the payer portal or a 270/271 eligibility check to confirm the exact member ID, name and date of birth on file.' },
+      { title: 'Compare the claim with the card and the 271 response', text: 'Check the subscriber and patient names, member ID, date of birth, gender and relationship code line by line.' },
+      { title: 'Correct the registration, then the claim', text: 'Fix the patient record in the practice management system first so the error does not repeat, then resubmit the claim.' },
+      { title: 'Send it to the right payer', text: 'If the patient belongs to another plan, bill that plan within its timely filing limit.' },
+      { title: 'Contact the patient if coverage cannot be found', text: 'Ask for a current insurance card. Only if the patient has no coverage for that date, follow your self-pay policy.' },
+    ],
+    appeal: [
+      'Ask for reprocessing or appeal only when the claim details already match the payer\'s eligibility response exactly.',
+      'Include a copy of the insurance card and the eligibility response showing active coverage on the date of service.',
+    ],
+    prevent: [
+      'Scan both sides of the insurance card and check photo ID at every visit.',
+      'Run real-time eligibility before the visit and copy the member details from the 271 response, not from memory.',
+      'Ask patients about plan changes at check-in, especially in January.',
+    ],
+    faqs: [
+      { question: 'What does denial code PR-31 mean?', answer: 'PR-31 means "Patient cannot be identified as our insured." The payer could not match the patient on the claim to a member in its records, usually because of a member ID, name or date of birth mismatch.' },
+      { question: 'How do I fix a PR-31 denial?', answer: 'Run an eligibility check for the date of service, compare the claim with the payer\'s member details, correct the registration and resubmit. If the patient has a different plan, bill that plan.' },
+      { question: 'Can I bill the patient for PR-31?', answer: 'Not right away. Most PR-31 denials are data errors. Recheck eligibility and ask the patient for current insurance first; bill the patient only if they had no coverage for that date.' },
+      { question: 'What is the difference between PR-31 and CO-31?', answer: 'Both use reason code 31, patient cannot be identified as our insured. The group code depends on the payer; the fix is the same: verify eligibility and correct the patient details.' },
+      { question: 'What is the difference between PR-31 and CO-27?', answer: 'CO-27 means the payer found the patient but coverage had ended before the date of service. PR-31 means the payer could not find the patient at all.' },
+    ],
+    relatedCodes: ['co-27', 'co-109', 'co-16'],
+  },
+  {
+    slug: 'co-234',
+    code: 'CO-234',
+    carc: '234',
+    group: 'CO',
+    name: 'This procedure is not paid separately',
+    official: 'This procedure is not paid separately. At least one Remark Code must be provided (may be comprised of either the NCPDP Reject Reason Code, or Remittance Advice Remark Code that is not an ALERT.)',
+    definition:
+      'Denial code CO-234 ("This procedure is not paid separately.") means the payer does not make a separate payment for that procedure, because its payment is included in another service or the code is never paid on its own; read the remark code, then write it off or correct the coding.',
+    seoTitle: 'CO-234 Denial Code: Procedure Not Paid Separately & Fix',
+    seoDescription:
+      'CO-234 means this procedure is not paid separately. Why payers bundle it, how it differs from CO-97 and CO-236, when to write it off and when to correct the claim.',
+    glance: [
+      { label: 'Group code', value: 'Usually CO' },
+      { label: 'Bill the patient?', value: 'No' },
+      { label: 'Usual fix', value: 'Read the remark code; write off or correct coding' },
+      { label: 'Appeal needed?', value: 'Only when the service is separately payable' },
+    ],
+    intro: [
+      'CARC 234 tells you the payer will not pay this procedure as its own line. Payment for it is considered part of another service on the claim, or the payer\'s fee schedule never pays that code separately (for example, codes the Medicare fee schedule marks as always bundled).',
+      'X12 requires a remark code with CARC 234, so the remittance should explain which rule applied. With group code CO, the amount is a contractual adjustment and cannot be billed to the patient.',
+    ],
+    causes: [
+      { title: 'Code is always bundled', text: 'The payer\'s fee schedule lists the code as not separately payable, so it is paid only as part of other services.' },
+      { title: 'Included in a primary procedure', text: 'The procedure is considered part of a more comprehensive service billed on the same day.' },
+      { title: 'Supplies or services included in a visit or procedure', text: 'Routine supplies, simple tests or services that are part of the main service were billed as separate lines.' },
+      { title: 'Payer bundling policy', text: 'A commercial payer\'s own reimbursement policy bundles the code, even where Medicare would pay it.' },
+    ],
+    fix: [
+      { title: 'Read the remark code', text: 'The required RARC explains why the procedure is not paid separately.' },
+      { title: 'Check the payer fee schedule and policy', text: 'Confirm whether the code is ever separately payable for that payer and setting.' },
+      { title: 'Post a write-off when the bundling is correct', text: 'If the service is included in another paid service, post the CO-234 amount as a contractual adjustment.' },
+      { title: 'Correct the claim when the coding was wrong', text: 'If a different code or a modifier supported by documentation applies, send a corrected claim (frequency code 7).' },
+      { title: 'Appeal only with a policy basis', text: 'When the payer\'s own policy allows separate payment in this situation, appeal with the policy and the record.' },
+    ],
+    appeal: [
+      'Appeal when the payer\'s published policy or your contract allows separate payment for the service in this situation.',
+      'Quote the policy, show the documentation of the distinct service, and explain why it is not part of the other procedure.',
+    ],
+    prevent: [
+      'Load payer bundling rules and fee schedule status indicators into the claim scrubber.',
+      'Stop always-bundled codes and routine supplies from going out as separate charges.',
+      'Review CO-234 trends by code so the charge capture setup can be fixed.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-234 mean?', answer: 'CO-234 means "This procedure is not paid separately." The payer considers payment for the procedure included in another service, or never pays that code on its own. A remark code is required with it.' },
+      { question: 'How do I fix a CO-234 denial?', answer: 'Read the remark code and the payer\'s policy. If the bundling is correct, write the amount off as a contractual adjustment. If the coding was wrong, send a corrected claim.' },
+      { question: 'Can I bill the patient for CO-234?', answer: 'No. With group code CO the amount is a contractual adjustment and cannot be billed to the patient.' },
+      { question: 'What is the difference between CO-234 and CO-97?', answer: 'Both mean no separate payment. CO-97 says the benefit is included in another service already adjudicated. CO-234 says the procedure itself is not paid separately; the remark code gives the reason.' },
+      { question: 'What is the difference between CO-234 and CO-236?', answer: 'CO-236 is used when a procedure or procedure/modifier combination is not compatible with another service on the same day under NCCI or state rules. CO-234 is a broader statement that the procedure is not separately payable.' },
+    ],
+    relatedCodes: ['co-97', 'co-236', 'co-45'],
+  },
+  {
+    slug: 'co-236',
+    code: 'CO-236',
+    carc: '236',
+    group: 'CO',
+    name: 'Procedure or modifier combination not compatible (NCCI)',
+    official: 'This procedure or procedure/modifier combination is not compatible with another procedure or procedure/modifier combination provided on the same day according to the National Correct Coding Initiative or workers compensation state regulations/ fee schedule requirements.',
+    definition:
+      'Denial code CO-236 means a procedure, or a procedure and modifier combination, is not compatible with another service billed for the same day under NCCI edits or workers\' compensation rules; check the NCCI edit, then add a supported modifier or write off the bundled line.',
+    seoTitle: 'CO-236 Denial Code: NCCI Procedure Edit Meaning & Fix',
+    seoDescription:
+      'CO-236 means a procedure or modifier combination is not compatible with another service on the same day under NCCI. How to check the edit, use modifiers and fix it.',
+    glance: [
+      { label: 'Group code', value: 'Usually CO' },
+      { label: 'Bill the patient?', value: 'No' },
+      { label: 'Usual fix', value: 'Check the NCCI edit; correct modifier or write off' },
+      { label: 'Appeal needed?', value: 'Only if a modifier was valid and documented' },
+    ],
+    intro: [
+      'CARC 236 is linked to the National Correct Coding Initiative (NCCI) procedure-to-procedure edits, or to state workers\' compensation fee schedule rules. Two services billed for the same patient on the same day form a code pair that should not be paid together as billed.',
+      'Medicare contractors often send CO-236 with a remark code such as N657 (this procedure/modifier combination is not compatible with another procedure performed on the same day). The fix depends on the edit\'s modifier indicator: some pairs can be paid with a documented modifier, others never.',
+    ],
+    causes: [
+      { title: 'NCCI code pair billed without a modifier', text: 'The column 2 code was billed with its column 1 code on the same day without a modifier showing a separate, distinct service.' },
+      { title: 'Modifier not allowed for the pair', text: 'The edit has a modifier indicator of 0, so no modifier can bypass it, yet both codes were billed.' },
+      { title: 'Wrong or conflicting modifier', text: 'A modifier on one line conflicts with a modifier or service on another line, such as the wrong anatomic modifier.' },
+      { title: 'Workers\' compensation fee schedule rules', text: 'A state workers\' compensation fee schedule does not allow the combination.' },
+    ],
+    fix: [
+      { title: 'Look up the NCCI edit', text: 'Check the CMS NCCI procedure-to-procedure table for the code pair and its modifier indicator for the date of service.' },
+      { title: 'Check the documentation', text: 'Confirm whether the record shows a separate session, site, incision or encounter that supports a modifier.' },
+      { title: 'Correct the modifier when supported', text: 'If the indicator is 1 and the record supports it, add modifier 59 or the right X modifier (XE, XS, XP, XU) or an anatomic modifier, and send a corrected claim.' },
+      { title: 'Write off when the edit applies', text: 'If the services are not distinct or the indicator is 0, post the bundled line as a contractual adjustment.' },
+      { title: 'Appeal a valid modifier denial', text: 'If a valid, documented modifier was already on the claim, appeal with the record.' },
+    ],
+    appeal: [
+      'Appeal when the claim already carried a modifier allowed by the edit and the documentation shows a distinct service.',
+      'Include the procedure notes for both services and point to the separate site, session or encounter.',
+    ],
+    prevent: [
+      'Run NCCI procedure-to-procedure edits in the claim scrubber with the current quarterly tables.',
+      'Train coders and providers on when modifier 59 and the X modifiers are supported.',
+      'Audit modifier 59 use regularly; payers review it closely.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-236 mean?', answer: 'CO-236 means the procedure, or procedure and modifier combination, is not compatible with another procedure provided on the same day according to NCCI or workers\' compensation rules.' },
+      { question: 'How do I fix a CO-236 denial?', answer: 'Look up the NCCI edit for the code pair. If its modifier indicator allows it and the record shows a distinct service, add the right modifier and send a corrected claim. Otherwise, write the line off.' },
+      { question: 'Can I bill the patient for CO-236?', answer: 'No. CO-236 is a coding edit under group code CO, so the amount cannot be billed to the patient.' },
+      { question: 'What remark code comes with CO-236?', answer: 'Medicare contractors often send N657: this procedure/modifier combination is not compatible with another procedure performed on the same day.' },
+      { question: 'What is the difference between CO-236 and CO-97?', answer: 'CO-97 means the service is included in another service already paid. CO-236 is specific to same-day code pair and modifier combinations under NCCI or workers\' compensation rules.' },
+    ],
+    relatedCodes: ['co-97', 'co-4', 'co-234'],
+  },
+  {
+    slug: 'co-226',
+    code: 'CO-226',
+    carc: '226',
+    group: 'CO',
+    name: 'Information requested from the provider not provided',
+    official: 'Information requested from the Billing/Rendering Provider was not provided or not provided timely or was insufficient/incomplete. At least one Remark Code must be provided (may be comprised of either the NCPDP Reject Reason Code, or Remittance Advice Remark Code that is not an ALERT.)',
+    definition:
+      'Denial code CO-226 means the payer asked the billing or rendering provider for information, such as medical records or provider details, and it was not sent, was late or was incomplete; read the remark code, send the requested information and ask for reprocessing or appeal.',
+    seoTitle: 'CO-226 Denial Code: Requested Information Not Provided',
+    seoDescription:
+      'CO-226 means information the payer requested from the provider was not sent, was late or incomplete. How to find the request, send it and get the claim reprocessed.',
+    glance: [
+      { label: 'Group code', value: 'Usually CO' },
+      { label: 'Bill the patient?', value: 'No' },
+      { label: 'Usual fix', value: 'Send the requested information and ask for reprocessing' },
+      { label: 'Appeal needed?', value: 'Sometimes, depending on the payer process' },
+    ],
+    intro: [
+      'CARC 226 means the payer asked the provider for something before deciding the claim and did not get it in time, or got something incomplete. The request may have been a records request letter, a portal message or a development request.',
+      'A remark code is required with CARC 226 and usually names what was missing. Its partner code is CARC 227, which is used when the information was requested from the patient, insured or responsible party instead of the provider.',
+    ],
+    causes: [
+      { title: 'Records request missed', text: 'A letter asking for medical records was sent to an old address, to a provider who left, or sat unanswered past the deadline.' },
+      { title: 'Incomplete records sent', text: 'Records were sent but were missing the note for the date of service, signatures, orders or the pages the payer asked for.' },
+      { title: 'Provider data missing', text: 'The payer asked for provider details, such as enrollment, affiliation or revalidation information, that were not completed.' },
+      { title: 'Late response', text: 'The information was sent after the payer\'s deadline, so the claim was denied first.' },
+    ],
+    fix: [
+      { title: 'Read the remark code', text: 'The required RARC tells you what information the payer expected.' },
+      { title: 'Find the original request', text: 'Check the portal, mail and correspondence for the request letter and its deadline.' },
+      { title: 'Send complete information', text: 'Send exactly what was asked for, with the claim number on every page, through the channel the payer named.' },
+      { title: 'Ask for reprocessing or appeal', text: 'Follow the payer\'s process: some reopen the claim when the records arrive, others need a formal appeal.' },
+      { title: 'Fix provider data at the source', text: 'If the request was for enrollment or affiliation details, complete them with the payer, then resubmit.' },
+    ],
+    appeal: [
+      'Appeal when the requested information was sent on time and complete, or when the payer\'s process requires an appeal to review records.',
+      'Include the payer\'s request letter, proof of the date sent, and the full set of records requested.',
+    ],
+    prevent: [
+      'Route all payer correspondence to one work queue with deadlines tracked daily.',
+      'Keep provider addresses and contacts current with every payer.',
+      'Use a records-request checklist so every response includes the date-of-service note, signatures and orders.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-226 mean?', answer: 'CO-226 means information requested from the billing or rendering provider was not provided, not provided on time, or was incomplete. A remark code explains what was missing.' },
+      { question: 'How do I fix a CO-226 denial?', answer: 'Read the remark code, find the original request, send the complete information through the payer\'s channel with the claim number, and ask for reprocessing or appeal as the payer requires.' },
+      { question: 'Can I bill the patient for CO-226?', answer: 'No. CO-226 is a provider-side documentation issue under group code CO, so the patient cannot be billed.' },
+      { question: 'What is the difference between CO-226 and PR-227?', answer: 'CARC 226 is used when the information was requested from the provider. CARC 227 is used when it was requested from the patient, insured or responsible party.' },
+      { question: 'What is the difference between CO-226 and CO-252?', answer: 'CO-252 means an attachment or other documentation is required to adjudicate the claim. CO-226 means the payer already asked the provider for information and did not receive it in time or in full.' },
+    ],
+    relatedCodes: ['co-252', 'co-16', 'co-50'],
+  },
 ]
 
 /** Codes summarised on the hub that do not have their own page yet (meaning paraphrased, plus the usual next step). */
@@ -1760,7 +1977,6 @@ export const otherCodes: { code: string; meaning: string; action: string }[] = [
   { code: 'CO-5', meaning: 'The procedure code or bill type does not match the place of service.', action: 'Check the place of service code against the procedure, correct it and resubmit.' },
   { code: 'CO-58', meaning: 'The payer considers the place of service inappropriate or invalid for this service.', action: 'Confirm where the service was performed. Correct the claim if the code was wrong, or appeal with records if it was right.' },
   { code: 'CO-198', meaning: 'The authorization was exceeded (more units, visits or days than approved).', action: 'Ask the payer to update or extend the authorization, then resubmit or appeal.' },
-  { code: 'CO-226', meaning: 'Information the payer requested from the provider was not sent, was late or was incomplete.', action: 'Send the requested records with the claim number before the payer deadline.' },
   { code: 'CO-A1', meaning: 'Claim or service denied; the remark code gives the reason.', action: 'Read the remark code (RARC) on the line and fix what it names.' },
   { code: 'OA-133', meaning: 'The service line is pending further review.', action: 'No action yet. Wait for the final decision; resubmitting now creates a duplicate.' },
 ]
@@ -1893,6 +2109,23 @@ export const denialCodeExtras: Record<string, { example: string; specialties: { 
     example: 'A new physician joins a group and starts seeing patients before the payer links them to the group. Claims billed under the group NPI deny CO-299. The credentialing team completes the linkage, confirms the effective date, and the held claims are resubmitted within the filing limit.',
     specialties: [{ label: 'Internal medicine billing', path: '/specialties/internal-medicine' }, { label: 'Mental health billing', path: '/specialties/mental-health-counseling' }],
     guide: { label: 'NPI Type 1 vs Type 2', path: '/blog/npi-type-1-vs-type-2' },
+  },
+  'pr-31': {
+    example: 'A patient checks in with a new card, but the front desk keeps the old member ID on file. The claim comes back PR-31. An eligibility check shows the new ID, the registration is updated and the claim is resubmitted the same day.',
+    specialties: [{ label: 'Internal medicine billing', path: '/specialties/internal-medicine' }, { label: 'Pediatrics billing', path: '/specialties/pediatrics' }],
+  },
+  'co-234': {
+    example: 'A practice bills a routine supply on its own line next to the procedure it was used for. The payer denies the supply CO-234 with a remark code saying payment is included in the procedure. The biller posts a contractual adjustment and removes the supply from the charge template.',
+    specialties: [{ label: 'Dermatology billing', path: '/specialties/dermatology' }, { label: 'Orthopedic billing', path: '/specialties/orthopedics' }],
+  },
+  'co-236': {
+    example: 'Two procedures on different areas of the body are billed for the same day, and the second line is denied CO-236 with remark N657. The NCCI edit allows a modifier and the note documents separate sites, so the biller adds modifier XS and sends a corrected claim.',
+    specialties: [{ label: 'Orthopedic billing', path: '/specialties/orthopedics' }, { label: 'Pain management billing', path: '/specialties/pain-management' }],
+    guide: { label: 'modifier 59 vs. XE, XS, XP and XU', path: '/blog/modifier-59-vs-x-modifiers' },
+  },
+  'co-226': {
+    example: 'A payer mails a records request to a therapist who has left the practice, and the claim is denied CO-226 after the deadline. The practice finds the letter, sends the full notes with the claim number, and asks for reprocessing. Payer mail now goes to one tracked queue.',
+    specialties: [{ label: 'Mental health billing', path: '/specialties/mental-health-counseling' }, { label: 'Internal medicine billing', path: '/specialties/internal-medicine' }],
   },
   'co-167': {
     example: 'A screening lab panel is billed with an unspecified fatigue diagnosis instead of the preventive or specific condition documented in the visit note, triggering CO-167 against a Medicare LCD. The coder verifies the documented diagnosis in the provider assessment, updates the diagnosis pointer and submits a corrected claim (frequency code 7).',

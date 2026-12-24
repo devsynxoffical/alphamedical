@@ -28,7 +28,7 @@
     "date": "2026-12-24"
   },
   "/denial-management-services": {
-    "hash": "df21c5cc45134f0f",
+    "hash": "0368f51bfa3e8f86",
     "date": "2026-12-24"
   },
   "/medical-coding-services": {
@@ -220,7 +220,7 @@
     "date": "2026-12-24"
   },
   "/denial-codes": {
-    "hash": "9437ed226ebb5d81",
+    "hash": "cd5fc0c665d27dda",
     "date": "2026-12-24"
   },
   "/denial-codes/co-16": {
@@ -228,7 +228,7 @@
     "date": "2026-12-04"
   },
   "/denial-codes/co-97": {
-    "hash": "99d0db591bb46114",
+    "hash": "115ee6abdefac5e3",
     "date": "2026-12-24"
   },
   "/denial-codes/co-45": {
@@ -240,8 +240,8 @@
     "date": "2026-12-07"
   },
   "/denial-codes/co-4": {
-    "hash": "0f1463f152622ea7",
-    "date": "2026-12-04"
+    "hash": "aa7ab7d8ece7eeda",
+    "date": "2026-12-24"
   },
   "/denial-codes/co-11": {
     "hash": "8520061db538f0db",
@@ -280,7 +280,7 @@
     "date": "2026-12-06"
   },
   "/sitemap": {
-    "hash": "e11d04cd94068541",
+    "hash": "68aaa3354ba0f9eb",
     "date": "2026-12-24"
   },
   "/privacy-policy": {
@@ -324,8 +324,8 @@
     "date": "2026-12-24"
   },
   "/denial-codes/co-252": {
-    "hash": "bf2fd2c45e47b7f3",
-    "date": "2026-12-04"
+    "hash": "7aed68c11e592a90",
+    "date": "2026-12-24"
   },
   "/blog/what-is-the-icd-10-code-for-bipolar-disorder": {
     "hash": "81899e2dec24917e",
@@ -340,8 +340,8 @@
     "date": "2026-12-04"
   },
   "/denial-codes/co-27": {
-    "hash": "db90793ebc3146e4",
-    "date": "2026-12-07"
+    "hash": "9a3ea6219706ee4d",
+    "date": "2026-12-24"
   },
   "/denial-codes/co-23": {
     "hash": "b9eb3b4bb132d68e",
@@ -417,6 +417,22 @@
   },
   "/denial-codes/co-299": {
     "hash": "a8ae905a873db40b",
+    "date": "2026-12-24"
+  },
+  "/denial-codes/pr-31": {
+    "hash": "d55565a8f1737433",
+    "date": "2026-12-24"
+  },
+  "/denial-codes/co-234": {
+    "hash": "f60d27b658bc5d11",
+    "date": "2026-12-24"
+  },
+  "/denial-codes/co-236": {
+    "hash": "b15e02285adb192f",
+    "date": "2026-12-24"
+  },
+  "/denial-codes/co-226": {
+    "hash": "fb07c11037fc8a54",
     "date": "2026-12-24"
   }
 }
