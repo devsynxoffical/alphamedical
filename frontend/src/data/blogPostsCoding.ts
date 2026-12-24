@@ -129,6 +129,9 @@ export const codingPosts: BlogPost[] = [
       'Alpha Medi Assist coders review modifier use before claims go out and work CO-97 and CO-4 denials back to the cause, so the same error does not repeat.',
     ],
     related: [
+      { label: 'All medical billing modifier guides', path: '/modifiers' },
+      { label: 'Modifier 57: decision for surgery', path: '/modifiers/modifier-57' },
+      { label: 'Modifier 24: unrelated E/M in the global period', path: '/modifiers/modifier-24' },
       { label: 'Modifier 26 vs TC: professional and technical components', path: '/blog/modifier-26-and-tc-professional-vs-technical-component' },
       { label: 'Modifier 59 vs. XE, XS, XP and XU', path: '/blog/modifier-59-vs-x-modifiers' },
       { label: 'CO-97: payment included in another service', path: '/denial-codes/co-97' },
@@ -256,6 +259,9 @@ export const codingPosts: BlogPost[] = [
       'Alpha Medi Assist coders check NCCI edits and payer modifier policies before claims go out, and work CO-97 and CO-4 denials back to the cause.',
     ],
     related: [
+      { label: 'All medical billing modifier guides', path: '/modifiers' },
+      { label: 'Modifier XU: unusual non-overlapping service', path: '/modifiers/modifier-xu' },
+      { label: 'Modifier 51: multiple procedures', path: '/modifiers/modifier-51' },
       { label: 'Modifier 26 vs TC: professional and technical components', path: '/blog/modifier-26-and-tc-professional-vs-technical-component' },
       { label: 'Modifier 25 in medical billing', path: '/blog/modifier-25-in-medical-billing' },
       { label: 'CO-97: payment included in another service', path: '/denial-codes/co-97' },
@@ -791,6 +797,8 @@ export const codingPosts: BlogPost[] = [
       'Alpha Medi Assist verifies equipment ownership, Place of Service and CMS PC/TC indicators on every radiology, cardiology and neurology claim before submission.',
     ],
     related: [
+      { label: 'All medical billing modifier guides', path: '/modifiers' },
+      { label: 'Modifier 76: repeat procedure', path: '/modifiers/modifier-76' },
       { label: 'Radiology billing services', path: '/specialties/radiology' },
       { label: 'Cardiology billing services', path: '/specialties/cardiology' },
       { label: 'Neurology billing services', path: '/specialties/neurology' },

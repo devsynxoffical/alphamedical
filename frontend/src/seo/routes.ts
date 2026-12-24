@@ -12,6 +12,7 @@ if (landingPaths.join() !== landingPages.map((p) => p.path).join()) {
 }
 import { denialCodes, DENIAL_HUB_PATH } from '../data/denialCodes'
 import { remarkCodes, REMARK_HUB_PATH } from '../data/remarkCodes'
+import { modifiers, MODIFIER_HUB_PATH } from '../data/modifiers'
 
 export type RouteKind = 'home' | 'page' | 'service' | 'location' | 'specialty' | 'hub' | 'blog-index' | 'blog-post' | 'legal' | 'conversion' | 'guide'
 
@@ -84,6 +85,14 @@ export const remarkCodeRoutes: SiteRoute[] = remarkCodes.map((r) => ({
   changefreq: 'monthly',
 }))
 
+export const modifierRoutes: SiteRoute[] = modifiers.map((m) => ({
+  path: `${MODIFIER_HUB_PATH}/${m.slug}`,
+  kind: 'guide',
+  label: `Modifier ${m.code}`,
+  priority: 0.6,
+  changefreq: 'monthly',
+}))
+
 export const siteRoutes: SiteRoute[] = [
   { path: '/', kind: 'home', label: 'Home', serviceType: 'Medical billing services', priority: 1.0, changefreq: 'weekly' },
   { path: '/services', kind: 'hub', label: 'Services', priority: 0.9, changefreq: 'monthly' },
@@ -99,6 +108,8 @@ export const siteRoutes: SiteRoute[] = [
   ...denialCodeRoutes,
   { path: REMARK_HUB_PATH, kind: 'hub', label: 'Remark Codes', priority: 0.7, changefreq: 'monthly' },
   ...remarkCodeRoutes,
+  { path: MODIFIER_HUB_PATH, kind: 'hub', label: 'Modifiers', priority: 0.7, changefreq: 'monthly' },
+  ...modifierRoutes,
   { path: '/free-consultation', kind: 'conversion', label: 'Free Consultation', priority: 0.6, changefreq: 'yearly' },
   { path: '/book-appointment', kind: 'conversion', label: 'Book a Meeting', priority: 0.5, changefreq: 'yearly' },
   { path: '/sitemap', kind: 'page', label: 'Sitemap', priority: 0.3, changefreq: 'monthly' },
@@ -123,6 +134,7 @@ export const breadcrumbTrail = (path: string): { name: string; path: string }[] 
   if (route.kind === 'blog-post') trail.push({ name: 'Blog', path: '/blog' })
   if (route.kind === 'guide') {
     if (route.path.startsWith(`${REMARK_HUB_PATH}/`)) trail.push({ name: 'Remark Codes', path: REMARK_HUB_PATH })
+    else if (route.path.startsWith(`${MODIFIER_HUB_PATH}/`)) trail.push({ name: 'Modifiers', path: MODIFIER_HUB_PATH })
     else trail.push({ name: 'Denial Codes', path: DENIAL_HUB_PATH })
   }
   trail.push({ name: route.label, path: route.path })

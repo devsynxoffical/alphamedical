@@ -725,7 +725,7 @@ export const services: Service[] = [
       },
       {
         question: 'When should modifier 25 vs. modifier 59 or X modifiers be used?',
-        answer: 'Modifier 25 applies when a separate, significant E/M visit happens on the same day as a procedure. Modifier 59 or the X modifiers (XE, XS, XP, XU) separate distinct non-E/M procedures that would otherwise bundle. See our guides on [modifier 25](/blog/modifier-25-in-medical-billing) and [modifier 59 vs. X modifiers](/blog/modifier-59-vs-x-modifiers).'
+        answer: 'Modifier 25 applies when a separate, significant E/M visit happens on the same day as a procedure. Modifier 59 or the X modifiers (XE, XS, XP, XU) separate distinct non-E/M procedures that would otherwise bundle. See our guides on [modifier 25](/blog/modifier-25-in-medical-billing), [modifier 59 vs. X modifiers](/blog/modifier-59-vs-x-modifiers) and [all billing modifiers](/modifiers).'
       },
       {
         question: 'How do you handle annual CPT, ICD-10-CM and HCPCS updates?',

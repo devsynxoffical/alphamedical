@@ -106,7 +106,8 @@ const DenialCodesHub: React.FC = () => (
           </div>
           <p className="dc-more">
             Remark codes (RARC) such as N130, M127 and N115 have their own guides: see{' '}
-            <Link to="/remark-codes">remittance advice remark codes</Link>. Codes change several times a year, so check the current X12 lists for anything new. For help working denials at
+            <Link to="/remark-codes">remittance advice remark codes</Link>. Many CO-4 and CO-97 denials come from modifier errors; see our{' '}
+            <Link to="/modifiers">medical billing modifier guides</Link>. Codes change several times a year, so check the current X12 lists for anything new. For help working denials at
             scale, see our{' '}<Link to="/denial-management-services">denial management services</Link>{' '}and the{' '}
             <Link to="/blog/top-10-reasons-for-medical-claim-denials-and-how-to-fix-them">top 10 reasons claims are denied</Link>.
           </p>

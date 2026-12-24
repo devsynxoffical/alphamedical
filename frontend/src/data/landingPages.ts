@@ -851,7 +851,7 @@ export const landingPages: LandingPageData[] = [
           'Verify eligibility and benefits before every visit, and again for recurring services',
           'Track [prior authorizations](/blog/what-is-authorization-in-medical-billing) by CPT code, units and date range, and attach the number to the claim',
           'Scrub claims against NCCI edits and payer rules before submission',
-          'Put [modifier 25](/blog/modifier-25-in-medical-billing), [59 and the X modifiers](/blog/modifier-59-vs-x-modifiers) on the right lines, supported by documentation',
+          'Put [modifier 25](/blog/modifier-25-in-medical-billing), [59 and the X modifiers](/blog/modifier-59-vs-x-modifiers) and [other modifiers](/modifiers) on the right lines, supported by documentation',
           'Link every procedure to the diagnosis that supports it with correct diagnosis pointers',
           'Confirm [rendering, referring](/blog/rendering-vs-referring-provider) and billing NPIs and taxonomy codes',
           'Work clearinghouse rejections daily so the [timely filing](/blog/timely-filing-limits-in-medical-billing) clock does not run out',

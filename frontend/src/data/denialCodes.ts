@@ -3032,7 +3032,7 @@ export const denialCodeExtras: Record<string, { example: string; specialties: { 
   'co-4': {
     example: 'A radiologist reads a CT scan performed on hospital equipment, but the claim goes out without modifier 26. The line is denied CO-4. The biller adds modifier 26 and sends a corrected claim for the professional component only.',
     specialties: [{ label: 'Radiology billing', path: '/specialties/radiology' }, { label: 'Orthopedic billing', path: '/specialties/orthopedics' }],
-    guide: { label: 'modifier 59 vs. XE, XS, XP and XU', path: '/blog/modifier-59-vs-x-modifiers' },
+    guide: { label: 'medical billing modifiers (24, 51, 95, KX, XU and more)', path: '/modifiers' },
   },
   'co-11': {
     example: 'A urine drug screen is billed with a diagnosis for low back pain only, and the payer denies it CO-11 because its policy requires a monitoring diagnosis. The record documents long-term opioid therapy, so the biller adds the supported diagnosis and resubmits.',
