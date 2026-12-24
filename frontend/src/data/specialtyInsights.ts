@@ -42,7 +42,7 @@ export const specialtyInsights: Record<string, SpecialtyInsight> = {
       { code: 'J0585', desc: 'Injection, onabotulinumtoxinA, 1 unit (billed with the injection procedure)' },
     ],
     modifiers: [
-      { mod: '26 / TC', use: 'Split billing when the neurologist interprets an EEG or study recorded on hospital or outside equipment' },
+      { mod: '26 / TC', use: 'Split billing when the neurologist interprets an EEG or study recorded on hospital or outside equipment ([modifier 26 vs TC guide](/blog/modifier-26-and-tc-professional-vs-technical-component))' },
       { mod: '25', use: 'Significant, separately identifiable E/M on the same day as a procedure such as botulinum toxin injections' },
       { mod: 'JW / JZ', use: 'Drug wastage reporting for single-dose vials: JW for the discarded amount, JZ when nothing was discarded' },
     ],
@@ -88,7 +88,7 @@ export const specialtyInsights: Record<string, SpecialtyInsight> = {
       { code: '92928', desc: 'Percutaneous coronary stent placement, single major coronary artery' },
     ],
     modifiers: [
-      { mod: '26 / TC', use: 'Split billing when the physician reads a test performed on hospital or outside equipment' },
+      { mod: '26 / TC', use: 'Split billing when the physician reads a test performed on hospital or outside equipment ([modifier 26 vs TC guide](/blog/modifier-26-and-tc-professional-vs-technical-component))' },
       { mod: '25', use: 'Significant, separately identifiable E/M on the same day as a procedure or test' },
       { mod: '59 / XS', use: 'Distinct procedural service when NCCI edits would otherwise bundle services' },
     ],
@@ -543,7 +543,7 @@ export const specialtyInsights: Record<string, SpecialtyInsight> = {
       { code: '77067', desc: 'Screening mammography, bilateral, including computer-aided detection when performed' },
     ],
     modifiers: [
-      { mod: '26', use: 'Professional component (interpretation) only' },
+      { mod: '26', use: 'Professional component (interpretation) only ([modifier 26 vs TC guide](/blog/modifier-26-and-tc-professional-vs-technical-component))' },
       { mod: 'TC', use: 'Technical component (equipment, staff, supplies) only' },
       { mod: '59 / XS / 76 / 77', use: 'Distinct or repeat studies on the same day' },
     ],
@@ -809,7 +809,7 @@ export const specialtyInsights: Record<string, SpecialtyInsight> = {
     ],
     modifiers: [
       { mod: '25', use: 'Significant, separately identifiable ED visit on the same day as a procedure such as a laceration repair' },
-      { mod: '26', use: 'Professional interpretation of an ECG or imaging study performed on hospital equipment' },
+      { mod: '26', use: 'Professional interpretation of an ECG or imaging study performed on hospital equipment ([modifier 26 vs TC guide](/blog/modifier-26-and-tc-professional-vs-technical-component))' },
       { mod: 'FS', use: 'Split (or shared) visit when a physician and a nurse practitioner or physician assistant both see the patient' },
     ],
     denials: [
@@ -1084,7 +1084,7 @@ export const specialtyInsights: Record<string, SpecialtyInsight> = {
       { code: '58340', desc: 'Catheterization and saline or contrast introduction for sonohysterography or hysterosalpingography' },
     ],
     modifiers: [
-      { mod: '26 / TC', use: 'Split billing when the physician only interprets an ultrasound or imaging study' },
+      { mod: '26 / TC', use: 'Split billing when the physician only interprets an ultrasound or imaging study ([modifier 26 vs TC guide](/blog/modifier-26-and-tc-professional-vs-technical-component))' },
       { mod: '25', use: 'Separately identifiable E/M on the same day as a procedure' },
       { mod: '52 / 53', use: 'Reduced or discontinued procedure, such as a cycle stopped before retrieval or transfer' },
     ],

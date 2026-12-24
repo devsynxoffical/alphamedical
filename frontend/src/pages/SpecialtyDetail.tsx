@@ -1,8 +1,7 @@
 import React from 'react'
 import { useParams, Link } from 'react-router-dom'
-import { ArrowLeft, CheckCircle, Star, Shield, Quote } from 'lucide-react'
+import { ArrowLeft, CheckCircle, Shield, ShieldCheck } from 'lucide-react'
 import { specialties } from '../data/specialties'
-import drLissaJenn from '../Images/doc lessa jenn.jpg'
 import PageTitle from '../components/PageTitle'
 import LeadSection from '../components/LeadSection'
 import NotFound from './NotFound'
@@ -33,18 +32,11 @@ const SpecialtyDetail: React.FC = () => {
                 <h1 className="specialty-title">{specialty.description}</h1>
                 <p className="specialty-description">{specialty.heroDescription}</p>
                 
-                <div className="testimonial-badge">
-                  <div className="doctor-image">
-                    <img loading="lazy" decoding="async" width="474" height="474" src={drLissaJenn} alt="Dr. Lissa Jenn" />
-                  </div>
-                  <div className="rating">
-                    <Star size={20} />
-                    <span>{specialty.testimonial.rating}</span>
-                    <span>Ratings</span>
-                  </div>
+                <div className="testimonial-badge trust-badge">
+                  <div className="trust-badge-icon"><ShieldCheck size={36} aria-hidden="true" /></div>
                   <div className="doctor-info">
-                    <span className="doctor-name">{specialty.testimonial.doctor}</span>
-                    <span className="years">{specialty.testimonial.years}</span>
+                    <span className="doctor-name">HIPAA-compliant billing team</span>
+                    <span className="years">Offices in Spotsylvania, VA and St. Petersburg, FL</span>
                   </div>
                 </div>
               </div>
@@ -97,27 +89,6 @@ const SpecialtyDetail: React.FC = () => {
         </div>
       </section>
 
-      {/* Testimonials Section */}
-      <section className="testimonials-enhanced section">
-        <div className="container">
-          <div className="testimonials-header">
-            <h2>Our Practitioners are Happy & Healthy</h2>
-          </div>
-          <div className="testimonials-grid">
-            {specialty.testimonials.map((testimonial, index) => (
-              <div key={index} className="testimonial-card-enhanced">
-                <div className="quote-icon">
-                  <Quote size={24} />
-                </div>
-                <p className="testimonial-quote">"{testimonial.quote}"</p>
-                <div className="testimonial-author">
-                  <span className="author-name">{testimonial.author}</span>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
 
       <LeadSection title={`Get a free ${specialty.name} billing assessment`} />
 

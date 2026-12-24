@@ -3,7 +3,7 @@
 // registered for sitemap / prerender / schema in src/seo/routes.ts.
 //
 // Rule for editors: only state company facts that are true and already used
-// elsewhere on the site (90+ specialties, 98% net collection rate, ~30 days in
+// elsewhere on the site (90+ specialties, 98% net collection rate as a target (never as a guaranteed result), ~30 days in
 // A/R, 72-hour claim turnaround, 92% first-pass rate, HIPAA-compliant, offices
 // in VA and FL). Industry figures must be phrased as typical ranges.
 
@@ -48,7 +48,7 @@ export interface LandingPageData {
 }
 
 const coreStats = [
-  { value: '98%', label: 'Net collection rate' },
+  { value: '98%', label: 'Net collection rate target' },
   { value: '92%', label: 'First-pass claim acceptance' },
   { value: '72 hrs', label: 'Claim turnaround' },
   { value: '90+', label: 'Specialties served' },
@@ -269,7 +269,7 @@ export const landingPages: LandingPageData[] = [
       'Analytics: monthly KPI dashboard and root-cause denial reporting',
     ],
     stats: [
-      { value: '98%', label: 'Net collection rate' },
+      { value: '98%', label: 'Net collection rate target' },
       { value: '~30', label: 'Days in A/R' },
       { value: '92%', label: 'First-pass claim acceptance' },
       { value: '72 hrs', label: 'Claim turnaround' },
@@ -393,7 +393,7 @@ export const landingPages: LandingPageData[] = [
     faqs: [
       { question: 'What is revenue cycle management in healthcare?', answer: 'Revenue cycle management is the process of tracking a patient encounter from scheduling and insurance verification through coding, claim submission, payment posting, denial management and patient collections, until the account balance is zero.' },
       { question: 'What is the difference between medical billing and RCM?', answer: 'Medical billing is one part of RCM: preparing, submitting and following up on claims. RCM also covers the front end (eligibility and prior authorization), coding and charge capture, and analytics across the whole cycle.' },
-      { question: 'What is a good net collection rate?', answer: 'A net collection rate of 95% or higher is widely considered a healthy benchmark for physician practices. Alpha Medi Assist reports a 98% net collection rate for its clients.' },
+      { question: 'What is a good net collection rate?', answer: 'A net collection rate of 95% or higher is widely considered a healthy benchmark for physician practices. Alpha Medi Assist works to a 98% net collection rate target and reports each client\'s actual rate in the monthly KPI report.' },
       { question: 'Can you take over only our denials or old A/R?', answer: 'Yes. We offer full RCM outsourcing or targeted projects such as denial management or cleanup of aging A/R over 90 days.' },
       { question: 'How do you report performance?', answer: 'Clients receive a monthly report covering collections, net collection rate, days in A/R, first-pass rate and denials by reason code, plus a review call.' },
       { question: 'What are the steps of the revenue cycle?', answer: 'The main steps are scheduling and registration, eligibility and benefits verification, prior authorization, charge capture and coding, claim submission, payment posting, denial management and A/R follow-up, and patient statements, with reporting across the whole cycle.' },

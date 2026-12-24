@@ -1,12 +1,11 @@
 import React, { useEffect } from 'react'
 import { Link } from 'react-router-dom'
-import { CheckCircle, Shield, TrendingUp, Users, Activity, FileText, Settings, ChevronDown, ChevronUp, Star, Database, DollarSign, ArrowLeft } from 'lucide-react'
+import { CheckCircle, Shield, TrendingUp, Users, Activity, FileText, Settings, ChevronDown, ChevronUp, Database, DollarSign, ArrowLeft, ShieldCheck } from 'lucide-react'
 import PageTitle from '../components/PageTitle'
 import RelatedLinks from '../components/RelatedLinks'
 import LeadSection from '../components/LeadSection'
 import SpecialtyInsights from '../components/SpecialtyInsights'
 import { specialtyRelatedLinks } from '../data/relatedLinks'
-import drJoe from '../Images/doc lessa jenn.jpg'
 import '../App.css'
 
 const Rheumatology: React.FC = () => {
@@ -46,19 +45,12 @@ const Rheumatology: React.FC = () => {
                                         Alpha Medi Assist is a rheumatology billing company for rheumatology practices and in-office infusion suites. We bill office visits, biologic infusions and injectables with the correct drug units and JW or JZ modifiers, manage prior authorizations, and follow up on every denial.
                                     </p>
 
-                                    <div className="testimonial-badge">
-                                        <div className="doctor-image">
-                                            <img loading="lazy" decoding="async" width="474" height="474" src={drJoe} alt="Dr. Sophia Reynolds" />
-                                        </div>
-                                        <div className="rating">
-                                            <Star size={20} fill="#ffc107" color="#ffc107" />
-                                            <span>5/5</span>
-                                            <span>Ratings</span>
-                                        </div>
-                                        <div className="doctor-info">
-                                            <span className="doctor-name">Dr. Sophia Reynolds</span>
-                                            <span className="years">6 Years working with AlphaMedi Assist</span>
-                                        </div>
+                                    <div className="testimonial-badge trust-badge">
+                                      <div className="trust-badge-icon"><ShieldCheck size={36} aria-hidden="true" /></div>
+                                      <div className="doctor-info">
+                                        <span className="doctor-name">HIPAA-compliant billing team</span>
+                                        <span className="years">Offices in Spotsylvania, VA and St. Petersburg, FL</span>
+                                      </div>
                                     </div>
                                 </div>
                             </div>
@@ -329,71 +321,6 @@ const Rheumatology: React.FC = () => {
                     </div>
                 </section>
 
-                {/* Testimonials - Centered */}
-                <section className="section">
-                    <div className="container">
-                        <div className="section-header text-center">
-                            <h2>Testimonials</h2>
-                        </div>
-                        <div className="testimonials-grid">
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">"AlphaMedi Assist improved our rheumatology billing accuracy and significantly reduced denials."</p>
-                                <p className="testimonial-author">Dr. Olivia Carter, New York</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">"Professional rheumatology billing services with excellent reporting and responsiveness."</p>
-                                <p className="testimonial-author">Dr. Daniel Kim, California</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">"Our infusion billing process became much smoother after outsourcing rheumatology billing."</p>
-                                <p className="testimonial-author">Dr. Hannah Brooks, Texas</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">"Outsourcing rheumatology billing services to Alpha Medi Assist helped us scale without stress."</p>
-                                <p className="testimonial-author">Dr. Robert Allen, Florida</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">"A dependable rheumatology billing company that understands complex coding and payer rules."</p>
-                                <p className="testimonial-author">Lisa M., Practice Manager, Illinois</p>
-                            </div>
-                        </div>
-                    </div>
-                </section>
 
                 {/* FAQ Section */}
                 <section className="section bg-light">

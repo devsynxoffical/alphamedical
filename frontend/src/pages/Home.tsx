@@ -87,7 +87,7 @@ const Home: React.FC = () => {
     <>
       <PageTitle
         title="Medical Billing Company for US Practices | Alpha Medi Assist"
-        description="Outsourced medical billing, coding, credentialing and RCM for US practices in 90+ specialties. HIPAA-compliant, 98% net collection rate. Free consultation."
+        description="Outsourced medical billing, coding, credentialing and RCM for US practices in 90+ specialties. HIPAA-compliant team, offices in VA and FL. Free consultation."
       />
       <div className="home">
         {/* Split-Screen Hero Section */}
@@ -145,7 +145,7 @@ const Home: React.FC = () => {
               </div>
               <div className="metric-item">
                 <div className="metric-value">98%</div>
-                <div className="metric-label">Net Collection Rate</div>
+                <div className="metric-label">Net Collection Rate Target</div>
               </div>
               <div className="metric-item">
                 <div className="metric-value">30</div>
@@ -175,7 +175,7 @@ const Home: React.FC = () => {
               {/* 1. Medical Billing Services */}
               <div className="service-card">
                 <div className="service-icon">
-                  <img loading="lazy" decoding="async"
+                  <img width={45} height={45} loading="lazy" decoding="async"
                     src={medicalExpanseIcon}
                     alt="Medical Billing"
                     style={{ width: '45px', height: '45px', objectFit: 'contain' }}
@@ -201,7 +201,7 @@ const Home: React.FC = () => {
               {/* 3. Payment Posting */}
               <div className="service-card">
                 <div className="service-icon">
-                  <img loading="lazy" decoding="async"
+                  <img width={45} height={45} loading="lazy" decoding="async"
                     src={cardPaymentIcon}
                     alt="Payment Posting"
                     style={{ width: '45px', height: '45px', objectFit: 'contain' }}
@@ -227,7 +227,7 @@ const Home: React.FC = () => {
               {/* 6. Healthcare SEO */}
               <div className="service-card">
                 <div className="service-icon">
-                  <img loading="lazy" decoding="async"
+                  <img width={45} height={45} loading="lazy" decoding="async"
                     src={growthIcon}
                     alt="Healthcare SEO"
                     style={{ width: '45px', height: '45px', objectFit: 'contain' }}
@@ -253,7 +253,7 @@ const Home: React.FC = () => {
               {/* 2. Medical Coding Services */}
               <div className="service-card">
                 <div className="service-icon">
-                  <img loading="lazy" decoding="async"
+                  <img width={45} height={45} loading="lazy" decoding="async"
                     src={brainIcon}
                     alt="Medical Coding"
                     style={{ width: '45px', height: '45px', objectFit: 'contain' }}
@@ -279,7 +279,7 @@ const Home: React.FC = () => {
               {/* 4. Credentialing Services */}
               <div className="service-card">
                 <div className="service-icon">
-                  <img loading="lazy" decoding="async"
+                  <img width={45} height={45} loading="lazy" decoding="async"
                     src={credentialIcon}
                     alt="Credentialing"
                     style={{ width: '45px', height: '45px', objectFit: 'contain' }}
@@ -305,7 +305,7 @@ const Home: React.FC = () => {
               {/* 5. Virtual Medical Receptionist Services */}
               <div className="service-card">
                 <div className="service-icon">
-                  <img loading="lazy" decoding="async"
+                  <img width={45} height={45} loading="lazy" decoding="async"
                     src={efficiencyIcon}
                     alt="Virtual Medical Receptionist"
                     style={{ width: '45px', height: '45px', objectFit: 'contain' }}
@@ -515,7 +515,7 @@ const Home: React.FC = () => {
             <div className="benefits-grid">
               <div className="benefit-card">
                 <div className="benefit-icon">
-                  <img loading="lazy" decoding="async"
+                  <img width={60} height={60} loading="lazy" decoding="async"
                     src={growthIcon}
                     alt="Maximize Revenue"
                     style={{ width: '60px', height: '60px', objectFit: 'contain' }}
@@ -526,7 +526,7 @@ const Home: React.FC = () => {
               </div>
               <div className="benefit-card">
                 <div className="benefit-icon">
-                  <img loading="lazy" decoding="async"
+                  <img width={60} height={60} loading="lazy" decoding="async"
                     src={performanceIcon}
                     alt="Faster Reimbursements"
                     style={{ width: '60px', height: '60px', objectFit: 'contain' }}
@@ -537,7 +537,7 @@ const Home: React.FC = () => {
               </div>
               <div className="benefit-card">
                 <div className="benefit-icon">
-                  <img loading="lazy" decoding="async"
+                  <img width={60} height={60} loading="lazy" decoding="async"
                     src={leftRightArrowsIcon}
                     alt="Minimize Denials"
                     style={{ width: '60px', height: '60px', objectFit: 'contain' }}
@@ -548,7 +548,7 @@ const Home: React.FC = () => {
               </div>
               <div className="benefit-card">
                 <div className="benefit-icon">
-                  <img loading="lazy" decoding="async"
+                  <img width={60} height={60} loading="lazy" decoding="async"
                     src={efficiencyIcon}
                     alt="Operational Efficiency"
                     style={{ width: '60px', height: '60px', objectFit: 'contain' }}
@@ -559,7 +559,7 @@ const Home: React.FC = () => {
               </div>
               <div className="benefit-card">
                 <div className="benefit-icon">
-                  <img loading="lazy" decoding="async"
+                  <img width={60} height={60} loading="lazy" decoding="async"
                     src={governanceIcon}
                     alt="Compliance & Accuracy"
                     style={{ width: '60px', height: '60px', objectFit: 'contain' }}
@@ -570,7 +570,7 @@ const Home: React.FC = () => {
               </div>
               <div className="benefit-card">
                 <div className="benefit-icon">
-                  <img loading="lazy" decoding="async"
+                  <img width={60} height={60} loading="lazy" decoding="async"
                     src={scalableIcon}
                     alt="Scalability"
                     style={{ width: '60px', height: '60px', objectFit: 'contain' }}
@@ -602,7 +602,7 @@ const Home: React.FC = () => {
                   <p>“Alpha Medi Assist transformed our billing process, reducing claim denials and improving cash flow by 12% within six months. Their medical billing services are efficient, accurate, and reliable.”</p>
                   <div className="testimonial-author">
                     <div className="author-info">
-                      <h4>Dr. Sarah L.</h4>
+                      <p className="h4-look">Dr. Sarah L.</p>
                       <span>California</span>
                     </div>
                   </div>
@@ -614,7 +614,7 @@ const Home: React.FC = () => {
                   <p>“The team’s medical coding services streamlined our revenue cycle, minimized errors, and ensured faster reimbursements. Our administrative workload has reduced dramatically.”</p>
                   <div className="testimonial-author">
                     <div className="author-info">
-                      <h4>Michael R.</h4>
+                      <p className="h4-look">Michael R.</p>
                       <span>Practice Manager, Texas</span>
                     </div>
                   </div>
@@ -626,7 +626,7 @@ const Home: React.FC = () => {
                   <p>“With Alpha Medi Assist, we achieved a 99% clean claim ratio within three months. Their expertise in specialty medical billing services significantly improved our financial performance.”</p>
                   <div className="testimonial-author">
                     <div className="author-info">
-                      <h4>Dr. Emily S.</h4>
+                      <p className="h4-look">Dr. Emily S.</p>
                       <span>New York</span>
                     </div>
                   </div>
@@ -638,7 +638,7 @@ const Home: React.FC = () => {
                   <p>“Their medical billing and credentialing services guided us through complex payer networks. We now have faster claim approvals and secured essential provider privileges.”</p>
                   <div className="testimonial-author">
                     <div className="author-info">
-                      <h4>Karen T.</h4>
+                      <p className="h4-look">Karen T.</p>
                       <span>Florida</span>
                     </div>
                   </div>
@@ -650,7 +650,7 @@ const Home: React.FC = () => {
                   <p>“The virtual medical assistant team handled our patient scheduling, billing follow-ups, and coding verification efficiently, allowing our staff to focus entirely on patient care.”</p>
                   <div className="testimonial-author">
                     <div className="author-info">
-                      <h4>Dr. James W.</h4>
+                      <p className="h4-look">Dr. James W.</p>
                       <span>Illinois</span>
                     </div>
                   </div>
@@ -663,7 +663,7 @@ const Home: React.FC = () => {
                   <p>“Alpha Medi Assist transformed our billing process, reducing claim denials and improving cash flow by 12% within six months. Their medical billing services are efficient, accurate, and reliable.”</p>
                   <div className="testimonial-author">
                     <div className="author-info">
-                      <h4>Dr. Sarah L.</h4>
+                      <p className="h4-look">Dr. Sarah L.</p>
                       <span>California</span>
                     </div>
                   </div>
@@ -785,7 +785,7 @@ const Home: React.FC = () => {
                     <span className="stat-desc">Clean Claim Rate</span>
                   </div>
                 </div>
-                <img loading="lazy" decoding="async"
+                <img width={1920} height={1280} loading="lazy" decoding="async"
                   src={ctaImage}
                   alt="Professional billing support"
                   className="cta-main-img"

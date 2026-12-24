@@ -129,6 +129,7 @@ export const codingPosts: BlogPost[] = [
       'Alpha Medi Assist coders review modifier use before claims go out and work CO-97 and CO-4 denials back to the cause, so the same error does not repeat.',
     ],
     related: [
+      { label: 'Modifier 26 vs TC: professional and technical components', path: '/blog/modifier-26-and-tc-professional-vs-technical-component' },
       { label: 'Modifier 59 vs. XE, XS, XP and XU', path: '/blog/modifier-59-vs-x-modifiers' },
       { label: 'CO-97: payment included in another service', path: '/denial-codes/co-97' },
       { label: 'CO-4: procedure code inconsistent with modifier', path: '/denial-codes/co-4' },
@@ -255,6 +256,7 @@ export const codingPosts: BlogPost[] = [
       'Alpha Medi Assist coders check NCCI edits and payer modifier policies before claims go out, and work CO-97 and CO-4 denials back to the cause.',
     ],
     related: [
+      { label: 'Modifier 26 vs TC: professional and technical components', path: '/blog/modifier-26-and-tc-professional-vs-technical-component' },
       { label: 'Modifier 25 in medical billing', path: '/blog/modifier-25-in-medical-billing' },
       { label: 'CO-97: payment included in another service', path: '/denial-codes/co-97' },
       { label: 'CO-4: procedure code inconsistent with modifier', path: '/denial-codes/co-4' },

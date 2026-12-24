@@ -904,7 +904,7 @@ export const denialCodes: DenialCode[] = [
       'Denial code CO-24 means the payer will not pay the service fee-for-service because it is covered by a capitation agreement or a managed care plan; if you are paid by capitation the line is written off, and if the patient belongs to a different plan the claim must be sent there.',
     seoTitle: 'CO-24 Denial Code: Meaning, Capitation & How to Fix It',
     seoDescription:
-      'CO-24 means the service is covered by a capitation agreement or managed care plan. When to write it off, when to bill the Medicare Advantage plan, and how to appeal.',
+      'CO-24 means the service is covered by capitation or a managed care plan. When to write it off, when to bill the Medicare Advantage plan, how to appeal.',
     glance: [
       { label: 'Group code', value: 'CO (Contractual Obligation)' },
       { label: 'Bill the patient?', value: 'No' },
@@ -963,7 +963,7 @@ export const denialCodes: DenialCode[] = [
       'Code CO-59 means the payer reduced payment for a procedure under its multiple-procedure or concurrent-procedure rules, such as paying the second surgery or imaging study at a lower rate; it is usually a correct contractual reduction, and only worth disputing when the codes were ranked or reduced incorrectly.',
     seoTitle: 'CO-59 Denial Code: Multiple Procedure Reduction Meaning',
     seoDescription:
-      'CO-59 (“59-Rdcd/denied, mult concurrnt px rules”) means payment was reduced under multiple or concurrent procedure rules. How the reduction works and when to dispute.',
+      'CO-59 (“59-Rdcd/denied, mult concurrnt px rules”) means payment was reduced under multiple procedure rules. How it works and when to dispute.',
     glance: [
       { label: 'Group code', value: 'CO (Contractual Obligation)' },
       { label: 'Bill the patient?', value: 'No' },
@@ -1084,7 +1084,7 @@ export const denialCodes: DenialCode[] = [
       'Denial code CO-151 means the payer decided the claim does not support the number of units or the frequency of the service billed, often because of a Medicare Medically Unlikely Edit (MUE) or a payer frequency limit; it is fixed by correcting the units, or by appealing with records that support the extra units.',
     seoTitle: 'CO-151 Denial Code: Meaning, MUE Units & How to Fix It',
     seoDescription:
-      'CO-151 means the payer does not accept the units or frequency billed, often because of a Medicare MUE. How to correct units, when modifiers apply, and how to appeal.',
+      'CO-151 means the payer does not accept the units or frequency billed, often due to a Medicare MUE. How to correct units, use modifiers and appeal.',
     glance: [
       { label: 'Group code', value: 'CO (Contractual Obligation)' },
       { label: 'Bill the patient?', value: 'No' },

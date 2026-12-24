@@ -109,7 +109,8 @@
 .si-list { margin: 0; padding-left: 1.1rem; display: grid; gap: 0.6rem; color: #334155; line-height: 1.6; font-size: 0.95rem; }
 .si .lp-table th[scope="row"] { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; color: #1d4ed8; }
 .si-faq-title { font-size: 1.35rem; margin: 2.5rem 0 1rem; }
-.si .lp-faq h4 { margin: 0 0 0.5rem; font-size: 1.05rem; }
+.si .lp-faq h4,
+.si .lp-faq .h4-look { margin: 0 0 0.5rem; font-size: 1.05rem; }
 .si-seealso { margin: 1.75rem 0 0; padding: 1rem 1.25rem; background: #eff6ff; border-radius: 12px; color: #1e3a8a; line-height: 1.6; }
 .si-seealso a { color: #1d4ed8; font-weight: 700; display: inline-flex; align-items: center; gap: 0.25rem; }
 .si-note { margin: 1.25rem 0 0; font-size: 0.8rem; color: #64748b; line-height: 1.5; }

@@ -1037,3 +1037,24 @@ The full audit is in the owner report (6 Dec).
 - Credentialing page enhancement merged onto main (with the other contributor's hero, infographic and timeline FAQ).
 
 **Flagged for the owner, not changed:** one stock photo appears on 22 specialty pages labelled with about 20 different doctor names (Dr. Samuel, Dr. Joe, Dr. Lissa Jenn and others). This is a trust and E-E-A-T risk; it needs real photos and names, or the names removed.
+
+## 2026-12-24: On-page audit fixes (102 pages)
+
+The audit of the 18 Dec build passed titles, descriptions, canonicals, H1s, schema, alt text and internal links. The following fixes were made, each verified with zero visual change (computed heading styles and rendered image sizes compared before and after at 1366 px and 390 px):
+
+- **Meta descriptions:** CO-59, CO-151 and CO-24 trimmed to 160 characters or fewer.
+- **Heading order:** 7 pages had skipped levels (H2 → H4). Fixed on home, services, specialities, about, contact, privacy and terms:
+  - former h4 elements are now h3 or h2 with the `.h4-look` class;
+  - homepage testimonial names are no longer headings;
+  - the specialities grid has a visually hidden H2.
+- **Image dimensions:** width and height added on home, specialities, services, contact and about.
+- **Modifier 26/TC guide:** internal links added from the 26/TC modifier rows on 5 specialty billing guides and from the modifier 25 and modifier 59 articles.
+- **Trust and E-E-A-T:**
+  - **Hero badge:** the stock-photo doctor badge ("Dr. X, 5/5, 6 years") on all 22 specialty pages is replaced with a factual badge: HIPAA-compliant billing team, offices in Spotsylvania, VA and St. Petersburg, FL.
+  - **Testimonial sections:** removed from the specialty pages, because the same doctor names were repeated across specialties.
+  - **98% net collection rate:** now shown as a target. It is no longer in the homepage meta description.
+- **Left for the owner:**
+  - The homepage "Client Success Stories" (names plus 12% and 99% figures) need confirmation that they are real clients.
+  - Author and reviewer names with credentials are still needed for E-E-A-T. Articles are currently authored by the organization.
+  - Case study data.
+  - BAA wording is kept: a billing company that handles PHI must sign a BAA under HIPAA.

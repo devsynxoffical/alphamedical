@@ -79,7 +79,7 @@ const SpecialtyInsights: React.FC<{ id: string; name: string }> = ({ id, name })
               {data.modifiers.map((m) => (
                 <div key={m.mod}>
                   <dt>{m.mod}</dt>
-                  <dd>{m.use}</dd>
+                  <dd>{renderInline(m.use)}</dd>
                 </div>
               ))}
             </dl>

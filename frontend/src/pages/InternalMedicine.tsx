@@ -1,12 +1,11 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowLeft, Star, CheckCircle, Shield, Quote, TrendingUp, Users, FileText, Lock, Activity, BarChart } from 'lucide-react'
+import { ArrowLeft, CheckCircle, Shield, TrendingUp, Users, FileText, Lock, Activity, BarChart, ShieldCheck } from 'lucide-react'
 import PageTitle from '../components/PageTitle'
 import RelatedLinks from '../components/RelatedLinks'
 import LeadSection from '../components/LeadSection'
 import SpecialtyInsights from '../components/SpecialtyInsights'
 import { specialtyRelatedLinks } from '../data/relatedLinks'
-import drLissaJenn from '../Images/doc lessa jenn.jpg'
 
 const InternalMedicine: React.FC = () => {
     return (
@@ -35,19 +34,12 @@ const InternalMedicine: React.FC = () => {
 
 
 
-                                    <div className="testimonial-badge">
-                                        <div className="doctor-image">
-                                            <img loading="lazy" decoding="async" width="474" height="474" src={drLissaJenn} alt="Dr. Lissa Jenn" />
-                                        </div>
-                                        <div className="rating">
-                                            <Star size={20} fill="#ffc107" color="#ffc107" />
-                                            <span>5/5</span>
-                                            <span>Ratings</span>
-                                        </div>
-                                        <div className="doctor-info">
-                                            <span className="doctor-name">Dr. Lissa Jenn</span>
-                                            <span className="years">6 Years working with Alpha Medi Assist</span>
-                                        </div>
+                                    <div className="testimonial-badge trust-badge">
+                                      <div className="trust-badge-icon"><ShieldCheck size={36} aria-hidden="true" /></div>
+                                      <div className="doctor-info">
+                                        <span className="doctor-name">HIPAA-compliant billing team</span>
+                                        <span className="years">Offices in Spotsylvania, VA and St. Petersburg, FL</span>
+                                      </div>
                                     </div>
                                 </div>
                             </div>
@@ -292,51 +284,6 @@ const InternalMedicine: React.FC = () => {
                     </div>
                 </section>
 
-                {/* Testimonials Section */}
-                <section className="testimonials-enhanced section">
-                    <div className="container">
-                        <div className="testimonials-header">
-                            <h2>Testimonials</h2>
-                        </div>
-                        <div className="testimonials-grid">
-                            <div className="testimonial-card-enhanced">
-                                <div className="quote-icon"><Quote size={24} /></div>
-                                <p className="testimonial-quote">"Alpha Medi Assist streamlined our Internal Medicine Medical Billing Services, reducing errors and increasing revenue."</p>
-                                <div className="testimonial-author">
-                                    <span className="author-name">Dr. Lissa Jenn, Massachusetts</span>
-                                </div>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="quote-icon"><Quote size={24} /></div>
-                                <p className="testimonial-quote">"Fast, accurate, and hassle-free medical billing for internal medicine practices. Highly recommended!"</p>
-                                <div className="testimonial-author">
-                                    <span className="author-name">Dr. Theo James, New York</span>
-                                </div>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="quote-icon"><Quote size={24} /></div>
-                                <p className="testimonial-quote">"Reliable medical billing internal medicine solutions improved our collections and workflow efficiency."</p>
-                                <div className="testimonial-author">
-                                    <span className="author-name">Emilia Munro, California</span>
-                                </div>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="quote-icon"><Quote size={24} /></div>
-                                <p className="testimonial-quote">"Their Internal Medicine RCM services helped our practice manage claims efficiently and reduce administrative burden."</p>
-                                <div className="testimonial-author">
-                                    <span className="author-name">Dr. Branden Griffiths, Florida</span>
-                                </div>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="quote-icon"><Quote size={24} /></div>
-                                <p className="testimonial-quote">"Outsourcing internal medicine billing to Alpha Medi Assist was one of the best decisions for our clinic."</p>
-                                <div className="testimonial-author">
-                                    <span className="author-name">Michael P., Practice Manager, Texas</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
 
                 {/* FAQ Section */}
                 <section className="section bg-light">

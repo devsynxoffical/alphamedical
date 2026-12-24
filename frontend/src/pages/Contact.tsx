@@ -84,7 +84,7 @@ const Contact: React.FC = () => {
               </Link>
             </div>
             <div className="contact-hero-right">
-              <img loading="lazy" decoding="async"
+              <img loading="lazy" decoding="async" width={1280} height={720}
                 src={contactHeroImg}
                 alt="Team discussing strategy"
                 className="contact-hero-image"
@@ -109,21 +109,21 @@ const Contact: React.FC = () => {
                   <div className="contact-item">
                     <Mail size={20} className="text-primary" />
                     <div>
-                      <h4>Email</h4>
+                      <h3 className="h4-look">Email</h3>
                       <a href="mailto:info@alphamediassist.com">info@alphamediassist.com</a>
                     </div>
                   </div>
                   <div className="contact-item">
                     <Phone size={20} className="text-primary" />
                     <div>
-                      <h4>Phone</h4>
+                      <h3 className="h4-look">Phone</h3>
                       <a href="tel:+14245427170">+1 (424) 542-7170</a>
                     </div>
                   </div>
                   <div className="contact-item">
                     <MapPin size={20} className="text-primary" />
                     <div>
-                      <h4>Locations</h4>
+                      <h3 className="h4-look">Locations</h3>
                       <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', marginTop: '0.25rem' }}>
                         <div>
                           <strong>Spotsylvania, VA</strong>
