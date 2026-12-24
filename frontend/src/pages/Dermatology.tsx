@@ -224,8 +224,8 @@ const Dermatology: React.FC = () => {
                                 <p>We manage documentation for medical dermatology, cosmetic procedures, and billings dermatology and aesthetics services with accuracy.</p>
                             </div>
                             <div className="support-card" style={{ background: 'white', padding: '2rem', borderRadius: '16px', borderTop: '4px solid #0d6efd', boxShadow: '0 4px 15px rgba(0,0,0,0.05)' }}>
-                                <h3 style={{ marginBottom: '1rem', fontSize: '1.25rem', color: '#1a1a1a' }}>Seamless Billing & Prior Authorization</h3>
-                                <p>Our team handles insurance verification and prior authorizations for procedures requiring approval.</p>
+                                <h3 style={{ marginBottom: '1rem', fontSize: '1.25rem', color: '#1a1a1a' }}>Dermatology Prior Authorization Services</h3>
+                                <p>Our team handles insurance verification, predeterminations and prior authorizations for dermatology procedures, phototherapy and biologic drugs that need payer approval, and tracks each request until it is approved.</p>
                             </div>
                             <div className="support-card" style={{ background: 'white', padding: '2rem', borderRadius: '16px', borderTop: '4px solid #0d6efd', boxShadow: '0 4px 15px rgba(0,0,0,0.05)' }}>
                                 <h3 style={{ marginBottom: '1rem', fontSize: '1.25rem', color: '#1a1a1a' }}>24/7 Support for Dermatology Clinics</h3>
