@@ -13,6 +13,8 @@ export interface SpecialtyInsight {
   intro: string
   codes: { code: string; desc: string }[]
   modifiers: { mod: string; use: string }[]
+  /** Heading for the modifiers card (e.g. dental claims, which use tooth and surface data instead of modifiers) */
+  modifiersTitle?: string
   denials: string[]
   documentation: string[]
   faqs: { question: string; answer: string }[]
@@ -1276,6 +1278,115 @@ export const specialtyInsights: Record<string, SpecialtyInsight> = {
       { question: 'Which place of service code is used for urgent care?', answer: 'POS 20 is the CMS code for an urgent care facility. Some payers require POS 11 (office) under their contract, so the POS should follow each payer\'s rules.' },
       { question: 'When is modifier 25 needed in urgent care?', answer: 'Add modifier 25 to the E/M when the provider does a significant, separately documented evaluation on the same day as a procedure such as wound repair, an injection or splinting.' },
       { question: 'Can urgent care centers bill after-hours codes?', answer: 'Some payers pay 99051 for services during regularly scheduled evening, weekend or holiday hours, while others bundle it. Check each payer\'s policy before billing it.' },
+    ],
+  },
+  'dental-billing': {
+    intro:
+      'Dental billing uses CDT codes from the American Dental Association, not CPT, and is sent on the ADA claim form or the 837D. Dental plans pay within annual maximums and frequency limits, and many major services need X-rays, perio charting or a narrative. Some dental services, such as oral surgery after an injury, are billed to the patient\'s medical plan with CPT and ICD-10 codes instead.',
+    codes: [
+      { code: 'D0120', desc: 'Periodic oral evaluation, established patient' },
+      { code: 'D0140', desc: 'Limited oral evaluation, problem focused' },
+      { code: 'D0150', desc: 'Comprehensive oral evaluation, new or established patient' },
+      { code: 'D0210', desc: 'Intraoral complete series of radiographic images' },
+      { code: 'D0274', desc: 'Bitewings, four radiographic images' },
+      { code: 'D1110 / D1120', desc: 'Prophylaxis, adult / child' },
+      { code: 'D4341 / D4342', desc: 'Periodontal scaling and root planing, four or more teeth / one to three teeth, per quadrant' },
+      { code: 'D2740', desc: 'Crown, porcelain/ceramic' },
+      { code: 'D3330', desc: 'Endodontic therapy, molar tooth (excluding final restoration)' },
+      { code: 'D7140', desc: 'Extraction, erupted tooth or exposed root' },
+    ],
+    modifiersTitle: 'Claim details that matter',
+    modifiers: [
+      { mod: 'Tooth and surface', use: 'Tooth number and surfaces for restorations, crowns, endodontics and extractions; a missing or wrong tooth number is a common rejection' },
+      { mod: 'Quadrant or arch', use: 'Quadrant for scaling and root planing, arch for dentures and some appliances' },
+      { mod: 'Attachments', use: 'Pre-operative X-rays, perio charting with pocket depths, or intraoral photos when the plan asks for them' },
+      { mod: 'Narrative', use: 'A short clinical reason for crowns, buildups, replacements and anything outside the plan\'s usual frequency' },
+    ],
+    denials: [
+      'Frequency limits, such as cleanings, bitewings or full-mouth X-rays billed sooner than the plan allows',
+      'Annual maximum reached, so the plan stops paying for the year',
+      'Crowns and scaling and root planing sent without X-rays, perio charting or a narrative',
+      'Alternate benefit: a posterior composite paid at the amalgam rate, with the difference left to the patient',
+      'Missing tooth clause or waiting periods on new dental plans',
+    ],
+    documentation: [
+      'Clinical notes with tooth numbers, surfaces and the reason for treatment',
+      'Dated X-rays and, for periodontal care, a full perio chart with pocket depths',
+      'Signed treatment plan and financial agreement for the patient\'s share',
+      'Pre-treatment estimate (predetermination) results for major work when the plan offers one',
+    ],
+    payerRules: [
+      'Dental plans set frequency limits per code, for example on cleanings, exams and X-rays, which vary by plan.',
+      'Most dental plans have an annual maximum and may have waiting periods for basic and major services.',
+      'Many plans apply an alternate benefit (least expensive alternative treatment) and pay a lower-cost option, such as amalgam instead of a posterior composite.',
+      'Medical plans may cover some dental-related care, such as treatment after an accident or oral surgery, when billed with CPT and ICD-10 codes on a CMS-1500 claim.',
+    ],
+    denialCodes: ['co-119', 'co-151', 'co-16', 'co-50'],
+    denialWhy: {
+      'co-119': 'Annual dental maximum reached for the benefit year',
+      'co-151': 'Cleanings, exams or X-rays billed more often than the plan frequency allows',
+      'co-16': 'Missing tooth number, surface, X-ray or narrative',
+      'co-50': 'Scaling and root planing or a crown not supported by the X-rays or perio chart',
+    },
+    faqs: [
+      { question: 'What are dental billing services?', answer: 'Dental billing services cover insurance verification, CDT coding, sending claims with X-rays and narratives, posting payments, working denials and following up on unpaid claims for dental practices.' },
+      { question: 'What is the difference between CDT and CPT codes?', answer: 'CDT codes are published by the American Dental Association and are used on dental claims. CPT codes are published by the AMA and are used on medical claims. Some dental-related care is billed to medical plans with CPT and ICD-10 codes.' },
+      { question: 'Why do dental claims for crowns get denied?', answer: 'Common reasons are a missing pre-operative X-ray or narrative, a replacement within the plan\'s replacement limit (often several years), a missing tooth clause, or a plan that downgrades the crown under an alternate benefit.' },
+      { question: 'When can dental procedures be billed to medical insurance?', answer: 'Medical plans may cover dental-related care such as treatment after an accident, oral surgery, biopsies or oral appliances for sleep apnea, depending on the plan. These are billed with CPT or HCPCS and ICD-10 codes on a CMS-1500 claim.' },
+      { question: 'What does scaling and root planing need for approval?', answer: 'Most plans want a full perio chart showing pocket depths, current X-rays showing bone loss, and the quadrants treated. D4341 is for four or more teeth in a quadrant and D4342 for one to three teeth.' },
+    ],
+  },
+  'physical-therapy': {
+    intro:
+      'Physical therapy billing is built on timed CPT codes, so units, minutes and the plan of care decide payment. Medicare counts units under the 8-minute rule, requires modifier GP on therapy services, and needs modifier KX once yearly therapy costs pass the CMS threshold. Commercial plans add visit limits and authorizations.',
+    codes: [
+      { code: '97161 / 97162 / 97163', desc: 'Physical therapy evaluation, low / moderate / high complexity' },
+      { code: '97164', desc: 'Physical therapy re-evaluation' },
+      { code: '97110', desc: 'Therapeutic exercise, each 15 minutes' },
+      { code: '97112', desc: 'Neuromuscular re-education, each 15 minutes' },
+      { code: '97116', desc: 'Gait training, each 15 minutes' },
+      { code: '97140', desc: 'Manual therapy techniques, each 15 minutes' },
+      { code: '97530', desc: 'Therapeutic activities, each 15 minutes' },
+      { code: 'G0283', desc: 'Unattended electrical stimulation (Medicare)' },
+    ],
+    modifiers: [
+      { mod: 'GP', use: 'Services delivered under an outpatient physical therapy plan of care; required by Medicare on every therapy line' },
+      { mod: 'KX', use: 'Therapy is medically necessary above the yearly Medicare threshold amount, with documentation to support it' },
+      { mod: 'CQ', use: 'Service furnished in whole or in part by a physical therapist assistant; Medicare pays these at a reduced rate' },
+      { mod: '59 / XU', use: 'Separate time intervals when NCCI pairs codes such as 97530 and 97140 on the same day' },
+    ],
+    denials: [
+      'Units that do not match the timed minutes under the 8-minute rule',
+      'Missing GP, KX or CQ modifiers on Medicare claims',
+      'Visits past the authorized number or the plan\'s yearly visit limit',
+      'No signed or certified plan of care, or a recertification that was missed',
+      'NCCI pairs such as 97530 and 97140 billed without modifier 59 or XU',
+    ],
+    documentation: [
+      'Initial evaluation with measurable goals, and a plan of care signed by the physician or NPP',
+      'Total timed minutes and minutes per code for each visit',
+      'Progress reports at least every 10 treatment days for Medicare patients',
+      'Recertification of the plan of care when it changes or at least every 90 days',
+    ],
+    payerRules: [
+      'Medicare counts timed units with the 8-minute rule: a unit needs at least 8 minutes, and units are based on total timed minutes for the visit.',
+      'Medicare requires modifier KX once a patient\'s yearly therapy costs pass the CMS threshold amount, and claims above a higher level may be reviewed.',
+      'Medicare pays services by a physical therapist assistant (modifier CQ) at a reduced rate.',
+      'Commercial and Medicaid plans often require prior authorization and set visit limits per year or per condition.',
+    ],
+    denialCodes: ['co-198', 'co-4', 'co-97', 'co-50'],
+    denialWhy: {
+      'co-198': 'Visits past the number the authorization approved',
+      'co-4': 'Missing GP, KX or CQ modifier',
+      'co-97': '97530 and 97140, or other NCCI pairs, bundled on the same day',
+      'co-50': 'Plan of care or progress notes do not show skilled therapy is still needed',
+    },
+    faqs: [
+      { question: 'What are physical therapy billing services?', answer: 'Physical therapy billing services cover eligibility and authorization checks, CPT coding with timed units and modifiers, sending claims, posting payments and working denials for outpatient physical therapy practices.' },
+      { question: 'What is the 8-minute rule in physical therapy billing?', answer: 'Medicare bills timed codes in 15-minute units, and a unit counts only when at least 8 minutes are provided. Units are based on the total timed minutes in the visit, so the minutes per code must be documented.' },
+      { question: 'When is modifier KX used?', answer: 'Medicare requires KX when a patient\'s yearly therapy costs pass the CMS threshold amount and the services are still medically necessary. Without KX, claims above the threshold are denied.' },
+      { question: 'What does modifier CQ mean?', answer: 'CQ shows the service was furnished in whole or in part by a physical therapist assistant. Medicare pays these services at a reduced rate.' },
+      { question: 'Why are 97530 and 97140 denied together?', answer: 'NCCI pairs these codes on the same day. They can be paid together when they are done in separate time intervals, documented separately and billed with modifier 59 or XU.' },
     ],
   },
 }

@@ -74,7 +74,7 @@ const SpecialtyInsights: React.FC<{ id: string; name: string }> = ({ id, name })
           </div>
 
           <div className="si-card">
-            <h3>Modifiers that matter</h3>
+            <h3>{data.modifiersTitle ?? 'Modifiers that matter'}</h3>
             <dl className="si-dl">
               {data.modifiers.map((m) => (
                 <div key={m.mod}>

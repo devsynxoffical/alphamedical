@@ -2743,7 +2743,7 @@ export const denialCodeExtras: Record<string, { example: string; specialties: { 
   },
   'co-119': {
     example: 'A patient\u2019s plan covers 20 physical therapy visits a year. Visit 21 is denied PR-119. The practice confirms the count in the portal, bills the patient under the signed financial policy, and from now on checks remaining visits when a plan of care is set up.',
-    specialties: [{ label: 'Mental health billing', path: '/specialties/mental-health-counseling' }, { label: 'Orthopedic billing', path: '/specialties/orthopedics' }],
+    specialties: [{ label: 'Mental health billing', path: '/specialties/mental-health-counseling' }, { label: 'Dental billing', path: '/specialties/dental-billing' }],
   },
   'co-16': {
     example: 'A secondary claim is sent to the second insurer without the primary payer\'s payment information. The remittance shows CO-16 with remark MA04. The biller adds the primary remittance data to the claim and resubmits, and the secondary pays.',
@@ -2911,7 +2911,7 @@ export const denialCodeExtras: Record<string, { example: string; specialties: { 
   },
   'co-198': {
     example: 'A physical therapy plan is authorized for 12 visits, and visits 13 and 14 are denied CO-198. The therapist sends updated progress notes, the payer extends the authorization, and the two visits are resubmitted.',
-    specialties: [{ label: 'Orthopedic billing', path: '/specialties/orthopedics' }, { label: 'Mental health billing', path: '/specialties/mental-health-counseling' }],
+    specialties: [{ label: 'Orthopedic billing', path: '/specialties/orthopedics' }, { label: 'Physical therapy billing', path: '/specialties/physical-therapy' }],
   },
   'co-222': {
     example: 'A home care agency\'s Medicaid contract caps monthly hours, and claims at the end of the month are denied CO-222. The billing team finds the cap was reached because time was rounded up to units incorrectly, fixes the conversion and corrects the claims.',

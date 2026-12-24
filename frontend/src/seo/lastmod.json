@@ -56,7 +56,7 @@
     "date": "2026-12-10"
   },
   "/medical-billing-specialities": {
-    "hash": "fdcd15a8a779978b",
+    "hash": "084a20ce9b00bbbe",
     "date": "2026-12-24"
   },
   "/specialties/internal-medicine": {
@@ -280,7 +280,7 @@
     "date": "2026-12-06"
   },
   "/sitemap": {
-    "hash": "31bc990a22ca111c",
+    "hash": "b3b5aad78a2b31b3",
     "date": "2026-12-24"
   },
   "/privacy-policy": {
@@ -336,8 +336,8 @@
     "date": "2026-12-07"
   },
   "/denial-codes/co-119": {
-    "hash": "069bcdc06d7a47f1",
-    "date": "2026-12-04"
+    "hash": "1882f420526eccd5",
+    "date": "2026-12-24"
   },
   "/denial-codes/co-27": {
     "hash": "73e14ec5800bc07a",
@@ -500,7 +500,7 @@
     "date": "2026-12-24"
   },
   "/denial-codes/co-198": {
-    "hash": "28c3bf0f3f8a4dee",
+    "hash": "cd7b345e6bc12412",
     "date": "2026-12-24"
   },
   "/denial-codes/co-222": {
@@ -525,6 +525,14 @@
   },
   "/specialties/urgent-care": {
     "hash": "48f3a0240c63370d",
+    "date": "2026-12-24"
+  },
+  "/specialties/dental-billing": {
+    "hash": "8822fb6b018c429c",
+    "date": "2026-12-24"
+  },
+  "/specialties/physical-therapy": {
+    "hash": "0101e16bf5278191",
     "date": "2026-12-24"
   }
 }
