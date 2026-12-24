@@ -28,7 +28,7 @@
     "date": "2026-12-24"
   },
   "/denial-management-services": {
-    "hash": "4921849123be7a15",
+    "hash": "16ef362aed0e6c47",
     "date": "2026-12-24"
   },
   "/medical-coding-services": {
@@ -220,7 +220,7 @@
     "date": "2026-12-24"
   },
   "/denial-codes": {
-    "hash": "318ecedcaf0a988d",
+    "hash": "4a9ea1a45e73d50a",
     "date": "2026-12-24"
   },
   "/denial-codes/co-16": {
@@ -240,7 +240,7 @@
     "date": "2026-12-07"
   },
   "/denial-codes/co-4": {
-    "hash": "aa7ab7d8ece7eeda",
+    "hash": "d98e0bf0b65b52ea",
     "date": "2026-12-24"
   },
   "/denial-codes/co-11": {
@@ -260,7 +260,7 @@
     "date": "2026-12-24"
   },
   "/denial-codes/co-50": {
-    "hash": "771583ffe0bf8923",
+    "hash": "8af255c7b06531ee",
     "date": "2026-12-24"
   },
   "/denial-codes/co-109": {
@@ -268,7 +268,7 @@
     "date": "2026-12-04"
   },
   "/denial-codes/co-197": {
-    "hash": "922337ee8055cf08",
+    "hash": "daea800e8e399e0f",
     "date": "2026-12-24"
   },
   "/free-consultation": {
@@ -280,7 +280,7 @@
     "date": "2026-12-06"
   },
   "/sitemap": {
-    "hash": "a01e3ba7351a696e",
+    "hash": "63f5d1f33f3ba8e1",
     "date": "2026-12-24"
   },
   "/privacy-policy": {
@@ -320,7 +320,7 @@
     "date": "2026-12-24"
   },
   "/denial-codes/co-151": {
-    "hash": "b6d3b7a6a1ddd087",
+    "hash": "11fcd6fd7e6a80c7",
     "date": "2026-12-24"
   },
   "/denial-codes/co-252": {
@@ -340,7 +340,7 @@
     "date": "2026-12-04"
   },
   "/denial-codes/co-27": {
-    "hash": "9a3ea6219706ee4d",
+    "hash": "73e14ec5800bc07a",
     "date": "2026-12-24"
   },
   "/denial-codes/co-23": {
@@ -416,7 +416,7 @@
     "date": "2026-12-24"
   },
   "/denial-codes/co-299": {
-    "hash": "a8ae905a873db40b",
+    "hash": "1733bb35f384e79f",
     "date": "2026-12-24"
   },
   "/denial-codes/pr-31": {
@@ -485,6 +485,38 @@
   },
   "/denial-codes/co-256": {
     "hash": "3ba843cf428b4836",
+    "date": "2026-12-24"
+  },
+  "/denial-codes/co-b7": {
+    "hash": "1e96cbcfa157fd00",
+    "date": "2026-12-24"
+  },
+  "/denial-codes/co-55": {
+    "hash": "c0254134a1ce7fd1",
+    "date": "2026-12-24"
+  },
+  "/denial-codes/co-8": {
+    "hash": "bac608023e1acbac",
+    "date": "2026-12-24"
+  },
+  "/denial-codes/co-198": {
+    "hash": "28c3bf0f3f8a4dee",
+    "date": "2026-12-24"
+  },
+  "/denial-codes/co-222": {
+    "hash": "4f5e118e2b5e27c9",
+    "date": "2026-12-24"
+  },
+  "/denial-codes/co-288": {
+    "hash": "032bea206d90b966",
+    "date": "2026-12-24"
+  },
+  "/denial-codes/co-5": {
+    "hash": "0c9828dbbe5e5901",
+    "date": "2026-12-24"
+  },
+  "/denial-codes/co-58": {
+    "hash": "b2c1cb8563d35c63",
     "date": "2026-12-24"
   }
 }

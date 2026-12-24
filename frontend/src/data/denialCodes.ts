@@ -76,6 +76,14 @@ export const denialCodeSources: Record<string, { label: string; url: string }[]>
   'co-242': [X12_CARC],
   'co-a1': [X12_CARC, X12_RARC],
   'co-256': [X12_CARC],
+  'co-b7': [X12_CARC, CMS_MANUAL],
+  'co-55': [X12_CARC, CMS_MANUAL],
+  'co-8': [X12_CARC, CMS_MANUAL],
+  'co-198': [X12_CARC, CMS_MANUAL],
+  'co-222': [X12_CARC, CMS_MANUAL],
+  'co-288': [X12_CARC, CMS_MANUAL],
+  'co-5': [X12_CARC, CMS_MANUAL],
+  'co-58': [X12_CARC, CMS_MANUAL],
 }
 
 export const denialCodes: DenialCode[] = [
@@ -379,7 +387,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'Can I bill the patient for CO-4?', answer: 'No. CO-4 uses the Contractual Obligation group code, so the provider must correct the claim instead of billing the patient.' },
       { question: 'Which modifiers cause CO-4 most often?', answer: 'Common causes are 26 and TC on codes without a professional/technical split, missing laterality (RT, LT, 50), modifier 25 placed on the wrong line, and 59 or X modifiers on code pairs where a modifier is not allowed.' },
     ],
-    relatedCodes: ['co-97', 'co-11', 'co-16', 'co-236'],
+    relatedCodes: ['co-97', 'co-11', 'co-16', 'co-236', 'co-8'],
   },
 
   // ------------------------------------------------------------------ CO-11
@@ -672,7 +680,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'What is the difference between CO-50 and PR-50?', answer: 'With CO-50 the provider is liable. PR-50 appears when the patient is liable, for example when a Medicare patient signed a valid Advance Beneficiary Notice before the service.' },
       { question: 'Can I bill the patient for CO-50?', answer: 'Not for a CO-50 denial. You can bill the patient only when liability has shifted to them, such as with a valid ABN for Medicare (reported as PR-50).' },
     ],
-    relatedCodes: ['co-11', 'co-197', 'co-16', 'co-272'],
+    relatedCodes: ['co-11', 'co-197', 'co-16', 'co-272', 'co-55'],
   },
 
   // ------------------------------------------------------------------ CO-109
@@ -789,7 +797,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'What is the difference between CO-197 and CO-198?', answer: 'CO-197 means the authorization is absent. CO-198 means an authorization exists but the service exceeded it, such as more units or visits than were approved.' },
       { question: 'Can I bill the patient for a missing authorization?', answer: 'No. CO-197 uses the Contractual Obligation group code, so the provider cannot transfer the amount to the patient.' },
     ],
-    relatedCodes: ['co-50', 'co-16', 'co-109', 'co-242'],
+    relatedCodes: ['co-50', 'co-16', 'co-109', 'co-242', 'co-198', 'co-288'],
   },
 
   // ------------------------------------------------------------------ PR-2
@@ -1145,7 +1153,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'Can a modifier fix a CO-151 denial?', answer: 'Only when the services were truly separate. For MUEs applied per claim line, units performed on different sites or sessions can be reported on separate lines with the right anatomic modifiers or modifier 59/XS. For MUEs applied per date of service, a modifier does not help; correct the units or appeal with records.' },
       { question: 'What is the difference between CO-151 and CO-119?', answer: 'CO-151 means the units or frequency on this claim are not supported. CO-119 means the patient has reached the benefit maximum for the time period, such as a yearly visit limit.' },
     ],
-    relatedCodes: ['co-50', 'co-4', 'co-97', 'co-150'],
+    relatedCodes: ['co-50', 'co-4', 'co-97', 'co-150', 'co-222'],
   },
 
   // ------------------------------------------------------------------ CO-252
@@ -1322,7 +1330,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'What is the difference between CO-27 and PR-27?', answer: 'Both use reason code 27 ("Expenses incurred after coverage terminated"). PR-27 assigns patient responsibility when coverage had ended and no other plan applied; CO-27 uses the Contractual Obligation group code and still prompts the same step: check for active coverage on the date of service before billing the patient as self-pay.' },
       { question: 'What is the difference between CO-27 and CO-109?', answer: 'CO-27 means the patient did have coverage with this payer, but it ended before the date of service. CO-109 means the claim went to a payer or contractor that is not responsible for the patient or service at all, such as a commercial plan billed for a Medicare Advantage patient.' },
     ],
-    relatedCodes: ['co-109', 'co-22', 'co-29', 'pr-31'],
+    relatedCodes: ['co-109', 'co-22', 'co-29', 'pr-31', 'co-5'],
   },
 
   // ------------------------------------------------------------------ OA-23
@@ -1761,7 +1769,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'Is CO-299 a credentialing problem?', answer: 'Often. Most CO-299 denials come from payer enrollment or credentialing gaps, such as a provider not linked to the billing group or enrollment that was not yet effective or had lapsed.' },
       { question: 'What is the difference between CO-299 and CO-16?', answer: 'CO-16 means the claim is missing information or has billing errors. CO-299 means the claim was readable, but the billing provider is not eligible to be paid for the service.' },
     ],
-    relatedCodes: ['co-16', 'co-29', 'co-109'],
+    relatedCodes: ['co-16', 'co-29', 'co-109', 'co-b7'],
   },
   {
     slug: 'pr-31',
@@ -2291,13 +2299,430 @@ export const denialCodes: DenialCode[] = [
     ],
     relatedCodes: ['co-24', 'co-242', 'co-197'],
   },
+  {
+    slug: 'co-b7',
+    code: 'CO-B7',
+    carc: 'B7',
+    group: 'CO',
+    name: 'Provider not certified or eligible on this date of service',
+    official: 'This provider was not certified/eligible to be paid for this procedure/service on this date of service. Usage: Refer to the 835 Healthcare Policy Identification Segment (loop 2110 Service Payment Information REF), if present.',
+    definition:
+      'Denial code B7 ("This provider was not certified/eligible to be paid for this procedure/service on this date of service.") means the payer\'s records show the provider was not enrolled, certified or eligible for that service on the date it was performed; check enrollment dates, certifications such as CLIA, and the provider\'s scope, then fix the record and resubmit.',
+    seoTitle: 'B7 Denial Code (CO-B7): Provider Not Certified & How to Fix',
+    seoDescription:
+      'Denial code B7 means the provider was not certified or eligible for the service on the date of service. Enrollment dates, CLIA and scope causes, and how to fix it.',
+    glance: [
+      { label: 'Group code', value: 'Usually CO' },
+      { label: 'Bill the patient?', value: 'No' },
+      { label: 'Usual fix', value: 'Fix enrollment or certification, then resubmit' },
+      { label: 'Appeal needed?', value: 'Only if the provider was eligible on that date' },
+    ],
+    intro: [
+      'CARC B7 is about the provider on the date of service. The payer is saying that, on that date, the provider was not enrolled, not certified for that kind of service, or not allowed to bill it. Medicare contractors use it when the date of service is before the provider\'s effective date or after a termination date, and when a procedure is outside the provider\'s scope.',
+      'Laboratory services are a common case: a test billed under a CLIA certificate that does not cover that test, or a CLIA number that is missing or expired on the date of service.',
+    ],
+    causes: [
+      { title: 'Service before the enrollment effective date', text: 'The provider saw patients before the payer\'s effective date for enrollment.' },
+      { title: 'Enrollment terminated or deactivated', text: 'Revalidation was missed or the enrollment ended, and claims continued.' },
+      { title: 'CLIA certificate does not cover the test', text: 'The lab\'s CLIA certificate type (for example a certificate of waiver) does not allow the test billed, or the CLIA number is missing.' },
+      { title: 'Service outside the provider\'s scope', text: 'The provider type or license is not allowed to bill that service with this payer.' },
+    ],
+    fix: [
+      { title: 'Check the provider\'s enrollment dates', text: 'Confirm effective and termination dates with the payer for the date of service.' },
+      { title: 'Check certifications', text: 'For labs, confirm the CLIA number on the claim and that the certificate covers the test; for facilities, confirm the certification.' },
+      { title: 'Correct the claim', text: 'If the wrong NPI, CLIA number or provider was billed, send a corrected claim.' },
+      { title: 'Fix enrollment and ask about retro dates', text: 'Complete or reactivate enrollment and ask whether a retroactive effective date is allowed.' },
+      { title: 'Resubmit within the filing limit', text: 'Once fixed, resubmit held and denied claims before the timely filing deadline.' },
+    ],
+    appeal: [
+      'Appeal when the provider was enrolled and certified for the service on the date of service and the payer\'s file is wrong.',
+      'Include the enrollment approval, effective dates, CLIA certificate and the claim numbers.',
+    ],
+    prevent: [
+      'Do not bill a new provider\'s services until enrollment is approved with an effective date.',
+      'Track revalidation and CLIA renewal dates.',
+      'Check that lab tests match the CLIA certificate type before billing.',
+    ],
+    faqs: [
+      { question: 'What does denial code B7 mean?', answer: 'B7 means "This provider was not certified/eligible to be paid for this procedure/service on this date of service." The payer\'s records show the provider was not eligible for that service on that date.' },
+      { question: 'How do I fix a CO-B7 denial?', answer: 'Check the provider\'s enrollment effective and termination dates, CLIA or other certifications, and scope for the service. Correct the claim or the enrollment, then resubmit within the filing limit.' },
+      { question: 'Can I bill the patient for CO-B7?', answer: 'No. With group code CO it is a provider enrollment or certification issue and cannot be billed to the patient.' },
+      { question: 'Why do lab claims deny with B7?', answer: 'Often because the CLIA number is missing or invalid, or the lab\'s CLIA certificate does not cover the test billed on that date.' },
+      { question: 'What is the difference between B7 and CO-299?', answer: 'CO-299 says the billing provider is not eligible to receive payment for the service. B7 focuses on the provider not being certified or eligible for the service on that date of service.' },
+    ],
+    relatedCodes: ['co-299', 'co-242', 'co-16'],
+  },
+  {
+    slug: 'co-55',
+    code: 'CO-55',
+    carc: '55',
+    group: 'CO',
+    name: 'Experimental or investigational service',
+    official: 'Procedure/treatment/drug is deemed experimental/investigational by the payer. Usage: Refer to the 835 Healthcare Policy Identification Segment (loop 2110 Service Payment Information REF), if present.',
+    definition:
+      'Denial code CO-55 ("Procedure/treatment/drug is deemed experimental/investigational by the payer.") means the payer\'s policy treats the service, treatment or drug as experimental or investigational, so it is not covered; check the policy cited on the 835, and appeal with clinical evidence and guidelines if the service is accepted care for this patient.',
+    seoTitle: 'CO-55 Denial Code: Experimental/Investigational & Appeal',
+    seoDescription:
+      'CO-55 means the payer deems the procedure, treatment or drug experimental or investigational. How to find the policy, appeal with evidence, and prevent it.',
+    glance: [
+      { label: 'Group code', value: 'Usually CO (PR with advance agreement)' },
+      { label: 'Bill the patient?', value: 'Only with a signed advance agreement' },
+      { label: 'Usual fix', value: 'Check the payer policy; appeal with clinical evidence' },
+      { label: 'Appeal needed?', value: 'Yes, when evidence supports the service' },
+    ],
+    intro: [
+      'CARC 55 is a coverage decision based on the payer\'s medical policy. The payer considers the procedure, treatment or drug not proven effective for the use billed. The policy ID is often in the 835 Healthcare Policy Identification Segment.',
+      'CO-55 is common with new technology, Category III CPT codes, off-label drug use and newer genetic tests. Payers update these policies often, so a service denied last year may be covered now.',
+    ],
+    causes: [
+      { title: 'Payer medical policy excludes the service', text: 'The payer\'s policy lists the service as experimental or investigational for the diagnosis billed.' },
+      { title: 'Category III or new technology code', text: 'Emerging technology codes are often not covered until evidence and policy catch up.' },
+      { title: 'Off-label drug use', text: 'A drug was given for a use outside its approval, and the payer does not accept the compendia support.' },
+      { title: 'Diagnosis not in the covered indications', text: 'The service is covered for some conditions, but not the one billed.' },
+    ],
+    fix: [
+      { title: 'Find the policy', text: 'Read the 835 policy reference and pull the payer\'s current medical policy for the service.' },
+      { title: 'Check the diagnosis and coding', text: 'Confirm the diagnosis and code billed match what the policy covers; correct them if the record supports a covered indication.' },
+      { title: 'Gather clinical evidence', text: 'Collect peer-reviewed studies, specialty society guidelines or compendia listings that support the service.' },
+      { title: 'Appeal with a letter of medical necessity', text: 'Have the provider explain why the service is accepted care for this patient, citing the evidence.' },
+      { title: 'Check for a signed agreement', text: 'If the patient signed an advance agreement accepting financial responsibility, bill under the payer\'s and state\'s rules.' },
+    ],
+    appeal: [
+      'Appeal when published evidence or guidelines support the service for the patient\'s condition, or the payer\'s policy has changed.',
+      'Include the letter of medical necessity, the clinical notes and the evidence cited.',
+    ],
+    prevent: [
+      'Check medical policies before scheduling new technology, Category III and off-label services.',
+      'Request a pre-service review or predetermination when the payer offers one.',
+      'Get a signed advance agreement when coverage is uncertain.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-55 mean?', answer: 'CO-55 means "Procedure/treatment/drug is deemed experimental/investigational by the payer." The payer\'s medical policy does not cover the service as billed.' },
+      { question: 'How do I fix a CO-55 denial?', answer: 'Pull the payer\'s medical policy, check the diagnosis and coding, and appeal with a letter of medical necessity and clinical evidence if the service is accepted care for the patient.' },
+      { question: 'Can I bill the patient for CO-55?', answer: 'Not when the group code is CO, unless the patient signed an advance agreement and payer and state rules allow it.' },
+      { question: 'Can a CO-55 denial be overturned?', answer: 'Yes, sometimes. Appeals succeed when guidelines or published evidence support the service for the patient\'s condition, or when the payer\'s policy has changed.' },
+      { question: 'What is the difference between CO-55 and CO-50?', answer: 'CO-50 means the service was not medically necessary for this patient. CO-55 means the payer considers the service itself experimental or investigational.' },
+    ],
+    relatedCodes: ['co-50', 'co-96', 'co-204'],
+  },
+  {
+    slug: 'co-8',
+    code: 'CO-8',
+    carc: '8',
+    group: 'CO',
+    name: 'Procedure inconsistent with provider type or specialty',
+    official: 'The procedure code is inconsistent with the provider type/specialty (taxonomy). Usage: Refer to the 835 Healthcare Policy Identification Segment (loop 2110 Service Payment Information REF), if present.',
+    definition:
+      'Denial code CO-8 ("The procedure code is inconsistent with the provider type/specialty (taxonomy).") means the payer does not allow that provider type or specialty to bill the procedure, often because of the taxonomy code on the claim; check the taxonomy and enrollment specialty, then correct the claim or the provider record.',
+    seoTitle: 'CO-8 Denial Code: Procedure vs Provider Specialty & Fix',
+    seoDescription:
+      'CO-8 means the procedure code is inconsistent with the provider type or specialty (taxonomy). How to check taxonomy, enrollment and fix the claim.',
+    glance: [
+      { label: 'Group code', value: 'Usually CO' },
+      { label: 'Bill the patient?', value: 'No' },
+      { label: 'Usual fix', value: 'Fix the taxonomy or enrollment specialty, then resubmit' },
+      { label: 'Appeal needed?', value: 'Only if the provider may bill the service' },
+    ],
+    intro: [
+      'CARC 8 compares the procedure with who billed it. Payers restrict some services to certain provider types or specialties, and they read the specialty from the taxonomy code on the claim and from enrollment records. Remark code N95 (this provider type/provider specialty may not bill this service) often comes with it.',
+      'Most CO-8 denials are data problems: the wrong taxonomy on the claim, or an enrollment specialty that does not match the provider\'s actual specialty.',
+    ],
+    causes: [
+      { title: 'Wrong taxonomy on the claim', text: 'The claim carries the group\'s taxonomy, or an old taxonomy, instead of the rendering provider\'s.' },
+      { title: 'Enrollment specialty does not match', text: 'The payer has the provider enrolled under a different specialty than the one they practice.' },
+      { title: 'Service limited to certain provider types', text: 'The payer allows the service only for specific specialties or license types.' },
+      { title: 'Wrong rendering provider', text: 'The claim lists a different provider than the one who performed the service.' },
+    ],
+    fix: [
+      { title: 'Read the remark code', text: 'Look for N95 or another remark code that names the provider type issue.' },
+      { title: 'Check taxonomy in NPPES and on the claim', text: 'Confirm the rendering provider\'s taxonomy matches NPPES and the specialty enrolled with the payer.' },
+      { title: 'Correct the claim', text: 'Fix the taxonomy or rendering provider and send a corrected claim.' },
+      { title: 'Update enrollment if needed', text: 'If the payer has the wrong specialty on file, update it with the payer.' },
+      { title: 'Appeal when the provider may bill it', text: 'If the provider\'s license and the payer\'s policy allow the service, appeal with proof.' },
+    ],
+    appeal: [
+      'Appeal when the provider\'s license, specialty and the payer\'s policy allow the service and the claim data was correct.',
+      'Include the provider\'s license, specialty certification, enrollment record and the payer policy.',
+    ],
+    prevent: [
+      'Keep taxonomy codes in NPPES, the billing system and payer enrollment in sync.',
+      'Send the rendering provider\'s taxonomy on every claim where the payer requires it.',
+      'Check payer restrictions before adding new services to a provider\'s schedule.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-8 mean?', answer: 'CO-8 means "The procedure code is inconsistent with the provider type/specialty (taxonomy)." The payer does not allow that provider type or specialty to bill the procedure.' },
+      { question: 'How do I fix a CO-8 denial?', answer: 'Check the taxonomy code on the claim against NPPES and the payer\'s enrollment record, correct the claim or the enrollment, and resubmit.' },
+      { question: 'Can I bill the patient for CO-8?', answer: 'No. With group code CO it is a provider data or eligibility issue and cannot be billed to the patient.' },
+      { question: 'What remark code comes with CO-8?', answer: 'N95 (this provider type/provider specialty may not bill this service) is common with CO-8.' },
+      { question: 'What is a taxonomy code?', answer: 'A taxonomy code is a 10-character code that identifies a provider\'s type and specialty. It is listed in NPPES and sent on claims.' },
+    ],
+    relatedCodes: ['co-4', 'co-299', 'co-16'],
+  },
+  {
+    slug: 'co-198',
+    code: 'CO-198',
+    carc: '198',
+    group: 'CO',
+    name: 'Authorization exceeded',
+    official: 'Precertification/notification/authorization/pre-treatment exceeded.',
+    definition:
+      'Denial code CO-198 ("Precertification/notification/authorization/pre-treatment exceeded.") means an authorization existed but the service went beyond it, such as more units, visits or days, or dates outside the approved range; ask the payer to extend or update the authorization, then resubmit or appeal.',
+    seoTitle: 'CO-198 Denial Code: Authorization Exceeded & How to Fix',
+    seoDescription:
+      'CO-198 means the precertification or authorization was exceeded: more units, visits or days than approved. How to extend it, resubmit or appeal.',
+    glance: [
+      { label: 'Group code', value: 'Usually CO' },
+      { label: 'Bill the patient?', value: 'No' },
+      { label: 'Usual fix', value: 'Extend or update the authorization, then resubmit' },
+      { label: 'Appeal needed?', value: 'If the payer will not extend it' },
+    ],
+    intro: [
+      'CARC 198 is the "too much" version of an authorization denial. The payer approved the service, but what was billed goes past the approval: extra therapy visits, more units of a drug, more inpatient days, or dates after the authorization expired.',
+      'It differs from CO-197, which means no authorization was obtained at all. With CO-198 the starting point is the existing authorization and what it covered.',
+    ],
+    causes: [
+      { title: 'Visits or units above the approved number', text: 'Therapy, behavioral health or infusion services continued after the approved count was used.' },
+      { title: 'Service after the authorization end date', text: 'The authorization expired before the service was performed.' },
+      { title: 'Different code or level than approved', text: 'The service billed does not match the code, units or level that was authorized.' },
+      { title: 'Authorization not updated after a change', text: 'The plan of care changed, but the authorization was not updated.' },
+    ],
+    fix: [
+      { title: 'Compare the authorization with the claim', text: 'Check approved codes, units, visits and dates against what was billed.' },
+      { title: 'Ask for an extension or update', text: 'Many payers allow a short window to extend or update an authorization with clinical notes.' },
+      { title: 'Correct the claim if billing was wrong', text: 'If units, codes or dates were entered incorrectly, send a corrected claim.' },
+      { title: 'Appeal with medical necessity', text: 'If the payer will not extend, appeal with the records that show the extra services were needed.' },
+    ],
+    appeal: [
+      'Appeal when the extra services were medically necessary and the payer will not update the authorization.',
+      'Include the original authorization, the clinical notes and the plan of care.',
+    ],
+    prevent: [
+      'Track remaining units, visits and end dates on every authorization.',
+      'Request extensions before the approved count runs out.',
+      'Match scheduled services to the authorized codes and dates.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-198 mean?', answer: 'CO-198 means "Precertification/notification/authorization/pre-treatment exceeded." An authorization existed, but the service went beyond what it approved.' },
+      { question: 'How do I fix a CO-198 denial?', answer: 'Compare the authorization with the claim, ask the payer to extend or update it, correct any billing errors, and resubmit or appeal with clinical notes.' },
+      { question: 'Can I bill the patient for CO-198?', answer: 'No. With group code CO the provider is responsible for getting the authorization extended.' },
+      { question: 'What is the difference between CO-198 and CO-197?', answer: 'CO-197 means no authorization was obtained. CO-198 means an authorization was obtained but exceeded.' },
+      { question: 'Can an authorization be extended after the service?', answer: 'Some payers allow a short retroactive window to extend or update an authorization. Check the payer\'s rules and ask as soon as the denial arrives.' },
+    ],
+    relatedCodes: ['co-197', 'co-151', 'co-119'],
+  },
+  {
+    slug: 'co-222',
+    code: 'CO-222',
+    carc: '222',
+    group: 'CO',
+    name: 'Contracted maximum hours, days or units exceeded',
+    official: 'Exceeds the contracted maximum number of hours/days/units by this provider for this period. This is not patient specific. Usage: Refer to the 835 Healthcare Policy Identification Segment (loop 2110 Service Payment Information REF), if present.',
+    definition:
+      'Denial code CO-222 means the provider has billed more hours, days or units than its contract with the payer allows for the period, a limit on the provider, not the patient; check the contract limit and the units billed, then correct the claim or ask the payer about the cap.',
+    seoTitle: 'CO-222 Denial Code: Contracted Maximum Units Exceeded',
+    seoDescription:
+      'CO-222 means the provider exceeded the contracted maximum hours, days or units for the period. How it differs from patient limits, and how to fix it.',
+    glance: [
+      { label: 'Group code', value: 'Usually CO' },
+      { label: 'Bill the patient?', value: 'No' },
+      { label: 'Usual fix', value: 'Check the contract cap and units; correct or dispute' },
+      { label: 'Appeal needed?', value: 'If the cap was applied wrongly' },
+    ],
+    intro: [
+      'CARC 222 is about the provider\'s contract, not the patient\'s benefits. Some contracts, especially in Medicaid, home and community-based services, behavioral health and home health, limit how many hours, days or units a provider can bill in a period. X12 notes that this limit "is not patient specific".',
+      'Remark code N362 (days or units exceed the payer\'s acceptable maximum) can come with it. Because the limit is contractual, the amount is a write-off unless the cap was applied in error.',
+    ],
+    causes: [
+      { title: 'Provider cap reached', text: 'The provider billed past the total hours, days or units its contract allows in the period.' },
+      { title: 'Units entered incorrectly', text: 'Time was converted to units incorrectly, or units were keyed wrong.' },
+      { title: 'Wrong period applied', text: 'Services from different periods were counted together.' },
+      { title: 'Contract amendment not loaded', text: 'A higher cap was agreed, but the payer has not updated its system.' },
+    ],
+    fix: [
+      { title: 'Check the contract cap', text: 'Confirm the maximum hours, days or units and the period in the provider contract.' },
+      { title: 'Check the units billed', text: 'Recount units for the period and check time-to-unit conversions.' },
+      { title: 'Correct the claim', text: 'If units were wrong, send a corrected claim.' },
+      { title: 'Dispute a wrong cap', text: 'If the payer applied an old or wrong cap, send the contract or amendment and ask for reprocessing.' },
+      { title: 'Write off a valid cap', text: 'If the cap was applied correctly, post the excess as a contractual adjustment.' },
+    ],
+    appeal: [
+      'Appeal or dispute when the payer applied the wrong cap, the wrong period, or counted units in error.',
+      'Include the contract or amendment, the unit count for the period and the claims involved.',
+    ],
+    prevent: [
+      'Track units billed against each contract cap during the period.',
+      'Check time-to-unit conversions in the billing system.',
+      'Ask for a cap increase before demand passes it.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-222 mean?', answer: 'CO-222 means "Exceeds the contracted maximum number of hours/days/units by this provider for this period. This is not patient specific." The provider billed more than its contract allows for the period.' },
+      { question: 'How do I fix a CO-222 denial?', answer: 'Check the contract cap and the units billed for the period, correct any unit errors, dispute a wrong cap with the contract, or write off a valid excess.' },
+      { question: 'Can I bill the patient for CO-222?', answer: 'No. The limit is in the provider\'s contract and is not patient specific, so the patient cannot be billed.' },
+      { question: 'What is the difference between CO-222 and CO-119?', answer: 'CO-119 means the patient\'s benefit maximum was reached. CO-222 means the provider\'s contracted maximum was exceeded, regardless of the patient.' },
+      { question: 'What is the difference between CO-222 and CO-151?', answer: 'CO-151 says the information does not support the number or frequency of services for the patient. CO-222 is a provider-level contract cap.' },
+    ],
+    relatedCodes: ['co-151', 'co-119', 'co-198'],
+  },
+  {
+    slug: 'co-288',
+    code: 'CO-288',
+    carc: '288',
+    group: 'CO',
+    name: 'Referral absent',
+    official: 'Referral absent.',
+    definition:
+      'Denial code CO-288 ("Referral absent.") means the patient\'s plan requires a referral for the service and none was on file with the payer; get the referral from the primary care provider, ask the payer about retro referrals, then resubmit or appeal.',
+    seoTitle: 'CO-288 Denial Code: Referral Absent Meaning & How to Fix',
+    seoDescription:
+      'CO-288 means referral absent: the plan required a referral that was not on file. How to get a retro referral, resubmit, and prevent it.',
+    glance: [
+      { label: 'Group code', value: 'Usually CO (PR in some plans)' },
+      { label: 'Bill the patient?', value: 'Not when CO' },
+      { label: 'Usual fix', value: 'Get the referral on file, then resubmit' },
+      { label: 'Appeal needed?', value: 'If a valid referral existed' },
+    ],
+    intro: [
+      'CARC 288 is used when a referral is required and missing. HMO, POS and many Medicaid managed care plans require the primary care provider to refer the patient before specialist visits and some services. If the payer has no referral on file for the date of service, it denies with 288.',
+      'A referral is different from a prior authorization: a referral comes from the patient\'s PCP, while an authorization is approved by the payer. Missing authorizations use CO-197.',
+    ],
+    causes: [
+      { title: 'No referral requested', text: 'The patient was seen without a referral from their PCP.' },
+      { title: 'Referral not sent to the payer', text: 'The PCP wrote a referral but did not submit it to the plan.' },
+      { title: 'Referral expired or used up', text: 'The referral covered fewer visits or an earlier date range.' },
+      { title: 'Referral number missing on the claim', text: 'The referral was on file, but the claim did not carry the referral number or referring provider.' },
+    ],
+    fix: [
+      { title: 'Check the payer portal for a referral', text: 'Confirm whether a referral exists for the date of service and how many visits it covers.' },
+      { title: 'Ask the PCP for the referral', text: 'Request it from the primary care office, including a retro referral if the plan allows.' },
+      { title: 'Add referral data to the claim', text: 'Include the referral number and referring provider NPI where the payer requires them.' },
+      { title: 'Resubmit or appeal', text: 'Resubmit once the referral is on file, or appeal with the referral if it already existed.' },
+    ],
+    appeal: [
+      'Appeal when a valid referral was on file for the date of service, or the service did not require one.',
+      'Include the referral record, its dates and visit count, and the plan\'s referral rules.',
+    ],
+    prevent: [
+      'Check referral requirements and remaining visits at scheduling.',
+      'Keep a referral tracker for HMO and Medicaid patients.',
+      'Send the referral number and referring NPI on every claim that needs them.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-288 mean?', answer: 'CO-288 means "Referral absent." The patient\'s plan requires a referral for the service and none was on file.' },
+      { question: 'How do I fix a CO-288 denial?', answer: 'Check the payer portal for a referral, get one from the PCP (a retro referral if the plan allows), add the referral data to the claim and resubmit, or appeal if a valid referral already existed.' },
+      { question: 'Can I bill the patient for CO-288?', answer: 'Not when the group code is CO. Some plans assign it as patient responsibility (PR); follow the plan\'s and your state\'s rules.' },
+      { question: 'What is the difference between a referral and a prior authorization?', answer: 'A referral comes from the patient\'s primary care provider. A prior authorization is approved by the payer. Missing authorizations are denied with CO-197, missing referrals with CO-288.' },
+      { question: 'Do all plans require referrals?', answer: 'No. HMO, POS and many Medicaid managed care plans do; PPO plans usually do not. Check the patient\'s plan.' },
+    ],
+    relatedCodes: ['co-197', 'co-242', 'co-256'],
+  },
+  {
+    slug: 'co-5',
+    code: 'CO-5',
+    carc: '5',
+    group: 'CO',
+    name: 'Procedure code or bill type inconsistent with place of service',
+    official: 'The procedure code/type of bill is inconsistent with the place of service. Usage: Refer to the 835 Healthcare Policy Identification Segment (loop 2110 Service Payment Information REF), if present.',
+    definition:
+      'Denial code CO-5 ("The procedure code/type of bill is inconsistent with the place of service.") means the procedure or bill type on the claim does not fit the place of service code billed; confirm where the service happened, correct the place of service or code, and resubmit.',
+    seoTitle: 'CO-5 Denial Code: Place of Service Inconsistent & How to Fix',
+    seoDescription:
+      'CO-5 means the procedure code or type of bill is inconsistent with the place of service. Common POS errors, how to correct them, and how CO-5 differs from CO-58.',
+    glance: [
+      { label: 'Group code', value: 'Usually CO' },
+      { label: 'Bill the patient?', value: 'No' },
+      { label: 'Usual fix', value: 'Correct the place of service or code and resubmit' },
+      { label: 'Appeal needed?', value: 'Rarely' },
+    ],
+    intro: [
+      'CARC 5 is a mismatch between what was done and where the claim says it was done. Payers check procedure codes against place of service (POS) codes on professional claims, and type of bill against services on institutional claims.',
+      'It is usually a data error: a wrong POS on the claim or a code that only makes sense in another setting, such as a facility-only code billed with an office POS, or the wrong telehealth POS.',
+    ],
+    causes: [
+      { title: 'Wrong POS code', text: 'The claim shows office (11) when the service was in a hospital outpatient department (19 or 22), or the reverse.' },
+      { title: 'Telehealth POS errors', text: 'POS 02 or 10 was used incorrectly, or a telehealth service was billed with an in-person POS.' },
+      { title: 'Setting-specific code', text: 'A code that is valid only in a certain setting, such as inpatient or nursing facility visits, was billed with another POS.' },
+      { title: 'Wrong type of bill', text: 'On an institutional claim, the type of bill does not match the services.' },
+    ],
+    fix: [
+      { title: 'Confirm where the service happened', text: 'Check the record for the setting and the patient\'s status (inpatient, outpatient, office, home, telehealth).' },
+      { title: 'Check the code\'s allowed settings', text: 'Confirm the procedure code is valid for that place of service.' },
+      { title: 'Correct the POS or code', text: 'Fix the place of service or the procedure code to match the record.' },
+      { title: 'Resubmit', text: 'Send a corrected claim (frequency code 7).' },
+    ],
+    appeal: [
+      'Appeal only when the place of service and code on the claim were correct for the setting documented.',
+      'Include the record showing the setting and the payer\'s POS guidance.',
+    ],
+    prevent: [
+      'Set default POS codes per location and visit type in the billing system.',
+      'Add scrubber edits for setting-specific codes.',
+      'Review telehealth POS rules with each payer.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-5 mean?', answer: 'CO-5 means "The procedure code/type of bill is inconsistent with the place of service." The service billed does not fit the place of service on the claim.' },
+      { question: 'How do I fix a CO-5 denial?', answer: 'Confirm where the service happened, check that the code is valid for that setting, correct the place of service or code, and send a corrected claim.' },
+      { question: 'Can I bill the patient for CO-5?', answer: 'No. It is a claim data error under group code CO.' },
+      { question: 'What is the difference between CO-5 and CO-58?', answer: 'CO-5 means the code and place of service do not match on the claim. CO-58 means the payer considers the place of service itself inappropriate or invalid for the treatment.' },
+      { question: 'Which POS codes are used for telehealth?', answer: 'Medicare uses POS 02 (telehealth provided other than in the patient\'s home) and POS 10 (telehealth in the patient\'s home). Payer rules vary, so check each payer.' },
+    ],
+    relatedCodes: ['co-58', 'co-4', 'co-16'],
+  },
+  {
+    slug: 'co-58',
+    code: 'CO-58',
+    carc: '58',
+    group: 'CO',
+    name: 'Treatment in an inappropriate or invalid place of service',
+    official: 'Treatment was deemed by the payer to have been rendered in an inappropriate or invalid place of service. Usage: Refer to the 835 Healthcare Policy Identification Segment (loop 2110 Service Payment Information REF), if present.',
+    definition:
+      'Denial code CO-58 ("Treatment was deemed by the payer to have been rendered in an inappropriate or invalid place of service.") means the payer decided the service should not have been provided, or billed, in that setting; check whether the POS was entered wrong, then correct the claim or appeal with records that justify the setting.',
+    seoTitle: 'CO-58 Denial Code: Invalid Place of Service & How to Fix',
+    seoDescription:
+      'CO-58 means the payer deemed the treatment was rendered in an inappropriate or invalid place of service. How to correct the POS or appeal the setting.',
+    glance: [
+      { label: 'Group code', value: 'Usually CO' },
+      { label: 'Bill the patient?', value: 'No' },
+      { label: 'Usual fix', value: 'Correct the POS, or appeal with the reason for the setting' },
+      { label: 'Appeal needed?', value: 'Yes, if the setting was right' },
+    ],
+    intro: [
+      'CARC 58 goes further than CO-5. Instead of a coding mismatch, the payer is questioning the setting itself: it believes the treatment should have been given in a different place of service, or that the POS billed is not valid for that service under its policy.',
+      'Start by checking whether the POS on the claim was simply wrong. If it was right, the appeal must explain why the patient needed care in that setting.',
+    ],
+    causes: [
+      { title: 'POS entered wrong', text: 'The claim carries a POS that does not match where the service was performed.' },
+      { title: 'Payer site-of-care policy', text: 'The payer requires certain services, such as infusions or imaging, in a lower-cost setting.' },
+      { title: 'Invalid POS for the service', text: 'The POS is not valid for that procedure under the payer\'s rules.' },
+      { title: 'Telehealth not covered in that setting', text: 'The payer does not cover the service by telehealth, or not with the POS billed.' },
+    ],
+    fix: [
+      { title: 'Verify the setting in the record', text: 'Confirm where the service was actually performed.' },
+      { title: 'Correct the POS if it was wrong', text: 'Send a corrected claim with the right place of service.' },
+      { title: 'Check site-of-care policies', text: 'Read the payer policy for the service and the settings it allows.' },
+      { title: 'Appeal with clinical reasons', text: 'If the setting was right, explain why the patient needed it, such as safety, monitoring or no access to a lower-cost site.' },
+    ],
+    appeal: [
+      'Appeal when the POS was correct and the patient\'s condition required that setting.',
+      'Include the notes that explain the setting and the payer\'s site-of-care policy.',
+    ],
+    prevent: [
+      'Check site-of-care rules before scheduling infusions, imaging and surgeries.',
+      'Set location-based POS defaults in the billing system.',
+      'Get an authorization that names the setting when the payer requires it.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-58 mean?', answer: 'CO-58 means "Treatment was deemed by the payer to have been rendered in an inappropriate or invalid place of service." The payer does not accept the setting billed for the service.' },
+      { question: 'How do I fix a CO-58 denial?', answer: 'Check the record for where the service was performed. Correct the POS if it was entered wrong, or appeal with the clinical reasons for the setting if it was right.' },
+      { question: 'Can I bill the patient for CO-58?', answer: 'No. With group code CO the amount cannot be billed to the patient.' },
+      { question: 'What is the difference between CO-58 and CO-5?', answer: 'CO-5 is a mismatch between the code and the place of service on the claim. CO-58 means the payer considers the place of service inappropriate or invalid for the treatment.' },
+      { question: 'What is a site-of-care policy?', answer: 'A payer rule that requires some services, such as infusions or imaging, to be provided in a specific, often lower-cost, setting unless there is a clinical reason.' },
+    ],
+    relatedCodes: ['co-5', 'co-50', 'co-197'],
+  },
 ]
 
 /** Codes summarised on the hub that do not have their own page yet (meaning paraphrased, plus the usual next step). */
 export const otherCodes: { code: string; meaning: string; action: string }[] = [
-  { code: 'CO-5', meaning: 'The procedure code or bill type does not match the place of service.', action: 'Check the place of service code against the procedure, correct it and resubmit.' },
-  { code: 'CO-58', meaning: 'The payer considers the place of service inappropriate or invalid for this service.', action: 'Confirm where the service was performed. Correct the claim if the code was wrong, or appeal with records if it was right.' },
-  { code: 'CO-198', meaning: 'The authorization was exceeded (more units, visits or days than approved).', action: 'Ask the payer to update or extend the authorization, then resubmit or appeal.' },
   { code: 'OA-133', meaning: 'The service line is pending further review.', action: 'No action yet. Wait for the final decision; resubmitting now creates a duplicate.' },
 ]
 
@@ -2471,6 +2896,38 @@ export const denialCodeExtras: Record<string, { example: string; specialties: { 
   'co-256': {
     example: 'A practice bills an in-office lab test for a Medicaid managed care patient, and it is denied CO-256 because the plan carves out lab services to a contracted lab. The practice writes off the line and now sends those specimens to the plan\'s lab vendor.',
     specialties: [{ label: 'Internal medicine billing', path: '/specialties/internal-medicine' }, { label: 'Pediatrics billing', path: '/specialties/pediatrics' }],
+  },
+  'co-b7': {
+    example: 'A lab runs a test that needs a higher CLIA certificate than the one it holds, and the claim is denied B7. The lab manager confirms the certificate type, stops billing that test in-house and sends it to a reference lab.',
+    specialties: [{ label: 'Internal medicine billing', path: '/specialties/internal-medicine' }, { label: 'Hematology and oncology billing', path: '/specialties/hematology-oncology' }],
+  },
+  'co-55': {
+    example: 'A newer genetic test is denied CO-55 under the payer\'s medical policy. The ordering physician writes a letter of medical necessity citing the specialty society guideline that supports the test for the patient\'s condition, and the practice appeals with the notes.',
+    specialties: [{ label: 'Hematology and oncology billing', path: '/specialties/hematology-oncology' }, { label: 'Neurology billing', path: '/specialties/neurology' }],
+  },
+  'co-8': {
+    example: 'A nurse practitioner\'s claims go out with the group\'s taxonomy code, and a service the payer limits by specialty is denied CO-8 with N95. The biller adds the NP\'s individual taxonomy to the claim and updates the billing system so it is sent every time.',
+    specialties: [{ label: 'Nurse practitioner billing', path: '/specialties/nurse-practitioner' }, { label: 'Mental health billing', path: '/specialties/mental-health-counseling' }],
+  },
+  'co-198': {
+    example: 'A physical therapy plan is authorized for 12 visits, and visits 13 and 14 are denied CO-198. The therapist sends updated progress notes, the payer extends the authorization, and the two visits are resubmitted.',
+    specialties: [{ label: 'Orthopedic billing', path: '/specialties/orthopedics' }, { label: 'Mental health billing', path: '/specialties/mental-health-counseling' }],
+  },
+  'co-222': {
+    example: 'A home care agency\'s Medicaid contract caps monthly hours, and claims at the end of the month are denied CO-222. The billing team finds the cap was reached because time was rounded up to units incorrectly, fixes the conversion and corrects the claims.',
+    specialties: [{ label: 'Mental health billing', path: '/specialties/mental-health-counseling' }, { label: 'Internal medicine billing', path: '/specialties/internal-medicine' }],
+  },
+  'co-288': {
+    example: 'An HMO patient books a dermatology visit directly, and the claim is denied CO-288. The office asks the patient\'s PCP for a referral; the plan allows a retro referral within its window, and the claim is resubmitted with the referral number.',
+    specialties: [{ label: 'Dermatology billing', path: '/specialties/dermatology' }, { label: 'Allergy and immunology billing', path: '/specialties/allergy-immunology' }],
+  },
+  'co-5': {
+    example: 'A physician sees a patient in the hospital outpatient department, but the claim goes out with office POS 11, and it is denied CO-5. The biller changes the POS to 22 and sends a corrected claim.',
+    specialties: [{ label: 'Cardiology billing', path: '/specialties/cardiology' }, { label: 'General surgery billing', path: '/specialties/general-surgery' }],
+  },
+  'co-58': {
+    example: 'An infusion is given in a hospital outpatient department, and the payer denies it CO-58 under its site-of-care policy. The record shows the patient needed monitoring after an earlier reaction, so the practice appeals with that documentation.',
+    specialties: [{ label: 'Rheumatology billing', path: '/specialties/rheumatology' }, { label: 'Hematology and oncology billing', path: '/specialties/hematology-oncology' }],
   },
   'co-167': {
     example: 'A screening lab panel is billed with an unspecified fatigue diagnosis instead of the preventive or specific condition documented in the visit note, triggering CO-167 against a Medicare LCD. The coder verifies the documented diagnosis in the provider assessment, updates the diagnosis pointer and submits a corrected claim (frequency code 7).',
