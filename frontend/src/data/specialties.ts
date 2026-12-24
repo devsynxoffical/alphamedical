@@ -3,7 +3,10 @@ export interface Specialty {
   name: string
   description: string
   heroDescription: string
-  testimonial: {
+  /** Optional <title> and meta description for pages rendered by SpecialtyDetail */
+  seoTitle?: string
+  seoDescription?: string
+  testimonial?: {
     rating: string
     doctor: string
     years: string
@@ -16,7 +19,7 @@ export interface Specialty {
     title: string
     description: string
   }[]
-  testimonials: {
+  testimonials?: {
     quote: string
     author: string
   }[]
@@ -1322,5 +1325,47 @@ export const specialties: Specialty[] = [
     ],
     ctaTitle: 'Ready to speak with a Medical Billing Expert?',
     ctaDescription: 'Talk to Billing Expert'
-  }
+  },
+  {
+    id: 'laboratory-billing',
+    name: 'Laboratory',
+    description: 'Laboratory Billing Services',
+    seoTitle: 'Laboratory Billing Services for Clinical Labs | Alpha Medi Assist',
+    seoDescription: 'Laboratory billing services for clinical, physician office and reference labs: CLIA numbers, QW and 90 modifiers, medical necessity, MolDX and denial follow-up.',
+    heroDescription: 'Laboratory claims are high in volume and low in dollar value, so small errors add up fast: a missing CLIA number, a waived test billed without modifier QW, or a diagnosis that does not meet the coverage policy. Alpha Medi Assist handles laboratory billing for clinical labs, physician office labs and reference labs, from charge entry and coding to claim follow-up and denial work.',
+    supportSections: [
+      { title: 'Clean lab claims', description: 'We check CLIA numbers, test codes, units and modifiers (QW, 90, 91) before claims go out, so lab claims are not rejected for missing data.' },
+      { title: 'Medical necessity checks', description: 'We match ordering diagnoses to payer and Medicare coverage policies for tests such as lipid panels, HbA1c and drug testing, and flag orders that need an ABN.' },
+      { title: 'Denial and A/R follow-up', description: 'Lab A/R is made of many small balances. We work denials by reason code and follow up on unpaid claims so they do not age out.' },
+    ],
+    whyChoose: [
+      { title: 'Lab-specific coding', description: 'panels, drug testing, molecular codes and modifiers' },
+      { title: 'Full RCM', description: 'charge entry, claims, payment posting, denials and patient statements' },
+      { title: 'HIPAA-compliant', description: 'secure handling of patient and test data' },
+      { title: 'Clear reporting', description: 'denial rates, A/R aging and collections by payer' },
+    ],
+    ctaTitle: 'Need help with laboratory billing?',
+    ctaDescription: 'Book a free consultation',
+  },
+  {
+    id: 'urgent-care',
+    name: 'Urgent Care',
+    description: 'Urgent Care Billing Services',
+    seoTitle: 'Urgent Care Billing Services | Alpha Medi Assist',
+    seoDescription: 'Urgent care billing services: E/M with procedures, modifier 25, POS 20, S9083 and S9088 payer rules, after-hours codes, in-house labs and X-ray, and denial follow-up.',
+    heroDescription: 'Urgent care centers see a high volume of walk-in patients with many payers, and each payer has its own rules: some pay a flat S9083 case rate, some pay E/M codes with procedures, and Medicare does not accept S codes at all. Alpha Medi Assist handles urgent care billing from eligibility checks and coding to claims, payment posting and denial follow-up.',
+    supportSections: [
+      { title: 'Payer-specific coding', description: 'We code each visit the way the payer contract requires: E/M and procedure codes, S9083 global fees or S9088 add-ons, and after-hours codes where they are paid.' },
+      { title: 'Same-day eligibility', description: 'Walk-in visits leave little time to check coverage. We verify eligibility and urgent care copays so the front desk collects the right amount.' },
+      { title: 'Fast claim turnaround', description: 'Claims are coded and sent quickly after each visit, and rejections are fixed the same week.' },
+    ],
+    whyChoose: [
+      { title: 'Urgent care coding', description: 'E/M with procedures, labs, X-ray and injections' },
+      { title: 'Full RCM', description: 'eligibility, claims, payment posting, denials and patient balances' },
+      { title: 'HIPAA-compliant', description: 'secure handling of patient data' },
+      { title: 'Clear reporting', description: 'visits, collections per visit and denials by payer' },
+    ],
+    ctaTitle: 'Need help with urgent care billing?',
+    ctaDescription: 'Book a free consultation',
+  },
 ]

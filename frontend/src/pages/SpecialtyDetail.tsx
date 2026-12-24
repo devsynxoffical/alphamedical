@@ -5,6 +5,9 @@ import { specialties } from '../data/specialties'
 import PageTitle from '../components/PageTitle'
 import LeadSection from '../components/LeadSection'
 import NotFound from './NotFound'
+import SpecialtyInsights from '../components/SpecialtyInsights'
+import RelatedLinks from '../components/RelatedLinks'
+import { specialtyRelatedLinks } from '../data/relatedLinks'
 
 const SpecialtyDetail: React.FC = () => {
   const { specialtyId } = useParams<{ specialtyId: string }>()
@@ -16,7 +19,10 @@ const SpecialtyDetail: React.FC = () => {
 
   return (
     <>
-      <PageTitle title={`${specialty.name} - Medical Billing Services | Alpha Medi Assist`} />
+      <PageTitle
+        title={specialty.seoTitle ?? `${specialty.name} Medical Billing Services | Alpha Medi Assist`}
+        description={specialty.seoDescription}
+      />
     <div className="specialty-detail-page">
       {/* Hero Section */}
       <section className="specialty-hero-enhanced">
@@ -49,7 +55,7 @@ const SpecialtyDetail: React.FC = () => {
       <section className="support-sections-enhanced">
         <div className="container">
           <div className="support-header">
-            <h2>How Alpha Medi Assist Supports {specialty.name}?</h2>
+            <h2>How Alpha Medi Assist supports {specialty.name.toLowerCase()} billing</h2>
           </div>
           <div className="support-grid">
             {specialty.supportSections.map((section, index) => (
@@ -66,6 +72,8 @@ const SpecialtyDetail: React.FC = () => {
           </div>
         </div>
       </section>
+
+      <SpecialtyInsights id={specialty.id} name={specialty.name} />
 
       {/* Why Choose Section */}
       <section className="why-choose-enhanced section bg-light">
@@ -90,7 +98,9 @@ const SpecialtyDetail: React.FC = () => {
       </section>
 
 
-      <LeadSection title={`Get a free ${specialty.name} billing assessment`} />
+      <LeadSection title={`Get a free ${specialty.name.toLowerCase()} billing assessment`} />
+
+      <RelatedLinks links={specialtyRelatedLinks} />
 
       {/* CTA Section */}
       <section className="specialty-cta-enhanced section">

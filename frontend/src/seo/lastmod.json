@@ -56,7 +56,7 @@
     "date": "2026-12-10"
   },
   "/medical-billing-specialities": {
-    "hash": "ce9a6b16634794ca",
+    "hash": "fdcd15a8a779978b",
     "date": "2026-12-24"
   },
   "/specialties/internal-medicine": {
@@ -280,7 +280,7 @@
     "date": "2026-12-06"
   },
   "/sitemap": {
-    "hash": "63f5d1f33f3ba8e1",
+    "hash": "31bc990a22ca111c",
     "date": "2026-12-24"
   },
   "/privacy-policy": {
@@ -488,7 +488,7 @@
     "date": "2026-12-24"
   },
   "/denial-codes/co-b7": {
-    "hash": "1e96cbcfa157fd00",
+    "hash": "be92d30cc5ee305a",
     "date": "2026-12-24"
   },
   "/denial-codes/co-55": {
@@ -512,11 +512,19 @@
     "date": "2026-12-24"
   },
   "/denial-codes/co-5": {
-    "hash": "0c9828dbbe5e5901",
+    "hash": "103cb2ec2b9ebc63",
     "date": "2026-12-24"
   },
   "/denial-codes/co-58": {
     "hash": "b2c1cb8563d35c63",
+    "date": "2026-12-24"
+  },
+  "/specialties/laboratory-billing": {
+    "hash": "d7e2a533868daffe",
+    "date": "2026-12-24"
+  },
+  "/specialties/urgent-care": {
+    "hash": "48f3a0240c63370d",
     "date": "2026-12-24"
   }
 }

@@ -94,7 +94,9 @@ const Specialties: React.FC = () => {
     'reproductive-endocrinology': <Star size={48} />,
     'rheumatology': <Activity size={48} />,
     'urology': <Pill size={48} />,
-    'nurse-practitioner': <UserCheck size={48} />
+    'nurse-practitioner': <UserCheck size={48} />,
+    'laboratory-billing': <TestTube size={48} />,
+    'urgent-care': <Zap size={48} />
   }), [])
 
   // Memoize image map

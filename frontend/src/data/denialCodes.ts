@@ -2899,7 +2899,7 @@ export const denialCodeExtras: Record<string, { example: string; specialties: { 
   },
   'co-b7': {
     example: 'A lab runs a test that needs a higher CLIA certificate than the one it holds, and the claim is denied B7. The lab manager confirms the certificate type, stops billing that test in-house and sends it to a reference lab.',
-    specialties: [{ label: 'Internal medicine billing', path: '/specialties/internal-medicine' }, { label: 'Hematology and oncology billing', path: '/specialties/hematology-oncology' }],
+    specialties: [{ label: 'Laboratory billing', path: '/specialties/laboratory-billing' }, { label: 'Internal medicine billing', path: '/specialties/internal-medicine' }],
   },
   'co-55': {
     example: 'A newer genetic test is denied CO-55 under the payer\'s medical policy. The ordering physician writes a letter of medical necessity citing the specialty society guideline that supports the test for the patient\'s condition, and the practice appeals with the notes.',
@@ -2923,7 +2923,7 @@ export const denialCodeExtras: Record<string, { example: string; specialties: { 
   },
   'co-5': {
     example: 'A physician sees a patient in the hospital outpatient department, but the claim goes out with office POS 11, and it is denied CO-5. The biller changes the POS to 22 and sends a corrected claim.',
-    specialties: [{ label: 'Cardiology billing', path: '/specialties/cardiology' }, { label: 'General surgery billing', path: '/specialties/general-surgery' }],
+    specialties: [{ label: 'Urgent care billing', path: '/specialties/urgent-care' }, { label: 'Cardiology billing', path: '/specialties/cardiology' }],
   },
   'co-58': {
     example: 'An infusion is given in a hospital outpatient department, and the payer denies it CO-58 under its site-of-care policy. The record shows the patient needed monitoring after an earlier reaction, so the practice appeals with that documentation.',
