@@ -63,6 +63,9 @@ export const denialCodeSources: Record<string, { label: string; url: string }[]>
   'co-216': [X12_CARC, X12_RARC, CMS_MANUAL],
   'co-204': [X12_CARC, X12_RARC, CMS_MANUAL],
   'co-167': [X12_CARC, X12_RARC, CMS_MANUAL],
+  'co-107': [X12_CARC, X12_RARC],
+  'co-272': [X12_CARC, X12_RARC],
+  'co-299': [X12_CARC, CMS_MANUAL],
 }
 
 export const denialCodes: DenialCode[] = [
@@ -193,7 +196,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'Does modifier 59 always fix CO-97?', answer: 'No. Modifier 59 or an X modifier only applies when the services were truly distinct (different site, session or encounter) and the edit allows a modifier. Using it without documentation support is a compliance risk.' },
       { question: 'What is the difference between CO-97 and CO-45?', answer: 'CO-97 means the whole service was bundled into another service and not paid separately. CO-45 means the service was paid, but the charge was reduced to the fee schedule or contracted amount.' },
     ],
-    relatedCodes: ['co-16', 'co-45', 'pr-1'],
+    relatedCodes: ['co-16', 'co-45', 'pr-1', 'co-107'],
   },
 
   // ------------------------------------------------------------------ CO-45
@@ -599,7 +602,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'Can a CO-29 denial be appealed?', answer: 'Yes, but only with proof the claim was filed within the limit (for example a clearinghouse acceptance report) or evidence that an exception applies.' },
       { question: 'Can I bill the patient for a timely filing denial?', answer: 'No. CO-29 uses the Contractual Obligation group code, so the provider absorbs the amount.' },
     ],
-    relatedCodes: ['co-22', 'co-109', 'co-16'],
+    relatedCodes: ['co-22', 'co-109', 'co-16', 'co-299'],
   },
 
   // ------------------------------------------------------------------ CO-50
@@ -659,7 +662,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'What is the difference between CO-50 and PR-50?', answer: 'With CO-50 the provider is liable. PR-50 appears when the patient is liable, for example when a Medicare patient signed a valid Advance Beneficiary Notice before the service.' },
       { question: 'Can I bill the patient for CO-50?', answer: 'Not for a CO-50 denial. You can bill the patient only when liability has shifted to them, such as with a valid ABN for Medicare (reported as PR-50).' },
     ],
-    relatedCodes: ['co-11', 'co-197', 'co-16'],
+    relatedCodes: ['co-11', 'co-197', 'co-16', 'co-272'],
   },
 
   // ------------------------------------------------------------------ CO-109
@@ -1064,6 +1067,7 @@ export const denialCodes: DenialCode[] = [
       'Track CO-96 by remark code and payer to find recurring benefit or coding gaps.',
     ],
     faqs: [
+      { question: 'What is PR-96?', answer: 'PR-96 is the same reason code 96 (non-covered charges) reported with group code PR, patient responsibility. The payer does not cover the service and has assigned the amount to the patient, usually because the patient was told in advance or the plan rules allow it. Check the remark code, then bill the patient under your financial policy.' },
       { question: 'What does denial code CO-96 mean?', answer: 'CO-96 means non-covered charges: the payer does not cover the service under the patient\'s plan or in the circumstances billed. The remark code sent with it gives the reason.' },
       { question: 'How do I fix a CO-96 denial?', answer: 'Read the remark code, check the patient\'s benefits and the coding. Correct and resubmit if the coding was wrong, appeal if the plan covers the service, and otherwise write off the line.' },
       { question: 'Can I bill the patient for CO-96?', answer: 'Not when the group code is CO. If the patient agreed in writing before the service to pay for a non-covered service, the payer may report the line as PR-96, and the patient can then be billed.' },
@@ -1587,13 +1591,174 @@ export const denialCodes: DenialCode[] = [
     ],
     relatedCodes: ['co-50', 'co-11', 'co-204'],
   },
+  {
+    slug: 'co-107',
+    code: 'CO-107',
+    carc: '107',
+    group: 'CO',
+    name: 'Related or qualifying service not on the claim',
+    official: 'The related or qualifying claim/service was not identified on this claim. Usage: Refer to the 835 Healthcare Policy Identification Segment (loop 2110 Service Payment Information REF), if present.',
+    definition:
+      'Denial code CO-107 means the payer denied a service because the related or qualifying claim or service it depends on was not identified on the claim, most often an add-on code billed without its primary procedure; bill the primary and add-on together, or show the link, and resubmit.',
+    seoTitle: 'CO-107 Denial Code: Related Service Not on Claim & Fix',
+    seoDescription:
+      'CO-107 means the related or qualifying service was not on the claim, often an add-on code billed without its primary code. How to fix, resubmit and prevent it.',
+    glance: [
+      { label: 'Group code', value: 'Usually CO' },
+      { label: 'Bill the patient?', value: 'No' },
+      { label: 'Usual fix', value: 'Bill the primary service with the add-on and resubmit' },
+      { label: 'Appeal needed?', value: 'Rarely; a corrected claim usually fixes it' },
+    ],
+    intro: [
+      'Some services can only be paid together with another service. The most common example is a CPT add-on code (shown with a + in the CPT book), which describes additional work and is never reported on its own. When the payer cannot find the primary or qualifying service, it denies the dependent line with CARC 107.',
+      'CO-107 is usually a claim construction problem, not a coverage decision. The fix is to show the payer the related service: on the same claim, with the same date of service and provider, or by referencing the claim where it was paid.',
+    ],
+    causes: [
+      { title: 'Add-on code billed without its primary code', text: 'For example, an add-on code for each additional unit or level is sent on a claim that does not include the base procedure it must be reported with.' },
+      { title: 'Primary and add-on split across claims', text: 'The primary service went out on one claim and the add-on on another, or the primary was denied or is still pending, so the payer sees the add-on alone.' },
+      { title: 'Different provider or date of service', text: 'The add-on line carries a different rendering provider, date of service or place of service than the primary line, so the payer does not link them.' },
+      { title: 'Wrong primary code for the add-on', text: 'The add-on is billed with a primary code that is not one of the codes CPT lists as its qualifying service.' },
+      { title: 'Qualifying service or claim missing', text: 'A service that only pays after a qualifying visit, test or admission is billed when that qualifying service is not on the claim or on file with the payer.' },
+    ],
+    fix: [
+      { title: 'Read the remark code and policy reference', text: 'Check the RARC on the line and any Loop 2110 REF policy reference on the 835 to see which related service the payer expected.' },
+      { title: 'Confirm the add-on and its primary codes', text: 'Check the CPT parenthetical notes for the add-on: they list the primary codes it may be reported with.' },
+      { title: 'Put the related services on one claim', text: 'Send a corrected claim (frequency code 7) that reports the primary and add-on together with the same date of service and rendering provider.' },
+      { title: 'Fix the primary first if it was denied', text: 'If the primary service itself was denied, resolve that denial first; the add-on follows the primary.' },
+      { title: 'Appeal only when the link is already shown', text: 'If the claim did include a valid primary service and the payer still denied the add-on, ask for reprocessing or appeal with the claim details.' },
+    ],
+    appeal: [
+      'Appeal or request reprocessing when the primary or qualifying service was on the same claim, with matching date and provider, and is a valid primary code for the add-on.',
+      'Include the claim number of the paid primary service, the CPT guidance for the add-on, and the operative or procedure note showing both services were performed.',
+    ],
+    prevent: [
+      'Add a scrubber edit that stops any add-on code without a valid primary code on the same claim.',
+      'Hold add-on charges until the primary charge is entered, so the two are never sent on separate claims.',
+      'Check that both lines share the same date of service, rendering provider and place of service before submission.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-107 mean?', answer: 'CO-107 means "The related or qualifying claim/service was not identified on this claim." The payer denied the line because a service it depends on, usually the primary procedure for an add-on code, was not on the claim.' },
+      { question: 'How do I fix a CO-107 denial?', answer: 'Find the primary or qualifying service the line depends on, put it on the same claim with the same date of service and provider, and send a corrected claim. If the primary was denied, fix that denial first.' },
+      { question: 'Can I bill the patient for CO-107?', answer: 'No. With group code CO the amount is the provider\'s responsibility. Correct the claim so the payer can process the service.' },
+      { question: 'What is an add-on code?', answer: 'An add-on code is a CPT code for additional work that is always performed with a primary procedure. It is marked with a + in the CPT book and is never reported on its own.' },
+      { question: 'What is the difference between CO-107 and CO-97?', answer: 'CO-97 means the service is included in another service that was paid (bundled). CO-107 means the opposite problem: the related service the line depends on is missing from the claim.' },
+    ],
+    relatedCodes: ['co-97', 'co-16', 'co-4'],
+  },
+  {
+    slug: 'co-272',
+    code: 'CO-272',
+    carc: '272',
+    group: 'CO',
+    name: 'Coverage or program guidelines not met',
+    official: 'Coverage/program guidelines were not met.',
+    definition:
+      'Denial code CO-272 ("Coverage/program guidelines were not met.") means the service did not meet the payer\'s coverage policy or program rules, such as required documentation, prior steps or criteria; read the remark code to find the rule, then correct the claim or appeal with records that show it was met.',
+    seoTitle: 'CO-272 Denial Code: Coverage Guidelines Not Met & Fix',
+    seoDescription:
+      'CO-272 means coverage or program guidelines were not met. How to find the policy behind it, when to appeal, how it differs from CO-273 and CO-50, and prevention.',
+    glance: [
+      { label: 'Group code', value: 'Usually CO (PR in some cases)' },
+      { label: 'Bill the patient?', value: 'Not when CO' },
+      { label: 'Usual fix', value: 'Find the policy rule, then correct or appeal' },
+      { label: 'Appeal needed?', value: 'Often, with records showing the criteria were met' },
+    ],
+    intro: [
+      'CARC 272 is a general code: the payer is saying the claim did not meet a coverage policy or program guideline. The specific rule is usually given in a remark code (RARC) or in the policy reference on the 835, so the remark code is the first thing to read.',
+      'Its companion code is CARC 273, "Coverage/program guidelines were exceeded," used when a limit was passed. CO-272 means a requirement was not reached: a criterion, a step, a document or a condition the policy asks for.',
+    ],
+    causes: [
+      { title: 'Coverage criteria not documented', text: 'The policy requires specific findings, scores, failed earlier treatments or test results, and the record sent with the claim does not show them.' },
+      { title: 'Program rules not followed', text: 'A program such as a care management, therapy or Medicaid program requires an enrollment, plan of care, referral or certification that was missing.' },
+      { title: 'Required prior steps skipped', text: 'Step therapy or conservative care that the policy requires before the service was not tried or not documented.' },
+      { title: 'Provider or setting requirements not met', text: 'The policy limits the service to certain provider types, credentials or places of service.' },
+      { title: 'Diagnosis or coding does not match the policy', text: 'The diagnosis or procedure codes billed do not match the covered indications listed in the policy.' },
+    ],
+    fix: [
+      { title: 'Read the remark code and policy reference', text: 'The RARC and any Loop 2110 REF policy reference on the 835 tell you which guideline the payer applied.' },
+      { title: 'Pull the payer policy', text: 'Get the current version of the coverage or program policy and list every criterion it requires.' },
+      { title: 'Compare the policy with the chart', text: 'Check whether the documentation already shows each criterion. Often it does, but it was not sent or was not clear.' },
+      { title: 'Correct the claim if coding was wrong', text: 'If the diagnosis, procedure or place of service was coded incorrectly, send a corrected claim (frequency code 7) supported by the record.' },
+      { title: 'Appeal with the records if criteria were met', text: 'When the record shows the criteria were met, appeal with the notes and a short letter matching each criterion to the page that proves it.' },
+    ],
+    appeal: [
+      'Appeal when the medical record meets the policy criteria that the payer cited, even if they were not visible on the first claim.',
+      'Quote the policy, list each criterion, and point to the dated note, test result or treatment history that meets it.',
+    ],
+    prevent: [
+      'Keep a checklist of coverage criteria for high-volume services and confirm them at scheduling or prior authorization.',
+      'Build documentation templates that capture the elements payer policies ask for.',
+      'Track CO-272 denials by payer and service to find which policy is causing them.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-272 mean?', answer: 'CO-272 means "Coverage/program guidelines were not met." The service did not meet a coverage policy or program requirement, and the remark code usually names the specific rule.' },
+      { question: 'How do I fix a CO-272 denial?', answer: 'Read the remark code and policy reference, get the payer policy, and compare it with the chart. Send a corrected claim if coding was wrong, or appeal with records that show each criterion was met.' },
+      { question: 'What is the difference between CO-272 and CO-273?', answer: 'CARC 272 means coverage or program guidelines were not met. CARC 273 means they were exceeded, for example a limit on frequency or quantity was passed.' },
+      { question: 'What is the difference between CO-272 and CO-50?', answer: 'CO-50 says the service was not medically necessary. CO-272 is broader: a coverage or program guideline was not met, which can include documentation, provider, setting or program rules as well as clinical criteria.' },
+      { question: 'Can I bill the patient for CO-272?', answer: 'Not when the group code is CO. Only when the payer reports it as patient responsibility (PR) and the patient agreed in advance, under the payer\'s and your state\'s rules, can the patient be billed.' },
+    ],
+    relatedCodes: ['co-50', 'co-197', 'co-167'],
+  },
+  {
+    slug: 'co-299',
+    code: 'CO-299',
+    carc: '299',
+    group: 'CO',
+    name: 'Billing provider not eligible for payment',
+    official: 'The billing provider is not eligible to receive payment for the service billed.',
+    definition:
+      'Denial code CO-299 ("The billing provider is not eligible to receive payment for the service billed.") means the payer will not pay the billing provider on the claim for that service, usually because of an enrollment, credentialing, contract or provider-type problem; fix the enrollment or the billing provider details, then resubmit.',
+    seoTitle: 'CO-299 Denial Code: Billing Provider Not Eligible & Fix',
+    seoDescription:
+      'CO-299 means the billing provider is not eligible to be paid for the service. Common enrollment, credentialing and NPI causes, how to fix it and resubmit.',
+    glance: [
+      { label: 'Group code', value: 'Usually CO' },
+      { label: 'Bill the patient?', value: 'No' },
+      { label: 'Usual fix', value: 'Fix enrollment or billing provider details, then resubmit' },
+      { label: 'Appeal needed?', value: 'Only if enrollment was active on the date of service' },
+    ],
+    intro: [
+      'CARC 299 is about who is billing, not what was done. The payer has decided that the billing provider on the claim (the group or individual in Loop 2010AA, CMS-1500 Item 33) is not eligible to receive payment for that service.',
+      'Most CO-299 denials trace back to payer enrollment and credentialing: a provider or group that is not enrolled, not linked to the group, not contracted for that service, or whose enrollment lapsed. Because the cause is administrative, the fix usually starts with the payer\'s enrollment records, not the medical record.',
+    ],
+    causes: [
+      { title: 'Enrollment not complete or not effective', text: 'The billing group or provider was not yet enrolled with the payer on the date of service, or enrollment is still pending.' },
+      { title: 'Rendering provider not linked to the group', text: 'A new provider is enrolled individually but not linked (reassigned) to the billing group whose NPI and tax ID are on the claim.' },
+      { title: 'Enrollment lapsed or contract ended', text: 'Revalidation was missed, a contract was terminated, or the payer deactivated billing privileges.' },
+      { title: 'Provider type not eligible for the service', text: 'The payer does not pay that provider type or specialty for the service billed, or requires a different billing arrangement.' },
+      { title: 'Wrong billing NPI, tax ID or address', text: 'The billing provider details on the claim do not match the payer\'s enrollment record, such as a wrong NPI type or an old service location.' },
+    ],
+    fix: [
+      { title: 'Check enrollment for the date of service', text: 'Confirm in the payer portal or with provider services that the billing provider was enrolled and active for that service and date.' },
+      { title: 'Verify group linkage', text: 'Make sure the rendering provider is linked to the billing group, and that the effective date covers the date of service.' },
+      { title: 'Correct the billing provider details', text: 'If the NPI, tax ID or service location on the claim was wrong, send a corrected claim with the enrolled details.' },
+      { title: 'Finish or reactivate enrollment', text: 'Complete pending enrollment or revalidation, and ask whether the payer allows a retroactive effective date.' },
+      { title: 'Resubmit within the filing limit', text: 'Once enrollment is fixed, resubmit the held and denied claims before the timely filing deadline.' },
+    ],
+    appeal: [
+      'Appeal when the billing provider was enrolled, linked and active on the date of service and the payer\'s records are wrong.',
+      'Include the enrollment approval letter or portal record, effective dates, the NPI and tax ID, and the denied claim numbers.',
+    ],
+    prevent: [
+      'Do not schedule a new provider with a payer until enrollment and group linkage are approved.',
+      'Track revalidation and recredentialing dates for every provider and payer.',
+      'Match claim billing provider data (NPI, tax ID, address) against payer enrollment records in the scrubber.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-299 mean?', answer: 'CO-299 means "The billing provider is not eligible to receive payment for the service billed." The payer will not pay the billing provider on the claim for that service, usually because of enrollment, linkage, contract or provider-type issues.' },
+      { question: 'How do I fix a CO-299 denial?', answer: 'Check the billing provider\'s enrollment and group linkage for the date of service, correct the NPI, tax ID or location if they were wrong, complete or reactivate enrollment, and resubmit within the filing limit.' },
+      { question: 'Can I bill the patient for CO-299?', answer: 'No. CO-299 is an enrollment or eligibility issue on the provider side, so with group code CO the amount cannot be billed to the patient.' },
+      { question: 'Is CO-299 a credentialing problem?', answer: 'Often. Most CO-299 denials come from payer enrollment or credentialing gaps, such as a provider not linked to the billing group or enrollment that was not yet effective or had lapsed.' },
+      { question: 'What is the difference between CO-299 and CO-16?', answer: 'CO-16 means the claim is missing information or has billing errors. CO-299 means the claim was readable, but the billing provider is not eligible to be paid for the service.' },
+    ],
+    relatedCodes: ['co-16', 'co-29', 'co-109'],
+  },
 ]
 
 /** Codes summarised on the hub that do not have their own page yet (meaning paraphrased, plus the usual next step). */
 export const otherCodes: { code: string; meaning: string; action: string }[] = [
   { code: 'CO-5', meaning: 'The procedure code or bill type does not match the place of service.', action: 'Check the place of service code against the procedure, correct it and resubmit.' },
   { code: 'CO-58', meaning: 'The payer considers the place of service inappropriate or invalid for this service.', action: 'Confirm where the service was performed. Correct the claim if the code was wrong, or appeal with records if it was right.' },
-  { code: 'CO-107', meaning: 'The related or qualifying claim or service is not on this claim.', action: 'Common with add-on codes billed without their primary code. Bill the primary service and resubmit them together.' },
   { code: 'CO-198', meaning: 'The authorization was exceeded (more units, visits or days than approved).', action: 'Ask the payer to update or extend the authorization, then resubmit or appeal.' },
   { code: 'CO-226', meaning: 'Information the payer requested from the provider was not sent, was late or was incomplete.', action: 'Send the requested records with the claim number before the payer deadline.' },
   { code: 'CO-A1', meaning: 'Claim or service denied; the remark code gives the reason.', action: 'Read the remark code (RARC) on the line and fix what it names.' },
@@ -1714,6 +1879,20 @@ export const denialCodeExtras: Record<string, { example: string; specialties: { 
   'co-204': {
     example: 'A dermatology clinic bills a benign lesion removal without documented medical necessity symptoms, and the commercial payer returns PR-204 with remark N130. Because the practice checked benefits beforehand and had a signed patient financial agreement on file for the elective removal, the balance transfers cleanly to the patient.',
     specialties: [{ label: 'Dermatology billing', path: '/specialties/dermatology' }, { label: 'Orthopedic billing', path: '/specialties/orthopedics' }],
+  },
+  'co-107': {
+    example: 'A procedure with an add-on code is entered in two batches, and the add-on line goes out on its own claim. The payer denies it CO-107 because the primary procedure is not on that claim. The biller sends one corrected claim with both lines and adds a scrubber edit for add-on codes.',
+    specialties: [{ label: 'General surgery billing', path: '/specialties/general-surgery' }, { label: 'Dermatology billing', path: '/specialties/dermatology' }],
+  },
+  'co-272': {
+    example: 'A therapy service is denied CO-272 with a remark code pointing to the payer policy. The policy requires a documented plan of care, which exists in the chart but was not sent. The practice appeals with the plan of care and a letter matching each policy criterion to the record.',
+    specialties: [{ label: 'Mental health billing', path: '/specialties/mental-health-counseling' }, { label: 'Pain management billing', path: '/specialties/pain-management' }],
+    guide: { label: 'prior authorization in medical billing', path: '/blog/what-is-authorization-in-medical-billing' },
+  },
+  'co-299': {
+    example: 'A new physician joins a group and starts seeing patients before the payer links them to the group. Claims billed under the group NPI deny CO-299. The credentialing team completes the linkage, confirms the effective date, and the held claims are resubmitted within the filing limit.',
+    specialties: [{ label: 'Internal medicine billing', path: '/specialties/internal-medicine' }, { label: 'Mental health billing', path: '/specialties/mental-health-counseling' }],
+    guide: { label: 'NPI Type 1 vs Type 2', path: '/blog/npi-type-1-vs-type-2' },
   },
   'co-167': {
     example: 'A screening lab panel is billed with an unspecified fatigue diagnosis instead of the preventive or specific condition documented in the visit note, triggering CO-167 against a Medicare LCD. The coder verifies the documented diagnosis in the provider assessment, updates the diagnosis pointer and submits a corrected claim (frequency code 7).',

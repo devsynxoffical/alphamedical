@@ -790,6 +790,7 @@ export const landingPages: LandingPageData[] = [
           'Duplicate, payer-mismatch and authorization/unit denials: [CO-18 duplicate claim](/denial-codes/co-18), [CO-109 wrong payer or contractor](/denial-codes/co-109) and [CO-151 units or MUE exceeded](/denial-codes/co-151)',
           'Benefit limits, exclusions and non-covered services: [CO-96 non-covered charges](/denial-codes/co-96), [CO-119 benefit maximum reached](/denial-codes/co-119), [CO-167 diagnosis not covered](/denial-codes/co-167), [CO-204 not covered under benefit plan](/denial-codes/co-204) and [CO-24 capitation](/denial-codes/co-24)',
           'Review organization, records and reduction codes: [CO-216 review organization findings](/denial-codes/co-216), [CO-252 missing attachment or records](/denial-codes/co-252), [CO-59 multiple procedure reduction](/denial-codes/co-59) and [CO-253 Medicare sequestration](/denial-codes/co-253)',
+          'Coverage rules, add-on codes and provider enrollment: [CO-272 coverage guidelines not met](/denial-codes/co-272), [CO-107 related or qualifying service missing](/denial-codes/co-107) and [CO-299 billing provider not eligible](/denial-codes/co-299)',
           'Coordination and patient responsibility posting: [OA-23 prior payer adjudication](/denial-codes/co-23), [PR-1 deductible](/denial-codes/pr-1), [PR-2 coinsurance](/denial-codes/pr-2) and [PR-3 copayment](/denial-codes/pr-3)',
         ],
       },
