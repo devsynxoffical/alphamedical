@@ -1427,10 +1427,10 @@ export const denialCodes: DenialCode[] = [
     name: 'Based on the findings of a review organization',
     official: 'Based on the findings of a review organization.',
     definition:
-      'Denial code CO-216 ("Based on the findings of a review organization.") means the payer adjusted or denied the claim after an evaluation or audit by a Quality Improvement Organization (QIO), Utilization Review (UR) body, or medical review contractor; the fix is to obtain the review findings, check the clinical rationale, and appeal with supporting records if the service met coverage rules.',
-    seoTitle: 'CO-216 Denial Code: Review Organization Findings & Fix',
+      'Denial code CO-216 means “Based on the findings of a review organization”: the payer denied or reduced the claim after a Quality Improvement Organization (QIO), utilization review or medical review audit. Get the written findings, then appeal with records if the service met coverage rules.',
+    seoTitle: 'CO-216 Denial Code Description: Review Organization Findings',
     seoDescription:
-      'CO-216 means the payer adjusted or denied the claim based on a review organization finding. How to get the audit report, check RARCs, appeal, and prevent.',
+      'CO-216 description: “Based on the findings of a review organization.” A QIO or utilization review denied the claim. How to get the findings and appeal.',
     glance: [
       { label: 'Group code', value: 'CO (Contractual Obligation)' },
       { label: 'Bill the patient?', value: 'No' },
@@ -1471,6 +1471,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'Should I send a corrected claim or an appeal for CO-216?', answer: 'Usually an appeal. Resubmitting the exact same claim with frequency code 7 will not overturn a clinical review determination unless a coding error caused the audit finding or the payer instructs a corrected claim.' },
       { question: 'What is a review organization in CO-216 denials?', answer: 'It refers to an internal payer utilization review team or an external body such as a Medicare Quality Improvement Organization (QIO), Recovery Audit Contractor (RAC), or independent medical review vendor.' },
       { question: 'What is the difference between CO-216 and CO-50?', answer: 'CO-50 is a general medical necessity denial from the payer\'s claim adjudication rules. CO-216 specifically indicates the adjustment resulted from a formal evaluation or audit finding by a review organization.' },
+      { question: 'What is PI-216?', answer: 'PI-216 is the same reason code 216 (based on the findings of a review organization) reported with group code PI, payer initiated reduction. Like CO-216, the amount cannot be billed to the patient; get the review findings and appeal if the records support the service.' },
     ],
     relatedCodes: ['co-50', 'co-252', 'co-151'],
   },
@@ -1484,10 +1485,10 @@ export const denialCodes: DenialCode[] = [
     name: 'Service not covered under patient benefit plan',
     official: 'This service/equipment/drug is not covered under the patient\'s current benefit plan.',
     definition:
-      'Denial code CO-204 (often reported as PR-204) means the service, equipment or drug billed is excluded from coverage under the patient\'s current insurance benefit plan; first verify coding and prior authorization to ensure a covered service was not misbilled, then bill the patient under signed waiver/policy rules if PR-204 applies or write off under contract if CO-204.',
-    seoTitle: 'CO-204 Denial Code: Service Not Covered Under Benefit Plan',
+      'Denial code CO-204 (often PR-204) means “This service/equipment/drug is not covered under the patient’s current benefit plan.” First rule out a coding or authorization error; then write it off if the group code is CO, or bill the patient if it is PR-204 and plan rules allow.',
+    seoTitle: 'CO-204 Denial Code Description: Not Covered by the Plan',
     seoDescription:
-      'CO-204 (or PR-204) means the service, equipment or drug is excluded from the patient\'s benefit plan. How to verify benefits, bill the patient, or appeal.',
+      'CO-204 description: the service, equipment or drug is not covered under the patient’s benefit plan. When to write it off, bill the patient (PR-204) or appeal.',
     glance: [
       { label: 'Group code', value: 'PR or CO (check remittance)' },
       { label: 'Bill the patient?', value: 'If PR and allowed by waiver/contract; no if CO' },

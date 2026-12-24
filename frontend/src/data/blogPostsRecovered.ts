@@ -95,12 +95,12 @@ export const recoveredPosts: BlogPost[] = [
   {
     slug: 'what-is-void-claim-in-medical-billing',
     datePublished: '2026-11-19',
-    dateModified: '2026-11-30',
+    dateModified: '2026-12-24',
     category: 'Claims',
     title: 'What Is a Void Claim in Medical Billing? (And When to Use One)',
-    seoTitle: 'Void Claim in Medical Billing: Meaning, Code 8 vs Code 7',
+    seoTitle: 'Void Claim (Frequency Code 8) in Medical Billing: Meaning',
     seoDescription:
-      'A void claim cancels a billed claim with frequency code 8 and the payer claim number. Void vs. corrected claim (code 7), when to use each, and steps.',
+      'Frequency code 8 voids a claim: the payer cancels it and takes back any payment. Void claim meaning, code 8 vs code 7, and how to submit a voided claim.',
     excerpt:
       'Void claims cancel a previously submitted claim entirely. How they differ from corrected claims, and how to submit one correctly.',
     intro: [
@@ -189,11 +189,12 @@ export const recoveredPosts: BlogPost[] = [
   {
     slug: 'difference-between-reversal-and-recoupment-in-medical-billing',
     datePublished: '2026-11-19',
+    dateModified: '2026-12-24',
     category: 'Payment posting',
     title: 'Reversal vs. Recoupment in Medical Billing: What\'s the Difference?',
-    seoTitle: 'Reversal vs. Recoupment in Medical Billing: Meaning',
+    seoTitle: 'Reversal vs Recoupment in Medical Billing: The Difference',
     seoDescription:
-      'A reversal cancels a prior claim payment; a recoupment is how the payer recovers the money, often by offsetting future payments. How to spot and post each.',
+      'The difference between reversal and recoupment in medical billing: a reversal cancels a claim payment; a recoupment takes the money back from future payments.',
     excerpt:
       'Reversals, recoupments and offsets are related but not the same. A practical explanation for billers and practice managers.',
     intro: [
@@ -259,12 +260,12 @@ export const recoveredPosts: BlogPost[] = [
     // Replaces /uncategorized/rendering-and-referring-providers-... (301 redirect).
     slug: 'rendering-vs-referring-provider',
     datePublished: '2026-11-19',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-24',
     category: 'Claims',
     title: 'Rendering vs. Referring Provider: What\'s the Difference in Billing?',
-    seoTitle: 'Referring vs Rendering Provider: Meaning in Medical Billing',
+    seoTitle: 'Rendering vs Referring Provider: Meaning & Differences',
     seoDescription:
-      'A referring provider is the clinician who sent the patient for care; the rendering provider performed it. Meanings, examples and where each NPI goes on a claim.',
+      'Rendering vs referring provider: the referring provider sends the patient, the rendering provider performs it. Can they be the same? Where each NPI goes.',
     excerpt:
       'Who is the rendering, referring, ordering and billing provider on a claim, and where each NPI goes.',
     intro: [
@@ -342,6 +343,7 @@ export const recoveredPosts: BlogPost[] = [
       { question: 'Can the referring and rendering provider be the same?', answer: 'Yes. A clinician can order or refer a service and also perform it, for example a physician who orders and performs an in-office test. Medicare\'s claims manual says that when the ordering physician is also the performing physician, that physician\'s name and NPI go in Items 17 and 17b as well as on the service line.' },
       { question: 'Is a servicing provider the same as a rendering provider?', answer: 'Usually, yes. Many payers say "servicing provider" for the provider who performs the service, which is the same role a claim calls the rendering provider. Check the payer\'s own definitions, because some use "servicing" for the facility or location instead.' },
       { question: 'What is the requesting provider vs. the servicing provider on a prior authorization?', answer: 'The requesting provider is the clinician asking the payer to approve the service, usually the one who ordered it. The servicing provider is the provider or facility that will perform it. They can be the same, and the claim should match the provider the authorization was issued for.' },
+      { question: 'Can the ordering provider and the rendering provider be the same?', answer: 'Yes. A physician who orders a test and also performs it is both the ordering and the rendering provider. For services that require an order, such as lab and imaging, many payers still want the ordering provider reported in Item 17 and 17b of the CMS-1500 with qualifier DK.' },
     ],
     closing: [
       'Provider fields look simple but drive a large share of front-end rejections, especially in multi-provider groups.',

@@ -605,11 +605,11 @@ export const codingPosts: BlogPost[] = [
     slug: 'corrected-claim-frequency-code-7',
     category: 'Claims & A/R',
     datePublished: '2026-12-07',
-    dateModified: '2026-12-07',
+    dateModified: '2026-12-24',
     title: 'Corrected Claim in Medical Billing: When and How to Use Frequency Code 7',
-    seoTitle: 'Corrected Claim (Frequency Code 7): When & How to Bill',
+    seoTitle: 'Frequency Code 7 (Resubmission Code 7): Corrected Claims',
     seoDescription:
-      'When to send a corrected claim (frequency code 7) vs. void (code 8) or appeal: CMS-1500 Box 22, 837P CLM05-3, payer ICN/DCN, and common rejection fixes.',
+      'Frequency code 7 (resubmission code 7 in CMS-1500 Box 22) replaces a processed claim. When to use it vs code 8 void or an appeal, and how to avoid CO-18.',
     excerpt:
       'How to submit a corrected claim using claim frequency code 7, where to put the payer ICN/DCN, and when to send a replacement claim instead of a void or appeal.',
     intro: [
@@ -691,6 +691,7 @@ export const codingPosts: BlogPost[] = [
       { question: 'Do I resubmit all lines on a corrected claim or only the changed line?', answer: 'Include all service lines from the original claim unless the payer explicitly instructs line-level adjustment. A frequency code 7 claim replaces the entire prior claim, so omitting already-paid lines can trigger reversals.' },
       { question: 'Why was my corrected claim denied as a duplicate (CO-18)?', answer: 'Duplicate denials usually happen when the claim went out with frequency code 1 instead of 7, the original payer ICN/DCN was missing or wrong in REF*F8 / Box 22, or the original claim was still pending.' },
       { question: 'Is a corrected claim the same as an appeal?', answer: 'No. A corrected claim fixes billing or coding data on the claim itself using frequency code 7. An appeal asks the payer to reconsider a denial when the original claim data was right and medical records or policy rules support payment.' },
+      { question: 'What is resubmission code 7?', answer: 'Resubmission code 7 is the same as claim frequency code 7. On the CMS-1500, Item 22 is labeled “Resubmission Code”: enter 7 for a replacement (corrected) claim, with the payer’s original claim number in the Original Ref. No. field.' },
     ],
     closing: [
       'Using frequency code 7 properly keeps claim corrections fast and prevents unnecessary appeals or CO-18 duplicate cycles.',
