@@ -64,8 +64,15 @@ const Home: React.FC = () => {
   // Load the 1 MB hero video only after the page has finished loading, so it
   // does not compete with critical resources (the poster frame paints first).
   const [heroSrc, setHeroSrc] = useState<string | undefined>(undefined)
+  const [iconsReady, setIconsReady] = useState(false)
   useEffect(() => {
-    const start = () => setHeroSrc(heroVideo)
+    // Phones and data-saver users keep the poster image: the hero video is ~900 KB.
+    const conn = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection
+    const skipHero = window.matchMedia('(max-width: 768px)').matches || conn?.saveData === true
+    const start = () => {
+      setIconsReady(true)
+      if (!skipHero) setHeroSrc(heroVideo)
+    }
     if (document.readyState === 'complete') {
       const t = window.setTimeout(start, 200)
       return () => window.clearTimeout(t)
@@ -465,28 +472,28 @@ const Home: React.FC = () => {
             <div className="specialties-grid">
               <div className="specialty-card">
                 <div className="specialty-icon">
-                  <video autoPlay muted loop playsInline preload="none" src={heroSrc ? heartbeatVideo : undefined} aria-hidden="true" style={{ width: '60px', height: '60px', objectFit: 'contain' }} />
+                  <video autoPlay muted loop playsInline preload="none" src={iconsReady ? heartbeatVideo : undefined} aria-hidden="true" style={{ width: '60px', height: '60px', objectFit: 'contain' }} />
                 </div>
                 <h3>Cardiology</h3>
                 <p>Accurate billing for complex cardiac procedures, including EKGs, echocardiograms, interventional cardiology, and electrophysiology services. Our medical billing specialists ensure timely reimbursements while reducing claim denials for cardiac care providers.</p>
               </div>
               <div className="specialty-card">
                 <div className="specialty-icon">
-                  <video autoPlay muted loop playsInline preload="none" src={heroSrc ? brokenBoneVideo : undefined} aria-hidden="true" style={{ width: '60px', height: '60px', objectFit: 'contain' }} />
+                  <video autoPlay muted loop playsInline preload="none" src={iconsReady ? brokenBoneVideo : undefined} aria-hidden="true" style={{ width: '60px', height: '60px', objectFit: 'contain' }} />
                 </div>
                 <h3>Orthopedics</h3>
                 <p>Efficient coding for musculoskeletal treatments such as joint replacements, arthroscopy, fracture care, and spinal surgeries. Our medical coding services optimize revenue by applying precise CPT, ICD-10, and HCPCS codes.</p>
               </div>
               <div className="specialty-card">
                 <div className="specialty-icon">
-                  <video autoPlay muted loop playsInline preload="none" src={heroSrc ? healthcareVideo : undefined} aria-hidden="true" style={{ width: '60px', height: '60px', objectFit: 'contain' }} />
+                  <video autoPlay muted loop playsInline preload="none" src={iconsReady ? healthcareVideo : undefined} aria-hidden="true" style={{ width: '60px', height: '60px', objectFit: 'contain' }} />
                 </div>
                 <h3>Urology</h3>
                 <p>Streamlined claims for urological care including kidney, bladder, and prostate procedures. Our specialty medical billing handles complex procedures like lithotripsy, cystoscopy, and robotic surgeries with high accuracy.</p>
               </div>
               <div className="specialty-card">
                 <div className="specialty-icon">
-                  <video autoPlay muted loop playsInline preload="none" src={heroSrc ? experimentVideo : undefined} aria-hidden="true" style={{ width: '60px', height: '60px', objectFit: 'contain' }} />
+                  <video autoPlay muted loop playsInline preload="none" src={iconsReady ? experimentVideo : undefined} aria-hidden="true" style={{ width: '60px', height: '60px', objectFit: 'contain' }} />
                 </div>
                 <h3>Laboratory Billing</h3>
                 <p>Customized solutions for lab testing requirements including blood tests, pathology, microbiology, and molecular diagnostics. Our team ensures proper coding, accurate claims, and timely reimbursement for laboratories of all sizes.</p>
