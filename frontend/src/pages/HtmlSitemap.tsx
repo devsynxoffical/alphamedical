@@ -9,6 +9,7 @@ const GROUPS: { title: string; kinds: RouteKind[]; filter?: (path: string) => bo
   { title: 'Locations', kinds: ['location'] },
   { title: 'Medical billing by specialty', kinds: ['hub', 'specialty'], filter: (p) => p === '/medical-billing-specialities' || p.startsWith('/specialties/') },
   { title: 'Denial codes', kinds: ['hub', 'guide'], filter: (p) => p.startsWith('/denial-codes') },
+  { title: 'Remark codes', kinds: ['hub', 'guide'], filter: (p) => p.startsWith('/remark-codes') },
   { title: 'Billing guides and articles', kinds: ['blog-index', 'blog-post'] },
   { title: 'Company', kinds: ['home', 'page', 'conversion', 'legal'], filter: (p) => p !== '/sitemap' },
 ]
@@ -30,7 +31,7 @@ const HtmlSitemap: React.FC = () => (
       </section>
       <div className="container lp-body">
         {GROUPS.map((g) => {
-          const items = siteRoutes.filter((r) => g.kinds.includes(r.kind) && (!g.filter || g.filter(r.path)) && !(g.title === 'Services' && r.path.startsWith('/denial-codes')))
+          const items = siteRoutes.filter((r) => g.kinds.includes(r.kind) && (!g.filter || g.filter(r.path)) && !(g.title === 'Services' && (r.path.startsWith('/denial-codes') || r.path.startsWith('/remark-codes'))))
           if (!items.length) return null
           return (
             <section key={g.title} className="lp-section">

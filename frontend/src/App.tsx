@@ -49,6 +49,8 @@ const NursePractitioner = lazyPage(() => import('./pages/NursePractitioner'))
 const DenialCodesHub = lazyPage(() => import('./pages/DenialCodesHub'))
 const HtmlSitemap = lazyPage(() => import('./pages/HtmlSitemap'))
 const DenialCodePage = lazyPage(() => import('./pages/DenialCodePage'))
+const RemarkCodesHub = lazyPage(() => import('./pages/RemarkCodesHub'))
+const RemarkCodePage = lazyPage(() => import('./pages/RemarkCodePage'))
 const LandingRoute = lazyPage(() => import('./pages/LandingRoute'))
 
 function App() {
@@ -104,6 +106,8 @@ function App() {
             <Route path="/sitemap" element={<HtmlSitemap />} />
             <Route path="/denial-codes" element={<DenialCodesHub />} />
             <Route path="/denial-codes/:code" element={<DenialCodePage />} />
+            <Route path="/remark-codes" element={<RemarkCodesHub />} />
+            <Route path="/remark-codes/:code" element={<RemarkCodePage />} />
             <Route path="/free-consultation" element={<FreeConsultation />} />
             <Route path="/terms-and-conditions" element={<TermsAndConditions />} />
             <Route path="/privacy-policy" element={<PrivacyPolicy />} />

@@ -7,6 +7,7 @@ import PreferredSourceButton from '../components/PreferredSourceButton'
 import NotFound from './NotFound'
 import { denialCodes, denialCodeSources, denialCodeExtras, DENIAL_HUB_PATH } from '../data/denialCodes'
 import { BRAND } from '../seo/site'
+import { remarkCodes, REMARK_HUB_PATH } from '../data/remarkCodes'
 import '../styles/landing.css'
 import '../styles/blog.css'
 import '../styles/denial.css'
@@ -105,7 +106,7 @@ const DenialCodePage: React.FC = () => {
                     <thead><tr><th scope="col">RARC</th><th scope="col">What it tells you</th></tr></thead>
                     <tbody>
                       {d.remarks.map((r) => (
-                        <tr key={r.code}><th scope="row">{r.code}</th><td>{r.meaning}</td></tr>
+                        <tr key={r.code}><th scope="row">{remarkCodes.some((x) => x.code === r.code) ? <Link to={`${REMARK_HUB_PATH}/${r.code.toLowerCase()}`}>{r.code}</Link> : r.code}</th><td>{r.meaning}</td></tr>
                       ))}
                     </tbody>
                   </table>
