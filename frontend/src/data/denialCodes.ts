@@ -84,6 +84,11 @@ export const denialCodeSources: Record<string, { label: string; url: string }[]>
   'co-288': [X12_CARC, CMS_MANUAL],
   'co-5': [X12_CARC, CMS_MANUAL],
   'co-58': [X12_CARC, CMS_MANUAL],
+  'co-231': [X12_CARC, CMS_MANUAL],
+  'co-273': [X12_CARC, CMS_MANUAL],
+  'co-193': [X12_CARC, CMS_MANUAL],
+  'co-246': [X12_CARC, CMS_MANUAL],
+  'co-95': [X12_CARC, CMS_MANUAL],
 }
 
 export const denialCodes: DenialCode[] = [
@@ -214,7 +219,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'Does modifier 59 always fix CO-97?', answer: 'No. Modifier 59 or an X modifier only applies when the services were truly distinct (different site, session or encounter) and the edit allows a modifier. Using it without documentation support is a compliance risk.' },
       { question: 'What is the difference between CO-97 and CO-45?', answer: 'CO-97 means the whole service was bundled into another service and not paid separately. CO-45 means the service was paid, but the charge was reduced to the fee schedule or contracted amount.' },
     ],
-    relatedCodes: ['co-16', 'co-45', 'pr-1', 'co-107', 'co-236'],
+    relatedCodes: ['co-16', 'co-45', 'pr-1', 'co-107', 'co-236', 'co-231'],
   },
 
   // ------------------------------------------------------------------ CO-45
@@ -620,7 +625,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'Can a CO-29 denial be appealed?', answer: 'Yes, but only with proof the claim was filed within the limit (for example a clearinghouse acceptance report) or evidence that an exception applies.' },
       { question: 'Can I bill the patient for a timely filing denial?', answer: 'No. CO-29 uses the Contractual Obligation group code, so the provider absorbs the amount.' },
     ],
-    relatedCodes: ['co-22', 'co-109', 'co-16', 'co-299'],
+    relatedCodes: ['co-22', 'co-109', 'co-16', 'co-299', 'co-193'],
   },
 
   // ------------------------------------------------------------------ CO-50
@@ -797,7 +802,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'What is the difference between CO-197 and CO-198?', answer: 'CO-197 means the authorization is absent. CO-198 means an authorization exists but the service exceeded it, such as more units or visits than were approved.' },
       { question: 'Can I bill the patient for a missing authorization?', answer: 'No. CO-197 uses the Contractual Obligation group code, so the provider cannot transfer the amount to the patient.' },
     ],
-    relatedCodes: ['co-50', 'co-16', 'co-109', 'co-242', 'co-198', 'co-288'],
+    relatedCodes: ['co-50', 'co-16', 'co-109', 'co-242', 'co-198', 'co-288', 'co-95'],
   },
 
   // ------------------------------------------------------------------ PR-2
@@ -1030,7 +1035,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'What does “59-Rdcd/denied, mult concurrnt px rules” mean?', answer: 'It is the shortened text many billing systems show for reason code 59: the charge was reduced or denied under multiple or concurrent procedure rules. It is the same as CO-59 on the remittance.' },
       { question: 'How much does Medicare reduce under multiple procedure rules?', answer: 'For surgery, Medicare usually pays the highest-valued procedure at 100% of the fee schedule and other eligible procedures in the same session at 50%. For imaging, the technical component of additional studies is reduced. The multiple-procedure indicator on the fee schedule shows which rule applies to each code.' },
     ],
-    relatedCodes: ['co-45', 'co-97', 'co-4'],
+    relatedCodes: ['co-45', 'co-97', 'co-4', 'co-231'],
   },
 
   // ------------------------------------------------------------------ CO-96
@@ -1271,7 +1276,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'Can I bill the patient for a 119 denial?', answer: 'Usually yes when the group code is PR, under your financial policy and any payer rules. Telling the patient before the visit that the limit was reached avoids surprise bills.' },
       { question: 'How do I prevent 119 denials?', answer: 'Verify the remaining benefit before each course of treatment, track visit counts by payer, and request extra visits before the limit when the plan allows exceptions.' },
     ],
-    relatedCodes: ['pr-1', 'co-96', 'co-151'],
+    relatedCodes: ['pr-1', 'co-96', 'co-151', 'co-273'],
   },
 
   // ------------------------------------------------------------------ CO-27 (and CO-26)
@@ -1715,7 +1720,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'What is the difference between CO-272 and CO-50?', answer: 'CO-50 says the service was not medically necessary. CO-272 is broader: a coverage or program guideline was not met, which can include documentation, provider, setting or program rules as well as clinical criteria.' },
       { question: 'Can I bill the patient for CO-272?', answer: 'Not when the group code is CO. Only when the payer reports it as patient responsibility (PR) and the patient agreed in advance, under the payer\'s and your state\'s rules, can the patient be billed.' },
     ],
-    relatedCodes: ['co-50', 'co-197', 'co-167'],
+    relatedCodes: ['co-50', 'co-197', 'co-167', 'co-273'],
   },
   {
     slug: 'co-299',
@@ -2613,7 +2618,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'What is the difference between a referral and a prior authorization?', answer: 'A referral comes from the patient\'s primary care provider. A prior authorization is approved by the payer. Missing authorizations are denied with CO-197, missing referrals with CO-288.' },
       { question: 'Do all plans require referrals?', answer: 'No. HMO, POS and many Medicaid managed care plans do; PPO plans usually do not. Check the patient\'s plan.' },
     ],
-    relatedCodes: ['co-197', 'co-242', 'co-256'],
+    relatedCodes: ['co-197', 'co-242', 'co-256', 'co-95'],
   },
   {
     slug: 'co-5',
@@ -2718,6 +2723,266 @@ export const denialCodes: DenialCode[] = [
       { question: 'What is a site-of-care policy?', answer: 'A payer rule that requires some services, such as infusions or imaging, to be provided in a specific, often lower-cost, setting unless there is a clinical reason.' },
     ],
     relatedCodes: ['co-5', 'co-50', 'co-197'],
+  },
+  {
+    slug: 'co-231',
+    code: 'CO-231',
+    carc: '231',
+    group: 'CO',
+    name: 'Mutually exclusive procedures',
+    official: 'Mutually exclusive procedures cannot be done in the same day/setting. Usage: Refer to the 835 Healthcare Policy Identification Segment (loop 2110 Service Payment Information REF), if present.',
+    definition:
+      'Denial code CO-231 ("Mutually exclusive procedures cannot be done in the same day/setting.") means the payer considers two procedures on the claim impossible or unlikely to be done together on the same day or in the same session, usually under an NCCI or payer edit; check the edit, the documentation and whether a modifier is allowed, then correct the claim or appeal.',
+    seoTitle: 'CO-231 Denial Code: Mutually Exclusive Procedures & Fix',
+    seoDescription:
+      'CO-231 means mutually exclusive procedures cannot be done in the same day or setting. How NCCI edits work, when modifiers apply, and how to fix it.',
+    glance: [
+      { label: 'Group code', value: 'Usually CO' },
+      { label: 'Bill the patient?', value: 'No' },
+      { label: 'Usual fix', value: 'Check the edit; correct the code or add a modifier if allowed' },
+      { label: 'Appeal needed?', value: 'When both services were distinct and documented' },
+    ],
+    intro: [
+      'CARC 231 is used when two procedures on the same claim are treated as mutually exclusive: by definition or by anatomy they would not normally be done together in the same session. Medicare and Medicaid use National Correct Coding Initiative (NCCI) edits for this, and commercial payers use NCCI or their own edits.',
+      'Each NCCI pair has a modifier indicator. If the indicator allows it and the services were truly distinct (a different session, site or encounter), modifier 59 or an X modifier can bypass the edit. If it does not, only one code can be paid.',
+    ],
+    causes: [
+      { title: 'NCCI mutually exclusive pair', text: 'Both codes in an NCCI pair were billed without an allowed modifier.' },
+      { title: 'Wrong code chosen', text: 'One code describes the service better, and the other should not have been billed.' },
+      { title: 'Distinct services not shown', text: 'The services were on different sites or at different sessions, but the claim did not show it.' },
+      { title: 'Payer-specific edit', text: 'The payer applies its own edit that is stricter than NCCI.' },
+    ],
+    fix: [
+      { title: 'Find the edit', text: 'Look up the code pair in the NCCI procedure-to-procedure tables or the payer\'s edit tool, including the modifier indicator.' },
+      { title: 'Review the record', text: 'Check whether the services were done at separate sites, sessions or encounters.' },
+      { title: 'Correct the claim', text: 'If only one code applies, remove the other. If the modifier indicator allows it and the record supports it, add 59 or XE, XS, XP or XU.' },
+      { title: 'Resubmit or appeal', text: 'Send a corrected claim, or appeal with the notes when the payer\'s edit was applied wrongly.' },
+    ],
+    appeal: [
+      'Appeal when the modifier indicator allows a bypass and the record clearly shows distinct services.',
+      'Include the procedure notes showing separate sites, sessions or encounters.',
+    ],
+    prevent: [
+      'Run NCCI and payer edits in the claim scrubber before submission.',
+      'Teach providers to document site and session for each procedure.',
+      'Use X modifiers instead of 59 where the payer prefers them.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-231 mean?', answer: 'CO-231 means "Mutually exclusive procedures cannot be done in the same day/setting." The payer treats two procedures on the claim as ones that are not normally done together.' },
+      { question: 'How do I fix a CO-231 denial?', answer: 'Look up the code pair in the NCCI or payer edits, check the documentation, and either remove the code that should not be billed or add modifier 59 or an X modifier if the edit allows it and the services were distinct.' },
+      { question: 'Can I bill the patient for CO-231?', answer: 'No. With group code CO the amount is a provider adjustment.' },
+      { question: 'What is the difference between CO-231 and CO-97?', answer: 'CO-97 means a service is included in another service that was paid (bundling). CO-231 means the two procedures are considered mutually exclusive and should not both be performed in the same session.' },
+      { question: 'When can modifier 59 be used for CO-231?', answer: 'Only when the NCCI modifier indicator for the pair is 1 and the record shows the services were distinct, for example on a different site, in a different session or at a different encounter.' },
+    ],
+    relatedCodes: ['co-97', 'co-4', 'co-59'],
+  },
+  {
+    slug: 'co-273',
+    code: 'CO-273',
+    carc: '273',
+    group: 'CO',
+    name: 'Coverage or program guidelines exceeded',
+    official: 'Coverage/program guidelines were exceeded.',
+    definition:
+      'Denial code CO-273 ("Coverage/program guidelines were exceeded.") means the service went beyond a limit in the patient\'s coverage or program rules, such as a visit, unit, frequency or dollar limit; find which limit was reached, then correct the claim, ask for an exception, or appeal with medical necessity records.',
+    seoTitle: 'CO-273 Denial Code: Coverage Guidelines Exceeded & Fix',
+    seoDescription:
+      'CO-273 means coverage or program guidelines were exceeded: a visit, unit or frequency limit was passed. How to find the limit, appeal and prevent it.',
+    glance: [
+      { label: 'Group code', value: 'CO or PR' },
+      { label: 'Bill the patient?', value: 'Only when PR, or with a signed agreement' },
+      { label: 'Usual fix', value: 'Find the limit; ask for an exception or appeal' },
+      { label: 'Appeal needed?', value: 'When the extra services were medically necessary' },
+    ],
+    intro: [
+      'CARC 273 tells you a coverage or program limit was passed. It differs from CO-272 (the service is not covered by the coverage or program guidelines at all): with CO-273 the service is covered, but the patient went over a limit such as visits per year, units per day or a frequency rule.',
+      'Medicaid programs and managed care plans use it often. The group code matters: with CO the provider writes it off unless an exception is approved; with PR the excess may be billed to the patient.',
+    ],
+    causes: [
+      { title: 'Visit or unit limit passed', text: 'Therapy, behavioral health or home health visits went past the program\'s yearly or monthly limit.' },
+      { title: 'Frequency limit passed', text: 'A test or service was repeated sooner than the program allows.' },
+      { title: 'Program rules changed', text: 'A new benefit year or program update lowered the limit.' },
+      { title: 'Units entered incorrectly', text: 'Units on the claim were higher than the services given.' },
+    ],
+    fix: [
+      { title: 'Find the limit', text: 'Read the remark code and the program or plan guidelines to see which limit was passed.' },
+      { title: 'Check the units and dates', text: 'Confirm the units and service dates match the record.' },
+      { title: 'Ask for an exception', text: 'Many Medicaid programs and plans allow an exception or extension with medical necessity documentation.' },
+      { title: 'Appeal or adjust', text: 'Appeal with records if the services were needed; otherwise post the adjustment under the group code.' },
+    ],
+    appeal: [
+      'Appeal when the extra services were medically necessary and the program allows exceptions.',
+      'Include progress notes, the plan of care and the reason the limit should not apply.',
+    ],
+    prevent: [
+      'Track visits and units used against program limits.',
+      'Request extensions before the limit is reached.',
+      'Check program updates at the start of each benefit year.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-273 mean?', answer: 'CO-273 means "Coverage/program guidelines were exceeded." The service went beyond a limit in the patient\'s coverage or program, such as a visit or unit limit.' },
+      { question: 'How do I fix a CO-273 denial?', answer: 'Find which limit was passed, check the units and dates, ask the payer for an exception if the program allows one, and appeal with medical necessity records.' },
+      { question: 'Can I bill the patient for CO-273?', answer: 'Not when the group code is CO. When the group code is PR, the excess may be the patient\'s responsibility under the plan and state rules.' },
+      { question: 'What is the difference between CO-273 and CO-272?', answer: 'CO-272 means the service is not covered under the coverage or program guidelines. CO-273 means the service is covered but a limit was exceeded.' },
+      { question: 'What is the difference between CO-273 and CO-119?', answer: 'CO-119 means a benefit maximum for the period was reached. CO-273 is a broader code for any coverage or program guideline that was exceeded.' },
+    ],
+    relatedCodes: ['co-272', 'co-119', 'co-151'],
+  },
+  {
+    slug: 'co-193',
+    code: 'CO-193',
+    carc: '193',
+    group: 'CO',
+    name: 'Original payment decision maintained',
+    official: 'Original payment decision is being maintained. Upon review, it was determined that this claim was processed properly.',
+    definition:
+      'Denial code CO-193 ("Original payment decision is being maintained. Upon review, it was determined that this claim was processed properly.") means the payer reviewed a reconsideration, corrected claim or appeal and kept its first decision; read the original denial reason, and move to the next appeal level only with new information.',
+    seoTitle: 'CO-193 Denial Code: Original Decision Maintained & Next Steps',
+    seoDescription:
+      'CO-193 means the payer reviewed the claim and kept its original payment decision. What it means after an appeal, and how to decide the next step.',
+    glance: [
+      { label: 'Group code', value: 'Usually CO' },
+      { label: 'Bill the patient?', value: 'No (unless the original adjustment was PR)' },
+      { label: 'Usual fix', value: 'Review the original denial; escalate only with new evidence' },
+      { label: 'Appeal needed?', value: 'Next level, if new information exists' },
+    ],
+    intro: [
+      'CARC 193 is a review result, not a new denial reason. It shows up after a reconsideration, corrected claim or appeal, and tells you the payer looked again and found the claim was processed correctly the first time.',
+      'To act on it, go back to the original remittance: the first denial reason (for example CO-50, CO-97 or CO-16) is what still needs to be fixed or argued.',
+    ],
+    causes: [
+      { title: 'Appeal did not address the original reason', text: 'The appeal argued a different point than the denial reason on the first remittance.' },
+      { title: 'No new information sent', text: 'The reconsideration repeated the original claim without new records.' },
+      { title: 'Original decision was correct', text: 'The service really was bundled, not covered or billed incorrectly.' },
+      { title: 'Duplicate resubmission', text: 'The same claim was resent instead of a corrected claim or a formal appeal.' },
+    ],
+    fix: [
+      { title: 'Pull the original remittance', text: 'Find the first denial reason and remark codes.' },
+      { title: 'Decide if the decision is right', text: 'Compare the reason with the record, the payer policy and the contract.' },
+      { title: 'Gather new information', text: 'Collect what was missing: records, a letter of medical necessity, policy citations or a corrected claim.' },
+      { title: 'Escalate or close', text: 'File the next appeal level within its deadline, or post the adjustment if the decision was correct.' },
+    ],
+    appeal: [
+      'Escalate when you have new evidence or the payer misapplied its policy or contract.',
+      'For Medicare, the next level after a redetermination is a reconsideration by a Qualified Independent Contractor (QIC).',
+    ],
+    prevent: [
+      'Address the exact denial reason in every appeal.',
+      'Send a corrected claim, not a duplicate, when the claim itself was wrong.',
+      'Track appeal levels and deadlines for each payer.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-193 mean?', answer: 'CO-193 means "Original payment decision is being maintained. Upon review, it was determined that this claim was processed properly." The payer reviewed the claim again and kept its first decision.' },
+      { question: 'How do I respond to a CO-193?', answer: 'Pull the original denial reason, decide whether the decision was correct, and either file the next appeal level with new information or post the adjustment.' },
+      { question: 'Can I bill the patient for CO-193?', answer: 'Not for a CO adjustment. Only amounts originally assigned to the patient (group code PR) can be billed to them.' },
+      { question: 'When does CO-193 appear?', answer: 'After a reconsideration, appeal or corrected claim, when the payer finds the original processing was correct.' },
+      { question: 'Should I appeal a CO-193 again?', answer: 'Only if you have new information or the payer misapplied its policy. Repeating the same appeal usually gets the same result.' },
+    ],
+    relatedCodes: ['co-50', 'co-97', 'co-29'],
+  },
+  {
+    slug: 'co-246',
+    code: 'CO-246',
+    carc: '246',
+    group: 'CO',
+    name: 'Non-payable code for required reporting',
+    official: 'This non-payable code is for required reporting only.',
+    definition:
+      'Denial code CO-246 ("This non-payable code is for required reporting only.") means the line was billed with a code the payer accepts only for reporting, such as a quality or tracking code, so it pays $0; no action is needed unless a payable service was coded as a reporting code by mistake.',
+    seoTitle: 'CO-246 Denial Code: Non-Payable Reporting Code Meaning',
+    seoDescription:
+      'CO-246 means the code billed is non-payable and for required reporting only. When it is expected, when it is a coding error, and what to do.',
+    glance: [
+      { label: 'Group code', value: 'Usually CO' },
+      { label: 'Bill the patient?', value: 'No' },
+      { label: 'Usual fix', value: 'Usually none; correct the code if a payable service was miscoded' },
+      { label: 'Appeal needed?', value: 'Rarely' },
+    ],
+    intro: [
+      'CARC 246 is used for lines that exist only to report information. Examples include quality reporting codes (CPT Category II codes and HCPCS G codes for quality measures) and codes some payers or programs require for tracking. These lines are expected to pay $0.',
+      'A CO-246 is usually not a problem. It matters only when the code on that line should have been a payable service code, or when the payer is wrongly treating a payable code as reporting-only.',
+    ],
+    causes: [
+      { title: 'Quality or tracking code billed', text: 'A CPT Category II or quality G code was reported, as intended, and adjusted to $0.' },
+      { title: 'Payable service coded as a reporting code', text: 'A reporting code was used where a billable CPT or HCPCS code belonged.' },
+      { title: 'Charge on a reporting line', text: 'A charge was put on a reporting-only line, creating a balance that is then adjusted.' },
+      { title: 'Payer setup error', text: 'The payer\'s system treats a payable code as reporting-only.' },
+    ],
+    fix: [
+      { title: 'Check the line', text: 'Confirm whether the code is a reporting code or a billable service.' },
+      { title: 'Post the adjustment if expected', text: 'For quality and tracking codes, post the $0 line and move on.' },
+      { title: 'Correct a miscoded service', text: 'If a payable service was coded wrong, send a corrected claim with the right code.' },
+      { title: 'Contact the payer', text: 'If a payable code is being treated as reporting-only, ask the payer to fix its setup and reprocess.' },
+    ],
+    appeal: [
+      'Appeal or call the payer only when a payable code was adjusted as reporting-only.',
+      'Include the code definition and the payer\'s fee schedule showing the code is payable.',
+    ],
+    prevent: [
+      'Use a $0.00 or nominal charge on reporting-only lines, as the payer instructs.',
+      'Keep quality codes separate from billable service codes in charge entry.',
+      'Review CO-246 lines monthly to catch miscoded services.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-246 mean?', answer: 'CO-246 means "This non-payable code is for required reporting only." The line was reported for information and does not pay.' },
+      { question: 'Do I need to fix a CO-246?', answer: 'Usually not. Quality and tracking codes are expected to pay $0. Fix it only if a payable service was coded as a reporting code.' },
+      { question: 'Can I bill the patient for CO-246?', answer: 'No. Reporting-only lines are not billable to the patient.' },
+      { question: 'Which codes get CO-246?', answer: 'Most often CPT Category II codes and HCPCS G codes used for quality reporting, plus codes a payer or program requires only for tracking.' },
+      { question: 'Why is there a balance on a reporting line?', answer: 'A charge was entered on a reporting-only line. Many payers ask for a $0.00 or nominal charge on these lines to avoid adjustments.' },
+    ],
+    relatedCodes: ['co-97', 'co-16', 'co-4'],
+  },
+  {
+    slug: 'co-95',
+    code: 'CO-95',
+    carc: '95',
+    group: 'CO',
+    name: 'Plan procedures not followed',
+    official: 'Plan procedures not followed.',
+    definition:
+      'Denial code CO-95 ("Plan procedures not followed.") means a required plan procedure was not followed for the claim, such as notification, a referral, a required form or a submission rule; read the remark code to find which procedure, complete it if the plan allows, and resubmit or appeal.',
+    seoTitle: 'CO-95 Denial Code: Plan Procedures Not Followed & Fix',
+    seoDescription:
+      'CO-95 means plan procedures were not followed, such as notification, referral or submission rules. How to find the missed step, fix it and prevent it.',
+    glance: [
+      { label: 'Group code', value: 'Usually CO' },
+      { label: 'Bill the patient?', value: 'No' },
+      { label: 'Usual fix', value: 'Find the missed procedure, complete it, resubmit' },
+      { label: 'Appeal needed?', value: 'When the procedure was followed' },
+    ],
+    intro: [
+      'CARC 95 is a general code for not following one of the plan\'s procedures. The plan does not dispute that the service happened or was needed; it says a process step was skipped. Common examples are missed admission or notification deadlines, a missing referral, missing required forms, or a claim sent to the wrong place.',
+      'Because the code is broad, the remark code and the plan\'s provider manual are the key to finding what was missed.',
+    ],
+    causes: [
+      { title: 'Missed notification', text: 'An admission, procedure or service was not reported to the plan within its deadline.' },
+      { title: 'Referral or authorization steps', text: 'A required referral or authorization step was not completed or recorded.' },
+      { title: 'Required form missing', text: 'A plan-specific form (such as a consent, sterilization or hysterectomy form for Medicaid) was not sent.' },
+      { title: 'Submission rules', text: 'The claim went to the wrong address or system, or did not follow the plan\'s submission rules.' },
+    ],
+    fix: [
+      { title: 'Read the remark code and manual', text: 'Find the exact procedure the plan says was not followed.' },
+      { title: 'Complete the missed step', text: 'Send the notification, referral, form or record, if the plan allows it late.' },
+      { title: 'Resubmit correctly', text: 'Send the claim with the required items through the right channel.' },
+      { title: 'Appeal with proof', text: 'If the procedure was followed, appeal with confirmation numbers, fax receipts or portal records.' },
+    ],
+    appeal: [
+      'Appeal when you can prove the procedure was followed, or the delay was outside the practice\'s control.',
+      'Include confirmation numbers, timestamps and the plan\'s rule.',
+    ],
+    prevent: [
+      'Keep a payer rules sheet with notification deadlines and required forms.',
+      'Save confirmation numbers for every notification and authorization.',
+      'Check the plan\'s claim submission rules when contracting.',
+    ],
+    faqs: [
+      { question: 'What does denial code CO-95 mean?', answer: 'CO-95 means "Plan procedures not followed." A process step required by the plan, such as notification or a required form, was not completed.' },
+      { question: 'How do I fix a CO-95 denial?', answer: 'Read the remark code and the plan\'s provider manual to find the missed procedure, complete it if allowed, and resubmit, or appeal with proof that it was followed.' },
+      { question: 'Can I bill the patient for CO-95?', answer: 'No. With group code CO, a missed plan procedure is the provider\'s responsibility.' },
+      { question: 'What is the difference between CO-95 and CO-197?', answer: 'CO-197 is specifically about a missing precertification, authorization or notification. CO-95 is broader and covers any plan procedure that was not followed.' },
+      { question: 'What is the difference between CO-95 and CO-288?', answer: 'CO-288 means a required referral is missing. CO-95 can include referral steps but also covers other plan procedures such as forms and submission rules.' },
+    ],
+    relatedCodes: ['co-197', 'co-288', 'co-16'],
   },
 ]
 
@@ -2928,6 +3193,26 @@ export const denialCodeExtras: Record<string, { example: string; specialties: { 
   'co-58': {
     example: 'An infusion is given in a hospital outpatient department, and the payer denies it CO-58 under its site-of-care policy. The record shows the patient needed monitoring after an earlier reaction, so the practice appeals with that documentation.',
     specialties: [{ label: 'Rheumatology billing', path: '/specialties/rheumatology' }, { label: 'Hematology and oncology billing', path: '/specialties/hematology-oncology' }],
+  },
+  'co-231': {
+    example: 'Two procedures on the same knee are billed together, and the second line is denied CO-231 under an NCCI mutually exclusive edit. The modifier indicator is 0, so no modifier can bypass it; the coder keeps the code that matches the operative note and removes the other.',
+    specialties: [{ label: 'Orthopedic billing', path: '/specialties/orthopedics' }, { label: 'General surgery billing', path: '/specialties/general-surgery' }],
+  },
+  'co-273': {
+    example: 'A Medicaid patient reaches the program\'s yearly limit on therapy visits, and the next visits are denied CO-273. The therapist sends progress notes with an exception request, and the program approves more visits.',
+    specialties: [{ label: 'Physical therapy billing', path: '/specialties/physical-therapy' }, { label: 'Mental health billing', path: '/specialties/mental-health-counseling' }],
+  },
+  'co-193': {
+    example: 'An appeal for a bundled procedure comes back CO-193. The biller sees the appeal only resent the claim; the next-level appeal includes the procedure note showing a separate site, and the payer reverses the decision.',
+    specialties: [{ label: 'General surgery billing', path: '/specialties/general-surgery' }, { label: 'Dermatology billing', path: '/specialties/dermatology' }],
+  },
+  'co-246': {
+    example: 'A practice reports a blood pressure quality code with a $25 charge, and the line is adjusted CO-246. The billing team changes the charge on quality codes to $0.00 so no balance is left on reporting lines.',
+    specialties: [{ label: 'Internal medicine billing', path: '/specialties/internal-medicine' }, { label: 'Cardiology billing', path: '/specialties/cardiology' }],
+  },
+  'co-95': {
+    example: 'A Medicaid hysterectomy claim is denied CO-95 because the required consent form was not sent. The practice sends the signed form with a corrected claim, and the claim is paid.',
+    specialties: [{ label: 'OB-GYN billing', path: '/specialties/gynecology-obstetrics' }, { label: 'Urology billing', path: '/specialties/urology' }],
   },
   'co-167': {
     example: 'A screening lab panel is billed with an unspecified fatigue diagnosis instead of the preventive or specific condition documented in the visit note, triggering CO-167 against a Medicare LCD. The coder verifies the documented diagnosis in the provider assessment, updates the diagnosis pointer and submits a corrected claim (frequency code 7).',

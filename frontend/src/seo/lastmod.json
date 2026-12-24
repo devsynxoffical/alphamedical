@@ -1,6 +1,6 @@
 {
   "/": {
-    "hash": "f2a95990ee96d34a",
+    "hash": "8c168a727ff68255",
     "date": "2026-12-24"
   },
   "/services": {
@@ -8,7 +8,7 @@
     "date": "2026-11-23"
   },
   "/medical-billing-services": {
-    "hash": "a8b6280f593999d7",
+    "hash": "331e9678507c0c2f",
     "date": "2026-12-24"
   },
   "/revenue-cycle-management-services": {
@@ -28,7 +28,7 @@
     "date": "2026-12-24"
   },
   "/denial-management-services": {
-    "hash": "16ef362aed0e6c47",
+    "hash": "b97e787e60ffab4b",
     "date": "2026-12-24"
   },
   "/medical-coding-services": {
@@ -220,7 +220,7 @@
     "date": "2026-12-24"
   },
   "/denial-codes": {
-    "hash": "4a9ea1a45e73d50a",
+    "hash": "5500d8569a50cdcd",
     "date": "2026-12-24"
   },
   "/denial-codes/co-16": {
@@ -228,7 +228,7 @@
     "date": "2026-12-24"
   },
   "/denial-codes/co-97": {
-    "hash": "115ee6abdefac5e3",
+    "hash": "27d4f1240090d602",
     "date": "2026-12-24"
   },
   "/denial-codes/co-45": {
@@ -256,7 +256,7 @@
     "date": "2026-12-24"
   },
   "/denial-codes/co-29": {
-    "hash": "3e91c63264bcfc29",
+    "hash": "995fa04d85ff3cf7",
     "date": "2026-12-24"
   },
   "/denial-codes/co-50": {
@@ -268,7 +268,7 @@
     "date": "2026-12-04"
   },
   "/denial-codes/co-197": {
-    "hash": "daea800e8e399e0f",
+    "hash": "9abe2a2f9b0e721d",
     "date": "2026-12-24"
   },
   "/free-consultation": {
@@ -280,7 +280,7 @@
     "date": "2026-12-06"
   },
   "/sitemap": {
-    "hash": "b3b5aad78a2b31b3",
+    "hash": "90d9296ef130994e",
     "date": "2026-12-24"
   },
   "/privacy-policy": {
@@ -312,7 +312,7 @@
     "date": "2026-12-24"
   },
   "/denial-codes/co-59": {
-    "hash": "2fc6e93a539ccda4",
+    "hash": "b6fb6c79abe095eb",
     "date": "2026-12-24"
   },
   "/denial-codes/co-96": {
@@ -336,7 +336,7 @@
     "date": "2026-12-07"
   },
   "/denial-codes/co-119": {
-    "hash": "1882f420526eccd5",
+    "hash": "2298f9334c44a9ee",
     "date": "2026-12-24"
   },
   "/denial-codes/co-27": {
@@ -412,7 +412,7 @@
     "date": "2026-12-24"
   },
   "/denial-codes/co-272": {
-    "hash": "77f4af274df7cbca",
+    "hash": "821fe7f8d03219dd",
     "date": "2026-12-24"
   },
   "/denial-codes/co-299": {
@@ -508,7 +508,7 @@
     "date": "2026-12-24"
   },
   "/denial-codes/co-288": {
-    "hash": "032bea206d90b966",
+    "hash": "f070daa7492be5f6",
     "date": "2026-12-24"
   },
   "/denial-codes/co-5": {
@@ -533,6 +533,26 @@
   },
   "/specialties/physical-therapy": {
     "hash": "0101e16bf5278191",
+    "date": "2026-12-24"
+  },
+  "/denial-codes/co-231": {
+    "hash": "4a388f2e091836c9",
+    "date": "2026-12-24"
+  },
+  "/denial-codes/co-273": {
+    "hash": "b9399de957ecaf6e",
+    "date": "2026-12-24"
+  },
+  "/denial-codes/co-193": {
+    "hash": "2744488361ea3602",
+    "date": "2026-12-24"
+  },
+  "/denial-codes/co-246": {
+    "hash": "a7a61e67b3b615d1",
+    "date": "2026-12-24"
+  },
+  "/denial-codes/co-95": {
+    "hash": "f72a0b2b9009f6ac",
     "date": "2026-12-24"
   }
 }

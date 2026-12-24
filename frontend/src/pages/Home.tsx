@@ -39,7 +39,7 @@ const HOME_FAQS = [
   { q: 'What does a medical billing company do?', a: 'A medical billing company turns patient visits into payments. It verifies insurance eligibility, reviews coding, submits clean claims, posts payments from ERAs and EOBs, works denials and unpaid claims (A/R follow-up), and sends patient statements, so the practice is paid fully and on time.' },
   { q: 'How much does outsourced medical billing cost?', a: 'Most medical billing companies charge a percentage of net collections, commonly 4% to 10% depending on specialty, claim volume, payer mix and scope. Per-claim and flat monthly pricing also exist. Alpha Medi Assist gives a fixed quote after a free review of your claim volume and payer mix.' },
   { q: 'What is the difference between medical billing and revenue cycle management?', a: 'Medical billing is the part of the revenue cycle that prepares, submits and follows up on claims. Revenue cycle management covers the whole process: eligibility and prior authorization before the visit, coding and charge capture, claims, payment posting, denials, patient collections and reporting.' },
-  { q: 'Can Alpha Medi Assist handle multiple specialties?', a: 'Yes. Alpha Medi Assist provides specialty medical billing and coding for 90+ specialties, including internal medicine, cardiology, orthopedics, radiology, psychiatry, mental health, pain management, gastroenterology and urology.' },
+  { q: 'Can Alpha Medi Assist handle multiple specialties?', a: 'Yes. Alpha Medi Assist provides specialty medical billing and coding for 90+ specialties, including internal medicine, cardiology, orthopedics, radiology, psychiatry, mental health, pain management, gastroenterology, urology, laboratories, urgent care, dental and physical therapy.' },
   { q: 'Do we have to change our EHR or practice management system?', a: 'No. Alpha Medi Assist works inside the EHR and practice management system your practice already uses.' },
   { q: 'Is outsourced medical billing HIPAA compliant?', a: 'It is when the billing company signs a HIPAA Business Associate Agreement (BAA) and protects patient data with access controls. Alpha Medi Assist signs a BAA with every client and uses role-based access to client systems.' },
   { q: 'How quickly are claims submitted?', a: 'Alpha Medi Assist submits most claims within 72 hours of receiving charges, with a 92% first-pass claim acceptance rate, and works clearinghouse rejections daily so clean claims reach payers quickly.' },
@@ -474,39 +474,42 @@ const Home: React.FC = () => {
                 <div className="specialty-icon">
                   <video autoPlay muted loop playsInline preload="none" src={iconsReady ? heartbeatVideo : undefined} aria-hidden="true" style={{ width: '60px', height: '60px', objectFit: 'contain' }} />
                 </div>
-                <h3>Cardiology</h3>
+                <h3><Link to="/specialties/cardiology">Cardiology</Link></h3>
                 <p>Accurate billing for complex cardiac procedures, including EKGs, echocardiograms, interventional cardiology, and electrophysiology services. Our medical billing specialists ensure timely reimbursements while reducing claim denials for cardiac care providers.</p>
               </div>
               <div className="specialty-card">
                 <div className="specialty-icon">
                   <video autoPlay muted loop playsInline preload="none" src={iconsReady ? brokenBoneVideo : undefined} aria-hidden="true" style={{ width: '60px', height: '60px', objectFit: 'contain' }} />
                 </div>
-                <h3>Orthopedics</h3>
+                <h3><Link to="/specialties/orthopedics">Orthopedics</Link></h3>
                 <p>Efficient coding for musculoskeletal treatments such as joint replacements, arthroscopy, fracture care, and spinal surgeries. Our medical coding services optimize revenue by applying precise CPT, ICD-10, and HCPCS codes.</p>
               </div>
               <div className="specialty-card">
                 <div className="specialty-icon">
                   <video autoPlay muted loop playsInline preload="none" src={iconsReady ? healthcareVideo : undefined} aria-hidden="true" style={{ width: '60px', height: '60px', objectFit: 'contain' }} />
                 </div>
-                <h3>Urology</h3>
+                <h3><Link to="/specialties/urology">Urology</Link></h3>
                 <p>Streamlined claims for urological care including kidney, bladder, and prostate procedures. Our specialty medical billing handles complex procedures like lithotripsy, cystoscopy, and robotic surgeries with high accuracy.</p>
               </div>
               <div className="specialty-card">
                 <div className="specialty-icon">
                   <video autoPlay muted loop playsInline preload="none" src={iconsReady ? experimentVideo : undefined} aria-hidden="true" style={{ width: '60px', height: '60px', objectFit: 'contain' }} />
                 </div>
-                <h3>Laboratory Billing</h3>
+                <h3><Link to="/specialties/laboratory-billing">Laboratory Billing</Link></h3>
                 <p>Customized solutions for lab testing requirements including blood tests, pathology, microbiology, and molecular diagnostics. Our team ensures proper coding, accurate claims, and timely reimbursement for laboratories of all sizes.</p>
               </div>
               <div className="specialty-card">
                 <div className="specialty-icon">
                   <img loading="lazy" decoding="async" width="120" height="120" src={generalSurgeryGif} alt="General Surgery" style={{ width: '60px', height: '60px', objectFit: 'cover', borderRadius: '50%' }} />
                 </div>
-                <h3>General Surgery</h3>
+                <h3><Link to="/specialties/general-surgery">General Surgery</Link></h3>
                 <p>Precise coding for surgical procedures, including minimally invasive surgeries, laparoscopic procedures, and complex inpatient surgeries. We reduce claim errors and improve reimbursement rates for surgical practices.</p>
               </div>
             </div>
-            <div style={{ textAlign: 'center', marginTop: '3rem' }}>
+            <p className="specialties-more" style={{ textAlign: 'center', marginTop: '2rem', maxWidth: '760px', marginLeft: 'auto', marginRight: 'auto' }}>
+              We also handle <Link to="/specialties/dental-billing">dental billing</Link>, <Link to="/specialties/physical-therapy">physical therapy billing</Link>, <Link to="/specialties/urgent-care">urgent care billing</Link> and <Link to="/specialties/mental-health-counseling">behavioral health billing</Link>.
+            </p>
+            <div style={{ textAlign: 'center', marginTop: '2rem' }}>
               <Link to="/medical-billing-specialities" className="btn btn-secondary">View All Specialties</Link>
             </div>
           </div>

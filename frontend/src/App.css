@@ -11856,3 +11856,7 @@ header.header.scrolled,
   .trust-badge { flex-direction: row; gap: 1rem; padding: 1.25rem; }
   .trust-badge .doctor-info { text-align: left; }
 }
+
+/* Specialty card headings link to their specialty pages */
+.specialty-card h3 a { color: inherit; text-decoration: none; }
+.specialty-card h3 a:hover, .specialty-card h3 a:focus-visible { color: #1e6fd9; text-decoration: underline; }

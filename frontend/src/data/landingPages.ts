@@ -203,6 +203,7 @@ export const landingPages: LandingPageData[] = [
         heading: 'Billing for 90+ specialties',
         paragraphs: [
           'Coding rules, modifiers and payer policies differ by specialty. Our billers are assigned by specialty, so your claims are handled by people who know your CPT codes and your most common denial reasons, from E/M levels in internal medicine to time-based psychotherapy codes in behavioral health and global surgical packages in orthopedics.',
+          'Beyond physician specialties, we also bill for [laboratories](/specialties/laboratory-billing), [urgent care centers](/specialties/urgent-care), [dental practices](/specialties/dental-billing) and [physical therapy clinics](/specialties/physical-therapy), each with its own codes, modifiers and payer rules.',
         ],
         specialtyGrid: true,
       },
@@ -794,6 +795,7 @@ export const landingPages: LandingPageData[] = [
           'Bundling, NCCI edits, records requests and patient identification: [CO-234 procedure not paid separately](/denial-codes/co-234), [CO-236 NCCI procedure or modifier combination](/denial-codes/co-236), [CO-226 requested information not provided](/denial-codes/co-226) and [PR-31 patient cannot be identified](/denial-codes/pr-31)',
           'Level of service, networks, contracts and general denials: [CO-150 level of service not supported](/denial-codes/co-150), [CO-242 out-of-network provider](/denial-codes/co-242), [CO-256 managed care contract](/denial-codes/co-256), [CO-131 negotiated discount](/denial-codes/co-131), [CO-129 prior processing information](/denial-codes/co-129) and [CO-A1 claim denied, see remark code](/denial-codes/co-a1)',
           'Authorization, referral, place of service and provider eligibility: [CO-198 authorization exceeded](/denial-codes/co-198), [CO-288 referral absent](/denial-codes/co-288), [CO-5 place of service mismatch](/denial-codes/co-5), [CO-58 invalid place of service](/denial-codes/co-58), [CO-55 experimental or investigational](/denial-codes/co-55), [CO-8 provider specialty](/denial-codes/co-8), [CO-222 contracted maximum units](/denial-codes/co-222) and [B7 provider not certified](/denial-codes/co-b7)',
+          'Coding edits, plan rules and appeal results: [CO-231 mutually exclusive procedures](/denial-codes/co-231), [CO-273 coverage guidelines exceeded](/denial-codes/co-273), [CO-95 plan procedures not followed](/denial-codes/co-95), [CO-246 reporting-only code](/denial-codes/co-246) and [CO-193 original decision maintained](/denial-codes/co-193)',
           'Coordination and patient responsibility posting: [OA-23 prior payer adjudication](/denial-codes/co-23), [PR-1 deductible](/denial-codes/pr-1), [PR-2 coinsurance](/denial-codes/pr-2) and [PR-3 copayment](/denial-codes/pr-3)',
         ],
       },
