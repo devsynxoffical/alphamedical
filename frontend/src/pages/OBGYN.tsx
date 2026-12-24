@@ -25,7 +25,7 @@ const OBGYN: React.FC = () => {
         <div className="internal-medicine-page">
             <PageTitle
                 title="OB-GYN Medical Billing Services | Alpha Medi Assist"
-                description="OB-GYN medical billing services: global obstetric packages (59400, 59510), split-care coding, high-risk ultrasounds, GYN surgery and denial follow-up."
+                description="OB-GYN medical billing services, ready for the CPT 2027 maternity changes: per-encounter prenatal and postpartum billing, new delivery codes, GYN surgery, denials."
             />
 
             <div className="specialty-detail-page internal-medicine-page">
@@ -42,7 +42,7 @@ const OBGYN: React.FC = () => {
                                 <div className="specialty-hero-text">
                                     <h1 className="specialty-title">OB-GYN Medical Billing Services</h1>
                                     <p className="specialty-description">
-                                        Alpha Medi Assist provides OB-GYN medical billing and RCM services for obstetrics and gynecology practices. We track global maternity packages (59400, 59510, 59610), bill split-care transfers and mid-pregnancy coverage changes accurately, separate high-risk ultrasounds and GYN procedures with the right modifiers, and work every denial to payment.
+                                        Alpha Medi Assist provides OB-GYN medical billing and RCM services for obstetrics and gynecology practices. We handle the CPT 2027 maternity changes (global codes for 2026 deliveries, per-encounter prenatal and postpartum visits and new labor and delivery codes from 2027), bill mid-pregnancy coverage changes accurately, separate high-risk ultrasounds and GYN procedures with the right modifiers, and work every denial to payment.
                                     </p>
 
                                     <div className="testimonial-badge trust-badge">

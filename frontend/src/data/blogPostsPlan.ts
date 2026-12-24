@@ -148,17 +148,46 @@ export const planPosts: BlogPost[] = [
     slug: 'annual-cpt-code-updates-how-practices-should-prepare',
     category: 'Coding',
     datePublished: '2026-11-20',
-    title: 'Annual Medical Code Updates: How Practices Should Prepare for CPT, ICD-10 and HCPCS Changes',
-    seoTitle: 'Annual CPT, ICD-10 & HCPCS Updates: How to Prepare',
+    dateModified: '2026-12-24',
+    title: 'CPT 2027 Code Changes and Annual Code Updates: How Practices Should Prepare',
+    seoTitle: 'CPT 2027 Code Changes: What Changed & How to Prepare',
     seoDescription:
-      'When CPT, ICD-10 and HCPCS codes change each year: how to update your charge master, EHR and scrubber, and avoid denials for deleted codes.',
+      'CPT 2027 takes effect January 1, 2027: 299 new, 74 revised and 80 deleted codes, including the maternity care overhaul. How to update systems and avoid denials.',
     excerpt:
       'CPT changes January 1, ICD-10 on October 1, HCPCS every quarter. A calendar of code-set updates and a checklist to avoid denials after each one.',
     intro: [
+      'CPT 2027 takes effect on January 1, 2027. The AMA set includes 453 editorial changes: 299 new codes, 74 revisions and 80 deletions. The biggest change is maternity care, where the global obstetric codes are deleted and care is reported by phase. Deleted codes stay valid for 2026 dates of service only.',
       'Short answer: medical code sets change on a predictable calendar. CPT codes change every January 1, ICD-10-CM and ICD-10-PCS codes change every October 1 (with occasional April 1 updates), and HCPCS Level II codes and NCCI edits are updated every quarter. Practices that update their systems before each effective date avoid a wave of denials for deleted or invalid codes.',
       'This guide explains each update cycle, gives you a calendar to plan around, and lists the steps to take before and after every change.',
     ],
     sections: [
+      {
+        heading: 'CPT 2027 at a glance (effective January 1, 2027)',
+        paragraphs: [
+          'The AMA released the CPT 2027 code set in the fall of 2026. These are the changes the AMA highlighted; check the full code book or data files for every code your specialty uses.',
+        ],
+        table: {
+          caption: 'CPT 2027 changes highlighted by the AMA',
+          head: ['Area', 'What changes in 2027'],
+          rows: [
+            ['Total', '453 editorial changes: 299 new codes, 74 revised codes and 80 deleted codes'],
+            ['Maternity care', 'Global obstetric codes deleted; antepartum, labor management, delivery and postpartum care reported separately (35 codes changed: 17 deleted, 12 new, 6 revised)'],
+            ['Labor and delivery', 'New labor management codes 59080 to 59083; new vaginal delivery codes 59431 and 59432; new cesarean codes 59502 (primary) and 59503 (repeat); 59504 for a hysterectomy at the cesarean encounter by a different physician'],
+            ['Prenatal and postpartum visits', 'Reported per encounter with E/M codes and modifier TH instead of inside a global package'],
+            ['Cardiology and surgery', 'Three new ventricular assist device codes and nine new diaphragmatic hernia repair codes'],
+            ['Sleep medicine', 'Six new unattended sleep study codes'],
+            ['Artificial intelligence', '10 new AI-related codes, for 43 in total'],
+            ['Other areas named by the AMA', 'Prostate biopsy, biofeedback and radiology'],
+          ],
+        },
+      },
+      {
+        heading: 'What CPT 2027 means for OB-GYN practices',
+        paragraphs: [
+          'The maternity change is the one most likely to cause denials in early 2027. Use the date of service: a delivery in 2026 is billed with the global code (for example 59400) even if postpartum visits fall in 2027, while care furnished on or after January 1, 2027 is billed under the new phase codes. Deleted global codes billed for 2027 dates will be rejected.',
+          'Because prenatal and postpartum visits are now billed per encounter, OB practices will send more claims, earlier, and need modifier TH on each of them. See our [OB-GYN billing guide](/specialties/gynecology-obstetrics) for the full 2027 workflow.',
+        ],
+      },
       {
         heading: 'Who updates each code set, and when',
         bullets: [
@@ -257,6 +286,8 @@ export const planPosts: BlogPost[] = [
       },
     ],
     faqs: [
+      { question: 'How many CPT codes changed for 2027?', answer: 'The AMA CPT 2027 code set has 453 editorial changes: 299 new codes, 74 revised codes and 80 deleted codes. It takes effect January 1, 2027.' },
+      { question: 'Are the global maternity codes deleted in 2027?', answer: 'Yes. CPT 2027 deletes the global obstetric codes such as 59400 and 59510 for dates of service on or after January 1, 2027. Maternity care is reported by phase: antepartum and postpartum visits with E/M codes and modifier TH, labor management with 59080 to 59083, and delivery with the new delivery codes.' },
       { question: 'When do new CPT codes take effect?', answer: 'New CPT Category I codes take effect January 1 each year. The AMA releases the code set in the fall so practices can prepare. Category III codes are released twice a year and take effect January 1 or July 1.' },
       { question: 'When do ICD-10 codes change?', answer: 'ICD-10-CM and ICD-10-PCS codes are updated for the federal fiscal year, effective October 1. An additional update may take effect April 1.' },
       { question: 'How often are HCPCS codes updated?', answer: 'HCPCS Level II codes are updated quarterly by CMS, with changes effective January 1, April 1, July 1 and October 1. NCCI edits are also updated quarterly.' },
@@ -275,6 +306,11 @@ export const planPosts: BlogPost[] = [
       { label: 'CO-11: diagnosis inconsistent with procedure', path: '/denial-codes/co-11' },
       { label: 'Denial management services', path: '/denial-management-services' },
     ],
-    references: [AMA_CPT, CMS_ICD10, CMS_NCCI, X12_CARC],
+    references: [
+      { label: 'AMA: AMA releases CPT 2027 code set', url: 'https://www.ama-assn.org/press-center/ama-press-releases/ama-releases-cpt-2027-code-set' },
+      { label: 'AMA: CPT 2027 Maternity Care Services code changes', url: 'https://www.ama-assn.org/practice-management/cpt/cpt-2027-maternity-care-services-code-changes' },
+      { label: 'AMA: FAQs on CPT 2027 coding for maternity care spanning the transition date', url: 'https://www.ama-assn.org/practice-management/cpt/faqs-cpt-2027-coding-maternity-care-spanning-transition-date' },
+      AMA_CPT, CMS_ICD10, CMS_NCCI, X12_CARC,
+    ],
   },
 ]
