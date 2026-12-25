@@ -25,7 +25,7 @@ const Pediatrics: React.FC = () => {
         <div className="internal-medicine-page">
             <PageTitle
                 title="Pediatrics Medical Billing Services | Alpha Medi Assist"
-                description="Pediatric medical billing services from Alpha Medi Assist: pediatric coding, claims and revenue cycle management for pediatric practices."
+                description="Pediatric medical billing services: well-child visits, vaccine administration (90460/90461), Medicaid EPSDT and VFC claims, coding and denial follow-up."
             />
 
             <div className="specialty-detail-page internal-medicine-page">

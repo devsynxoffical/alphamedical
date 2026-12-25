@@ -636,7 +636,7 @@ export const icdPosts: BlogPost[] = [
     title: 'What Is the ICD-10 Code for Insomnia? G47.00, F51.01 and Related Codes',
     seoTitle: 'Insomnia ICD-10 Code: G47.00, F51.01 & Chronic Insomnia',
     seoDescription:
-      'Insomnia ICD-10 codes: G47.00 unspecified, G47.01 due to a medical condition, F51.01 primary insomnia and DSM-5 insomnia disorder. How to code chronic insomnia.',
+      'Insomnia ICD-10 codes: G47.00 unspecified, G47.01 due to a medical condition, F51.01 primary insomnia and DSM-5 insomnia disorder, and chronic insomnia.',
     excerpt:
       'Insomnia is coded in two places: G47.0- (organic or unspecified) and F51.0- (not due to a substance or known physiological condition). How to pick the right one.',
     intro: [

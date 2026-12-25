@@ -21,7 +21,7 @@ const ModifiersHub: React.FC = () => (
   <>
     <PageTitle
       title="Medical Billing Modifiers: 24, 51, 95, KX, XU & More"
-      description="Plain-English guides to medical billing modifiers: when to use 24, 51, 95, KX, XU, 22, 50, 57, 76 and 79, documentation needed and the denials each prevents."
+      description="Plain-English guides to billing modifiers 24, 51, 95, KX, XU, 22, 50, 57, 76 and 79: when to use each, documentation needed and the denials each prevents."
     />
     <div className="bp dc">
       <header className="bp-header">

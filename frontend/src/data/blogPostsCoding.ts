@@ -816,7 +816,7 @@ export const codingPosts: BlogPost[] = [
     title: 'Coordination of Benefits: Primary vs. Secondary Insurance Billing',
     seoTitle: 'Coordination of Benefits: Primary vs. Secondary Insurance',
     seoDescription:
-      'How coordination of benefits (COB) works in medical billing: primary vs. secondary order, Medicare Secondary Payer rules, OA-23, CO-22 and secondary claims.',
+      'How coordination of benefits (COB) works in medical billing: primary vs. secondary, Medicare Secondary Payer rules, OA-23, CO-22 and secondary claims.',
     excerpt:
       'How primary and secondary payers are ordered, Medicare Secondary Payer rules, sending the primary EOB/ERA data with a secondary claim, and fixing CO-22 denials.',
     intro: [

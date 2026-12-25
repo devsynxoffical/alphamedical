@@ -70,7 +70,7 @@ export const modifiers: Modifier[] = [
     descriptor: 'Unrelated evaluation and management service by the same physician or other qualified health care professional during a postoperative period.',
     definition:
       'Modifier 24 is added to an E/M code when the same physician or other qualified health care professional sees a patient during the global period of an earlier surgery for a problem that is not related to that surgery, so the visit is paid separately instead of being bundled into the surgical package.',
-    seoTitle: 'Modifier 24: Unrelated E/M in the Global Period (With Examples)',
+    seoTitle: 'Modifier 24: Unrelated E/M Visit in the Global Period',
     seoDescription: 'Modifier 24 explained: when to add it to an E/M during a 10- or 90-day global period, when not to, documentation, an example and the denials it prevents.',
     glance: [
       { label: 'Code set', value: 'CPT modifier' },
@@ -174,7 +174,7 @@ export const modifiers: Modifier[] = [
     descriptor: 'Synchronous telemedicine service rendered via a real-time interactive audio and video telecommunications system.',
     definition:
       'Modifier 95 is added to a CPT code to show the service was delivered as synchronous telemedicine, meaning a real-time audio and video connection between the provider and the patient; payers use it, together with the place of service code, to recognize and pay telehealth visits.',
-    seoTitle: 'Modifier 95: Telehealth Billing Rules, POS 02 vs 10 & Examples',
+    seoTitle: 'Modifier 95: Telehealth Billing Rules and POS 02 vs 10',
     seoDescription: 'Modifier 95 explained: when to use it for real-time audio-video telehealth, how it works with POS 02 and 10, audio-only (modifier 93) and payer rules.',
     glance: [
       { label: 'Code set', value: 'CPT modifier' },
@@ -277,7 +277,7 @@ export const modifiers: Modifier[] = [
     descriptor: 'Unusual non-overlapping service: the use of a service that is distinct because it does not overlap the usual components of the main service.',
     definition:
       'Modifier XU is one of the four X modifiers (XE, XS, XP, XU) that describe a distinct procedural service; it shows that a service billed with another normally bundled service did not overlap the usual parts of the main service, so an NCCI edit can be bypassed when the record supports it.',
-    seoTitle: 'Modifier XU: Unusual Non-Overlapping Service vs 59 & Examples',
+    seoTitle: 'Modifier XU: Unusual Non-Overlapping Service vs. 59',
     seoDescription: 'Modifier XU explained: when to use it instead of 59 or XE, XS, XP, how it bypasses NCCI edits, documentation needed and common denials.',
     glance: [
       { label: 'Code set', value: 'HCPCS Level II modifier' },
@@ -330,7 +330,7 @@ export const modifiers: Modifier[] = [
     descriptor: 'Increased procedural services: work substantially greater than typically required for the procedure.',
     definition:
       'Modifier 22 is added to a procedure code when the work was substantially greater than usual, for example because of extra time, technical difficulty, severity of the patient\'s condition or extra blood loss, and it asks the payer to consider higher payment based on documentation that proves the extra work.',
-    seoTitle: 'Modifier 22: Increased Procedural Services, Documentation & Pay',
+    seoTitle: 'Modifier 22: Increased Procedural Services and Documentation',
     seoDescription: 'Modifier 22 explained: what counts as substantially increased work, the documentation payers want, how payment is reviewed and when not to use it.',
     glance: [
       { label: 'Code set', value: 'CPT modifier' },
@@ -484,7 +484,7 @@ export const modifiers: Modifier[] = [
     definition:
       'Modifier 76 is added when the same physician or other qualified health care professional repeats the same procedure or service later on the same day, so the second service is not denied as a duplicate; modifier 77 is used when a different provider repeats it.',
     seoTitle: 'Modifier 76: Repeat Procedure by Same Provider vs 77 & 91',
-    seoDescription: 'Modifier 76 explained: when a repeat procedure by the same provider is billable, 76 vs 77 vs 91, documentation needed and how it prevents duplicate denials.',
+    seoDescription: 'Modifier 76 explained: when a repeat procedure by the same provider is billable, 76 vs 77 vs 91, documentation needed and how it prevents duplicates.',
     glance: [
       { label: 'Code set', value: 'CPT modifier' },
       { label: 'Added to', value: 'The repeated procedure (second line)' },

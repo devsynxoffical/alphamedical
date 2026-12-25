@@ -25,7 +25,7 @@ const OBGYN: React.FC = () => {
         <div className="internal-medicine-page">
             <PageTitle
                 title="OB-GYN Medical Billing Services | Alpha Medi Assist"
-                description="OB-GYN medical billing services, ready for the CPT 2027 maternity changes: per-encounter prenatal and postpartum billing, new delivery codes, GYN surgery, denials."
+                description="OB-GYN medical billing ready for CPT 2027 maternity changes: per-encounter prenatal and postpartum billing, new delivery codes, GYN surgery and denials."
             />
 
             <div className="specialty-detail-page internal-medicine-page">

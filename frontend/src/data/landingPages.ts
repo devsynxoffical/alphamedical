@@ -425,7 +425,7 @@ export const landingPages: LandingPageData[] = [
     kind: 'service',
     label: 'Medical Billing for Small Practices',
     serviceType: 'Medical billing for small practices',
-    metaTitle: 'Medical Billing Services for Small Practices | Alpha Medi Assist',
+    metaTitle: 'Medical Billing Services for Small Practices',
     metaDescription:
       'Outsourced medical billing for solo physicians and small group practices. No billing staff to hire, faster payments, fewer denials. Free assessment.',
     eyebrow: 'Solo & small group practices',

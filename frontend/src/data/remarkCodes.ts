@@ -57,7 +57,7 @@ export const remarkCodes: RemarkCode[] = [
       'Remark code N130 ("Consult plan benefit documents/guidelines for information about restrictions for this service.") means the payer limited or denied the service because of a rule in the patient\'s plan benefits, such as an exclusion, frequency limit or authorization rule; read the reason code it came with, check the plan\'s benefit rules and correct, appeal or bill the patient as the group code allows.',
     seoTitle: 'N130 Remark Code: Meaning, Common Pairings & How to Fix',
     seoDescription:
-      'N130 remark code means consult plan benefit documents for restrictions on the service. What it means with CO-96, CO-204 and CO-50, and how to fix or appeal it.',
+      'N130 remark code means consult the plan benefit documents for restrictions. What it means with CO-96, CO-204 and CO-50, and how to fix or appeal it.',
     glance: [
       { label: 'Type', value: 'Remittance Advice Remark Code (RARC)' },
       { label: 'Usually paired with', value: 'CARC 96, 204, 50 or 119' },
@@ -110,7 +110,7 @@ export const remarkCodes: RemarkCode[] = [
       'Remark code M127 ("Missing patient medical record for this service.") means the payer needed the medical record for the service to process the claim and did not receive it; send the complete record for the date of service, with the claim number, and ask the payer to reprocess or follow its appeal process.',
     seoTitle: 'M127 Remark Code: Missing Medical Record & How to Fix',
     seoDescription:
-      'M127 remark code means the patient medical record for the service is missing. Which reason codes it comes with, what to send and how to get the claim reprocessed.',
+      'M127 remark code means the medical record for the service is missing. Which reason codes it comes with, what to send and how to get the claim reprocessed.',
     glance: [
       { label: 'Type', value: 'Remittance Advice Remark Code (RARC)' },
       { label: 'Usually paired with', value: 'CARC 16, 252, 226 or 50' },
@@ -162,7 +162,7 @@ export const remarkCodes: RemarkCode[] = [
       'Remark code N115 means the Medicare contractor based its decision on a Local Coverage Determination (LCD), the coverage policy that lists covered diagnoses, criteria and documentation for a service; look up the LCD, compare it with the claim and the record, then correct the claim or appeal.',
     seoTitle: 'N115 Remark Code: LCD Coverage Decision & How to Fix It',
     seoDescription:
-      'N115 remark code means the decision was based on a Local Coverage Determination (LCD). How to find the LCD, check diagnoses and documentation, and fix or appeal.',
+      'N115 remark code means the decision was based on a Local Coverage Determination (LCD). How to find the LCD, check the diagnoses, and fix or appeal.',
     glance: [
       { label: 'Type', value: 'Remittance Advice Remark Code (RARC)' },
       { label: 'Usually paired with', value: 'CARC 50, 167 or 96' },
@@ -214,7 +214,7 @@ export const remarkCodes: RemarkCode[] = [
       'Remark code M15 means the payer bundled services or tests billed on separate lines because it considers them parts of the same procedure, so no separate payment is made; check the NCCI edit or payer policy, then write off the bundled line or correct the claim with a supported modifier.',
     seoTitle: 'M15 Remark Code: Bundled Services Meaning & How to Fix',
     seoDescription:
-      'M15 remark code means separately billed services were bundled as components of the same procedure. How to check NCCI edits, when a modifier applies, and how to fix it.',
+      'M15 remark code means separately billed services were bundled into the same procedure. How to check NCCI edits, when a modifier applies and how to fix it.',
     glance: [
       { label: 'Type', value: 'Remittance Advice Remark Code (RARC)' },
       { label: 'Usually paired with', value: 'CARC 97, 234 or 236' },
@@ -265,7 +265,7 @@ export const remarkCodes: RemarkCode[] = [
       'Remark code MA130 means the claim could not be processed because information was missing or invalid, so there are no appeal rights; find the field named by the other remark codes on the line, correct it and submit a new claim, not an appeal.',
     seoTitle: 'MA130 Remark Code: Unprocessable Claim & How to Fix It',
     seoDescription:
-      'MA130 remark code means the claim is unprocessable due to incomplete or invalid information, with no appeal rights. How to find the error and submit a new claim.',
+      'MA130 remark code means the claim is unprocessable due to incomplete or invalid information, with no appeal rights. How to find the error and resubmit.',
     glance: [
       { label: 'Type', value: 'Remittance Advice Remark Code (RARC)' },
       { label: 'Usually paired with', value: 'CARC 16 plus another RARC' },
@@ -314,7 +314,7 @@ export const remarkCodes: RemarkCode[] = [
       'Remark code N290 ("Missing/incomplete/invalid rendering provider primary identifier.") means the rendering provider\'s NPI on the claim is missing, incomplete or not valid for the payer; correct the rendering NPI (CMS-1500 Item 24J or 837P loop 2310B) and submit a corrected or new claim.',
     seoTitle: 'N290 Remark Code: Rendering Provider NPI Missing & Fix',
     seoDescription:
-      'N290 remark code means the rendering provider primary identifier (NPI) is missing or invalid. Where the NPI goes on the claim, common causes and how to fix it.',
+      'N290 remark code means the rendering provider NPI is missing or invalid. Where the NPI goes on the claim, the common causes and how to fix it.',
     glance: [
       { label: 'Type', value: 'Remittance Advice Remark Code (RARC)' },
       { label: 'Usually paired with', value: 'CARC 16, often with MA130' },

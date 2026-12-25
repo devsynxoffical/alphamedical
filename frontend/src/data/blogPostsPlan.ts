@@ -152,7 +152,7 @@ export const planPosts: BlogPost[] = [
     title: 'CPT 2027 Code Changes and Annual Code Updates: How Practices Should Prepare',
     seoTitle: 'CPT 2027 Code Changes: What Changed & How to Prepare',
     seoDescription:
-      'CPT 2027 takes effect January 1, 2027: 299 new, 74 revised and 80 deleted codes, including the maternity care overhaul. How to update systems and avoid denials.',
+      'CPT 2027 takes effect January 1, 2027: 299 new, 74 revised and 80 deleted codes, including the maternity care overhaul. How to prepare and avoid denials.',
     excerpt:
       'CPT changes January 1, ICD-10 on October 1, HCPCS every quarter. A calendar of code-set updates and a checklist to avoid denials after each one.',
     intro: [

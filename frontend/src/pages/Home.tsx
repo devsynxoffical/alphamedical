@@ -94,7 +94,7 @@ const Home: React.FC = () => {
     <>
       <PageTitle
         title="Medical Billing Company for US Practices | Alpha Medi Assist"
-        description="Outsourced medical billing, coding, credentialing and RCM for US practices in 90+ specialties. HIPAA-compliant team, offices in VA and FL. Free consultation."
+        description="Outsourced medical billing, coding, credentialing and RCM for US practices in 90+ specialties. HIPAA-compliant team with offices in Virginia and Florida."
       />
       <div className="home">
         {/* Split-Screen Hero Section */}

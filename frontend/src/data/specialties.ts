@@ -1330,8 +1330,8 @@ export const specialties: Specialty[] = [
     id: 'laboratory-billing',
     name: 'Laboratory',
     description: 'Laboratory Billing Services',
-    seoTitle: 'Laboratory Billing Services for Clinical Labs | Alpha Medi Assist',
-    seoDescription: 'Laboratory billing services for clinical, physician office and reference labs: CLIA numbers, QW and 90 modifiers, medical necessity, MolDX and denial follow-up.',
+    seoTitle: 'Laboratory Billing Services for Labs | Alpha Medi Assist',
+    seoDescription: 'Laboratory billing for clinical, physician office and reference labs: CLIA numbers, QW and 90 modifiers, medical necessity, MolDX and denials.',
     heroDescription: 'Laboratory claims are high in volume and low in dollar value, so small errors add up fast: a missing CLIA number, a waived test billed without modifier QW, or a diagnosis that does not meet the coverage policy. Alpha Medi Assist handles laboratory billing for clinical labs, physician office labs and reference labs, from charge entry and coding to claim follow-up and denial work.',
     supportSections: [
       { title: 'Clean lab claims', description: 'We check CLIA numbers, test codes, units and modifiers (QW, 90, 91) before claims go out, so lab claims are not rejected for missing data.' },
@@ -1352,7 +1352,7 @@ export const specialties: Specialty[] = [
     name: 'Urgent Care',
     description: 'Urgent Care Billing Services',
     seoTitle: 'Urgent Care Billing Services | Alpha Medi Assist',
-    seoDescription: 'Urgent care billing services: E/M with procedures, modifier 25, POS 20, S9083 and S9088 payer rules, after-hours codes, in-house labs and X-ray, and denial follow-up.',
+    seoDescription: 'Urgent care billing services: E/M with procedures, modifier 25, POS 20, S9083 and S9088 payer rules, after-hours codes, labs, X-ray and denials.',
     heroDescription: 'Urgent care centers see a high volume of walk-in patients with many payers, and each payer has its own rules: some pay a flat S9083 case rate, some pay E/M codes with procedures, and Medicare does not accept S codes at all. Alpha Medi Assist handles urgent care billing from eligibility checks and coding to claims, payment posting and denial follow-up.',
     supportSections: [
       { title: 'Payer-specific coding', description: 'We code each visit the way the payer contract requires: E/M and procedure codes, S9083 global fees or S9088 add-ons, and after-hours codes where they are paid.' },
@@ -1372,8 +1372,8 @@ export const specialties: Specialty[] = [
     id: 'dental-billing',
     name: 'Dental',
     description: 'Dental Billing Services',
-    seoTitle: 'Dental Billing Services for Dental Practices | Alpha Medi Assist',
-    seoDescription: 'Dental billing services: CDT coding, insurance verification, X-rays and narratives on claims, frequency limits, medical billing for dental care and denial follow-up.',
+    seoTitle: 'Dental Billing Services for Practices | Alpha Medi Assist',
+    seoDescription: 'Dental billing services: CDT coding, insurance verification, X-rays and narratives, frequency limits, medical billing for dental care and denial follow-up.',
     heroDescription: 'Dental claims are paid within frequency limits and annual maximums, and many need X-rays, perio charts or a narrative before the plan pays. Alpha Medi Assist handles dental billing for general and specialty dental practices: insurance verification, CDT coding, claims with attachments, payment posting, denial work and medical billing for dental care when the medical plan should pay.',
     supportSections: [
       { title: 'Benefits checked before the visit', description: 'We verify coverage, remaining annual maximum, frequency history and waiting periods, so the patient\'s share is known before treatment.' },
@@ -1394,7 +1394,7 @@ export const specialties: Specialty[] = [
     name: 'Physical Therapy',
     description: 'Physical Therapy Billing Services',
     seoTitle: 'Physical Therapy Billing Services | Alpha Medi Assist',
-    seoDescription: 'Physical therapy billing services: timed codes and the 8-minute rule, GP, KX and CQ modifiers, authorizations and visit limits, plan of care tracking and denial follow-up.',
+    seoDescription: 'Physical therapy billing services: timed codes and the 8-minute rule, GP, KX and CQ modifiers, authorizations, visit limits and denial follow-up.',
     heroDescription: 'Physical therapy claims are paid by the unit, so minutes, modifiers and the plan of care decide what gets paid. Alpha Medi Assist handles physical therapy billing for outpatient clinics and private practices: authorizations and visit tracking, CPT coding with the 8-minute rule, Medicare modifiers, claims, payment posting and denial follow-up.',
     supportSections: [
       { title: 'Units and modifiers checked', description: 'We check timed minutes against units and add GP, KX, CQ and 59 or XU where they apply, before each claim goes out.' },

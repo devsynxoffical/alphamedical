@@ -28,8 +28,8 @@ const FAQS = [
 const DenialCodesHub: React.FC = () => (
   <>
     <PageTitle
-      title="Denial Codes in Medical Billing: CO-16, CO-97, CO-45, PR-1"
-      description="Plain-English list of claim denial codes (CARC): CO-16, CO-97, CO-45, PR-1, PR-2, PR-3, CO-253 and more, who pays, and how to fix each one."
+      title="Denial Codes List: CARC Meanings and How to Fix Them"
+      description="Full list of claim denial codes (CARC) in plain English: what each code means, who pays under group codes CO, PR, OA and PI, and a fix guide for each."
     />
     <div className="bp dc">
       <header className="bp-header">

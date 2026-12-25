@@ -25,7 +25,7 @@ const HematologyOncology: React.FC = () => {
         <div className="internal-medicine-page">
             <PageTitle
                 title="Hematology & Oncology Billing Services | Alpha Medi Assist"
-                description="Expert hematology & oncology billing services. Streamline claims, coding, and revenue cycle management for your practice."
+                description="Hematology and oncology billing: chemo and infusion administration codes, J-code drugs with NDCs, prior authorization and denial follow-up for practices."
             />
 
             <div className="specialty-detail-page internal-medicine-page">

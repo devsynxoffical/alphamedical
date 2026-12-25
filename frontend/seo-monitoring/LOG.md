@@ -1058,3 +1058,39 @@ The audit of the 18 Dec build passed titles, descriptions, canonicals, H1s, sche
   - Author and reviewer names with credentials are still needed for E-E-A-T. Articles are currently authored by the organization.
   - Case study data.
   - BAA wording is kept: a billing company that handles PHI must sign a BAA under HIPAA.
+
+## 2026-12-25: Dropped-pages analysis and recovery round
+
+**Search Console (26 Nov–9 Dec vs 10–23 Dec)**
+- Site overall improved: daily impressions about 450–1,000 → 450–1,220, average position about 31 → 17–29.
+- Winners: void claim 1,212 impressions at #4.5; corrected claim (code 7) 905 at #6.5; CO-216 767 at #5.9; rendering vs referring 1,382 at #8.1; CO-204 273 at #8.8; autism #7.1; OCD #10.5; pediatrics 205 at #29.
+
+**Dropped**
+- Anxiety ICD-10: 409 → 0. Impressions stopped on 2 Dec, the start date of the December 2026 core update (2–18 Dec).
+- PTSD 365 → 0; insomnia 318 → 0.
+- Older denial guides (CO-27, CO-22, PR-3, CO-151, CO-24, CO-18, CO-16, CO-23, CO-252, CO-253 and others): denial-guide impressions fell from about 100–150 a day to 10–40 on 5–13 Dec.
+- ERA vs EOB, CMS-1500, Modifier 25 and 59 articles.
+- Dermatology page: 492 at #44 → 97 at #60.
+
+**Checks**
+- All dropped pages are still indexed, canonical to themselves, and render fully with JavaScript (Googlebot mobile user agent, no errors).
+- No technical cause found; the timing matches the core update.
+
+**Cannibalization found**
+- Since the 30 Nov 301 of the old "common denial codes" article into /denial-codes, the hub ranks at #40–80 for specific code searches ("co 16", "co 18", "co 23", "co 24", "co 252", "co 253"...) instead of the guides.
+- The hub's title and description named specific codes (CO-16, CO-97, CO-45, PR-1, CO-253).
+
+**Changes**
+1. Hub retargeted to general list searches, where it already ranks #5–18 ("carc code", "claim denial reason codes"): title "Denial Codes List: CARC Meanings and How to Fix Them" and a new description without specific codes.
+2. Guide template: the first H2 is now "{code} denial code description and meaning", the query form people use ("co 23 denial code description"). This pattern already works for CO-216 and CO-204. It applies to all 52 guides.
+3. Internal links from rising pages to dropped pages:
+   - ADHD → insomnia and OCD;
+   - void claim → timely filing, CO-18, ERA vs EOB;
+   - CO-204 related codes add CO-27, CO-167 and CO-22;
+   - CO-216 adds CO-197 and CO-11.
+4. Commercial striking distance: specific descriptions for pediatrics ("pediatrics billing services" 120 impressions at #21.9) and hematology-oncology.
+5. 44 titles and descriptions from the 24 Dec batch shortened to 60/155 characters (Google was truncating them).
+
+**Owner flags**
+- The ICD-10 pages need a named, credentialed reviewer (CPC/CCS) for E-E-A-T. Health-code topics are judged strictly after core updates.
+- About 50 templated pages were published on 24 Dec in one day. Bulk publishing of similar pages right after a core update risks scaled-content signals; slow down and deepen instead.

@@ -817,7 +817,7 @@ export const denialCodes: DenialCode[] = [
       'Code PR-2 means the payer applied the patient\'s coinsurance, the percentage of the allowed amount the patient shares under the plan, so the patient owes that amount; it is not a denial, and the practice should bill the patient or a secondary payer rather than appeal.',
     seoTitle: 'PR-2 Denial Code in Medical Billing: Coinsurance Meaning',
     seoDescription:
-      'PR-2 in medical billing means coinsurance: the patient’s percentage of the allowed amount. It is not a denial. How to bill secondary first, then the patient.',
+      'PR-2 in medical billing means coinsurance: the patient’s share of the allowed amount, not a denial. How to bill the secondary first, then the patient.',
     glance: [
       { label: 'Group code', value: 'PR (Patient Responsibility)' },
       { label: 'Bill the patient?', value: 'Yes (after any secondary payer)' },
@@ -875,7 +875,7 @@ export const denialCodes: DenialCode[] = [
       'Code PR-3 means the payer subtracted the patient\'s copayment, a fixed dollar amount set by the plan, from its payment, so the patient owes that amount; it is not a denial, and it is best collected at check-in.',
     seoTitle: 'PR-3 Denial Code: Copay Meaning, Posting & Collection',
     seoDescription:
-      'PR-3 means copayment: a fixed amount the patient owes under the plan. It is not a denial. How to post PR-3, match it to the copay collected and avoid rebilling.',
+      'PR-3 means copayment: a fixed amount the patient owes under the plan, not a denial. How to post PR-3, match it to the copay collected and avoid rebilling.',
     glance: [
       { label: 'Group code', value: 'PR (Patient Responsibility)' },
       { label: 'Bill the patient?', value: 'Yes (if not collected at the visit)' },
@@ -1500,7 +1500,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'What is the difference between CO-216 and CO-50?', answer: 'CO-50 is a general medical necessity denial from the payer\'s claim adjudication rules. CO-216 specifically indicates the adjustment resulted from a formal evaluation or audit finding by a review organization.' },
       { question: 'What is PI-216?', answer: 'PI-216 is the same reason code 216 (based on the findings of a review organization) reported with group code PI, payer initiated reduction. Like CO-216, the amount cannot be billed to the patient; get the review findings and appeal if the records support the service.' },
     ],
-    relatedCodes: ['co-50', 'co-252', 'co-151'],
+    relatedCodes: ['co-50', 'co-252', 'co-151', 'co-197', 'co-11'],
   },
 
   // ------------------------------------------------------------------ CO-204
@@ -1515,7 +1515,7 @@ export const denialCodes: DenialCode[] = [
       'Denial code CO-204 (often PR-204) means “This service/equipment/drug is not covered under the patient’s current benefit plan.” First rule out a coding or authorization error; then write it off if the group code is CO, or bill the patient if it is PR-204 and plan rules allow.',
     seoTitle: 'CO-204 Denial Code Description: Not Covered by the Plan',
     seoDescription:
-      'CO-204 description: the service, equipment or drug is not covered under the patient’s benefit plan. When to write it off, bill the patient (PR-204) or appeal.',
+      'CO-204 description: the service, equipment or drug is not covered by the patient’s benefit plan. When to write it off, bill the patient (PR-204) or appeal.',
     glance: [
       { label: 'Group code', value: 'PR or CO (check remittance)' },
       { label: 'Bill the patient?', value: 'If PR and allowed by waiver/contract; no if CO' },
@@ -1556,7 +1556,7 @@ export const denialCodes: DenialCode[] = [
       { question: 'Why did a covered service deny with CO-204?', answer: 'Common reasons are a miscoded CPT or HCPCS code, an out-of-network claim on an HMO/EPO plan, or a benefit carve-out (such as behavioral health or vision billed to the medical plan instead of the carve-out payer).' },
       { question: 'Should I send a corrected claim or appeal for CO-204?', answer: 'Send a corrected claim (frequency code 7) if a wrong CPT, HCPCS or modifier caused the exclusion. Appeal only if the benefit plan actually covers the service and the payer processed it incorrectly.' },
     ],
-    relatedCodes: ['co-96', 'co-50', 'co-119'],
+    relatedCodes: ['co-96', 'co-50', 'co-119', 'co-27', 'co-167', 'co-22'],
   },
 
   // ------------------------------------------------------------------ CO-167
@@ -1625,7 +1625,7 @@ export const denialCodes: DenialCode[] = [
       'Denial code CO-107 means the payer denied a service because the related or qualifying claim or service it depends on was not identified on the claim, most often an add-on code billed without its primary procedure; bill the primary and add-on together, or show the link, and resubmit.',
     seoTitle: 'CO-107 Denial Code: Related Service Not on Claim & Fix',
     seoDescription:
-      'CO-107 means the related or qualifying service was not on the claim, often an add-on code billed without its primary code. How to fix, resubmit and prevent it.',
+      'CO-107 means the related or qualifying service was not on the claim, often an add-on code billed without its primary. How to fix, resubmit and prevent it.',
     glance: [
       { label: 'Group code', value: 'Usually CO' },
       { label: 'Bill the patient?', value: 'No' },
@@ -1679,7 +1679,7 @@ export const denialCodes: DenialCode[] = [
       'Denial code CO-272 ("Coverage/program guidelines were not met.") means the service did not meet the payer\'s coverage policy or program rules, such as required documentation, prior steps or criteria; read the remark code to find the rule, then correct the claim or appeal with records that show it was met.',
     seoTitle: 'CO-272 Denial Code: Coverage Guidelines Not Met & Fix',
     seoDescription:
-      'CO-272 means coverage or program guidelines were not met. How to find the policy behind it, when to appeal, how it differs from CO-273 and CO-50, and prevention.',
+      'CO-272 means coverage or program guidelines were not met. How to find the policy behind it, when to appeal, and how it differs from CO-273 and CO-50.',
     glance: [
       { label: 'Group code', value: 'Usually CO (PR in some cases)' },
       { label: 'Bill the patient?', value: 'Not when CO' },
@@ -1787,7 +1787,7 @@ export const denialCodes: DenialCode[] = [
       'Denial code PR-31 ("Patient cannot be identified as our insured.") means the payer could not match the patient on the claim to a member in its records, usually because the member ID, name or date of birth does not match the card; verify eligibility, correct the patient details and resubmit.',
     seoTitle: 'PR-31 Denial Code: Patient Cannot Be Identified & Fix',
     seoDescription:
-      'PR-31 (also CO-31) means the patient cannot be identified as the payer\'s insured. Common ID, name and DOB mismatches, how to fix and resubmit, and prevention.',
+      'PR-31 (also CO-31) means the patient cannot be identified as the payer\'s insured. Common ID, name and DOB mismatches, and how to fix and resubmit.',
     glance: [
       { label: 'Group code', value: 'PR or CO (same reason code 31)' },
       { label: 'Bill the patient?', value: 'Not before eligibility is rechecked' },
@@ -1841,7 +1841,7 @@ export const denialCodes: DenialCode[] = [
       'Denial code CO-234 ("This procedure is not paid separately.") means the payer does not make a separate payment for that procedure, because its payment is included in another service or the code is never paid on its own; read the remark code, then write it off or correct the coding.',
     seoTitle: 'CO-234 Denial Code: Procedure Not Paid Separately & Fix',
     seoDescription:
-      'CO-234 means this procedure is not paid separately. Why payers bundle it, how it differs from CO-97 and CO-236, when to write it off and when to correct the claim.',
+      'CO-234 means the procedure is not paid separately. Why payers bundle it, how it differs from CO-97 and CO-236, and when to write it off or correct it.',
     glance: [
       { label: 'Group code', value: 'Usually CO' },
       { label: 'Bill the patient?', value: 'No' },
@@ -1894,7 +1894,7 @@ export const denialCodes: DenialCode[] = [
       'Denial code CO-236 means a procedure, or a procedure and modifier combination, is not compatible with another service billed for the same day under NCCI edits or workers\' compensation rules; check the NCCI edit, then add a supported modifier or write off the bundled line.',
     seoTitle: 'CO-236 Denial Code: NCCI Procedure Edit Meaning & Fix',
     seoDescription:
-      'CO-236 means a procedure or modifier combination is not compatible with another service on the same day under NCCI. How to check the edit, use modifiers and fix it.',
+      'CO-236 means a procedure or modifier combination conflicts with another same-day service under NCCI. How to check the edit, use modifiers and fix it.',
     glance: [
       { label: 'Group code', value: 'Usually CO' },
       { label: 'Bill the patient?', value: 'No' },
@@ -1947,7 +1947,7 @@ export const denialCodes: DenialCode[] = [
       'Denial code CO-226 means the payer asked the billing or rendering provider for information, such as medical records or provider details, and it was not sent, was late or was incomplete; read the remark code, send the requested information and ask for reprocessing or appeal.',
     seoTitle: 'CO-226 Denial Code: Requested Information Not Provided',
     seoDescription:
-      'CO-226 means information the payer requested from the provider was not sent, was late or incomplete. How to find the request, send it and get the claim reprocessed.',
+      'CO-226 means information the payer requested was not sent, was late or was incomplete. How to find the request, send it and get the claim reprocessed.',
     glance: [
       { label: 'Group code', value: 'Usually CO' },
       { label: 'Bill the patient?', value: 'No' },
@@ -2000,7 +2000,7 @@ export const denialCodes: DenialCode[] = [
       'Denial code CO-129 ("Prior processing information appears incorrect.") means the payer believes the information about how an earlier payer processed the claim is wrong or does not match, most often on a secondary claim; check the primary payer\'s remittance, correct the prior payment data and resubmit.',
     seoTitle: 'CO-129 Denial Code: Prior Processing Info Incorrect & Fix',
     seoDescription:
-      'CO-129 means prior processing information appears incorrect, usually primary payer data on a secondary claim. How to match the primary EOB, correct it and resubmit.',
+      'CO-129 means prior processing information looks incorrect, usually primary payer data on a secondary claim. How to match the primary EOB and resubmit.',
     glance: [
       { label: 'Group code', value: 'Usually CO' },
       { label: 'Bill the patient?', value: 'No' },
@@ -2053,7 +2053,7 @@ export const denialCodes: DenialCode[] = [
       'Denial code CO-131 ("Claim specific negotiated discount.") means the payment was reduced by a discount negotiated for this particular claim, such as a single-case agreement or a repricing network agreement; confirm the agreement and rate, then post the amount as a contractual adjustment.',
     seoTitle: 'CO-131 Denial Code: Claim Specific Negotiated Discount',
     seoDescription:
-      'CO-131 means a claim-specific negotiated discount was applied, such as a single-case agreement or repricing. How to verify it, post it and dispute an unagreed discount.',
+      'CO-131 means a claim-specific negotiated discount, such as a single-case agreement or repricing, was applied. How to verify it, post it or dispute it.',
     glance: [
       { label: 'Group code', value: 'Usually CO' },
       { label: 'Bill the patient?', value: 'No' },
@@ -2104,7 +2104,7 @@ export const denialCodes: DenialCode[] = [
       'Denial code CO-150 ("Payer deems the information submitted does not support this level of service.") means the payer reviewed the claim or records and decided they do not support the level billed, most often a high-level E/M visit; compare the documentation with the level, then accept a lower level or appeal with the record.',
     seoTitle: 'CO-150 Denial Code: Level of Service Not Supported & Fix',
     seoDescription:
-      'CO-150 means the payer deems the information does not support the level of service billed, often an E/M level. How to review documentation, rebill or appeal.',
+      'CO-150 means the information does not support the level of service billed, often an E/M level. How to review the documentation, rebill or appeal.',
     glance: [
       { label: 'Group code', value: 'Usually CO' },
       { label: 'Bill the patient?', value: 'No' },
@@ -2156,7 +2156,7 @@ export const denialCodes: DenialCode[] = [
       'Denial code CO-242 ("Services not provided by network/primary care providers.") means the patient\'s plan pays only when the service is provided by an in-network or designated primary care provider, and the provider on the claim is not one; check network status and the patient\'s plan, then correct, appeal or ask about out-of-network rules.',
     seoTitle: 'CO-242 Denial Code: Out-of-Network Provider Meaning & Fix',
     seoDescription:
-      'CO-242 means services were not provided by network or primary care providers. How to check network status, PCP assignment and referrals, and fix or appeal it.',
+      'CO-242 means services were not provided by network or primary care providers. How to check network status, PCP and referrals, and fix or appeal it.',
     glance: [
       { label: 'Group code', value: 'Usually CO (PR in some cases)' },
       { label: 'Bill the patient?', value: 'Only if the group code is PR and rules allow' },
@@ -2262,7 +2262,7 @@ export const denialCodes: DenialCode[] = [
       'Denial code CO-256 ("Service not payable per managed care contract.") means the payer will not pay the service under the terms of the managed care contract, for example because it is excluded, carved out, covered by capitation or needs authorization; check the contract and remark code, then write off, rebill the right entity or appeal.',
     seoTitle: 'CO-256 Denial Code: Not Payable Per Managed Care Contract',
     seoDescription:
-      'CO-256 means the service is not payable per the managed care contract. Common carve-outs, capitation and authorization causes, and how to fix, rebill or appeal.',
+      'CO-256 means the service is not payable under the managed care contract. Carve-out, capitation and authorization causes, and how to fix, rebill or appeal.',
     glance: [
       { label: 'Group code', value: 'Usually CO' },
       { label: 'Bill the patient?', value: 'No' },
@@ -2315,7 +2315,7 @@ export const denialCodes: DenialCode[] = [
       'Denial code B7 ("This provider was not certified/eligible to be paid for this procedure/service on this date of service.") means the payer\'s records show the provider was not enrolled, certified or eligible for that service on the date it was performed; check enrollment dates, certifications such as CLIA, and the provider\'s scope, then fix the record and resubmit.',
     seoTitle: 'B7 Denial Code (CO-B7): Provider Not Certified & How to Fix',
     seoDescription:
-      'Denial code B7 means the provider was not certified or eligible for the service on the date of service. Enrollment dates, CLIA and scope causes, and how to fix it.',
+      'Denial code B7 means the provider was not certified or eligible for the service on that date. Enrollment, CLIA and scope causes, and how to fix it.',
     glance: [
       { label: 'Group code', value: 'Usually CO' },
       { label: 'Bill the patient?', value: 'No' },
@@ -2631,7 +2631,7 @@ export const denialCodes: DenialCode[] = [
       'Denial code CO-5 ("The procedure code/type of bill is inconsistent with the place of service.") means the procedure or bill type on the claim does not fit the place of service code billed; confirm where the service happened, correct the place of service or code, and resubmit.',
     seoTitle: 'CO-5 Denial Code: Place of Service Inconsistent & How to Fix',
     seoDescription:
-      'CO-5 means the procedure code or type of bill is inconsistent with the place of service. Common POS errors, how to correct them, and how CO-5 differs from CO-58.',
+      'CO-5 means the procedure code or bill type is inconsistent with the place of service. Common POS errors, how to fix them, and how CO-5 differs from CO-58.',
     glance: [
       { label: 'Group code', value: 'Usually CO' },
       { label: 'Bill the patient?', value: 'No' },
@@ -2837,7 +2837,7 @@ export const denialCodes: DenialCode[] = [
     official: 'Original payment decision is being maintained. Upon review, it was determined that this claim was processed properly.',
     definition:
       'Denial code CO-193 ("Original payment decision is being maintained. Upon review, it was determined that this claim was processed properly.") means the payer reviewed a reconsideration, corrected claim or appeal and kept its first decision; read the original denial reason, and move to the next appeal level only with new information.',
-    seoTitle: 'CO-193 Denial Code: Original Decision Maintained & Next Steps',
+    seoTitle: 'CO-193 Denial Code: Original Decision Maintained, Next Steps',
     seoDescription:
       'CO-193 means the payer reviewed the claim and kept its original payment decision. What it means after an appeal, and how to decide the next step.',
     glance: [

@@ -23,7 +23,7 @@ const DenialCodePage: React.FC = () => {
   const extra = denialCodeExtras[d.slug]
   const related = d.relatedCodes.map((s) => denialCodes.find((c) => c.slug === s)).filter(Boolean) as typeof denialCodes
   const toc = [
-    { id: 'meaning', label: `What ${d.code} means` },
+    { id: 'meaning', label: `${d.code} description and meaning` },
     { id: 'causes', label: 'Common causes' },
     ...(d.remarks ? [{ id: 'remarks', label: 'Remark codes you may see' }] : []),
     { id: 'fix', label: `How to fix ${d.code}` },
@@ -75,7 +75,7 @@ const DenialCodePage: React.FC = () => {
               <img src={`/images/covers/denial-codes/${d.slug}.jpg`} alt={`${d.code} denial code: ${d.name}. Meaning and how to fix it`} width={1200} height={630} fetchPriority="high" decoding="async" />
             </picture>
             <section className="bp-section">
-              <h2>What {d.code} means</h2>
+              <h2>{d.code} denial code description and meaning</h2>
               <blockquote className="dc-official">
                 <FileWarning size={20} aria-hidden="true" />
                 <div>

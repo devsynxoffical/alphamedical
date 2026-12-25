@@ -177,6 +177,9 @@ export const recoveredPosts: BlogPost[] = [
       'Alpha Medi Assist handles corrected claims, voids and follow-up as part of full-service billing.',
     ],
     related: [
+      { label: 'Timely filing limits by payer', path: '/blog/timely-filing-limits-in-medical-billing' },
+      { label: 'CO-18 duplicate claim denial', path: '/denial-codes/co-18' },
+      { label: 'ERA vs. EOB: how to read a remittance', path: '/blog/era-vs-eob-how-to-read-a-remittance' },
       { label: 'Corrected claim (frequency code 7) guide', path: '/blog/corrected-claim-frequency-code-7' },
       { label: 'Outsourced medical billing services', path: '/medical-billing-services' },
       { label: 'Denial management services', path: '/denial-management-services' },
@@ -194,7 +197,7 @@ export const recoveredPosts: BlogPost[] = [
     title: 'Reversal vs. Recoupment in Medical Billing: What\'s the Difference?',
     seoTitle: 'Reversal vs Recoupment in Medical Billing: The Difference',
     seoDescription:
-      'The difference between reversal and recoupment in medical billing: a reversal cancels a claim payment; a recoupment takes the money back from future payments.',
+      'Reversal vs. recoupment in medical billing: a reversal cancels a claim payment; a recoupment takes the money back by offsetting future payments.',
     excerpt:
       'Reversals, recoupments and offsets are related but not the same. A practical explanation for billers and practice managers.',
     intro: [

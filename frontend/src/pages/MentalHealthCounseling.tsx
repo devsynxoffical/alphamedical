@@ -25,7 +25,7 @@ const MentalHealthCounseling: React.FC = () => {
         <div className="internal-medicine-page">
             <PageTitle
                 title="Mental Health & Behavioral Health Billing Services"
-                description="Mental health and behavioral health billing for therapists and counseling practices (LCSW, LPC, LMFT, psychologists): psychotherapy time codes, telehealth, authorizations and credentialing."
+                description="Behavioral health billing for therapists (LCSW, LPC, LMFT, psychologists): psychotherapy time codes, telehealth, authorizations and credentialing."
             />
 
             <div className="specialty-detail-page internal-medicine-page">
