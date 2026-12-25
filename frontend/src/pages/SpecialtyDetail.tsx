@@ -1,37 +1,34 @@
 import React from 'react'
 import { useParams, Link } from 'react-router-dom'
-import { ArrowLeft, CheckCircle, Star, Shield, Quote } from 'lucide-react'
+import { ArrowLeft, CheckCircle, Shield, ShieldCheck } from 'lucide-react'
 import { specialties } from '../data/specialties'
-import drLissaJenn from '../Images/doc lessa jenn.jpg'
 import PageTitle from '../components/PageTitle'
+import LeadSection from '../components/LeadSection'
+import NotFound from './NotFound'
+import SpecialtyInsights from '../components/SpecialtyInsights'
+import RelatedLinks from '../components/RelatedLinks'
+import { specialtyRelatedLinks } from '../data/relatedLinks'
 
 const SpecialtyDetail: React.FC = () => {
   const { specialtyId } = useParams<{ specialtyId: string }>()
   const specialty = specialties.find(s => s.id === specialtyId)
 
   if (!specialty) {
-    return (
-      <div className="container">
-        <div className="error-page">
-          <h1>Specialty Not Found</h1>
-          <p>The specialty you're looking for doesn't exist.</p>
-          <Link to="/specialties" className="btn btn-primary">
-            View All Specialties
-          </Link>
-        </div>
-      </div>
-    )
+    return <NotFound />
   }
 
   return (
     <>
-      <PageTitle title={`${specialty.name} - Medical Billing Services | Alpha Medi Assist`} />
+      <PageTitle
+        title={specialty.seoTitle ?? `${specialty.name} Medical Billing Services | Alpha Medi Assist`}
+        description={specialty.seoDescription}
+      />
     <div className="specialty-detail-page">
       {/* Hero Section */}
       <section className="specialty-hero-enhanced">
         <div className="container">
           <div className="specialty-hero-content">
-            <Link to="/specialties" className="back-link-enhanced">
+            <Link to="/medical-billing-specialities" className="back-link-enhanced">
               <ArrowLeft size={16} />
               Back to Specialties
             </Link>
@@ -41,18 +38,11 @@ const SpecialtyDetail: React.FC = () => {
                 <h1 className="specialty-title">{specialty.description}</h1>
                 <p className="specialty-description">{specialty.heroDescription}</p>
                 
-                <div className="testimonial-badge">
-                  <div className="doctor-image">
-                    <img src={drLissaJenn} alt="Dr. Lissa Jenn" />
-                  </div>
-                  <div className="rating">
-                    <Star size={20} />
-                    <span>{specialty.testimonial.rating}</span>
-                    <span>Ratings</span>
-                  </div>
+                <div className="testimonial-badge trust-badge">
+                  <div className="trust-badge-icon"><ShieldCheck size={36} aria-hidden="true" /></div>
                   <div className="doctor-info">
-                    <span className="doctor-name">{specialty.testimonial.doctor}</span>
-                    <span className="years">{specialty.testimonial.years}</span>
+                    <span className="doctor-name">HIPAA-compliant billing team</span>
+                    <span className="years">Offices in Spotsylvania, VA and St. Petersburg, FL</span>
                   </div>
                 </div>
               </div>
@@ -65,7 +55,7 @@ const SpecialtyDetail: React.FC = () => {
       <section className="support-sections-enhanced">
         <div className="container">
           <div className="support-header">
-            <h2>How Alpha Medi Assist Supports {specialty.name}?</h2>
+            <h2>How Alpha Medi Assist supports {specialty.name.toLowerCase()} billing</h2>
           </div>
           <div className="support-grid">
             {specialty.supportSections.map((section, index) => (
@@ -82,6 +72,8 @@ const SpecialtyDetail: React.FC = () => {
           </div>
         </div>
       </section>
+
+      <SpecialtyInsights id={specialty.id} name={specialty.name} />
 
       {/* Why Choose Section */}
       <section className="why-choose-enhanced section bg-light">
@@ -105,27 +97,10 @@ const SpecialtyDetail: React.FC = () => {
         </div>
       </section>
 
-      {/* Testimonials Section */}
-      <section className="testimonials-enhanced section">
-        <div className="container">
-          <div className="testimonials-header">
-            <h2>Our Practitioners are Happy & Healthy</h2>
-          </div>
-          <div className="testimonials-grid">
-            {specialty.testimonials.map((testimonial, index) => (
-              <div key={index} className="testimonial-card-enhanced">
-                <div className="quote-icon">
-                  <Quote size={24} />
-                </div>
-                <p className="testimonial-quote">"{testimonial.quote}"</p>
-                <div className="testimonial-author">
-                  <span className="author-name">{testimonial.author}</span>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
+
+      <LeadSection title={`Get a free ${specialty.name.toLowerCase()} billing assessment`} />
+
+      <RelatedLinks links={specialtyRelatedLinks} />
 
       {/* CTA Section */}
       <section className="specialty-cta-enhanced section">

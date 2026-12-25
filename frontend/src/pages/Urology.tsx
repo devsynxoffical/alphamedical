@@ -1,8 +1,11 @@
 import React, { useEffect } from 'react'
 import { Link } from 'react-router-dom'
-import { CheckCircle, Shield, TrendingUp, Users, Activity, FileText, Settings, ChevronDown, ChevronUp, Star, Database, DollarSign, ArrowLeft } from 'lucide-react'
+import { CheckCircle, Shield, TrendingUp, Users, Activity, FileText, Settings, ChevronDown, ChevronUp, Database, DollarSign, ArrowLeft, ShieldCheck } from 'lucide-react'
 import PageTitle from '../components/PageTitle'
-import drJoe from '../Images/doc lessa jenn.jpg'
+import RelatedLinks from '../components/RelatedLinks'
+import LeadSection from '../components/LeadSection'
+import SpecialtyInsights from '../components/SpecialtyInsights'
+import { specialtyRelatedLinks } from '../data/relatedLinks'
 import '../App.css'
 
 const Urology: React.FC = () => {
@@ -21,7 +24,7 @@ const Urology: React.FC = () => {
     return (
         <div className="internal-medicine-page">
             <PageTitle
-                title="Urology Medical Billing Services | AlphaMedi Assist"
+                title="Urology Medical Billing Services | Alpha Medi Assist"
                 description="Professional urology medical billing services with accurate coding, claims management, and RCM for urology practices nationwide."
             />
 
@@ -30,7 +33,7 @@ const Urology: React.FC = () => {
                 <section className="specialty-hero-enhanced">
                     <div className="container">
                         <div className="specialty-hero-content">
-                            <Link to="/specialties" className="back-link-enhanced">
+                            <Link to="/medical-billing-specialities" className="back-link-enhanced">
                                 <ArrowLeft size={16} />
                                 Back to Specialties
                             </Link>
@@ -42,25 +45,21 @@ const Urology: React.FC = () => {
                                         Efficient billing is essential for urology practices to maintain smooth operations and maximize revenue. At Alpha Medi Assist, we specialize in urology medical billing services to streamline claims processing, coding accuracy, and revenue cycle management. Our tailored solutions reduce administrative burdens, improve reimbursements, and ensure HIPAA-compliant billing for urology clinics, surgical centers, and specialty practices across the United States.
                                     </p>
 
-                                    <div className="testimonial-badge">
-                                        <div className="doctor-image">
-                                            <img src={drJoe} alt="Dr. Mark Williams" />
-                                        </div>
-                                        <div className="rating">
-                                            <Star size={20} fill="#ffc107" color="#ffc107" />
-                                            <span>5/5</span>
-                                            <span>Ratings</span>
-                                        </div>
-                                        <div className="doctor-info">
-                                            <span className="doctor-name">Dr. Mark Williams</span>
-                                            <span className="years">6 Years working with Alpha Medi Assist</span>
-                                        </div>
+                                    <div className="testimonial-badge trust-badge">
+                                      <div className="trust-badge-icon"><ShieldCheck size={36} aria-hidden="true" /></div>
+                                      <div className="doctor-info">
+                                        <span className="doctor-name">HIPAA-compliant billing team</span>
+                                        <span className="years">Offices in Spotsylvania, VA and St. Petersburg, FL</span>
+                                      </div>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </section>
+
+                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
+                <SpecialtyInsights id="urology" name="Urology" />
 
                 {/* About Section - Redesigned Layout */}
                 <section className="section bg-white">
@@ -72,7 +71,7 @@ const Urology: React.FC = () => {
                                     AlphaMedi Assist is a trusted provider of urology billing services serving practices nationwide. Our experienced team delivers complete medical billing for urology clinics, covering coding, claims management, patient billing, and financial reporting.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 
@@ -131,43 +130,43 @@ const Urology: React.FC = () => {
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Certified billing specialists experienced in urology coding</h4>
+                                    <h3>Certified billing specialists experienced in urology coding</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Activity size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>End-to-end urology revenue cycle management solutions</h4>
+                                    <h3>End-to-end urology revenue cycle management solutions</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><TrendingUp size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Deep knowledge of payer rules and compliance standards</h4>
+                                    <h3>Deep knowledge of payer rules and compliance standards</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Shield size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>HIPAA-compliant processes to safeguard patient data</h4>
+                                    <h3>HIPAA-compliant processes to safeguard patient data</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><CheckCircle size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Faster reimbursements and reduced claim denials</h4>
+                                    <h3>Faster reimbursements and reduced claim denials</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Settings size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Scalable urology billing services for practices of all sizes</h4>
+                                    <h3>Scalable urology billing services for practices of all sizes</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Transparent reporting and dedicated account support</h4>
+                                    <h3>Transparent reporting and dedicated account support</h3>
                                 </div>
                             </div>
                         </div>
@@ -321,71 +320,6 @@ const Urology: React.FC = () => {
                     </div>
                 </section>
 
-                {/* Testimonials - Centered */}
-                <section className="section">
-                    <div className="container">
-                        <div className="section-header text-center">
-                            <h2>Testimonials</h2>
-                        </div>
-                        <div className="testimonials-grid">
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">"AlphaMedi Assist significantly improved our urology billing accuracy and reduced denials."</p>
-                                <p className="testimonial-author">Dr. Andrew Collins, New York</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">"Professional urology billing services with excellent reporting and responsiveness."</p>
-                                <p className="testimonial-author">Dr. James Patel, California</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">"Our collections improved after outsourcing medical billing for urology to AlphaMedi Assist."</p>
-                                <p className="testimonial-author">Dr. Laura Bennett, Texas</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">"Outsourcing urology billing helped our clinic focus more on patient care."</p>
-                                <p className="testimonial-author">Dr. Steven Moore, Florida</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">"A dependable urology billing company that understands complex procedures and payer rules."</p>
-                                <p className="testimonial-author">Karen T., Practice Manager, Illinois</p>
-                            </div>
-                        </div>
-                    </div>
-                </section>
 
                 {/* FAQ Section */}
                 <section className="section bg-light">
@@ -396,33 +330,35 @@ const Urology: React.FC = () => {
                         <div className="faq-container" style={{ maxWidth: '800px', margin: '0 auto' }}>
                             {[
                                 {
-                                    q: "1. What are urology medical billing services?",
+                                    q: "What are urology medical billing services?",
                                     a: "They include coding, claims submission, insurance verification, patient billing, and urology revenue cycle management."
                                 },
                                 {
-                                    q: "2. Do you provide urology billing and coding services?",
+                                    q: "Do you provide urology billing and coding services?",
                                     a: "Yes, we offer comprehensive urology coding and billing services for procedures, diagnostics, and surgeries."
                                 },
                                 {
-                                    q: "3. Can you handle multi-provider urology clinics?",
+                                    q: "Can you handle multi-provider urology clinics?",
                                     a: "Yes, our urology billing services scale for solo practitioners and large group practices."
                                 },
                                 {
-                                    q: "4. Are your services HIPAA-compliant?",
+                                    q: "Are your services HIPAA-compliant?",
                                     a: "Absolutely. All urology medical billing services follow strict HIPAA standards."
                                 },
                                 {
-                                    q: "5. How quickly can services begin?",
+                                    q: "How quickly can services begin?",
                                     a: "Most practices can start within a few days after assessment and system integration."
                                 },
                                 {
-                                    q: "6. Do you offer full urology RCM support?",
+                                    q: "Do you offer full urology RCM support?",
                                     a: "Yes, we provide complete urology RCM solutions from patient intake to final reimbursement."
                                 }
                             ].map((item, index) => (
                                 <div key={index} className="faq-item" style={{ marginBottom: '1rem', border: '1px solid #e0e0e0', borderRadius: '8px', overflow: 'hidden', background: 'white' }}>
                                     <button
                                         onClick={() => toggleFaq(index)}
+                                        aria-expanded={openFaq === index}
+                                        data-faq-q
                                         style={{
                                             width: '100%',
                                             display: 'flex',
@@ -441,8 +377,8 @@ const Urology: React.FC = () => {
                                         {item.q}
                                         {openFaq === index ? <ChevronUp size={20} /> : <ChevronDown size={20} />}
                                     </button>
-                                    {openFaq === index && (
-                                        <div style={{ padding: '0 1.5rem 1.5rem', color: '#666', lineHeight: '1.6' }}>
+                                    {(
+                                        <div data-faq-a hidden={openFaq !== index} style={{ padding: '0 1.5rem 1.5rem', color: '#666', lineHeight: '1.6' }}>
                                             {item.a}
                                         </div>
                                     )}
@@ -451,6 +387,10 @@ const Urology: React.FC = () => {
                         </div>
                     </div>
                 </section>
+
+                <LeadSection title="Get a free Urology billing assessment" />
+
+                <RelatedLinks links={specialtyRelatedLinks} />
 
                 {/* Final CTA */}
                 <section className="specialties-cta-enhanced">

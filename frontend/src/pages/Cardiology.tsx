@@ -1,8 +1,11 @@
 import React, { useEffect } from 'react'
 import { Link } from 'react-router-dom'
-import { CheckCircle, Shield, TrendingUp, Users, Activity, FileText, Settings, ChevronDown, ChevronUp, Star, Database, DollarSign, ArrowLeft } from 'lucide-react'
+import { CheckCircle, Shield, TrendingUp, Users, Activity, FileText, Settings, ChevronDown, ChevronUp, Database, DollarSign, ArrowLeft, ShieldCheck } from 'lucide-react'
 import PageTitle from '../components/PageTitle'
-import drAdam from '../Images/doc lessa jenn.jpg'
+import RelatedLinks from '../components/RelatedLinks'
+import LeadSection from '../components/LeadSection'
+import SpecialtyInsights from '../components/SpecialtyInsights'
+import { specialtyRelatedLinks } from '../data/relatedLinks'
 import '../App.css'
 
 const Cardiology: React.FC = () => {
@@ -21,8 +24,8 @@ const Cardiology: React.FC = () => {
     return (
         <div className="internal-medicine-page">
             <PageTitle
-                title="Cardiology Medical Billing Services | AlphaMedi Assist"
-                description="Expert cardiology medical billing services by AlphaMedi Assist. Accurate coding, faster claims, and optimized revenue cycle management."
+                title="Cardiology Medical Billing Services | Alpha Medi Assist"
+                description="Cardiology medical billing & RCM services: 26/TC split billing, echo and nuclear stress prior auth, LCD medical necessity, coding and denial appeals."
             />
 
             <div className="specialty-detail-page internal-medicine-page">
@@ -30,7 +33,7 @@ const Cardiology: React.FC = () => {
                 <section className="specialty-hero-enhanced">
                     <div className="container">
                         <div className="specialty-hero-content">
-                            <Link to="/specialties" className="back-link-enhanced">
+                            <Link to="/medical-billing-specialities" className="back-link-enhanced">
                                 <ArrowLeft size={16} />
                                 Back to Specialties
                             </Link>
@@ -39,28 +42,24 @@ const Cardiology: React.FC = () => {
                                 <div className="specialty-hero-text">
                                     <h1 className="specialty-title">Cardiology Medical Billing Services</h1>
                                     <p className="specialty-description">
-                                        Efficient billing is essential for cardiology practices to maintain financial stability and uninterrupted patient care. At AlphaMedi Assist, we specialize in cardiology medical billing services to manage complex claims, precise coding, and complete revenue cycle management workflows. Our solutions reduce administrative workload, improve reimbursement accuracy, and ensure HIPAA-compliant billing for cardiology providers.
+                                        Alpha Medi Assist provides cardiology medical billing and RCM services for interventional, diagnostic and clinical cardiology practices. We handle 26/TC split vs. global testing claims, prior authorizations for echocardiography and nuclear studies, catheterization and stent coding, LCD medical-necessity checks, and denial appeals.
                                     </p>
 
-                                    <div className="testimonial-badge">
-                                        <div className="doctor-image">
-                                            <img src={drAdam} alt="Dr. Adam" />
-                                        </div>
-                                        <div className="rating">
-                                            <Star size={20} fill="#ffc107" color="#ffc107" />
-                                            <span>5/5</span>
-                                            <span>Ratings</span>
-                                        </div>
-                                        <div className="doctor-info">
-                                            <span className="doctor-name">Dr. Adam</span>
-                                            <span className="years">6 Years working with Alpha Medi Assist</span>
-                                        </div>
+                                    <div className="testimonial-badge trust-badge">
+                                      <div className="trust-badge-icon"><ShieldCheck size={36} aria-hidden="true" /></div>
+                                      <div className="doctor-info">
+                                        <span className="doctor-name">HIPAA-compliant billing team</span>
+                                        <span className="years">Offices in Spotsylvania, VA and St. Petersburg, FL</span>
+                                      </div>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </section>
+
+                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
+                <SpecialtyInsights id="cardiology" name="Cardiology" />
 
                 {/* About Section - Redesigned Layout */}
                 <section className="section bg-white">
@@ -72,7 +71,7 @@ const Cardiology: React.FC = () => {
                                     AlphaMedi Assist is a trusted partner for cardiology practices across the United States, delivering specialized cardiology medical billing services tailored to private cardiology clinics, hospital-based cardiologists, diagnostic centers, and multi-provider heart care facilities.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 
@@ -125,37 +124,37 @@ const Cardiology: React.FC = () => {
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Certified specialists trained in cardiology billing and compliance</h4>
+                                    <h3>Certified specialists trained in cardiology billing and compliance</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Settings size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>End-to-end cardiology billing solutions covering coding, claims, and reporting</h4>
+                                    <h3>End-to-end cardiology billing solutions covering coding, claims, and reporting</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Shield size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>HIPAA-compliant systems protecting sensitive patient data</h4>
+                                    <h3>HIPAA-compliant systems protecting sensitive patient data</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><TrendingUp size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Faster reimbursements with reduced denials and underpayments</h4>
+                                    <h3>Faster reimbursements with reduced denials and underpayments</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Activity size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Scalable services for solo cardiologists and large cardiology groups</h4>
+                                    <h3>Scalable services for solo cardiologists and large cardiology groups</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><FileText size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Transparent reporting with dedicated account support</h4>
+                                    <h3>Transparent reporting with dedicated account support</h3>
                                 </div>
                             </div>
                         </div>
@@ -312,71 +311,6 @@ const Cardiology: React.FC = () => {
                     </div>
                 </section>
 
-                {/* Testimonials - Centered */}
-                <section className="section">
-                    <div className="container">
-                        <div className="section-header text-center">
-                            <h2>Testimonials</h2>
-                        </div>
-                        <div className="testimonials-grid">
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">“AlphaMedi Assist’s cardiology medical billing services significantly reduced our claim denials.”</p>
-                                <p className="testimonial-author">Dr. Emily Harris, New York</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">“Professional, accurate, and reliable cardiology billing support.”</p>
-                                <p className="testimonial-author">Dr. Michael Lee, California</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">“Their cardiology billing service improved our revenue flow and reporting.”</p>
-                                <p className="testimonial-author">Dr. Sarah Thompson, Texas</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">“One of the most dependable cardiology medical billing companies we have worked with.”</p>
-                                <p className="testimonial-author">Dr. John Matthews, Florida</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">“Accurate coding and consistent follow-ups made a real difference.”</p>
-                                <p className="testimonial-author">Michael P., Practice Manager, Texas</p>
-                            </div>
-                        </div>
-                    </div>
-                </section>
 
                 {/* FAQ Section */}
                 <section className="section bg-light">
@@ -387,33 +321,35 @@ const Cardiology: React.FC = () => {
                         <div className="faq-container" style={{ maxWidth: '800px', margin: '0 auto' }}>
                             {[
                                 {
-                                    q: "1. What are cardiology medical billing services?",
+                                    q: "What are cardiology medical billing services?",
                                     a: "They include coding, claims submission, insurance verification, patient billing, and revenue cycle management for cardiology practices."
                                 },
                                 {
-                                    q: "2. Do you support hospital-based cardiologists?",
+                                    q: "Do you support hospital-based cardiologists?",
                                     a: "Yes, we support hospital, private, and multi-provider cardiology practices."
                                 },
                                 {
-                                    q: "3. Are your services HIPAA-compliant?",
+                                    q: "Are your services HIPAA-compliant?",
                                     a: "Absolutely. All workflows meet strict HIPAA standards."
                                 },
                                 {
-                                    q: "4. Can you manage high-volume cardiology practices?",
+                                    q: "Can you manage high-volume cardiology practices?",
                                     a: "Yes, our services scale for practices of any size."
                                 },
                                 {
-                                    q: "5. How fast can services be implemented?",
+                                    q: "How fast can services be implemented?",
                                     a: "Most practices are onboarded within a few days after assessment."
                                 },
                                 {
-                                    q: "6. Do you provide detailed financial reporting?",
+                                    q: "Do you provide detailed financial reporting?",
                                     a: "Yes, we offer transparent reports on claims, reimbursements, and balances."
                                 }
                             ].map((item, index) => (
                                 <div key={index} className="faq-item" style={{ marginBottom: '1rem', border: '1px solid #e0e0e0', borderRadius: '8px', overflow: 'hidden', background: 'white' }}>
                                     <button
                                         onClick={() => toggleFaq(index)}
+                                        aria-expanded={openFaq === index}
+                                        data-faq-q
                                         style={{
                                             width: '100%',
                                             display: 'flex',
@@ -432,8 +368,8 @@ const Cardiology: React.FC = () => {
                                         {item.q}
                                         {openFaq === index ? <ChevronUp size={20} /> : <ChevronDown size={20} />}
                                     </button>
-                                    {openFaq === index && (
-                                        <div style={{ padding: '0 1.5rem 1.5rem', color: '#666', lineHeight: '1.6' }}>
+                                    {(
+                                        <div data-faq-a hidden={openFaq !== index} style={{ padding: '0 1.5rem 1.5rem', color: '#666', lineHeight: '1.6' }}>
                                             {item.a}
                                         </div>
                                     )}
@@ -442,6 +378,10 @@ const Cardiology: React.FC = () => {
                         </div>
                     </div>
                 </section>
+
+                <LeadSection title="Get a free Cardiology billing assessment" />
+
+                <RelatedLinks links={specialtyRelatedLinks} />
 
                 {/* Final CTA */}
                 <section className="specialties-cta-enhanced">

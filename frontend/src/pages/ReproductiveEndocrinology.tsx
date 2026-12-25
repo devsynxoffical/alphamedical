@@ -1,8 +1,11 @@
 import React, { useEffect } from 'react'
 import { Link } from 'react-router-dom'
-import { CheckCircle, Shield, TrendingUp, Users, Activity, FileText, Settings, ChevronDown, ChevronUp, Star, Database, DollarSign, ArrowLeft } from 'lucide-react'
+import { CheckCircle, Shield, TrendingUp, Users, Activity, FileText, Settings, ChevronDown, ChevronUp, Database, DollarSign, ArrowLeft, ShieldCheck } from 'lucide-react'
 import PageTitle from '../components/PageTitle'
-import drJoe from '../Images/doc lessa jenn.jpg'
+import RelatedLinks from '../components/RelatedLinks'
+import SpecialtyInsights from '../components/SpecialtyInsights'
+import LeadSection from '../components/LeadSection'
+import { specialtyRelatedLinks } from '../data/relatedLinks'
 import '../App.css'
 
 const ReproductiveEndocrinology: React.FC = () => {
@@ -21,7 +24,7 @@ const ReproductiveEndocrinology: React.FC = () => {
     return (
         <div className="internal-medicine-page">
             <PageTitle
-                title="Endocrinology Medical Billing Services | AlphaMedi Assist"
+                title="Reproductive Endocrinology & IVF Billing | Alpha Medi Assist"
                 description="Expert endocrinology medical billing services for fertility clinics. Accurate coding, claims management, and RCM by AlphaMedi Assist."
             />
 
@@ -30,7 +33,7 @@ const ReproductiveEndocrinology: React.FC = () => {
                 <section className="specialty-hero-enhanced">
                     <div className="container">
                         <div className="specialty-hero-content">
-                            <Link to="/specialties" className="back-link-enhanced">
+                            <Link to="/medical-billing-specialities" className="back-link-enhanced">
                                 <ArrowLeft size={16} />
                                 Back to Specialties
                             </Link>
@@ -42,25 +45,21 @@ const ReproductiveEndocrinology: React.FC = () => {
                                         Efficient billing is essential for reproductive endocrinology and fertility practices to ensure uninterrupted patient care and consistent revenue growth. At AlphaMedi Assist, we specialize in endocrinology medical billing services designed to simplify claims processing, coding accuracy, and revenue cycle management. Our expert-driven solutions reduce administrative workload, improve reimbursements, and maintain full HIPAA compliance for fertility clinics and endocrinology practices nationwide.
                                     </p>
 
-                                    <div className="testimonial-badge">
-                                        <div className="doctor-image">
-                                            <img src={drJoe} alt="Dr. Amanda Lewis" />
-                                        </div>
-                                        <div className="rating">
-                                            <Star size={20} fill="#ffc107" color="#ffc107" />
-                                            <span>5/5</span>
-                                            <span>Ratings</span>
-                                        </div>
-                                        <div className="doctor-info">
-                                            <span className="doctor-name">Dr. Amanda Lewis</span>
-                                            <span className="years">6 Years working with AlphaMedi Assist</span>
-                                        </div>
+                                    <div className="testimonial-badge trust-badge">
+                                      <div className="trust-badge-icon"><ShieldCheck size={36} aria-hidden="true" /></div>
+                                      <div className="doctor-info">
+                                        <span className="doctor-name">HIPAA-compliant billing team</span>
+                                        <span className="years">Offices in Spotsylvania, VA and St. Petersburg, FL</span>
+                                      </div>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </section>
+
+                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
+                <SpecialtyInsights id="reproductive-endocrinology" name="Reproductive Endocrinology" />
 
                 {/* About Section - Redesigned Layout */}
                 <section className="section bg-white">
@@ -72,7 +71,7 @@ const ReproductiveEndocrinology: React.FC = () => {
                                     Alpha Medi Assist is a trusted provider of endocrinology medical billing services across the United States, supporting reproductive endocrinologists, fertility specialists, and IVF clinics. Our experienced billing professionals deliver end-to-end billing, coding, and revenue cycle solutions tailored specifically to the complexities of fertility treatments and hormonal care.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 
@@ -131,43 +130,43 @@ const ReproductiveEndocrinology: React.FC = () => {
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Certified billing specialists trained in endocrinology billing services</h4>
+                                    <h3>Certified billing specialists trained in endocrinology billing services</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Activity size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Deep experience in fertility clinic billing and insurance protocols</h4>
+                                    <h3>Deep experience in fertility clinic billing and insurance protocols</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><TrendingUp size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>End-to-end revenue cycle management for reproductive endocrinology</h4>
+                                    <h3>End-to-end revenue cycle management for reproductive endocrinology</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Shield size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>HIPAA-compliant processes to safeguard sensitive patient data</h4>
+                                    <h3>HIPAA-compliant processes to safeguard sensitive patient data</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><CheckCircle size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Reduced claim denials and faster reimbursements</h4>
+                                    <h3>Reduced claim denials and faster reimbursements</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Settings size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Scalable services for growing fertility practices</h4>
+                                    <h3>Scalable services for growing fertility practices</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Transparent reporting with dedicated account support</h4>
+                                    <h3>Transparent reporting with dedicated account support</h3>
                                 </div>
                             </div>
                         </div>
@@ -321,71 +320,6 @@ const ReproductiveEndocrinology: React.FC = () => {
                     </div>
                 </section>
 
-                {/* Testimonials - Centered */}
-                <section className="section">
-                    <div className="container">
-                        <div className="section-header text-center">
-                            <h2>Testimonials</h2>
-                        </div>
-                        <div className="testimonials-grid">
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">"Alpha Medi Assist transformed our fertility clinic billing. Denials dropped and revenue improved."</p>
-                                <p className="testimonial-author">Dr. Rachel Morgan, New York</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">"Reliable endocrinology billing services with excellent reporting and support."</p>
-                                <p className="testimonial-author">Dr. Steven Patel, California</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">"Our IVF billing became far more organized and efficient after partnering with Alpha Medi Assist."</p>
-                                <p className="testimonial-author">Dr. Laura Bennett, Texas</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">"Their endocrinology medical billing services helped us scale without increasing staff."</p>
-                                <p className="testimonial-author">Dr. James Wilson, Florida</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">"Professional billing team that understands fertility clinic billing inside and out."</p>
-                                <p className="testimonial-author">Emily R., Practice Manager, Illinois</p>
-                            </div>
-                        </div>
-                    </div>
-                </section>
 
                 {/* FAQ Section */}
                 <section className="section bg-light">
@@ -396,33 +330,35 @@ const ReproductiveEndocrinology: React.FC = () => {
                         <div className="faq-container" style={{ maxWidth: '800px', margin: '0 auto' }}>
                             {[
                                 {
-                                    q: "1. What are endocrinology medical billing services?",
+                                    q: "What are endocrinology medical billing services?",
                                     a: "They include coding, claims submission, insurance verification, patient billing, and revenue cycle management for endocrinology and fertility practices."
                                 },
                                 {
-                                    q: "2. Do you support fertility clinic billing?",
+                                    q: "Do you support fertility clinic billing?",
                                     a: "Yes, we specialize in fertility clinic billing, including IVF, IUI, diagnostics, and hormone therapy services."
                                 },
                                 {
-                                    q: "3. Are your billing services HIPAA-compliant?",
+                                    q: "Are your billing services HIPAA-compliant?",
                                     a: "Absolutely. All endocrinology billing services follow strict HIPAA and data security standards."
                                 },
                                 {
-                                    q: "4. Can you handle multi-location fertility practices?",
+                                    q: "Can you handle multi-location fertility practices?",
                                     a: "Yes, our services are scalable for single clinics and multi-provider, multi-location practices."
                                 },
                                 {
-                                    q: "5. How quickly can billing services begin?",
+                                    q: "How quickly can billing services begin?",
                                     a: "Most practices can be onboard within a few days after assessment and system integration."
                                 },
                                 {
-                                    q: "6. Do you provide financial reporting?",
+                                    q: "Do you provide financial reporting?",
                                     a: "Yes, we provide detailed reports covering claims, reimbursements, denials, and outstanding balances."
                                 }
                             ].map((item, index) => (
                                 <div key={index} className="faq-item" style={{ marginBottom: '1rem', border: '1px solid #e0e0e0', borderRadius: '8px', overflow: 'hidden', background: 'white' }}>
                                     <button
                                         onClick={() => toggleFaq(index)}
+                                        aria-expanded={openFaq === index}
+                                        data-faq-q
                                         style={{
                                             width: '100%',
                                             display: 'flex',
@@ -441,8 +377,8 @@ const ReproductiveEndocrinology: React.FC = () => {
                                         {item.q}
                                         {openFaq === index ? <ChevronUp size={20} /> : <ChevronDown size={20} />}
                                     </button>
-                                    {openFaq === index && (
-                                        <div style={{ padding: '0 1.5rem 1.5rem', color: '#666', lineHeight: '1.6' }}>
+                                    {(
+                                        <div data-faq-a hidden={openFaq !== index} style={{ padding: '0 1.5rem 1.5rem', color: '#666', lineHeight: '1.6' }}>
                                             {item.a}
                                         </div>
                                     )}
@@ -451,6 +387,10 @@ const ReproductiveEndocrinology: React.FC = () => {
                         </div>
                     </div>
                 </section>
+
+                <LeadSection title="Get a free Reproductive Endocrinology billing assessment" />
+
+                <RelatedLinks links={specialtyRelatedLinks} />
 
                 {/* Final CTA */}
                 <section className="specialties-cta-enhanced">

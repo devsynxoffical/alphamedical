@@ -36,7 +36,7 @@ const PrivacyPolicy: React.FC = () => {
         <>
             <PageTitle
                 title="Privacy Policy | Alpha Medi Assist"
-                description="Protecting your personal and health data is our priority. Learn how Alpha Medi Assist handles medical billing information, HIPAA compliance, and website data."
+                description="How Alpha Medi Assist protects your personal and health data: how we handle medical billing information, HIPAA compliance and website data."
             />
 
             <div className="about-sleek-container" style={{ background: '#fcfcfd' }}>
@@ -69,7 +69,7 @@ const PrivacyPolicy: React.FC = () => {
                                     border: '1px solid #f1f5f9',
                                     boxShadow: '0 4px 20px rgba(0,0,0,0.02)'
                                 }}>
-                                    <h4 style={{ fontSize: '1rem', fontWeight: 800, color: '#0f172a', marginBottom: '1.5rem', letterSpacing: '0.02rem', textTransform: 'uppercase' }}>Navigation</h4>
+                                    <h2 className="h4-look" style={{ fontSize: '1rem', fontWeight: 800, color: '#0f172a', marginBottom: '1.5rem', letterSpacing: '0.02rem', textTransform: 'uppercase' }}>Navigation</h2>
                                     <nav>
                                         <ul style={{ listStyle: 'none', padding: 0, margin: 0, display: 'flex', flexDirection: 'column', gap: '0.25rem' }}>
                                             {sections.map((section) => (

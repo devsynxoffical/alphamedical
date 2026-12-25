@@ -41,11 +41,13 @@ const SpecialtyCard = memo(({ specialty, getSpecialtyIcon, getSpecialtyImage, pr
   <div className="specialty-card-enhanced">
     <div className="specialty-image">
       <img
+        width={600}
+        height={400}
         src={getSpecialtyImage(specialty.id)}
-        alt={specialty.name}
+        alt={`${specialty.name} medical billing`}
         loading={priority ? "eager" : "lazy"}
         decoding="async"
-        {...(priority ? { fetchpriority: "high" } : {})}
+        {...(priority ? { fetchPriority: "high" as const } : {})}
       />
       <div className="specialty-overlay">
         <div className="specialty-icon">
@@ -59,7 +61,7 @@ const SpecialtyCard = memo(({ specialty, getSpecialtyIcon, getSpecialtyImage, pr
       <p className="specialty-description">{specialty.heroDescription}</p>
 
       <Link to={`/specialties/${specialty.id}`} className="btn btn-primary specialty-btn">
-        Learn More <ArrowRight size={16} />
+        {specialty.name} billing <ArrowRight size={16} />
       </Link>
     </div>
   </div>
@@ -92,7 +94,11 @@ const Specialties: React.FC = () => {
     'reproductive-endocrinology': <Star size={48} />,
     'rheumatology': <Activity size={48} />,
     'urology': <Pill size={48} />,
-    'nurse-practitioner': <UserCheck size={48} />
+    'nurse-practitioner': <UserCheck size={48} />,
+    'laboratory-billing': <TestTube size={48} />,
+    'urgent-care': <Zap size={48} />,
+    'dental-billing': <Smile size={48} />,
+    'physical-therapy': <Activity size={48} />
   }), [])
 
   // Memoize image map
@@ -143,21 +149,25 @@ const Specialties: React.FC = () => {
 
   return (
     <>
-      <PageTitle title="Medical Specialties - Billing & RCM Services | Alpha Medi Assist" />
+      <PageTitle
+        title="Medical Billing by Specialty (90+) | Alpha Medi Assist"
+        description="Specialty medical billing and coding for cardiology, urology, pain management, psychiatry, OB/GYN, radiology and 90+ other specialties. HIPAA-compliant."
+      />
       <div className="specialties-page">
         {/* Page Header */}
         <section className="specialties-header section">
           <div className="container">
             <div className="specialties-header-content">
-              <h1 className="specialties-title">MEDICAL SPECIALTIES</h1>
-              <p className="specialties-subtitle">Specialized billing and coding support</p>
+              <h1 className="specialties-title">Specialty Medical Billing for 90+ Specialties</h1>
+              <p className="specialties-subtitle">Specialty-specific billing, coding and RCM support for 90+ specialties</p>
             </div>
           </div>
         </section>
 
         {/* Specialties Grid */}
-        <section className="specialties-grid-section-enhanced section">
+        <section className="specialties-grid-section-enhanced section" aria-labelledby="specialties-list-title">
           <div className="container">
+            <h2 id="specialties-list-title" className="sr-only">Medical billing services by specialty</h2>
             <div className="specialties-grid-enhanced">
               {otherSpecialties.map((specialty, index) => (
                 <SpecialtyCard
@@ -201,28 +211,28 @@ const Specialties: React.FC = () => {
                 <div className="why-choose-icon">
                   <Users size={32} />
                 </div>
-                <h4>Specialty-Specific Virtual Assistants</h4>
+                <h3 className="h4-look">Specialty-Specific Virtual Assistants</h3>
                 <p>trained in urgent care, OB/GYN, pathology, radiology, and anesthesiology</p>
               </div>
               <div className="why-choose-item">
                 <div className="why-choose-icon">
                   <Shield size={32} />
                 </div>
-                <h4>Comprehensive RCM Solutions</h4>
+                <h3 className="h4-look">Comprehensive RCM Solutions</h3>
                 <p>including Medical billing Services, coding, and denial management</p>
               </div>
               <div className="why-choose-item">
                 <div className="why-choose-icon">
                   <Clock size={32} />
                 </div>
-                <h4>HIPAA-Compliant services</h4>
+                <h3 className="h4-look">HIPAA-Compliant services</h3>
                 <p>ensuring data security & patient confidentiality</p>
               </div>
               <div className="why-choose-item">
                 <div className="why-choose-icon">
                   <Zap size={32} />
                 </div>
-                <h4>24/7 Administrative Support</h4>
+                <h3 className="h4-look">24/7 Administrative Support</h3>
                 <p>to improve workflow efficiency & patient experience</p>
               </div>
             </div>

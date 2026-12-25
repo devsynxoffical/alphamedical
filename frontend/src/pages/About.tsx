@@ -25,8 +25,8 @@ const About: React.FC = () => {
   return (
     <>
       <PageTitle
-        title="About AlphaMedi Assist | Trusted Medical Billing Experts"
-        description="Learn about AlphaMedi Assist, a trusted medical billing and revenue cycle management company helping healthcare practices improve efficiency and compliance."
+        title="About Alpha Medi Assist | Medical Billing & RCM Company"
+        description="Alpha Medi Assist is a US medical billing and revenue cycle management company with offices in Virginia and Florida, serving practices in 90+ specialties."
       />
 
       <div className="about-sleek-container">
@@ -41,7 +41,7 @@ const About: React.FC = () => {
               </div>
               <div className="hero-image">
                 <div className="sleek-image-wrapper">
-                  <img src={aboutHeroImg} alt="Professional Medical Office" />
+                  <img loading="lazy" decoding="async" width={1920} height={1172} style={{ height: 'auto' }} src={aboutHeroImg} alt="Professional Medical Office" />
                 </div>
               </div>
             </div>
@@ -69,12 +69,12 @@ const About: React.FC = () => {
             <div className="sleek-grid-2">
               <div className="sleek-card">
                 <div className="sleek-icon"><Users size={32} /></div>
-                <h4>Our Team</h4>
+                <h3 className="h4-look">Our Team</h3>
                 <p>Our team works as an extension of your practice. We align with your workflows, payer contracts, and specialty specific requirements to deliver customized solutions that fit your operations rather than forcing you into a one size fits all system.</p>
               </div>
               <div className="sleek-card">
                 <div className="sleek-icon"><Globe size={32} /></div>
-                <h4>Who We Support</h4>
+                <h3 className="h4-look">Who We Support</h3>
                 <p>We support a wide range of healthcare providers including primary care practices, nurse practitioners, specialty clinics, surgical centers, and telehealth providers nationwide.</p>
               </div>
             </div>
@@ -91,7 +91,7 @@ const About: React.FC = () => {
                 <p>Our mission is to strengthen healthcare practices by delivering accurate medical billing, compliant coding, efficient claims management, and dependable virtual support services.</p>
               </div>
               <div className="sleek-list-area">
-                <h4>We aim to:</h4>
+                <h3 className="h4-look">We aim to:</h3>
                 <ul className="sleek-check-list">
                   <li><CheckCircle size={24} className="text-primary" /> <span>Improve revenue cycle performance</span></li>
                   <li><CheckCircle size={24} className="text-primary" /> <span>Reduce claim denials and payment delays</span></li>
@@ -153,17 +153,17 @@ const About: React.FC = () => {
             <div className="sleek-grid-3">
               <div className="value-sleek-item">
                 <div className="value-icon"><ShieldCheck size={48} /></div>
-                <h4>Integrity</h4>
+                <h3 className="h4-look">Integrity</h3>
                 <p>We believe trust is earned through honesty and accountability. We operate with complete transparency in billing processes, reporting, and communication. Our clients always know where their revenue stands and how their operations are being managed.</p>
               </div>
               <div className="value-sleek-item">
                 <div className="value-icon"><Zap size={48} /></div>
-                <h4>Excellence</h4>
+                <h3 className="h4-look">Excellence</h3>
                 <p>We pursue excellence through continuous improvement, training, and innovation. Our team stays current with healthcare regulations, payer updates, and coding changes to deliver accurate and reliable results. We do not settle for average outcomes.</p>
               </div>
               <div className="value-sleek-item">
                 <div className="value-icon"><Globe size={48} /></div>
-                <h4>Compliance</h4>
+                <h3 className="h4-look">Compliance</h3>
                 <p>Compliance is non-negotiable. We maintain strict HIPAA compliance and follow all federal, state, and payer regulations. Data security is embedded into every workflow.</p>
               </div>
             </div>
@@ -214,27 +214,27 @@ const About: React.FC = () => {
             </div>
             <div className="sleek-grid-2">
               <div className="choose-sleek-card">
-                <h4>Experienced Healthcare Professionals</h4>
+                <h3 className="h4-look">Experienced Healthcare Professionals</h3>
                 <p>Our team includes certified medical coders, billing specialists, revenue cycle experts, and trained virtual assistants with real world healthcare experience. We understand payer rules, specialty coding nuances, and compliance requirements.</p>
               </div>
               <div className="choose-sleek-card">
-                <h4>Advanced Technology and Tools</h4>
+                <h3 className="h4-look">Advanced Technology and Tools</h3>
                 <p>We utilize modern billing software, secure EHR integrations, and analytics tools to track performance, identify issues, and optimize revenue. Technology enhances our accuracy and efficiency without replacing human expertise.</p>
               </div>
               <div className="choose-sleek-card">
-                <h4>Proven Financial Results</h4>
+                <h3 className="h4-look">Proven Financial Results</h3>
                 <p>Our clients consistently see reduced claim denials, faster reimbursements, improved collections, and clearer financial visibility. We focus on sustainable revenue growth, not short term fixes.</p>
               </div>
               <div className="choose-sleek-card">
-                <h4>Dedicated Client Support</h4>
+                <h3 className="h4-look">Dedicated Client Support</h3>
                 <p>Every practice receives a dedicated account manager and access to responsive support. We believe communication should be proactive, not reactive.</p>
               </div>
               <div className="choose-sleek-card">
-                <h4>Compliance Focused Operations</h4>
+                <h3 className="h4-look">Compliance Focused Operations</h3>
                 <p>HIPAA compliance and data security are built into every process. Our systems, training, and policies ensure patient information remains protected at all times.</p>
               </div>
               <div className="choose-sleek-card">
-                <h4>Transparent Reporting</h4>
+                <h3 className="h4-look">Transparent Reporting</h3>
                 <p>We provide clear weekly and monthly reports covering claims status, payments, denials, and outstanding balances. You always know how your practice is performing.</p>
               </div>
             </div>
@@ -252,27 +252,27 @@ const About: React.FC = () => {
             <div className="sleek-approach-row">
               <div className="approach-item">
                 <div className="step-circle">01</div>
-                <h4>Assessment</h4>
+                <h3 className="h4-look">Assessment</h3>
                 <p>We analyze your existing workflows, billing volume, payer mix, and operational challenges.</p>
               </div>
               <div className="approach-item">
                 <div className="step-circle">02</div>
-                <h4>Customization</h4>
+                <h3 className="h4-look">Customization</h3>
                 <p>We design solutions aligned with your specialty, practice size, and financial goals.</p>
               </div>
               <div className="approach-item">
                 <div className="step-circle">03</div>
-                <h4>Integration</h4>
+                <h3 className="h4-look">Integration</h3>
                 <p>Our team integrates seamlessly with your EHR, billing software, and internal processes.</p>
               </div>
               <div className="approach-item">
                 <div className="step-circle">04</div>
-                <h4>Execution</h4>
+                <h3 className="h4-look">Execution</h3>
                 <p>We manage day to day operations with accuracy, consistency, and compliance.</p>
               </div>
               <div className="approach-item">
                 <div className="step-circle">05</div>
-                <h4>Optimization</h4>
+                <h3 className="h4-look">Optimization</h3>
                 <p>Ongoing monitoring, reporting, and refinement ensure continuous improvement.</p>
               </div>
             </div>
