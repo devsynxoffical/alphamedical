@@ -299,6 +299,8 @@ export const planPosts: BlogPost[] = [
       'Alpha Medi Assist keeps charge masters, scrubber edits and coding current for our clients and works any denials that slip through after each update.',
     ],
     related: [
+      { label: 'G2211 replaced by modifiers B1 and B2 in 2027', path: '/cpt-codes/g2211' },
+      { label: 'All CPT code billing guides', path: '/cpt-codes' },
       { label: 'Medical coding services', path: '/medical-coding-services' },
       { label: 'Denial codes: meanings and fixes', path: '/denial-codes' },
       { label: 'CO-16: claim lacks information', path: '/denial-codes/co-16' },

@@ -32,8 +32,8 @@
     "date": "2026-12-24"
   },
   "/medical-coding-services": {
-    "hash": "55064078fca9ac90",
-    "date": "2026-12-24"
+    "hash": "37eb81aebaea9ed3",
+    "date": "2026-12-28"
   },
   "/medical-credentialing-service": {
     "hash": "734b2c50a17f52f6",
@@ -156,8 +156,8 @@
     "date": "2026-12-06"
   },
   "/blog": {
-    "hash": "3af3d03e1cc0a9fd",
-    "date": "2026-12-24"
+    "hash": "aab7f8efe933b972",
+    "date": "2026-12-28"
   },
   "/blog/top-10-reasons-for-medical-claim-denials-and-how-to-fix-them": {
     "hash": "29dd1b69a3eba9c7",
@@ -200,8 +200,8 @@
     "date": "2026-12-25"
   },
   "/blog/what-is-the-icd-10-code-for-anxiety": {
-    "hash": "71959342e6270791",
-    "date": "2026-12-24"
+    "hash": "d14c9801bd409906",
+    "date": "2026-12-28"
   },
   "/blog/what-is-authorization-in-medical-billing": {
     "hash": "43213dde7b28fcf5",
@@ -216,8 +216,8 @@
     "date": "2026-11-30"
   },
   "/blog/annual-cpt-code-updates-how-practices-should-prepare": {
-    "hash": "d26fc216adf586e1",
-    "date": "2026-12-25"
+    "hash": "76b1fba40dc8232e",
+    "date": "2026-12-28"
   },
   "/denial-codes": {
     "hash": "9f74d8b9fb31b531",
@@ -280,8 +280,8 @@
     "date": "2026-12-06"
   },
   "/sitemap": {
-    "hash": "fc27ebffa64be4ad",
-    "date": "2026-12-24"
+    "hash": "498c09160b6f235f",
+    "date": "2026-12-28"
   },
   "/privacy-policy": {
     "hash": "029d3b0993886d23",
@@ -292,8 +292,8 @@
     "date": "2026-11-23"
   },
   "/blog/what-is-the-icd-10-code-for-depression": {
-    "hash": "daf5cd01c55ffed5",
-    "date": "2026-12-07"
+    "hash": "6b1fcc27f61da32b",
+    "date": "2026-12-28"
   },
   "/blog/what-is-the-icd-10-code-for-ptsd": {
     "hash": "7a40e01712d49b58",
@@ -348,8 +348,8 @@
     "date": "2026-12-25"
   },
   "/blog/modifier-25-in-medical-billing": {
-    "hash": "faa520a98aa71270",
-    "date": "2026-12-24"
+    "hash": "00df4a3b85b3d92f",
+    "date": "2026-12-28"
   },
   "/blog/modifier-59-vs-x-modifiers": {
     "hash": "9b7d94faefa302de",
@@ -556,8 +556,8 @@
     "date": "2026-12-25"
   },
   "/modifiers": {
-    "hash": "614d43bc3662f0ab",
-    "date": "2026-12-25"
+    "hash": "c0906491d42484c0",
+    "date": "2026-12-28"
   },
   "/modifiers/modifier-24": {
     "hash": "f1beb732a17a4d0d",
@@ -598,5 +598,25 @@
   "/modifiers/modifier-79": {
     "hash": "113f7e44387d4282",
     "date": "2026-12-24"
+  },
+  "/cpt-codes": {
+    "hash": "36e7748e1bed6f17",
+    "date": "2026-12-25"
+  },
+  "/cpt-codes/g2211": {
+    "hash": "c9fe8f7a468df6a9",
+    "date": "2026-12-25"
+  },
+  "/cpt-codes/90791": {
+    "hash": "72a1382a7773cdfe",
+    "date": "2026-12-25"
+  },
+  "/cpt-codes/g0438-g0439-annual-wellness-visit": {
+    "hash": "238fbb170c748bd0",
+    "date": "2026-12-25"
+  },
+  "/cpt-codes/99213-vs-99214-vs-99215": {
+    "hash": "5f52fa126c1fafd9",
+    "date": "2026-12-25"
   }
 }

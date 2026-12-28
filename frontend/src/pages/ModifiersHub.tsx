@@ -88,7 +88,8 @@ const ModifiersHub: React.FC = () => (
             surgery, <Link to={`${MODIFIER_HUB_PATH}/modifier-24`}>24</Link> for unrelated visits and{' '}
             <Link to={`${MODIFIER_HUB_PATH}/modifier-79`}>79</Link> for unrelated procedures after surgery. For denials caused by
             modifier errors, see our <Link to={DENIAL_HUB_PATH}>denial codes guide</Link> and{' '}
-            <Link to="/medical-coding-services">medical coding services</Link>.
+            <Link to="/medical-coding-services">medical coding services</Link>. For code-level rules, see our{' '}
+            <Link to="/cpt-codes">CPT code billing guides</Link>.
           </p>
         </section>
 

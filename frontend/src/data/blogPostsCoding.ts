@@ -22,6 +22,7 @@ export const codingPosts: BlogPost[] = [
     slug: 'modifier-25-in-medical-billing',
     category: 'Coding',
     datePublished: '2026-11-28',
+    dateModified: '2026-12-28',
     title: 'Modifier 25 in Medical Billing: When It Applies and Why It Gets Denied',
     seoTitle: 'Modifier 25 in Medical Billing: When to Use It, Denials',
     seoDescription:
@@ -68,6 +69,13 @@ export const codingPosts: BlogPost[] = [
           'When the decision for major surgery (90 global days) is made the day before or the day of surgery. That E/M uses modifier 57 (decision for surgery), not 25.',
           'For a separate, non-E/M procedure that is bundled with another procedure. That situation calls for modifier 59 or an X modifier (XE, XS, XP, XU), never modifier 25.',
           'Automatically on every E/M billed with a procedure. Payers watch modifier 25 rates by provider, and a rate far above peers is a common audit trigger.',
+        ],
+      },
+      {
+        heading: 'Modifier 25 payment changes for Medicare in 2027',
+        paragraphs: [
+          'Starting January 1, 2027, Medicare reduces payment when an office or outpatient E/M visit (99202 to 99215) is billed with modifier 25 on the same day as a procedure with a 0-day global period, performed by the same physician or a physician of the same specialty in the same group. The higher-valued service is paid at 100% and the other at 80%. Procedures with 10- or 90-day global periods, and E/M visits outside the office/outpatient code family, are not included.',
+          'The longitudinal care add-on also changes: [G2211 is replaced by modifiers B1 and B2](/cpt-codes/g2211), which are still not paid on an E/M with modifier 25 unless the same-day service is an Annual Wellness Visit, a vaccine administration or another Part B preventive service. The rules for when modifier 25 applies do not change. See [choosing 99213, 99214 or 99215](/cpt-codes/99213-vs-99214-vs-99215) for the E/M level itself.',
         ],
       },
       {
@@ -129,6 +137,8 @@ export const codingPosts: BlogPost[] = [
       'Alpha Medi Assist coders review modifier use before claims go out and work CO-97 and CO-4 denials back to the cause, so the same error does not repeat.',
     ],
     related: [
+      { label: 'G2211 and the 2027 modifiers B1 and B2', path: '/cpt-codes/g2211' },
+      { label: '99213 vs 99214 vs 99215: choosing the E/M level', path: '/cpt-codes/99213-vs-99214-vs-99215' },
       { label: 'All medical billing modifier guides', path: '/modifiers' },
       { label: 'Modifier 57: decision for surgery', path: '/modifiers/modifier-57' },
       { label: 'Modifier 24: unrelated E/M in the global period', path: '/modifiers/modifier-24' },

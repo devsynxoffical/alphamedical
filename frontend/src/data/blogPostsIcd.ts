@@ -159,6 +159,7 @@ export const icdPosts: BlogPost[] = [
       'Alpha Medi Assist\'s certified coders review psychiatry and counseling documentation before claims go out, so the diagnosis on the claim matches the record and supports the service billed.',
     ],
     related: [
+      { label: 'CPT 90791: psychiatric diagnostic evaluation', path: '/cpt-codes/90791' },
       { label: 'ICD-10 codes for insomnia', path: '/blog/what-is-the-icd-10-code-for-insomnia' },
       { label: 'ICD-10 code for bipolar disorder', path: '/blog/what-is-the-icd-10-code-for-bipolar-disorder' },
       { label: 'Psychiatry billing services', path: '/specialties/psychiatry' },
