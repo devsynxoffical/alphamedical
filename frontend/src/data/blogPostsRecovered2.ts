@@ -21,6 +21,7 @@ export const recoveredPosts2: BlogPost[] = [
   {
     // Old URL kept exactly (about 3.3k impressions on the previous site).
     slug: 'what-is-the-icd-10-code-for-adhd',
+    codeSetChecked: 'FY2027 ICD-10-CM code set (effective October 1, 2026)',
     datePublished: '2026-11-19',
     category: 'Coding',
     title: 'What Is the ICD-10 Code for ADHD? F90.0 to F90.9 Explained',
@@ -200,6 +201,7 @@ export const recoveredPosts2: BlogPost[] = [
   {
     // Old URL kept exactly (about 2.6k impressions on the previous site).
     slug: 'what-is-the-icd-10-code-for-anxiety',
+    codeSetChecked: 'FY2027 ICD-10-CM code set (effective October 1, 2026)',
     datePublished: '2026-11-19',
     dateModified: '2026-12-07',
     category: 'Coding',

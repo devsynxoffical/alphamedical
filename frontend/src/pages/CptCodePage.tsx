@@ -192,6 +192,7 @@ const CptCodePage: React.FC = () => {
                   including the CY 2027 physician fee schedule final rule; commercial and Medicaid payers set their own policies.
                   This guide is general information, not payer-specific advice.
                 </p>
+                <p className="bp-author-policy"><Link to="/editorial-policy">How we write and update our guides</Link></p>
               </div>
             </aside>
 

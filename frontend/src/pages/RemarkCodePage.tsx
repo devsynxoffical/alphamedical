@@ -206,6 +206,7 @@ const RemarkCodePage: React.FC = () => {
                   Code descriptions follow the X12 RARC and CARC lists; payer policies vary, so always check the remittance and
                   your payer contract. This guide is general information, not legal or payer-specific advice.
                 </p>
+                <p className="bp-author-policy"><Link to="/editorial-policy">How we write and update our guides</Link></p>
               </div>
             </aside>
 

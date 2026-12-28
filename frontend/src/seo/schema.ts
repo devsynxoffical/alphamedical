@@ -34,6 +34,7 @@ export const globalSchema = (): JsonLd => ({
       areaServed: { '@type': 'Country', name: BRAND.areaServed },
       knowsAbout: BRAND.knowsAbout,
       sameAs: BRAND.sameAs,
+      publishingPrinciples: `${SITE_URL}/editorial-policy`,
       contactPoint: {
         '@type': 'ContactPoint',
         telephone: BRAND.telephone,

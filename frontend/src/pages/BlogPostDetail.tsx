@@ -69,6 +69,12 @@ const BlogPostDetail: React.FC = () => {
               <span><CalendarDays size={16} aria-hidden="true" /> Updated <time dateTime={updated}>{formatDate(updated)}</time></span>
               <span><Clock size={16} aria-hidden="true" /> {readingMinutes(post)} min read</span>
             </p>
+            {post.codeSetChecked && (
+              <p className="bp-checked">
+                <ShieldCheck size={16} aria-hidden="true" /> Codes checked against the {post.codeSetChecked}.{' '}
+                <Link to="/editorial-policy">How we check</Link>
+              </p>
+            )}
           </div>
         </header>
 
@@ -166,6 +172,7 @@ const BlogPostDetail: React.FC = () => {
                   specialties. Articles are checked against CMS, payer and code-set sources (listed above) and updated when
                   rules change. This article is general information, not legal or payer-specific advice.
                 </p>
+                <p className="bp-author-policy"><Link to="/editorial-policy">How we write and update our guides</Link></p>
               </div>
             </aside>
 

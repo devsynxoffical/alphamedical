@@ -98,3 +98,7 @@
 /* Featured cover image at the top of articles and denial code guides */
 .bp-cover { display: block; margin: 0 0 1.75rem; }
 .bp-cover img { width: 100%; height: auto; border-radius: 16px; display: block; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.12); }
+
+.bp-checked { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin: 0.75rem 0 0; font-size: 0.9rem; color: #166534; }
+.bp-checked a { color: inherit; text-decoration: underline; }
+.bp-author-policy { margin-top: 0.5rem; font-size: 0.9rem; }

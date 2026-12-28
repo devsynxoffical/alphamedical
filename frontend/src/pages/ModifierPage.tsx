@@ -204,6 +204,7 @@ const ModifierPage: React.FC = () => {
                   CPT modifier descriptors are summarized; see the current CPT book for official wording. Medicare rules follow CMS
                   manuals and NCCI; commercial payer policies vary. This guide is general information, not payer-specific advice.
                 </p>
+                <p className="bp-author-policy"><Link to="/editorial-policy">How we write and update our guides</Link></p>
               </div>
             </aside>
 

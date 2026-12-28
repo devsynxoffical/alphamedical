@@ -8,6 +8,8 @@ export type BlogPost = {
   dateModified?: string
   /** Named, credentialed author improves E-E-A-T. Falls back to the organization. */
   author?: string
+  /** Code-set version the codes on the page were checked against; shown under the title. Only set when actually checked. */
+  codeSetChecked?: string
   excerpt: string
   intro: string[]
   sections: Array<{

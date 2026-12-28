@@ -24,6 +24,7 @@ export const icdPosts2: BlogPost[] = [
     slug: 'what-is-the-icd-10-code-for-schizophrenia',
     datePublished: '2026-12-28',
     category: 'Coding',
+    codeSetChecked: 'FY2027 ICD-10-CM code set (effective October 1, 2026)',
     title: 'What Is the ICD-10 Code for Schizophrenia? F20.0 to F20.9 and Related Codes',
     seoTitle: 'Schizophrenia ICD-10 Code: F20.9, F20.0, F25 Explained',
     seoDescription:
@@ -117,6 +118,7 @@ export const icdPosts2: BlogPost[] = [
     slug: 'icd-10-code-for-alcohol-use-disorder-f10-20',
     datePublished: '2026-12-28',
     category: 'Coding',
+    codeSetChecked: 'FY2027 ICD-10-CM code set (effective October 1, 2026)',
     title: 'ICD-10 Code for Alcohol Use Disorder: F10.20, F10.10 and the DSM-5-TR Mapping',
     seoTitle: 'F10.20 ICD-10 Code: Alcohol Use Disorder Codes Explained',
     seoDescription:
@@ -204,6 +206,7 @@ export const icdPosts2: BlogPost[] = [
     slug: 'icd-10-code-for-opioid-use-disorder',
     datePublished: '2026-12-28',
     category: 'Coding',
+    codeSetChecked: 'FY2027 ICD-10-CM code set (effective October 1, 2026)',
     title: 'ICD-10 Code for Opioid Use Disorder: F11.20, F11.10, Remission and Withdrawal',
     seoTitle: 'Opioid Use Disorder ICD-10: F11.20, F11.10, F11.21',
     seoDescription:

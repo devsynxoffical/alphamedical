@@ -24,6 +24,7 @@ const BlogPostDetail = lazyPage(() => import('./pages/BlogPostDetail'))
 const FreeConsultation = lazyPage(() => import('./pages/FreeConsultation'))
 const TermsAndConditions = lazyPage(() => import('./pages/TermsAndConditions'))
 const PrivacyPolicy = lazyPage(() => import('./pages/PrivacyPolicy'))
+const EditorialPolicy = lazyPage(() => import('./pages/EditorialPolicy'))
 const InternalMedicine = lazyPage(() => import('./pages/InternalMedicine'))
 const AllergyImmunology = lazyPage(() => import('./pages/AllergyImmunology'))
 const Orthopedics = lazyPage(() => import('./pages/Orthopedics'))
@@ -119,6 +120,7 @@ function App() {
             <Route path="/free-consultation" element={<FreeConsultation />} />
             <Route path="/terms-and-conditions" element={<TermsAndConditions />} />
             <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+            <Route path="/editorial-policy" element={<EditorialPolicy />} />
             {Object.entries(redirects).map(([from, to]) => (
               <Route key={from} path={from} element={<Navigate to={to} replace />} />
             ))}

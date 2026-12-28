@@ -19,6 +19,7 @@ const X12_CARC = { label: 'X12: Claim Adjustment Reason Codes (CARC)', url: 'htt
 export const icdPosts: BlogPost[] = [
   {
     slug: 'what-is-the-icd-10-code-for-depression',
+    codeSetChecked: 'FY2027 ICD-10-CM code set (effective October 1, 2026)',
     datePublished: '2026-11-25',
     dateModified: '2026-12-03',
     category: 'Coding',
@@ -182,6 +183,7 @@ export const icdPosts: BlogPost[] = [
   },
   {
     slug: 'what-is-the-icd-10-code-for-ptsd',
+    codeSetChecked: 'FY2027 ICD-10-CM code set (effective October 1, 2026)',
     datePublished: '2026-11-25',
     dateModified: '2026-12-03',
     category: 'Coding',
@@ -332,6 +334,7 @@ export const icdPosts: BlogPost[] = [
   },
   {
     slug: 'what-is-the-icd-10-code-for-bipolar-disorder',
+    codeSetChecked: 'FY2027 ICD-10-CM code set (effective October 1, 2026)',
     datePublished: '2026-11-25',
     dateModified: '2026-12-03',
     category: 'Coding',
@@ -498,6 +501,7 @@ export const icdPosts: BlogPost[] = [
   },
   {
     slug: 'what-is-the-icd-10-code-for-autism',
+    codeSetChecked: 'FY2027 ICD-10-CM code set (effective October 1, 2026)',
     datePublished: '2026-11-26',
     dateModified: '2026-12-03',
     category: 'Coding',
@@ -634,6 +638,7 @@ export const icdPosts: BlogPost[] = [
   },
   {
     slug: 'what-is-the-icd-10-code-for-insomnia',
+    codeSetChecked: 'FY2027 ICD-10-CM code set (effective October 1, 2026)',
     datePublished: '2026-11-30',
     dateModified: '2026-12-07',
     category: 'Coding',
@@ -782,6 +787,7 @@ export const icdPosts: BlogPost[] = [
   },
   {
     slug: 'what-is-the-icd-10-code-for-ocd',
+    codeSetChecked: 'FY2027 ICD-10-CM code set (effective October 1, 2026)',
     datePublished: '2026-12-17',
     dateModified: '2026-12-17',
     category: 'Coding',

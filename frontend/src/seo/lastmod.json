@@ -160,63 +160,63 @@
     "date": "2026-12-28"
   },
   "/blog/top-10-reasons-for-medical-claim-denials-and-how-to-fix-them": {
-    "hash": "29dd1b69a3eba9c7",
-    "date": "2026-12-07"
+    "hash": "d565c5c08f15ce1e",
+    "date": "2026-12-28"
   },
   "/blog/how-to-reduce-medical-claim-denials-complete-guide": {
-    "hash": "0bfde6cce9b89421",
-    "date": "2026-12-07"
+    "hash": "830853c06c9406d1",
+    "date": "2026-12-28"
   },
   "/blog/how-much-does-medical-billing-cost": {
-    "hash": "4a2cc0b5aafed6ae",
-    "date": "2026-11-30"
+    "hash": "82675423c0ea0c63",
+    "date": "2026-12-28"
   },
   "/blog/how-long-does-medical-credentialing-take": {
-    "hash": "f5f86fac0d821983",
+    "hash": "f46167d38dd4ec91",
     "date": "2026-12-28"
   },
   "/blog/medical-billing-vs-medical-coding": {
-    "hash": "62e25062f3bf89a5",
-    "date": "2026-12-24"
+    "hash": "7776245ce03d1f35",
+    "date": "2026-12-28"
   },
   "/blog/can-an-health-insurance-company-reverse-a-paid-claim": {
-    "hash": "b091f9e9c2e2a2b7",
-    "date": "2026-11-30"
+    "hash": "af95941d918e71c0",
+    "date": "2026-12-28"
   },
   "/blog/what-is-void-claim-in-medical-billing": {
-    "hash": "af59220199207327",
-    "date": "2026-12-25"
+    "hash": "662ca1ea22b04635",
+    "date": "2026-12-28"
   },
   "/blog/difference-between-reversal-and-recoupment-in-medical-billing": {
-    "hash": "1c85ccb03d67acae",
+    "hash": "a4ee81e17df6cd8a",
     "date": "2026-12-28"
   },
   "/blog/rendering-vs-referring-provider": {
-    "hash": "b17a17289bf18a49",
-    "date": "2026-12-24"
+    "hash": "36e2485ee6dba472",
+    "date": "2026-12-28"
   },
   "/blog/what-is-the-icd-10-code-for-adhd": {
-    "hash": "f5e3c20b52e6a4d0",
-    "date": "2026-12-25"
+    "hash": "6072ac26efb244bd",
+    "date": "2026-12-28"
   },
   "/blog/what-is-the-icd-10-code-for-anxiety": {
-    "hash": "7bb3ca750ab547ed",
+    "hash": "31e7b45f6ba4108f",
     "date": "2026-12-28"
   },
   "/blog/what-is-authorization-in-medical-billing": {
-    "hash": "43213dde7b28fcf5",
-    "date": "2026-11-30"
+    "hash": "fe72f8e291f60867",
+    "date": "2026-12-28"
   },
   "/blog/steps-involved-in-the-medical-billing-cycle": {
-    "hash": "192339905a94e89f",
-    "date": "2026-11-30"
+    "hash": "791d7c41432fe089",
+    "date": "2026-12-28"
   },
   "/blog/in-house-vs-outsourced-medical-billing": {
-    "hash": "a8044e900eaa6fa8",
-    "date": "2026-11-30"
+    "hash": "12d05c968bbcb5e9",
+    "date": "2026-12-28"
   },
   "/blog/annual-cpt-code-updates-how-practices-should-prepare": {
-    "hash": "76b1fba40dc8232e",
+    "hash": "20916f4efce97f6d",
     "date": "2026-12-28"
   },
   "/denial-codes": {
@@ -224,52 +224,52 @@
     "date": "2026-12-25"
   },
   "/denial-codes/co-16": {
-    "hash": "9b8c35c5e1c72bd3",
-    "date": "2026-12-25"
+    "hash": "ac9bf03c4ad5f744",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-97": {
-    "hash": "94f0cb26dbcbf14e",
-    "date": "2026-12-25"
+    "hash": "80240195b8aa281e",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-45": {
-    "hash": "64e12eaec28e34b6",
-    "date": "2026-12-25"
+    "hash": "7bdbff85d326e8cc",
+    "date": "2026-12-28"
   },
   "/denial-codes/pr-1": {
-    "hash": "01b07cbc3a62fac9",
-    "date": "2026-12-25"
+    "hash": "a1140c789f0b4636",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-4": {
-    "hash": "28533f16e57d4668",
-    "date": "2026-12-25"
+    "hash": "eb65b3cb2aa412e4",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-11": {
-    "hash": "012ae0b877d75c73",
-    "date": "2026-12-25"
+    "hash": "76f979042318cd65",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-18": {
-    "hash": "22daaa74ad66f652",
-    "date": "2026-12-25"
+    "hash": "36fe7eab4da1e30a",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-22": {
-    "hash": "586373557e5612d0",
-    "date": "2026-12-25"
+    "hash": "c9932fdd2e85d590",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-29": {
-    "hash": "78bf2259c5720ae1",
-    "date": "2026-12-25"
+    "hash": "bcbd41e1c157e2f1",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-50": {
-    "hash": "fae178c257dffdfb",
-    "date": "2026-12-25"
+    "hash": "42c4c16cdbf8941f",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-109": {
-    "hash": "87d2a28acad1f4a0",
-    "date": "2026-12-25"
+    "hash": "0db29833311a9735",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-197": {
-    "hash": "8dfc5a1854f90918",
-    "date": "2026-12-25"
+    "hash": "9ff115ccfc057684",
+    "date": "2026-12-28"
   },
   "/free-consultation": {
     "hash": "ad2f5ff8a55b39ef",
@@ -280,7 +280,7 @@
     "date": "2026-12-06"
   },
   "/sitemap": {
-    "hash": "4183e558b055c37e",
+    "hash": "3216a2a7574567c5",
     "date": "2026-12-28"
   },
   "/privacy-policy": {
@@ -292,232 +292,232 @@
     "date": "2026-11-23"
   },
   "/blog/what-is-the-icd-10-code-for-depression": {
-    "hash": "59d68691cfcc8a2f",
+    "hash": "f9f77bdf04ca863c",
     "date": "2026-12-28"
   },
   "/blog/what-is-the-icd-10-code-for-ptsd": {
-    "hash": "259fbb31d2cb530e",
+    "hash": "c095ae1a61e3ca29",
     "date": "2026-12-28"
   },
   "/denial-codes/pr-2": {
-    "hash": "ad123dbcf7f2e319",
-    "date": "2026-12-25"
+    "hash": "eccc540547db4233",
+    "date": "2026-12-28"
   },
   "/denial-codes/pr-3": {
-    "hash": "f72de6844cce302d",
-    "date": "2026-12-25"
+    "hash": "3d772b730113a693",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-24": {
-    "hash": "e05f8796bd2b2956",
-    "date": "2026-12-25"
+    "hash": "759908d3a3cdec51",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-59": {
-    "hash": "c827f150d8d5ca2d",
-    "date": "2026-12-25"
+    "hash": "589e7669f5a91671",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-96": {
-    "hash": "5546a782cd8594f9",
-    "date": "2026-12-25"
+    "hash": "6e716c7231fa0f7f",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-151": {
-    "hash": "e055a00ab4de780c",
-    "date": "2026-12-25"
+    "hash": "ac49094bdf8a2e52",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-252": {
-    "hash": "f4b4ec9b0717b788",
-    "date": "2026-12-25"
+    "hash": "3bee4364953ce22c",
+    "date": "2026-12-28"
   },
   "/blog/what-is-the-icd-10-code-for-bipolar-disorder": {
-    "hash": "81affed9150c447b",
+    "hash": "7c5aec95dab2e47d",
     "date": "2026-12-28"
   },
   "/blog/what-is-the-icd-10-code-for-autism": {
-    "hash": "dd446a9d6d3feadf",
-    "date": "2026-12-07"
+    "hash": "f664eb7984b1545e",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-119": {
-    "hash": "e10ad9f9db151fa9",
-    "date": "2026-12-25"
+    "hash": "bfb4ae0b3f410916",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-27": {
-    "hash": "b953abbe23400889",
-    "date": "2026-12-25"
+    "hash": "7d07169c59373ff7",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-23": {
-    "hash": "38367be393aca2f6",
-    "date": "2026-12-25"
+    "hash": "7210ca259f2a411e",
+    "date": "2026-12-28"
   },
   "/blog/modifier-25-in-medical-billing": {
-    "hash": "00df4a3b85b3d92f",
+    "hash": "78dcb5b34f818967",
     "date": "2026-12-28"
   },
   "/blog/modifier-59-vs-x-modifiers": {
-    "hash": "9b7d94faefa302de",
-    "date": "2026-12-24"
+    "hash": "67e678a2a90cd587",
+    "date": "2026-12-28"
   },
   "/blog/timely-filing-limits-in-medical-billing": {
-    "hash": "486640236d20be7f",
-    "date": "2026-12-24"
+    "hash": "b0d9f105bdfa5ed6",
+    "date": "2026-12-28"
   },
   "/blog/cms-1500-claim-form-box-by-box-guide": {
-    "hash": "6fd6a3f562b29eb1",
+    "hash": "374e2576eba283eb",
     "date": "2026-12-28"
   },
   "/blog/era-vs-eob-how-to-read-a-remittance": {
-    "hash": "ad6b26d882cf15d7",
+    "hash": "75e3f1a757cc2423",
     "date": "2026-12-28"
   },
   "/blog/what-is-the-icd-10-code-for-insomnia": {
-    "hash": "5081ce2884431e43",
-    "date": "2026-12-25"
+    "hash": "066912706435c8cd",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-253": {
-    "hash": "415e7ff7305d007e",
-    "date": "2026-12-25"
+    "hash": "d559a4ce845cff00",
+    "date": "2026-12-28"
   },
   "/blog/corrected-claim-frequency-code-7": {
-    "hash": "7ee735931d744bac",
-    "date": "2026-12-24"
+    "hash": "21fb3dc0e6b60617",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-216": {
-    "hash": "e879dc4d3ae10bd6",
-    "date": "2026-12-25"
+    "hash": "ef23e19bb6b96c6d",
+    "date": "2026-12-28"
   },
   "/blog/what-is-the-icd-10-code-for-ocd": {
-    "hash": "a9306fb4eb16ba41",
-    "date": "2026-12-17"
+    "hash": "73a8cc2ce1b6a82b",
+    "date": "2026-12-28"
   },
   "/blog/modifier-26-and-tc-professional-vs-technical-component": {
-    "hash": "1a385c1e020064fe",
-    "date": "2026-12-24"
+    "hash": "6e4e644cb64cfc57",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-204": {
-    "hash": "63a05d858adc58bb",
-    "date": "2026-12-25"
+    "hash": "503b81bd19703aab",
+    "date": "2026-12-28"
   },
   "/blog/coordination-of-benefits-primary-vs-secondary-insurance": {
-    "hash": "d18040342a798764",
+    "hash": "a910f4c60c3efab7",
     "date": "2026-12-28"
   },
   "/blog/npi-type-1-vs-type-2": {
-    "hash": "edc6e5996fea37e0",
+    "hash": "be73c57f29c0daed",
     "date": "2026-12-28"
   },
   "/denial-codes/co-167": {
-    "hash": "4656b392435820dd",
-    "date": "2026-12-25"
+    "hash": "f59cbd222c881d15",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-107": {
-    "hash": "1ee300755753ca36",
-    "date": "2026-12-25"
+    "hash": "73eb522ac843cc3d",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-272": {
-    "hash": "b35c2f996157dc87",
-    "date": "2026-12-25"
+    "hash": "9b81c94bbf87607b",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-299": {
-    "hash": "3723c2ea07429da0",
-    "date": "2026-12-25"
+    "hash": "b8fc687d229a4e59",
+    "date": "2026-12-28"
   },
   "/denial-codes/pr-31": {
-    "hash": "675ce7aadb4df0cb",
-    "date": "2026-12-25"
+    "hash": "ddf69dc2aa8c9289",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-234": {
-    "hash": "470a4a716c11347f",
-    "date": "2026-12-25"
+    "hash": "ae9bd4b984840dfb",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-236": {
-    "hash": "d0aefd6bb0de9350",
-    "date": "2026-12-25"
+    "hash": "9416f6c75d6d8e46",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-226": {
-    "hash": "b02de1a6fa030ee6",
-    "date": "2026-12-25"
+    "hash": "85efc733eecad58e",
+    "date": "2026-12-28"
   },
   "/remark-codes": {
     "hash": "a144f578e57dce63",
     "date": "2026-12-24"
   },
   "/remark-codes/n130": {
-    "hash": "653654686787f911",
-    "date": "2026-12-25"
+    "hash": "82f78b227e6b92e0",
+    "date": "2026-12-28"
   },
   "/remark-codes/m127": {
-    "hash": "d1200b234023227e",
-    "date": "2026-12-25"
+    "hash": "0a5b37e194ad1ba8",
+    "date": "2026-12-28"
   },
   "/remark-codes/n115": {
-    "hash": "b6b40c9ba35dec67",
-    "date": "2026-12-25"
+    "hash": "1ef9e767b0d17466",
+    "date": "2026-12-28"
   },
   "/remark-codes/m15": {
-    "hash": "50b99ec975553fa9",
-    "date": "2026-12-25"
+    "hash": "e3dd71fdf5cffc45",
+    "date": "2026-12-28"
   },
   "/remark-codes/ma130": {
-    "hash": "f41780e48204052a",
-    "date": "2026-12-25"
+    "hash": "f907fefea9b0035d",
+    "date": "2026-12-28"
   },
   "/remark-codes/n290": {
-    "hash": "4a3a80f273f83d3d",
-    "date": "2026-12-25"
+    "hash": "8aced6b8aeb3b977",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-129": {
-    "hash": "02be0bb4f5e5f1cb",
-    "date": "2026-12-25"
+    "hash": "e188e69f93918d90",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-131": {
-    "hash": "6baf6351a638de84",
-    "date": "2026-12-25"
+    "hash": "d2222c5c60e0da88",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-150": {
-    "hash": "2d1dddc2219b48aa",
-    "date": "2026-12-25"
+    "hash": "ba150def97c79d51",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-242": {
-    "hash": "78a55e47f4b49654",
-    "date": "2026-12-25"
+    "hash": "0f8caa76d1abb137",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-a1": {
-    "hash": "48ace920fc023584",
-    "date": "2026-12-25"
+    "hash": "7287329597c35b38",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-256": {
-    "hash": "6caef9061d8708c7",
-    "date": "2026-12-25"
+    "hash": "39b643d844ab01bd",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-b7": {
-    "hash": "4ae546a6386002b8",
-    "date": "2026-12-25"
+    "hash": "fd4c850ee08f6def",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-55": {
-    "hash": "5ed22a729b8f8f59",
-    "date": "2026-12-25"
+    "hash": "fe663dde269d4de3",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-8": {
-    "hash": "1ef2f8b34dad5b6d",
-    "date": "2026-12-25"
+    "hash": "38494406e0323d4b",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-198": {
-    "hash": "fe80a8a66d203820",
-    "date": "2026-12-25"
+    "hash": "9a3ce0330f7909a6",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-222": {
-    "hash": "3eedf6165db9a2cf",
-    "date": "2026-12-25"
+    "hash": "4483844ac812fe64",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-288": {
-    "hash": "89318f06d90aad7d",
-    "date": "2026-12-25"
+    "hash": "9a3b61629a4ed60f",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-5": {
-    "hash": "95ddc7ecc8582d75",
-    "date": "2026-12-25"
+    "hash": "a33361751e8eea8b",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-58": {
-    "hash": "73182996a26ce623",
-    "date": "2026-12-25"
+    "hash": "1d5d28a24d99359d",
+    "date": "2026-12-28"
   },
   "/specialties/laboratory-billing": {
     "hash": "1475380fff9104ee",
@@ -536,119 +536,123 @@
     "date": "2026-12-25"
   },
   "/denial-codes/co-231": {
-    "hash": "37f0ca55762ff53c",
-    "date": "2026-12-25"
+    "hash": "b272c30f77ebadab",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-273": {
-    "hash": "02bc608b074f0906",
-    "date": "2026-12-25"
+    "hash": "d2dd663fa7799745",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-193": {
-    "hash": "d2716b74912a7df7",
-    "date": "2026-12-25"
+    "hash": "b8b7ceb2faa1e60e",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-246": {
-    "hash": "be75ed0c0e8e3325",
-    "date": "2026-12-25"
+    "hash": "eea065b9ee46d463",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-95": {
-    "hash": "6be218f60d2044ae",
-    "date": "2026-12-25"
+    "hash": "e2e1ddbf95747e0f",
+    "date": "2026-12-28"
   },
   "/modifiers": {
     "hash": "c0906491d42484c0",
     "date": "2026-12-28"
   },
   "/modifiers/modifier-24": {
-    "hash": "f1beb732a17a4d0d",
-    "date": "2026-12-25"
+    "hash": "ae7406f600c88210",
+    "date": "2026-12-28"
   },
   "/modifiers/modifier-51": {
-    "hash": "39f678b3fbb37ce9",
-    "date": "2026-12-24"
+    "hash": "dab942ed0f9e5d5c",
+    "date": "2026-12-28"
   },
   "/modifiers/modifier-95": {
-    "hash": "a96989282754437c",
+    "hash": "1cd9ec0148b901fa",
     "date": "2026-12-28"
   },
   "/modifiers/modifier-kx": {
-    "hash": "1e4d0d57496b12d6",
-    "date": "2026-12-24"
+    "hash": "0be1aa99bdc16433",
+    "date": "2026-12-28"
   },
   "/modifiers/modifier-xu": {
-    "hash": "a1e88e1e9842211b",
-    "date": "2026-12-25"
+    "hash": "d763da6cf9db0ee3",
+    "date": "2026-12-28"
   },
   "/modifiers/modifier-22": {
-    "hash": "8dc1af44bda19d28",
-    "date": "2026-12-25"
+    "hash": "ed467b5bceb88645",
+    "date": "2026-12-28"
   },
   "/modifiers/modifier-50": {
-    "hash": "727d96799f1d4955",
-    "date": "2026-12-24"
+    "hash": "1f42bd3791e9444c",
+    "date": "2026-12-28"
   },
   "/modifiers/modifier-57": {
-    "hash": "315b26b285feddc9",
-    "date": "2026-12-24"
+    "hash": "b737441846cecb32",
+    "date": "2026-12-28"
   },
   "/modifiers/modifier-76": {
-    "hash": "54896009dcdcb548",
-    "date": "2026-12-25"
+    "hash": "a63651fbac060567",
+    "date": "2026-12-28"
   },
   "/modifiers/modifier-79": {
-    "hash": "113f7e44387d4282",
-    "date": "2026-12-24"
+    "hash": "38cac9b55a5d5a9d",
+    "date": "2026-12-28"
   },
   "/cpt-codes": {
     "hash": "03f22b60542d6cf5",
     "date": "2026-12-28"
   },
   "/cpt-codes/g2211": {
-    "hash": "c9fe8f7a468df6a9",
-    "date": "2026-12-25"
+    "hash": "8a97f1bb13fcea99",
+    "date": "2026-12-28"
   },
   "/cpt-codes/90791": {
-    "hash": "72a1382a7773cdfe",
-    "date": "2026-12-25"
+    "hash": "164bb71904dbf177",
+    "date": "2026-12-28"
   },
   "/cpt-codes/g0438-g0439-annual-wellness-visit": {
-    "hash": "238fbb170c748bd0",
-    "date": "2026-12-25"
+    "hash": "345b88dc74986ae0",
+    "date": "2026-12-28"
   },
   "/cpt-codes/99213-vs-99214-vs-99215": {
-    "hash": "5f52fa126c1fafd9",
-    "date": "2026-12-25"
+    "hash": "cb381ba612043749",
+    "date": "2026-12-28"
   },
   "/cpt-codes/place-of-service-codes": {
-    "hash": "8b14032e19dcbb50",
+    "hash": "09fb24e18a906037",
     "date": "2026-12-28"
   },
   "/blog/what-is-caqh-proview": {
-    "hash": "f67ba98511ccf80f",
+    "hash": "a9ea922882d35424",
     "date": "2026-12-28"
   },
   "/blog/advance-beneficiary-notice-abn-medicare": {
-    "hash": "202423de7bb2da44",
+    "hash": "e94e228d5974a0d8",
     "date": "2026-12-28"
   },
   "/blog/coinsurance-vs-copay": {
-    "hash": "9d6ed7ad7573ad70",
+    "hash": "5ce1d1b16a0767fa",
     "date": "2026-12-28"
   },
   "/blog/what-is-a-superbill": {
-    "hash": "e4fb3319fe99104b",
+    "hash": "4e012487f3120d3f",
     "date": "2026-12-28"
   },
   "/blog/what-is-the-icd-10-code-for-schizophrenia": {
-    "hash": "b14e56cf8fe58ece",
+    "hash": "f4eb210a8e77a082",
     "date": "2026-12-28"
   },
   "/blog/icd-10-code-for-alcohol-use-disorder-f10-20": {
-    "hash": "b734d24039bc9b4e",
+    "hash": "a93379385036b109",
     "date": "2026-12-28"
   },
   "/blog/icd-10-code-for-opioid-use-disorder": {
-    "hash": "78c8f6f067c5adb3",
+    "hash": "f6e4198de6c4e752",
+    "date": "2026-12-28"
+  },
+  "/editorial-policy": {
+    "hash": "cab1e8d223baa7a0",
     "date": "2026-12-28"
   }
 }
