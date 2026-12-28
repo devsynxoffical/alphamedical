@@ -92,7 +92,7 @@ const CptCodePage: React.FC = () => {
                 )}
                 {s.table && (
                   <div className="lp-table-wrap">
-                    <table className="lp-table dc-table">
+                    <table className="lp-table dc-table cpt-table">
                       <caption className="sr-only">{s.table.caption}</caption>
                       <thead><tr>{s.table.head.map((h, i) => <th scope="col" key={i}>{h}</th>)}</tr></thead>
                       <tbody>

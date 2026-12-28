@@ -36,3 +36,6 @@
 .dc-example .dc-example-note { margin-top: 0.5rem; font-size: 0.8rem; color: #64748b; }
 .bp-section a { color: #1d4ed8; font-weight: 600; }
 .dc-caption { caption-side: top; text-align: left; font-weight: 600; color: #334155; padding: 0.75rem 1rem 0.25rem; }
+/* CPT guide tables: text row headers, not code badges */
+.cpt-table th[scope='row'] { font-family: inherit; color: #0f172a; white-space: normal; font-weight: 600; min-width: 8rem; max-width: 12rem; }
+.cpt-table td, .cpt-table th { vertical-align: top; }
