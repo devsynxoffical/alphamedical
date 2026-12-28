@@ -280,7 +280,7 @@
     "date": "2026-12-06"
   },
   "/sitemap": {
-    "hash": "498c09160b6f235f",
+    "hash": "581fe748625ecaa6",
     "date": "2026-12-28"
   },
   "/privacy-policy": {
@@ -360,8 +360,8 @@
     "date": "2026-12-24"
   },
   "/blog/cms-1500-claim-form-box-by-box-guide": {
-    "hash": "ed5f068e1fca5567",
-    "date": "2026-12-24"
+    "hash": "14e02df044e551dd",
+    "date": "2026-12-28"
   },
   "/blog/era-vs-eob-how-to-read-a-remittance": {
     "hash": "f989f93c68fa449f",
@@ -568,8 +568,8 @@
     "date": "2026-12-24"
   },
   "/modifiers/modifier-95": {
-    "hash": "6def2d7040392ce8",
-    "date": "2026-12-25"
+    "hash": "a96989282754437c",
+    "date": "2026-12-28"
   },
   "/modifiers/modifier-kx": {
     "hash": "1e4d0d57496b12d6",
@@ -600,8 +600,8 @@
     "date": "2026-12-24"
   },
   "/cpt-codes": {
-    "hash": "36e7748e1bed6f17",
-    "date": "2026-12-25"
+    "hash": "03f22b60542d6cf5",
+    "date": "2026-12-28"
   },
   "/cpt-codes/g2211": {
     "hash": "c9fe8f7a468df6a9",
@@ -618,5 +618,9 @@
   "/cpt-codes/99213-vs-99214-vs-99215": {
     "hash": "5f52fa126c1fafd9",
     "date": "2026-12-25"
+  },
+  "/cpt-codes/place-of-service-codes": {
+    "hash": "8b14032e19dcbb50",
+    "date": "2026-12-28"
   }
 }

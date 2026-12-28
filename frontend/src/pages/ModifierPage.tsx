@@ -7,6 +7,7 @@ import PreferredSourceButton from '../components/PreferredSourceButton'
 import NotFound from './NotFound'
 import { modifiers, modifierSources, MODIFIER_HUB_PATH } from '../data/modifiers'
 import { denialCodes, DENIAL_HUB_PATH } from '../data/denialCodes'
+import { renderInline } from '../utils/inlineLinks'
 import { BRAND } from '../seo/site'
 import '../styles/landing.css'
 import '../styles/blog.css'
@@ -82,7 +83,7 @@ const ModifierPage: React.FC = () => {
                   <p>{m.descriptor}</p>
                 </div>
               </blockquote>
-              {m.intro.map((p, i) => <p key={i}>{p}</p>)}
+              {m.intro.map((p, i) => <p key={i}>{renderInline(p)}</p>)}
             </section>
 
             <section className="bp-section" id="when">

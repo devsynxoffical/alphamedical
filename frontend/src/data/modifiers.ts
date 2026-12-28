@@ -184,7 +184,7 @@ export const modifiers: Modifier[] = [
     ],
     intro: [
       'Modifier 95 tells the payer that a service which is normally face to face was done through a live video visit. CPT lists the codes that can be reported with it in Appendix P, and payers publish their own lists of covered telehealth services.',
-      'Telehealth rules differ by payer. Medicare uses place of service 02 (telehealth not in the patient\'s home) or 10 (telehealth in the patient\'s home) and requires modifier 95 in some situations; many commercial and Medicaid plans require modifier 95 on every telehealth line. Audio-only visits are reported differently, often with modifier 93 when the payer allows them.',
+      'Telehealth rules differ by payer. Medicare uses place of service 02 (telehealth not in the patient\'s home) or 10 (telehealth in the patient\'s home) together with modifier 95 for audio-video visits (see our [place of service codes guide](/cpt-codes/place-of-service-codes)); many commercial and Medicaid plans require modifier 95 on every telehealth line. Audio-only visits are reported differently, often with modifier 93 when the payer allows them.',
     ],
     whenToUse: [
       'The visit used real-time, interactive audio and video.',
@@ -211,7 +211,7 @@ export const modifiers: Modifier[] = [
     ],
     faqs: [
       { question: 'What is modifier 95 used for?', answer: 'Modifier 95 shows a service was delivered as synchronous telemedicine through real-time audio and video. Payers use it to identify and pay telehealth visits.' },
-      { question: 'Do I use modifier 95 with POS 02 or POS 10?', answer: 'It depends on the payer. Medicare relies mainly on POS 02 or 10 and asks for modifier 95 only in some situations. Many commercial and Medicaid plans want modifier 95 on telehealth lines. Check each payer\'s telehealth policy.' },
+      { question: 'Do I use modifier 95 with POS 02 or POS 10?', answer: 'It depends on the payer. Current CMS telehealth guidance pairs POS 02 or POS 10 with modifier 95 for audio-video visits (or 93 for audio-only). Many commercial and Medicaid plans have their own rules, and some want the in-person place of service with modifier 95. See our place of service codes guide and check each payer\'s telehealth policy.' },
       { question: 'Can modifier 95 be used for audio-only visits?', answer: 'No. Modifier 95 requires audio and video. Audio-only visits are reported under the payer\'s audio-only rules, often with modifier 93 when allowed.' },
       { question: 'What is the difference between modifier 95 and modifier GT?', answer: 'GT is an older HCPCS modifier for interactive audio and video telehealth. Most payers have replaced it with modifier 95 or POS codes; a few still ask for GT, mainly for some institutional claims.' },
       { question: 'Which codes can be billed with modifier 95?', answer: 'CPT Appendix P lists codes that can be reported with modifier 95. Each payer also publishes its own list of covered telehealth services.' },

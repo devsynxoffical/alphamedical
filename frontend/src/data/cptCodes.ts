@@ -58,11 +58,17 @@ const AAFP_AWV = { label: 'AAFP: How to implement and code Medicare\'s Annual We
 const AMA_EM = { label: 'AMA: CPT Evaluation and Management (E/M) guidelines', url: 'https://www.ama-assn.org/practice-management/cpt/cpt-evaluation-and-management' }
 const CMS_MPPR25 = { label: 'CMS transmittal R14071OTN: payment for E/M with modifier 25 on the same day as a 0-day global procedure', url: 'https://www.cms.gov/files/document/r14071otn.pdf' }
 
+const CMS_POS = { label: 'CMS: Place of Service code set', url: 'https://www.cms.gov/medicare/coding-billing/place-of-service-codes/code-sets' }
+const CMS_TELE = { label: 'CMS MLN901705: Telehealth and remote patient monitoring', url: 'https://www.cms.gov/files/document/mln901705-telehealth-remote-monitoring.pdf' }
+const HHS_TELE = { label: 'HHS: Billing and coding Medicare fee-for-service telehealth claims', url: 'https://telehealth.hhs.gov/providers/billing-and-reimbursement/billing-and-coding-medicare-fee-for-service-claims' }
+const CMS_CH26 = { label: 'CMS: Medicare Claims Processing Manual, Chapter 26 (completing the CMS-1500)', url: 'https://www.cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c26.pdf' }
+
 export const cptCodeSources: Record<string, { label: string; url: string }[]> = {
   g2211: [CMS_PFS27, AMA_PFS27, AAFP_B1, AAFP_G2211, CMS_PFS26],
   '90791': [CMS_A57520, CMS_NCCI_MCD],
   'g0438-g0439-annual-wellness-visit': [CMS_AWV, CMS_SDOH, AAFP_AWV, CMS_PFS27],
   '99213-vs-99214-vs-99215': [AMA_EM, CMS_PFS27, CMS_MPPR25, AMA_PFS27],
+  'place-of-service-codes': [CMS_POS, CMS_CH26, CMS_TELE, HHS_TELE],
 }
 
 export const cptGuides: CptGuide[] = [
@@ -451,6 +457,130 @@ export const cptGuides: CptGuide[] = [
       { question: 'Can I choose the E/M level by time or MDM?', answer: 'Yes. For office and outpatient visits you can use whichever one supports the higher level, as long as the documentation supports it.' },
       { question: 'Does the exam still count toward the E/M level?', answer: 'No. Since 2021, history and exam are documented as medically appropriate, but they do not determine the level for office and outpatient visits.' },
       { question: 'What changes for E/M visits in 2027?', answer: 'For Medicare, G2211 is replaced by modifiers B1 and B2 on the E/M code, and an E/M billed with modifier 25 on the same day as a 0-day global procedure is paid at a reduced rate when it is the lower-valued service. The MDM and time rules stay the same.' },
+    ],
+  },
+  {
+    slug: 'place-of-service-codes',
+    code: 'POS 11, 22, 02, 10',
+    name: 'Place of service (POS) codes',
+    h1: 'Place of Service Codes: POS 11, POS 22, POS 02 vs 10 and the Full Common List',
+    definition:
+      'A place of service (POS) code is the two-digit code in box 24B of the CMS-1500 (or the 837P claim) that tells the payer where a service was performed, such as 11 for an office, 22 for an on-campus hospital outpatient department or 10 for telehealth in the patient\'s home; it decides whether Medicare pays the physician the higher non-facility rate or the lower facility rate, so the wrong POS means a wrong payment.',
+    seoTitle: 'Place of Service Codes: POS 11, 22, 02 vs 10 List',
+    seoDescription: 'Place of service codes explained: POS 11 vs 22 vs 19, telehealth POS 02 vs 10, facility vs non-facility rates, the common POS list and the denials a wrong POS causes.',
+    glance: [
+      { label: 'Where it goes', value: 'Box 24B of the CMS-1500 / 837P, one per line' },
+      { label: 'Maintained by', value: 'CMS (used by all payers)' },
+      { label: 'Affects', value: 'Facility vs non-facility payment rate' },
+      { label: 'Telehealth', value: 'POS 02 (not at home) or POS 10 (at home)' },
+    ],
+    sections: [
+      {
+        id: 'why',
+        heading: 'Why the place of service code matters',
+        paragraphs: [
+          'The Medicare physician fee schedule has two prices for many services. The non-facility rate applies when the practice bears the cost of staff, space and supplies, such as in its own office (POS 11). The facility rate is lower and applies when a hospital, surgery center or nursing facility bears those costs and bills for them separately, such as an on-campus hospital outpatient department (POS 22).',
+          'Because of that difference, payers and auditors watch POS closely. Billing POS 11 for a visit in a hospital-owned clinic overstates the payment, and an incorrect POS is a common audit finding. Use the code for where the patient actually received the service, not where the practice is based or where the claim is prepared.',
+        ],
+      },
+      {
+        id: 'list',
+        heading: 'Common place of service codes',
+        paragraphs: ['These are the POS codes medical practices use most. The full list is on the CMS Place of Service code set page.'],
+        table: {
+          caption: 'Common POS codes and the Medicare physician rate',
+          head: ['POS', 'Place', 'Physician rate (Medicare)'],
+          rows: [
+            ['02', 'Telehealth provided other than in the patient\'s home', 'Facility'],
+            ['03', 'School', 'Non-facility'],
+            ['10', 'Telehealth provided in the patient\'s home', 'Non-facility'],
+            ['11', 'Office', 'Non-facility'],
+            ['12', 'Home (patient\'s private residence)', 'Non-facility'],
+            ['13', 'Assisted living facility', 'Non-facility'],
+            ['17', 'Walk-in retail health clinic', 'Non-facility'],
+            ['19', 'Off-campus outpatient hospital', 'Facility'],
+            ['20', 'Urgent care facility', 'Non-facility'],
+            ['21', 'Inpatient hospital', 'Facility'],
+            ['22', 'On-campus outpatient hospital', 'Facility'],
+            ['23', 'Emergency room, hospital', 'Facility'],
+            ['24', 'Ambulatory surgical center', 'Facility'],
+            ['31', 'Skilled nursing facility', 'Facility'],
+            ['32', 'Nursing facility', 'Non-facility'],
+            ['34', 'Hospice', 'Facility'],
+            ['49', 'Independent clinic', 'Non-facility'],
+            ['50', 'Federally qualified health center', 'Non-facility'],
+            ['51', 'Inpatient psychiatric facility', 'Facility'],
+            ['53', 'Community mental health center', 'Facility'],
+            ['72', 'Rural health clinic', 'Non-facility'],
+            ['81', 'Independent laboratory', 'Non-facility'],
+            ['99', 'Other place of service not listed', 'Non-facility'],
+          ],
+        },
+      },
+      {
+        id: 'pos-11-22-19',
+        heading: 'POS 11 vs POS 22 vs POS 19',
+        bullets: [
+          'POS 11 (office): a location the practice runs itself, other than a hospital or other facility, where it routinely sees patients. Physician services are paid at the non-facility rate and there is no separate facility fee.',
+          'POS 22 (on-campus outpatient hospital): a department on the hospital\'s main campus, generally within 250 yards of the main buildings, that treats patients who are not admitted. The physician bills POS 22 at the facility rate and the hospital bills its own facility fee on the UB-04.',
+          'POS 19 (off-campus outpatient hospital): a hospital outpatient department that is not on the main campus, such as a hospital-owned clinic across town. Same split billing as POS 22, at the facility rate.',
+          'A practice bought by a hospital and turned into a provider-based department must switch from POS 11 to POS 19 or 22 from the date it becomes provider-based. Ask the hospital for the department\'s status in writing.',
+          'Observation is outpatient care: a physician\'s visit to a patient in observation is POS 22 (or 19), not POS 21, even when the patient is in a hospital bed.',
+        ],
+      },
+      {
+        id: 'telehealth',
+        heading: 'Telehealth: POS 02 vs POS 10',
+        paragraphs: [
+          'For telehealth, the POS describes where the patient is, not where the practitioner is. Medicare pays POS 02 at the facility rate and POS 10 at the non-facility rate. CMS tells practitioners to pair POS 02 or 10 with the right telehealth modifier: [modifier 95](/modifiers/modifier-95) for audio and video, or modifier 93 for audio only when audio-only is allowed. Congress has extended Medicare\'s flexibility to treat patients at home by telehealth; check the current end date before you rely on it.',
+          'Commercial and Medicaid plans differ. Some want POS 02 or 10, some want the in-person POS with modifier 95, and some pay telehealth at the same rate as in person. Check each plan\'s telehealth policy.',
+        ],
+        table: {
+          caption: 'Choosing a telehealth POS',
+          head: ['Patient location', 'POS', 'Medicare rate', 'Modifier'],
+          rows: [
+            ['At home (or another place they live)', '10', 'Non-facility', '95 (video) or 93 (audio only)'],
+            ['Not at home, for example a clinic or facility', '02', 'Facility', '95 (video) or 93 (audio only)'],
+          ],
+        },
+      },
+      {
+        id: 'rules',
+        heading: 'Rules for choosing the right POS',
+        bullets: [
+          'Report the setting where the patient received the service. For an in-person service, that is also where the practitioner was.',
+          'Use one POS per claim line. Lines on the same claim can have different POS codes when services happened in different settings.',
+          'When a patient is a registered hospital inpatient, services by outside practitioners are POS 21, even if the service is done in a different department of the hospital.',
+          'When a patient in a Part A skilled nursing stay is seen, use POS 31; consolidated billing rules decide which services the facility bills.',
+          'Home visits are POS 12; visits in an assisted living facility are POS 13 and in a group home POS 14, not POS 12.',
+          'The facility address in box 32 of the CMS-1500 should match the POS: a POS 11 claim with a hospital address in box 32 is a red flag.',
+        ],
+      },
+    ],
+    example: {
+      title: 'Example: same visit, three settings',
+      text: 'A cardiologist sees an established patient for 99214. In the practice\'s own office the claim shows POS 11 and Medicare pays the non-facility rate. In a hospital-owned clinic on the main campus the claim shows POS 22, Medicare pays the lower facility rate, and the hospital bills its own clinic visit charge. By video with the patient at home, the claim shows POS 10 with modifier 95, paid at the non-facility rate.',
+    },
+    denials: [
+      { slug: 'co-5', why: 'The procedure code is not allowed, or is inconsistent, with the place of service billed' },
+      { slug: 'co-58', why: 'Service considered rendered in an inappropriate or invalid place of service' },
+      { slug: 'co-4', why: 'Telehealth modifier missing or wrong for POS 02 or 10' },
+      { slug: 'co-96', why: 'Plan does not cover the service in that setting, for example by telehealth' },
+    ],
+    links: [
+      { label: 'Modifier 95 for telehealth', path: '/modifiers/modifier-95' },
+      { label: 'CMS-1500 claim form box by box', path: '/blog/cms-1500-claim-form-box-by-box-guide' },
+      { label: 'Rendering vs referring provider', path: '/blog/rendering-vs-referring-provider' },
+      { label: '99213 vs 99214 vs 99215', path: '/cpt-codes/99213-vs-99214-vs-99215' },
+      { label: 'Urgent care billing', path: '/specialties/urgent-care' },
+    ],
+    faqs: [
+      { question: 'What is place of service code 11?', answer: 'POS 11 means office: a location the practice runs, other than a hospital or other facility, where it routinely examines and treats patients. Medicare pays physician services billed with POS 11 at the non-facility rate.' },
+      { question: 'What is place of service 22?', answer: 'POS 22 is an on-campus outpatient hospital department: part of the hospital\'s main campus that treats patients who are not admitted. The physician bills at the facility rate and the hospital bills its own facility fee.' },
+      { question: 'What is the difference between POS 19 and POS 22?', answer: 'Both are hospital outpatient departments. POS 22 is on the hospital\'s main campus and POS 19 is off campus. Both are paid at the facility rate for physician services.' },
+      { question: 'What is the difference between POS 02 and POS 10?', answer: 'Both are telehealth. POS 10 is used when the patient is at home and is paid at the non-facility rate by Medicare. POS 02 is used when the patient is somewhere other than home and is paid at the facility rate.' },
+      { question: 'Is observation POS 21 or 22?', answer: 'Observation is an outpatient status, so a physician visit to a patient in observation is billed with POS 22 (or 19 for an off-campus department), not POS 21.' },
+      { question: 'Where does the POS code go on the claim?', answer: 'In box 24B of the CMS-1500, or the matching field of the 837P electronic claim, on each service line.' },
     ],
   },
 ]

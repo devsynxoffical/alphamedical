@@ -495,6 +495,7 @@ export const codingPosts: BlogPost[] = [
       'Alpha Medi Assist scrubs every claim against payer rules before submission and fixes rejections the same day, so clean claims reach the payer the first time.',
     ],
     related: [
+      { label: 'Place of service codes (box 24B): POS 11, 22, 02 vs 10', path: '/cpt-codes/place-of-service-codes' },
       { label: 'Rendering vs. referring provider', path: '/blog/rendering-vs-referring-provider' },
       { label: 'What is a void claim in medical billing', path: '/blog/what-is-void-claim-in-medical-billing' },
       { label: 'Modifier 25 in medical billing', path: '/blog/modifier-25-in-medical-billing' },

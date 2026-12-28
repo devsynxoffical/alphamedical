@@ -20,8 +20,8 @@ const FAQS = [
 const CptCodesHub: React.FC = () => (
   <>
     <PageTitle
-      title="CPT Code Billing Guides: G2211, 90791, AWV, E/M"
-      description="In-depth CPT and HCPCS billing guides updated for 2027: G2211 and modifiers B1/B2, 90791, Annual Wellness Visit G0438/G0439 and 99213 vs 99214 vs 99215."
+      title="CPT Code Billing Guides: G2211, 90791, AWV, E/M, POS"
+      description="In-depth CPT and HCPCS billing guides updated for 2027: G2211 and modifiers B1/B2, 90791, Annual Wellness Visit G0438/G0439 and 99213 vs 99214 vs 99215, and place of service codes."
     />
     <div className="bp dc">
       <header className="bp-header">
@@ -31,7 +31,7 @@ const CptCodesHub: React.FC = () => (
             <span aria-current="page">CPT Codes</span>
           </nav>
           <p className="lp-eyebrow">Reference · Updated for 2027</p>
-          <h1>CPT and HCPCS Code Billing Guides</h1>
+          <h1>CPT, HCPCS and Place of Service Code Guides</h1>
           <p className="dc-answer">
             These guides explain how to bill the codes practices ask about most: who can bill them, how often, which codes cannot
             go on the same day, and what changes on January 1, 2027. Each guide lists the Medicare rule, where commercial payers
