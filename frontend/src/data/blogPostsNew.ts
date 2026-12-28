@@ -193,6 +193,7 @@ export const newPosts: BlogPost[] = [
       'Alpha Medi Assist handles CAQH, Medicare, Medicaid and commercial payer credentialing and enrollment for new and existing providers.',
     ],
     related: [
+      { label: 'What is CAQH ProView? Setup and 120-day re-attestation', path: '/blog/what-is-caqh-proview' },
       { label: 'Medical credentialing services', path: '/medical-credentialing-service' },
       { label: 'Nurse practitioner billing and credentialing', path: '/specialties/nurse-practitioner' },
       { label: 'Outsourced medical billing services', path: '/medical-billing-services' },

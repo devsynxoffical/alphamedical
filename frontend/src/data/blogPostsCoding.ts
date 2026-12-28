@@ -495,6 +495,7 @@ export const codingPosts: BlogPost[] = [
       'Alpha Medi Assist scrubs every claim against payer rules before submission and fixes rejections the same day, so clean claims reach the payer the first time.',
     ],
     related: [
+      { label: 'What is a superbill? Checklist and example', path: '/blog/what-is-a-superbill' },
       { label: 'Place of service codes (box 24B): POS 11, 22, 02 vs 10', path: '/cpt-codes/place-of-service-codes' },
       { label: 'Rendering vs. referring provider', path: '/blog/rendering-vs-referring-provider' },
       { label: 'What is a void claim in medical billing', path: '/blog/what-is-void-claim-in-medical-billing' },
@@ -609,6 +610,8 @@ export const codingPosts: BlogPost[] = [
       'Alpha Medi Assist posts ERAs at the line level, reconciles them with deposits every day, and routes every denial to follow-up by reason code.',
     ],
     related: [
+      { label: 'Coinsurance vs copay vs deductible', path: '/blog/coinsurance-vs-copay' },
+      { label: 'Advance Beneficiary Notice (ABN) and GA/GZ modifiers', path: '/blog/advance-beneficiary-notice-abn-medicare' },
       { label: 'Medical payment posting services', path: '/medical-payment-posting-services' },
       { label: 'CO-45: charges exceed the fee schedule', path: '/denial-codes/co-45' },
       { label: 'PR-1: deductible amount', path: '/denial-codes/pr-1' },
@@ -905,6 +908,7 @@ export const codingPosts: BlogPost[] = [
       'Alpha Medi Assist verifies primary and secondary coverage order, reconciles crossovers and OA-23 adjustments, and submits clean secondary claims on time.',
     ],
     related: [
+      { label: 'Coinsurance vs copay vs deductible', path: '/blog/coinsurance-vs-copay' },
       { label: 'CO-22: coordination of benefits denial', path: '/denial-codes/co-22' },
       { label: 'OA-23: impact of prior payer adjudication', path: '/denial-codes/co-23' },
       { label: 'ERA vs. EOB: how to read a remittance', path: '/blog/era-vs-eob-how-to-read-a-remittance' },
@@ -989,6 +993,7 @@ export const codingPosts: BlogPost[] = [
       'Alpha Medi Assist handles NPPES updates, PECOS reassignments, commercial payer enrollment and CMS-1500 NPI validation together.',
     ],
     related: [
+      { label: 'What is CAQH ProView?', path: '/blog/what-is-caqh-proview' },
       { label: 'Medical credentialing services', path: '/medical-credentialing-service' },
       { label: 'Rendering vs. referring provider NPIs', path: '/blog/rendering-vs-referring-provider' },
       { label: 'CMS-1500 claim form box-by-box guide', path: '/blog/cms-1500-claim-form-box-by-box-guide' },

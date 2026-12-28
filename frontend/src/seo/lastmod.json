@@ -156,7 +156,7 @@
     "date": "2026-12-06"
   },
   "/blog": {
-    "hash": "aab7f8efe933b972",
+    "hash": "f2b019d322892c1f",
     "date": "2026-12-28"
   },
   "/blog/top-10-reasons-for-medical-claim-denials-and-how-to-fix-them": {
@@ -172,8 +172,8 @@
     "date": "2026-11-30"
   },
   "/blog/how-long-does-medical-credentialing-take": {
-    "hash": "d05e90b9dddbe052",
-    "date": "2026-12-18"
+    "hash": "f5f86fac0d821983",
+    "date": "2026-12-28"
   },
   "/blog/medical-billing-vs-medical-coding": {
     "hash": "62e25062f3bf89a5",
@@ -188,8 +188,8 @@
     "date": "2026-12-25"
   },
   "/blog/difference-between-reversal-and-recoupment-in-medical-billing": {
-    "hash": "047603e86343e361",
-    "date": "2026-12-25"
+    "hash": "1c85ccb03d67acae",
+    "date": "2026-12-28"
   },
   "/blog/rendering-vs-referring-provider": {
     "hash": "b17a17289bf18a49",
@@ -280,7 +280,7 @@
     "date": "2026-12-06"
   },
   "/sitemap": {
-    "hash": "581fe748625ecaa6",
+    "hash": "d8afa36493060560",
     "date": "2026-12-28"
   },
   "/privacy-policy": {
@@ -360,12 +360,12 @@
     "date": "2026-12-24"
   },
   "/blog/cms-1500-claim-form-box-by-box-guide": {
-    "hash": "14e02df044e551dd",
+    "hash": "6fd6a3f562b29eb1",
     "date": "2026-12-28"
   },
   "/blog/era-vs-eob-how-to-read-a-remittance": {
-    "hash": "f989f93c68fa449f",
-    "date": "2026-12-24"
+    "hash": "ad6b26d882cf15d7",
+    "date": "2026-12-28"
   },
   "/blog/what-is-the-icd-10-code-for-insomnia": {
     "hash": "5081ce2884431e43",
@@ -396,12 +396,12 @@
     "date": "2026-12-25"
   },
   "/blog/coordination-of-benefits-primary-vs-secondary-insurance": {
-    "hash": "d790e7cc45576145",
-    "date": "2026-12-25"
+    "hash": "d18040342a798764",
+    "date": "2026-12-28"
   },
   "/blog/npi-type-1-vs-type-2": {
-    "hash": "8da74bc1b82d6ed5",
-    "date": "2026-12-18"
+    "hash": "edc6e5996fea37e0",
+    "date": "2026-12-28"
   },
   "/denial-codes/co-167": {
     "hash": "4656b392435820dd",
@@ -621,6 +621,22 @@
   },
   "/cpt-codes/place-of-service-codes": {
     "hash": "8b14032e19dcbb50",
+    "date": "2026-12-28"
+  },
+  "/blog/what-is-caqh-proview": {
+    "hash": "f67ba98511ccf80f",
+    "date": "2026-12-28"
+  },
+  "/blog/advance-beneficiary-notice-abn-medicare": {
+    "hash": "202423de7bb2da44",
+    "date": "2026-12-28"
+  },
+  "/blog/coinsurance-vs-copay": {
+    "hash": "9d6ed7ad7573ad70",
+    "date": "2026-12-28"
+  },
+  "/blog/what-is-a-superbill": {
+    "hash": "e4fb3319fe99104b",
     "date": "2026-12-28"
   }
 }
