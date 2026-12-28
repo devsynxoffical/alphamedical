@@ -156,7 +156,7 @@
     "date": "2026-12-06"
   },
   "/blog": {
-    "hash": "f2b019d322892c1f",
+    "hash": "ce01efc2c2133e16",
     "date": "2026-12-28"
   },
   "/blog/top-10-reasons-for-medical-claim-denials-and-how-to-fix-them": {
@@ -200,7 +200,7 @@
     "date": "2026-12-25"
   },
   "/blog/what-is-the-icd-10-code-for-anxiety": {
-    "hash": "d14c9801bd409906",
+    "hash": "7bb3ca750ab547ed",
     "date": "2026-12-28"
   },
   "/blog/what-is-authorization-in-medical-billing": {
@@ -280,7 +280,7 @@
     "date": "2026-12-06"
   },
   "/sitemap": {
-    "hash": "d8afa36493060560",
+    "hash": "4183e558b055c37e",
     "date": "2026-12-28"
   },
   "/privacy-policy": {
@@ -292,12 +292,12 @@
     "date": "2026-11-23"
   },
   "/blog/what-is-the-icd-10-code-for-depression": {
-    "hash": "6b1fcc27f61da32b",
+    "hash": "59d68691cfcc8a2f",
     "date": "2026-12-28"
   },
   "/blog/what-is-the-icd-10-code-for-ptsd": {
-    "hash": "7a40e01712d49b58",
-    "date": "2026-12-07"
+    "hash": "259fbb31d2cb530e",
+    "date": "2026-12-28"
   },
   "/denial-codes/pr-2": {
     "hash": "ad123dbcf7f2e319",
@@ -328,8 +328,8 @@
     "date": "2026-12-25"
   },
   "/blog/what-is-the-icd-10-code-for-bipolar-disorder": {
-    "hash": "81899e2dec24917e",
-    "date": "2026-12-07"
+    "hash": "81affed9150c447b",
+    "date": "2026-12-28"
   },
   "/blog/what-is-the-icd-10-code-for-autism": {
     "hash": "dd446a9d6d3feadf",
@@ -637,6 +637,18 @@
   },
   "/blog/what-is-a-superbill": {
     "hash": "e4fb3319fe99104b",
+    "date": "2026-12-28"
+  },
+  "/blog/what-is-the-icd-10-code-for-schizophrenia": {
+    "hash": "b14e56cf8fe58ece",
+    "date": "2026-12-28"
+  },
+  "/blog/icd-10-code-for-alcohol-use-disorder-f10-20": {
+    "hash": "b734d24039bc9b4e",
+    "date": "2026-12-28"
+  },
+  "/blog/icd-10-code-for-opioid-use-disorder": {
+    "hash": "78c8f6f067c5adb3",
     "date": "2026-12-28"
   }
 }

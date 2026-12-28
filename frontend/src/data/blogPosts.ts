@@ -37,6 +37,7 @@ import { planPosts } from './blogPostsPlan'
 import { icdPosts } from './blogPostsIcd'
 import { codingPosts } from './blogPostsCoding'
 import { basicsPosts } from './blogPostsBasics'
+import { icdPosts2 } from './blogPostsIcd2'
 
 export const blogPosts: BlogPost[] = [
   {
@@ -304,4 +305,5 @@ export const blogPosts: BlogPost[] = [
   ...icdPosts,
   ...codingPosts,
   ...basicsPosts,
+  ...icdPosts2,
 ]

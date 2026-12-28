@@ -159,6 +159,7 @@ export const icdPosts: BlogPost[] = [
       'Alpha Medi Assist\'s certified coders review psychiatry and counseling documentation before claims go out, so the diagnosis on the claim matches the record and supports the service billed.',
     ],
     related: [
+      { label: 'ICD-10 code for alcohol use disorder (F10.20)', path: '/blog/icd-10-code-for-alcohol-use-disorder-f10-20' },
       { label: 'CPT 90791: psychiatric diagnostic evaluation', path: '/cpt-codes/90791' },
       { label: 'ICD-10 codes for insomnia', path: '/blog/what-is-the-icd-10-code-for-insomnia' },
       { label: 'ICD-10 code for bipolar disorder', path: '/blog/what-is-the-icd-10-code-for-bipolar-disorder' },
@@ -312,6 +313,7 @@ export const icdPosts: BlogPost[] = [
       'Alpha Medi Assist\'s certified coders review behavioral health documentation and claims before submission so the diagnosis, procedure and authorization line up the first time.',
     ],
     related: [
+      { label: 'ICD-10 code for alcohol use disorder (F10.20)', path: '/blog/icd-10-code-for-alcohol-use-disorder-f10-20' },
       { label: 'Mental health counseling billing', path: '/specialties/mental-health-counseling' },
       { label: 'Psychiatry billing services', path: '/specialties/psychiatry' },
       { label: 'Medical coding services', path: '/medical-coding-services' },
@@ -477,6 +479,7 @@ export const icdPosts: BlogPost[] = [
       'Alpha Medi Assist\'s certified coders review psychiatry and counseling documentation before claims go out, so the diagnosis on the claim matches the record and supports the service billed.',
     ],
     related: [
+      { label: 'ICD-10 code for schizophrenia (F20.9) and schizoaffective disorder', path: '/blog/what-is-the-icd-10-code-for-schizophrenia' },
       { label: 'Psychiatry billing services', path: '/specialties/psychiatry' },
       { label: 'Mental health counseling billing', path: '/specialties/mental-health-counseling' },
       { label: 'Medical coding services', path: '/medical-coding-services' },
