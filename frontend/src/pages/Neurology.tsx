@@ -1,8 +1,11 @@
 import React, { useEffect } from 'react'
 import { Link } from 'react-router-dom'
-import { CheckCircle, Shield, TrendingUp, Users, Activity, FileText, Settings, ChevronDown, ChevronUp, Star, Database, DollarSign, ArrowLeft } from 'lucide-react'
+import { CheckCircle, Shield, TrendingUp, Users, Activity, FileText, Settings, ChevronDown, ChevronUp, Database, DollarSign, ArrowLeft, ShieldCheck } from 'lucide-react'
 import PageTitle from '../components/PageTitle'
-import drLissa from '../Images/doc lessa jenn.jpg'
+import RelatedLinks from '../components/RelatedLinks'
+import SpecialtyInsights from '../components/SpecialtyInsights'
+import LeadSection from '../components/LeadSection'
+import { specialtyRelatedLinks } from '../data/relatedLinks'
 import '../App.css'
 
 const Neurology: React.FC = () => {
@@ -21,8 +24,8 @@ const Neurology: React.FC = () => {
     return (
         <div className="internal-medicine-page">
             <PageTitle
-                title="Neurology Medical Billing Services | AlphaMedi Assist"
-                description="Streamline neurology medical billing services with AlphaMedi Assist. Accurate coding, faster claims, and optimized RCM for neurology practices."
+                title="Neurology Billing Company & Services | Alpha Medi Assist"
+                description="Neurology billing for practices: EEG, nerve conduction and EMG coding, 26/TC split billing, Botox for migraine authorization, JW/JZ modifiers and denials."
             />
 
             <div className="specialty-detail-page internal-medicine-page">
@@ -30,37 +33,33 @@ const Neurology: React.FC = () => {
                 <section className="specialty-hero-enhanced">
                     <div className="container">
                         <div className="specialty-hero-content">
-                            <Link to="/specialties" className="back-link-enhanced">
+                            <Link to="/medical-billing-specialities" className="back-link-enhanced">
                                 <ArrowLeft size={16} />
                                 Back to Specialties
                             </Link>
 
                             <div className="specialty-hero-main">
                                 <div className="specialty-hero-text">
-                                    <h1 className="specialty-title">Neurology Medical Billing Services</h1>
+                                    <h1 className="specialty-title">Neurology Billing Services for EEG, EMG and Migraine Care</h1>
                                     <p className="specialty-description">
-                                        Efficient billing is essential for neurology practices to maintain smooth operations and consistent revenue. At AlphaMedi Assist, we specialize in neurology medical billing services to streamline claims, coding, and revenue cycle management. Our solutions reduce administrative burdens, improve reimbursement accuracy, and ensure HIPAA-compliant patient care.
+                                        Alpha Medi Assist provides neurology billing for neurology practices and neurodiagnostic labs. We code EEGs, nerve conduction studies and EMG with the right units and 26/TC modifiers, secure prior authorizations for botulinum toxin, report drug wastage correctly, and follow up on every denial.
                                     </p>
 
-                                    <div className="testimonial-badge">
-                                        <div className="doctor-image">
-                                            <img src={drLissa} alt="Dr. Lissa William" />
-                                        </div>
-                                        <div className="rating">
-                                            <Star size={20} fill="#ffc107" color="#ffc107" />
-                                            <span>5/5</span>
-                                            <span>Ratings</span>
-                                        </div>
-                                        <div className="doctor-info">
-                                            <span className="doctor-name">Dr. Lissa William</span>
-                                            <span className="years">6 Years working with AlphaMedi Assist</span>
-                                        </div>
+                                    <div className="testimonial-badge trust-badge">
+                                      <div className="trust-badge-icon"><ShieldCheck size={36} aria-hidden="true" /></div>
+                                      <div className="doctor-info">
+                                        <span className="doctor-name">HIPAA-compliant billing team</span>
+                                        <span className="years">Offices in Spotsylvania, VA and St. Petersburg, FL</span>
+                                      </div>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </section>
+
+                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
+                <SpecialtyInsights id="neurology" name="Neurology" />
 
                 {/* About Section - Redesigned Layout */}
                 <section className="section bg-white">
@@ -75,7 +74,7 @@ const Neurology: React.FC = () => {
                                     Neurology billing requires precision due to complex diagnostics, extended visit times, and frequent use of advanced testing. Our team delivers reliable neurology billing solutions that align with payer rules and documentation standards.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 
@@ -128,37 +127,37 @@ const Neurology: React.FC = () => {
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Experienced specialists trained in neurology billing and coding services</h4>
+                                    <h3>Experienced specialists trained in neurology billing and coding services</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Settings size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Comprehensive revenue cycle strategies tailored to neurology workflows</h4>
+                                    <h3>Comprehensive revenue cycle strategies tailored to neurology workflows</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Shield size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>HIPAA-compliant systems to protect sensitive neurological patient data</h4>
+                                    <h3>HIPAA-compliant systems to protect sensitive neurological patient data</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><TrendingUp size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Faster reimbursements and fewer claim denials</h4>
+                                    <h3>Faster reimbursements and fewer claim denials</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Activity size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Scalable services for solo neurologists and large practices</h4>
+                                    <h3>Scalable services for solo neurologists and large practices</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><FileText size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Transparent reporting with dedicated account management</h4>
+                                    <h3>Transparent reporting with dedicated account management</h3>
                                 </div>
                             </div>
                         </div>
@@ -315,71 +314,6 @@ const Neurology: React.FC = () => {
                     </div>
                 </section>
 
-                {/* Testimonials - Centered */}
-                <section className="section">
-                    <div className="container">
-                        <div className="section-header text-center">
-                            <h2>Testimonials</h2>
-                        </div>
-                        <div className="testimonials-grid">
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">“Alpha Medi Assist’s neurology medical billing services helped us reduce denials and stabilize our cash flow.”</p>
-                                <p className="testimonial-author">Dr. Emily Harris, New York</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">“Professional and reliable neurology billing services. Our collections improved within months.”</p>
-                                <p className="testimonial-author">Dr. Michael Lee, California</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">“Their expertise in neurology coding and billing transformed our administrative workflow.”</p>
-                                <p className="testimonial-author">Dr. Sarah Thompson, Texas</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">“Outsourcing neurology billing and coding services allowed our clinic to focus on patient outcomes.”</p>
-                                <p className="testimonial-author">Dr. John Matthews, Florida</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">“A dependable partner for neurology medical billing and coding services with excellent reporting.”</p>
-                                <p className="testimonial-author">Michael P., Practice Manager, Texas</p>
-                            </div>
-                        </div>
-                    </div>
-                </section>
 
                 {/* FAQ Section */}
                 <section className="section bg-light">
@@ -390,33 +324,35 @@ const Neurology: React.FC = () => {
                         <div className="faq-container" style={{ maxWidth: '800px', margin: '0 auto' }}>
                             {[
                                 {
-                                    q: "1. What are neurology medical billing services?",
+                                    q: "What are neurology medical billing services?",
                                     a: "They include coding, claims submission, insurance verification, patient billing, and revenue cycle management for neurology practices."
                                 },
                                 {
-                                    q: "2. Do you support diagnostic neurology procedures?",
+                                    q: "Do you support diagnostic neurology procedures?",
                                     a: "Yes, we handle billing for EEGs, EMGs, sleep studies, and neurological evaluations."
                                 },
                                 {
-                                    q: "3. Are your services HIPAA-compliant?",
+                                    q: "Are your services HIPAA-compliant?",
                                     a: "Yes, all workflows follow strict HIPAA privacy and security standards."
                                 },
                                 {
-                                    q: "4. Can you support multi-provider neurology practices?",
+                                    q: "Can you support multi-provider neurology practices?",
                                     a: "Absolutely. Our services scale to support practices of all sizes."
                                 },
                                 {
-                                    q: "5. How quickly can services begin?",
+                                    q: "How quickly can services begin?",
                                     a: "Most neurology practices can be onboard within a few days after assessment and system integration."
                                 },
                                 {
-                                    q: "6. Do you provide performance reporting?",
+                                    q: "Do you provide performance reporting?",
                                     a: "Yes, detailed reports track claims, reimbursements, and outstanding balances."
                                 }
                             ].map((item, index) => (
                                 <div key={index} className="faq-item" style={{ marginBottom: '1rem', border: '1px solid #e0e0e0', borderRadius: '8px', overflow: 'hidden', background: 'white' }}>
                                     <button
                                         onClick={() => toggleFaq(index)}
+                                        aria-expanded={openFaq === index}
+                                        data-faq-q
                                         style={{
                                             width: '100%',
                                             display: 'flex',
@@ -435,8 +371,8 @@ const Neurology: React.FC = () => {
                                         {item.q}
                                         {openFaq === index ? <ChevronUp size={20} /> : <ChevronDown size={20} />}
                                     </button>
-                                    {openFaq === index && (
-                                        <div style={{ padding: '0 1.5rem 1.5rem', color: '#666', lineHeight: '1.6' }}>
+                                    {(
+                                        <div data-faq-a hidden={openFaq !== index} style={{ padding: '0 1.5rem 1.5rem', color: '#666', lineHeight: '1.6' }}>
                                             {item.a}
                                         </div>
                                     )}
@@ -445,6 +381,10 @@ const Neurology: React.FC = () => {
                         </div>
                     </div>
                 </section>
+
+                <LeadSection title="Get a free Neurology billing assessment" />
+
+                <RelatedLinks links={specialtyRelatedLinks} />
 
                 {/* Final CTA */}
                 <section className="specialties-cta-enhanced">

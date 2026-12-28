@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 738" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img">
+<title>Florida medical billing has 4 claim streams: traditional Medicare (First Coast Service Options, Jurisdiction N), Medicare Advantage plans with their own prior authorization rules, Florida Medicaid through Statewide Medicaid Managed Care plans, and commercial payers with prompt-pay deadlines under Section 627.6131, Florida Statutes.</title>
+<rect width="600" height="738" fill="#eff6ff"/>
+<text x="300.0" y="58" text-anchor="middle" font-size="31" font-weight="800" fill="#0f172a">Florida: 4 claim streams</text>
+<text x="300.0" y="92" text-anchor="middle" font-size="19" fill="#475569">Each payer type has its own rules</text>
+<g><rect x="38.0" y="120" width="254" height="232" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+<circle cx="165.0" cy="171.52" r="25.76" fill="#2563eb"/>
+<text x="165.0" y="179.8" text-anchor="middle" font-size="22.080000000000002" font-weight="700" fill="#fff">1</text>
+<text x="165.0" y="232.24" text-anchor="middle" font-size="20.240000000000002" font-weight="700" fill="#0f172a">Traditional Medicare</text>
+<text x="165.0" y="263.52" text-anchor="middle" font-size="16.560000000000002" fill="#475569">Part B claims go to</text>
+<text x="165.0" y="287.44" text-anchor="middle" font-size="16.560000000000002" fill="#475569">First Coast Service Options</text>
+<text x="165.0" y="311.36" text-anchor="middle" font-size="16.560000000000002" fill="#475569">(Jurisdiction N)</text>
+</g>
+<g><rect x="308.0" y="120" width="254" height="232" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+<circle cx="435.0" cy="171.52" r="25.76" fill="#2563eb"/>
+<text x="435.0" y="179.8" text-anchor="middle" font-size="22.080000000000002" font-weight="700" fill="#fff">2</text>
+<text x="435.0" y="232.24" text-anchor="middle" font-size="20.240000000000002" font-weight="700" fill="#0f172a">Medicare Advantage</text>
+<text x="435.0" y="263.52" text-anchor="middle" font-size="16.560000000000002" fill="#475569">Large Florida population;</text>
+<text x="435.0" y="287.44" text-anchor="middle" font-size="16.560000000000002" fill="#475569">each plan sets its own</text>
+<text x="435.0" y="311.36" text-anchor="middle" font-size="16.560000000000002" fill="#475569">prior authorization rules</text>
+</g>
+<g><rect x="38.0" y="368" width="254" height="232" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+<circle cx="165.0" cy="419.52" r="25.76" fill="#2563eb"/>
+<text x="165.0" y="427.8" text-anchor="middle" font-size="22.080000000000002" font-weight="700" fill="#fff">3</text>
+<text x="165.0" y="480.24" text-anchor="middle" font-size="20.240000000000002" font-weight="700" fill="#0f172a">Florida Medicaid</text>
+<text x="165.0" y="511.52" text-anchor="middle" font-size="16.560000000000002" fill="#475569">Mostly Statewide Medicaid</text>
+<text x="165.0" y="535.44" text-anchor="middle" font-size="16.560000000000002" fill="#475569">Managed Care (SMMC)</text>
+<text x="165.0" y="559.36" text-anchor="middle" font-size="16.560000000000002" fill="#475569">health plans</text>
+</g>
+<g><rect x="308.0" y="368" width="254" height="232" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+<circle cx="435.0" cy="419.52" r="25.76" fill="#2563eb"/>
+<text x="435.0" y="427.8" text-anchor="middle" font-size="22.080000000000002" font-weight="700" fill="#fff">4</text>
+<text x="435.0" y="480.24" text-anchor="middle" font-size="20.240000000000002" font-weight="700" fill="#0f172a">Commercial payers</text>
+<text x="435.0" y="511.52" text-anchor="middle" font-size="16.560000000000002" fill="#475569">Prompt-pay deadlines under</text>
+<text x="435.0" y="535.44" text-anchor="middle" font-size="16.560000000000002" fill="#475569">Section 627.6131,</text>
+<text x="435.0" y="559.36" text-anchor="middle" font-size="16.560000000000002" fill="#475569">Florida Statutes</text>
+</g>
+<rect x="38.0" y="622" width="524.0" height="86" rx="22" fill="#2563eb"/>
+<text x="300.0" y="658" text-anchor="middle" font-size="19" font-weight="600" fill="#fff">We track each payer’s rules and deadlines</text>
+<text x="300.0" y="685" text-anchor="middle" font-size="18" fill="#fff">so claims are followed up on time</text>
+</svg>

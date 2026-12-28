@@ -1,8 +1,11 @@
 import React, { useEffect } from 'react'
 import { Link } from 'react-router-dom'
-import { CheckCircle, Shield, TrendingUp, Users, Activity, FileText, Settings, ChevronDown, ChevronUp, Star, Database, DollarSign, ArrowLeft } from 'lucide-react'
+import { CheckCircle, Shield, TrendingUp, Users, Activity, FileText, Settings, ChevronDown, ChevronUp, Database, DollarSign, ArrowLeft, ShieldCheck } from 'lucide-react'
 import PageTitle from '../components/PageTitle'
-import drJoe from '../Images/doc lessa jenn.jpg'
+import RelatedLinks from '../components/RelatedLinks'
+import SpecialtyInsights from '../components/SpecialtyInsights'
+import LeadSection from '../components/LeadSection'
+import { specialtyRelatedLinks } from '../data/relatedLinks'
 import '../App.css'
 
 const PlasticSurgery: React.FC = () => {
@@ -21,7 +24,7 @@ const PlasticSurgery: React.FC = () => {
     return (
         <div className="internal-medicine-page">
             <PageTitle
-                title="Plastic Surgery Medical Billing Services | AlphaMedi Assist"
+                title="Plastic Surgery Medical Billing Services | Alpha Medi Assist"
                 description="Expert plastic surgery medical billing services by AlphaMedi Assist. Accurate coding, efficient claims, and optimized RCM for plastic surgery practices."
             />
 
@@ -30,7 +33,7 @@ const PlasticSurgery: React.FC = () => {
                 <section className="specialty-hero-enhanced">
                     <div className="container">
                         <div className="specialty-hero-content">
-                            <Link to="/specialties" className="back-link-enhanced">
+                            <Link to="/medical-billing-specialities" className="back-link-enhanced">
                                 <ArrowLeft size={16} />
                                 Back to Specialties
                             </Link>
@@ -42,25 +45,21 @@ const PlasticSurgery: React.FC = () => {
                                         Efficient billing is essential for plastic surgery practices to maintain smooth operations, protect cash flow, and maximize reimbursements. At AlphaMedi Assist, we specialize in plastic surgery medical billing services designed to streamline claims, improve coding accuracy, and optimize revenue cycle management (RCM). Our expert-driven solutions reduce administrative workload, minimize denials, and ensure HIPAA-compliant financial operations, allowing plastic surgeons to focus on patient care and aesthetic outcomes.
                                     </p>
 
-                                    <div className="testimonial-badge">
-                                        <div className="doctor-image">
-                                            <img src={drJoe} alt="Dr. Joe" />
-                                        </div>
-                                        <div className="rating">
-                                            <Star size={20} fill="#ffc107" color="#ffc107" />
-                                            <span>5/5</span>
-                                            <span>Ratings</span>
-                                        </div>
-                                        <div className="doctor-info">
-                                            <span className="doctor-name">Dr. Joe</span>
-                                            <span className="years">6 Years working with AlphaMedi Assist</span>
-                                        </div>
+                                    <div className="testimonial-badge trust-badge">
+                                      <div className="trust-badge-icon"><ShieldCheck size={36} aria-hidden="true" /></div>
+                                      <div className="doctor-info">
+                                        <span className="doctor-name">HIPAA-compliant billing team</span>
+                                        <span className="years">Offices in Spotsylvania, VA and St. Petersburg, FL</span>
+                                      </div>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </section>
+
+                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
+                <SpecialtyInsights id="plastic-surgery" name="Plastic Surgery" />
 
                 {/* About Section - Redesigned Layout */}
                 <section className="section bg-white">
@@ -72,7 +71,7 @@ const PlasticSurgery: React.FC = () => {
                                     AlphaMedi Assist is a trusted plastic surgery billing company serving practices across the United States. Our experienced billing professionals deliver end-to-end plastic surgery medical billing and coding solutions tailored for cosmetic surgeons, reconstructive specialists, and multi-provider aesthetic clinics.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 
@@ -131,43 +130,43 @@ const PlasticSurgery: React.FC = () => {
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Certified billing specialists experienced in plastic surgery medical billing services</h4>
+                                    <h3>Certified billing specialists experienced in plastic surgery medical billing services</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Activity size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Deep expertise in cosmetic and reconstructive procedure billing</h4>
+                                    <h3>Deep expertise in cosmetic and reconstructive procedure billing</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Settings size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Comprehensive plastic surgery billing services covering coding, claims, and RCM</h4>
+                                    <h3>Comprehensive plastic surgery billing services covering coding, claims, and RCM</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Shield size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>HIPAA-compliant workflows to safeguard sensitive patient data</h4>
+                                    <h3>HIPAA-compliant workflows to safeguard sensitive patient data</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><TrendingUp size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Faster reimbursements with reduced claim denials</h4>
+                                    <h3>Faster reimbursements with reduced claim denials</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><FileText size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Scalable solutions for solo surgeons, med spas, and multi-location clinics</h4>
+                                    <h3>Scalable solutions for solo surgeons, med spas, and multi-location clinics</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Transparent reporting with dedicated account support</h4>
+                                    <h3>Transparent reporting with dedicated account support</h3>
                                 </div>
                             </div>
                         </div>
@@ -316,71 +315,6 @@ const PlasticSurgery: React.FC = () => {
                     </div>
                 </section>
 
-                {/* Testimonials - Centered */}
-                <section className="section">
-                    <div className="container">
-                        <div className="section-header text-center">
-                            <h2>Testimonials</h2>
-                        </div>
-                        <div className="testimonials-grid">
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">“Alpha Medi Assist’s plastic surgery medical billing services significantly reduced our denials and improved monthly revenue.”</p>
-                                <p className="testimonial-author">Dr. Olivia Martinez, California</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">“Professional, compliant, and reliable plastic surgery billing services. Our workflow is smoother than ever.”</p>
-                                <p className="testimonial-author">Dr. Brian Collins, New York</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">“Their expertise in plastic surgery coding helped us recover lost revenue and avoid compliance issues.”</p>
-                                <p className="testimonial-author">Dr. Rachel Nguyen, Texas</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">“Outsourcing plastic surgery medical billing to Alpha Medi Assist was a game-changer for our clinic.”</p>
-                                <p className="testimonial-author">Dr. Kevin Turner, Florida</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">“A dependable plastic surgery billing company that handles everything accurately and efficiently.”</p>
-                                <p className="testimonial-author">Sophia M., Practice Manager, Illinois</p>
-                            </div>
-                        </div>
-                    </div>
-                </section>
 
                 {/* FAQ Section */}
                 <section className="section bg-light">
@@ -418,6 +352,8 @@ const PlasticSurgery: React.FC = () => {
                                 <div key={index} className="faq-item" style={{ marginBottom: '1rem', border: '1px solid #e0e0e0', borderRadius: '8px', overflow: 'hidden', background: 'white' }}>
                                     <button
                                         onClick={() => toggleFaq(index)}
+                                        aria-expanded={openFaq === index}
+                                        data-faq-q
                                         style={{
                                             width: '100%',
                                             display: 'flex',
@@ -436,8 +372,8 @@ const PlasticSurgery: React.FC = () => {
                                         {item.q}
                                         {openFaq === index ? <ChevronUp size={20} /> : <ChevronDown size={20} />}
                                     </button>
-                                    {openFaq === index && (
-                                        <div style={{ padding: '0 1.5rem 1.5rem', color: '#666', lineHeight: '1.6' }}>
+                                    {(
+                                        <div data-faq-a hidden={openFaq !== index} style={{ padding: '0 1.5rem 1.5rem', color: '#666', lineHeight: '1.6' }}>
                                             {item.a}
                                         </div>
                                     )}
@@ -446,6 +382,10 @@ const PlasticSurgery: React.FC = () => {
                         </div>
                     </div>
                 </section>
+
+                <LeadSection title="Get a free Plastic Surgery billing assessment" />
+
+                <RelatedLinks links={specialtyRelatedLinks} />
 
                 {/* Final CTA */}
                 <section className="specialties-cta-enhanced">

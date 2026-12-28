@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1412" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img">
+<title>The revenue cycle in 3 stages: front end (scheduling, registration, eligibility, prior authorization), mid cycle (documentation, charge capture, coding, claim scrubbing) and back end (payment posting, denials, A/R follow-up, patient statements).</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#2563eb"/></marker></defs>
+<rect width="600" height="1412" fill="#eff6ff"/>
+<text x="300.0" y="60" text-anchor="middle" font-size="36" font-weight="800" fill="#0f172a">The revenue cycle in 3 stages</text>
+<text x="300.0" y="96" text-anchor="middle" font-size="22" fill="#475569">From first call to final payment</text>
+<g><rect x="40.0" y="130" width="520" height="350" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+<rect x="40.0" y="130" width="520" height="100.80000000000001" rx="18" fill="#2563eb"/>
+<rect x="40.0" y="203.5" width="520" height="27.3" fill="#2563eb"/>
+<text x="300.0" y="177.25" text-anchor="middle" font-size="29.400000000000002" font-weight="800" fill="#fff">1. Front end</text>
+<text x="300.0" y="210.85000000000002" text-anchor="middle" font-size="18.900000000000002" fill="#dbeafe">Before the visit</text>
+<circle cx="79.9" cy="269.65" r="9.450000000000001" fill="#2563eb"/>
+<path d="M74.65 269.65 l4.2 4.2 l7.3500000000000005 -8.4" fill="none" stroke="#fff" stroke-width="2.52"/>
+<text x="103.0" y="277.0" font-size="22.05" fill="#0f172a">Scheduling</text>
+<circle cx="79.9" cy="324.25" r="9.450000000000001" fill="#2563eb"/>
+<path d="M74.65 324.25 l4.2 4.2 l7.3500000000000005 -8.4" fill="none" stroke="#fff" stroke-width="2.52"/>
+<text x="103.0" y="331.6" font-size="22.05" fill="#0f172a">Registration</text>
+<circle cx="79.9" cy="378.84999999999997" r="9.450000000000001" fill="#2563eb"/>
+<path d="M74.65 378.84999999999997 l4.2 4.2 l7.3500000000000005 -8.4" fill="none" stroke="#fff" stroke-width="2.52"/>
+<text x="103.0" y="386.2" font-size="22.05" fill="#0f172a">Eligibility and benefits</text>
+<circle cx="79.9" cy="433.45" r="9.450000000000001" fill="#2563eb"/>
+<path d="M74.65 433.45 l4.2 4.2 l7.3500000000000005 -8.4" fill="none" stroke="#fff" stroke-width="2.52"/>
+<text x="103.0" y="440.8" font-size="22.05" fill="#0f172a">Prior authorization</text>
+</g>
+<line x1="300.0" y1="486" x2="300.0" y2="520" stroke="#2563eb" stroke-width="4" marker-end="url(#a)"/>
+<g><rect x="40.0" y="528" width="520" height="350" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+<rect x="40.0" y="528" width="520" height="100.80000000000001" rx="18" fill="#2563eb"/>
+<rect x="40.0" y="601.5" width="520" height="27.3" fill="#2563eb"/>
+<text x="300.0" y="575.25" text-anchor="middle" font-size="29.400000000000002" font-weight="800" fill="#fff">2. Mid cycle</text>
+<text x="300.0" y="608.85" text-anchor="middle" font-size="18.900000000000002" fill="#dbeafe">During and after the visit</text>
+<circle cx="79.9" cy="667.65" r="9.450000000000001" fill="#2563eb"/>
+<path d="M74.65 667.65 l4.2 4.2 l7.3500000000000005 -8.4" fill="none" stroke="#fff" stroke-width="2.52"/>
+<text x="103.0" y="675.0" font-size="22.05" fill="#0f172a">Documentation</text>
+<circle cx="79.9" cy="722.25" r="9.450000000000001" fill="#2563eb"/>
+<path d="M74.65 722.25 l4.2 4.2 l7.3500000000000005 -8.4" fill="none" stroke="#fff" stroke-width="2.52"/>
+<text x="103.0" y="729.6" font-size="22.05" fill="#0f172a">Charge capture</text>
+<circle cx="79.9" cy="776.85" r="9.450000000000001" fill="#2563eb"/>
+<path d="M74.65 776.85 l4.2 4.2 l7.3500000000000005 -8.4" fill="none" stroke="#fff" stroke-width="2.52"/>
+<text x="103.0" y="784.2" font-size="22.05" fill="#0f172a">Medical coding</text>
+<circle cx="79.9" cy="831.4499999999999" r="9.450000000000001" fill="#2563eb"/>
+<path d="M74.65 831.4499999999999 l4.2 4.2 l7.3500000000000005 -8.4" fill="none" stroke="#fff" stroke-width="2.52"/>
+<text x="103.0" y="838.8" font-size="22.05" fill="#0f172a">Claim scrubbing</text>
+</g>
+<line x1="300.0" y1="884" x2="300.0" y2="918" stroke="#2563eb" stroke-width="4" marker-end="url(#a)"/>
+<g><rect x="40.0" y="926" width="520" height="350" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+<rect x="40.0" y="926" width="520" height="100.80000000000001" rx="18" fill="#2563eb"/>
+<rect x="40.0" y="999.5" width="520" height="27.3" fill="#2563eb"/>
+<text x="300.0" y="973.25" text-anchor="middle" font-size="29.400000000000002" font-weight="800" fill="#fff">3. Back end</text>
+<text x="300.0" y="1006.85" text-anchor="middle" font-size="18.900000000000002" fill="#dbeafe">After the claim is sent</text>
+<circle cx="79.9" cy="1065.65" r="9.450000000000001" fill="#2563eb"/>
+<path d="M74.65 1065.65 l4.2 4.2 l7.3500000000000005 -8.4" fill="none" stroke="#fff" stroke-width="2.52"/>
+<text x="103.0" y="1073.0" font-size="22.05" fill="#0f172a">Payment posting</text>
+<circle cx="79.9" cy="1120.25" r="9.450000000000001" fill="#2563eb"/>
+<path d="M74.65 1120.25 l4.2 4.2 l7.3500000000000005 -8.4" fill="none" stroke="#fff" stroke-width="2.52"/>
+<text x="103.0" y="1127.6" font-size="22.05" fill="#0f172a">Denial management</text>
+<circle cx="79.9" cy="1174.8500000000001" r="9.450000000000001" fill="#2563eb"/>
+<path d="M74.65 1174.8500000000001 l4.2 4.2 l7.3500000000000005 -8.4" fill="none" stroke="#fff" stroke-width="2.52"/>
+<text x="103.0" y="1182.2" font-size="22.05" fill="#0f172a">A/R follow-up</text>
+<circle cx="79.9" cy="1229.45" r="9.450000000000001" fill="#2563eb"/>
+<path d="M74.65 1229.45 l4.2 4.2 l7.3500000000000005 -8.4" fill="none" stroke="#fff" stroke-width="2.52"/>
+<text x="103.0" y="1236.8" font-size="22.05" fill="#0f172a">Patient statements</text>
+</g>
+<rect x="40.0" y="1286" width="520" height="92" rx="22" fill="#2563eb"/>
+<text x="300.0" y="1324" text-anchor="middle" font-size="21" font-weight="600" fill="#fff">Most denials start at the front end:</text>
+<text x="300.0" y="1353" text-anchor="middle" font-size="19" fill="#fff">fix it there and every later stage gets lighter</text>
+</svg>

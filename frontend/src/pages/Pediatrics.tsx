@@ -1,8 +1,11 @@
 import React, { useEffect } from 'react'
 import { Link } from 'react-router-dom'
-import { CheckCircle, Shield, TrendingUp, Users, Activity, FileText, Settings, ChevronDown, ChevronUp, Star, Database, DollarSign, ArrowLeft } from 'lucide-react'
+import { CheckCircle, Shield, TrendingUp, Users, Activity, FileText, Settings, ChevronDown, ChevronUp, Database, DollarSign, ArrowLeft, ShieldCheck } from 'lucide-react'
 import PageTitle from '../components/PageTitle'
-import drEmma from '../Images/doc lessa jenn.jpg'
+import RelatedLinks from '../components/RelatedLinks'
+import SpecialtyInsights from '../components/SpecialtyInsights'
+import LeadSection from '../components/LeadSection'
+import { specialtyRelatedLinks } from '../data/relatedLinks'
 import '../App.css'
 
 const Pediatrics: React.FC = () => {
@@ -21,8 +24,8 @@ const Pediatrics: React.FC = () => {
     return (
         <div className="internal-medicine-page">
             <PageTitle
-                title="Pediatrics Medical Billing Services | AlphaMedi Assist"
-                description="Streamline pediatrics medical billing services with AlphaMedi Assist. Expert pediatric coding, claims, and revenue cycle management for pediatric practices."
+                title="Pediatrics Medical Billing Services | Alpha Medi Assist"
+                description="Pediatric medical billing services: well-child visits, vaccine administration (90460/90461), Medicaid EPSDT and VFC claims, coding and denial follow-up."
             />
 
             <div className="specialty-detail-page internal-medicine-page">
@@ -30,7 +33,7 @@ const Pediatrics: React.FC = () => {
                 <section className="specialty-hero-enhanced">
                     <div className="container">
                         <div className="specialty-hero-content">
-                            <Link to="/specialties" className="back-link-enhanced">
+                            <Link to="/medical-billing-specialities" className="back-link-enhanced">
                                 <ArrowLeft size={16} />
                                 Back to Specialties
                             </Link>
@@ -42,25 +45,21 @@ const Pediatrics: React.FC = () => {
                                         Efficient billing is essential for pediatric practices to maintain smooth operations, maximize revenue, and deliver exceptional patient care. At Alpha Medi Assist, we specialize in pediatrics medical billing services to streamline claims, coding, and revenue cycle management (RCM). Our solutions reduce administrative burdens, improve reimbursements, and ensure HIPAA-compliant workflows, allowing pediatricians to focus entirely on their young patients’ health and well-being.
                                     </p>
 
-                                    <div className="testimonial-badge">
-                                        <div className="doctor-image">
-                                            <img src={drEmma} alt="Dr. Emma Joe" />
-                                        </div>
-                                        <div className="rating">
-                                            <Star size={20} fill="#ffc107" color="#ffc107" />
-                                            <span>5/5</span>
-                                            <span>Ratings</span>
-                                        </div>
-                                        <div className="doctor-info">
-                                            <span className="doctor-name">Dr. Emma Joe</span>
-                                            <span className="years">6 Years working with AlphaMedi Assist</span>
-                                        </div>
+                                    <div className="testimonial-badge trust-badge">
+                                      <div className="trust-badge-icon"><ShieldCheck size={36} aria-hidden="true" /></div>
+                                      <div className="doctor-info">
+                                        <span className="doctor-name">HIPAA-compliant billing team</span>
+                                        <span className="years">Offices in Spotsylvania, VA and St. Petersburg, FL</span>
+                                      </div>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </section>
+
+                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
+                <SpecialtyInsights id="pediatrics" name="Pediatrics" />
 
                 {/* About Section - Redesigned Layout */}
                 <section className="section bg-white">
@@ -72,7 +71,7 @@ const Pediatrics: React.FC = () => {
                                     AlphaMedi Assist is a trusted provider of pediatric medical billing services across the United States. Our team of experts delivers end-to-end billing, coding, and pediatric revenue cycle management solutions tailored specifically for pediatric clinics, including private practices, multi-provider offices, and hospital-affiliated pediatric centers.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 
@@ -131,37 +130,37 @@ const Pediatrics: React.FC = () => {
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Experienced specialists trained in pediatric medical billing and coding standards</h4>
+                                    <h3>Experienced specialists trained in pediatric medical billing and coding standards</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Settings size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Comprehensive pediatrics RCM solutions covering claims, coding, and reporting</h4>
+                                    <h3>Comprehensive pediatrics RCM solutions covering claims, coding, and reporting</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Shield size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>HIPAA-compliant workflows to safeguard sensitive patient data</h4>
+                                    <h3>HIPAA-compliant workflows to safeguard sensitive patient data</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><TrendingUp size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Faster reimbursements and reduced claim denials</h4>
+                                    <h3>Faster reimbursements and reduced claim denials</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Activity size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Scalable services for solo pediatricians and multi-provider pediatric clinics</h4>
+                                    <h3>Scalable services for solo pediatricians and multi-provider pediatric clinics</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><FileText size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Transparent reporting and dedicated support for better financial insights</h4>
+                                    <h3>Transparent reporting and dedicated support for better financial insights</h3>
                                 </div>
                             </div>
                         </div>
@@ -310,71 +309,6 @@ const Pediatrics: React.FC = () => {
                     </div>
                 </section>
 
-                {/* Testimonials - Centered */}
-                <section className="section">
-                    <div className="container">
-                        <div className="section-header text-center">
-                            <h2>Testimonials</h2>
-                        </div>
-                        <div className="testimonials-grid">
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">"Alpha Medi Assist’s pediatrics medical billing services significantly reduced claim denials and improved revenue."</p>
-                                <p className="testimonial-author">Dr. Emily Harris, New York</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">"Professional and accurate pediatric billing services. Collections and workflow improved tremendously."</p>
-                                <p className="testimonial-author">Dr. Michael Lee, California</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">"Their pediatrics RCM services made administrative tasks seamless and stress-free."</p>
-                                <p className="testimonial-author">Dr. Sarah Thompson, Texas</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">"Outsourcing pediatrics medical billing services to Alpha Medi Assist was one of the best decisions for our clinic."</p>
-                                <p className="testimonial-author">Dr. John Matthews, Florida</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">"Reliable billing consultants who handle claims, denials, and patient billing professionally for pediatric practices."</p>
-                                <p className="testimonial-author">Michael P., Practice Manager, Texas</p>
-                            </div>
-                        </div>
-                    </div>
-                </section>
 
                 {/* FAQ Section */}
                 <section className="section bg-light">
@@ -412,6 +346,8 @@ const Pediatrics: React.FC = () => {
                                 <div key={index} className="faq-item" style={{ marginBottom: '1rem', border: '1px solid #e0e0e0', borderRadius: '8px', overflow: 'hidden', background: 'white' }}>
                                     <button
                                         onClick={() => toggleFaq(index)}
+                                        aria-expanded={openFaq === index}
+                                        data-faq-q
                                         style={{
                                             width: '100%',
                                             display: 'flex',
@@ -430,8 +366,8 @@ const Pediatrics: React.FC = () => {
                                         {item.q}
                                         {openFaq === index ? <ChevronUp size={20} /> : <ChevronDown size={20} />}
                                     </button>
-                                    {openFaq === index && (
-                                        <div style={{ padding: '0 1.5rem 1.5rem', color: '#666', lineHeight: '1.6' }}>
+                                    {(
+                                        <div data-faq-a hidden={openFaq !== index} style={{ padding: '0 1.5rem 1.5rem', color: '#666', lineHeight: '1.6' }}>
                                             {item.a}
                                         </div>
                                     )}
@@ -440,6 +376,10 @@ const Pediatrics: React.FC = () => {
                         </div>
                     </div>
                 </section>
+
+                <LeadSection title="Get a free Pediatrics billing assessment" />
+
+                <RelatedLinks links={specialtyRelatedLinks} />
 
                 {/* Final CTA */}
                 <section className="specialties-cta-enhanced">

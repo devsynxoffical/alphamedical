@@ -1,0 +1,658 @@
+{
+  "/": {
+    "hash": "83850693341454cc",
+    "date": "2026-12-25"
+  },
+  "/services": {
+    "hash": "a0f2bf4266151e30",
+    "date": "2026-11-23"
+  },
+  "/medical-billing-services": {
+    "hash": "331e9678507c0c2f",
+    "date": "2026-12-24"
+  },
+  "/revenue-cycle-management-services": {
+    "hash": "ccf469edcc615c16",
+    "date": "2026-12-24"
+  },
+  "/medical-billing-for-small-practices": {
+    "hash": "e5e4ce682076714d",
+    "date": "2026-12-25"
+  },
+  "/medical-billing-services-florida": {
+    "hash": "f8821048f8b1887c",
+    "date": "2026-12-24"
+  },
+  "/medical-billing-services-virginia": {
+    "hash": "6b2b4150262d863b",
+    "date": "2026-12-24"
+  },
+  "/denial-management-services": {
+    "hash": "4fc1aa637d70a747",
+    "date": "2026-12-24"
+  },
+  "/medical-coding-services": {
+    "hash": "37eb81aebaea9ed3",
+    "date": "2026-12-28"
+  },
+  "/medical-credentialing-service": {
+    "hash": "734b2c50a17f52f6",
+    "date": "2026-12-06"
+  },
+  "/medical-payment-posting-services": {
+    "hash": "d7110b097b626188",
+    "date": "2026-12-07"
+  },
+  "/virtual-medical-assistant-services": {
+    "hash": "29b643dfa4fb42ca",
+    "date": "2026-12-17"
+  },
+  "/virtual-medical-receptionist-services": {
+    "hash": "32200df53e92e788",
+    "date": "2026-12-10"
+  },
+  "/healthcare-seo-services": {
+    "hash": "f42a74c70950fe37",
+    "date": "2026-12-10"
+  },
+  "/medical-billing-specialities": {
+    "hash": "084a20ce9b00bbbe",
+    "date": "2026-12-24"
+  },
+  "/specialties/internal-medicine": {
+    "hash": "6260a1ea65e737bf",
+    "date": "2026-12-24"
+  },
+  "/specialties/allergy-immunology": {
+    "hash": "35bfec90a41c3167",
+    "date": "2026-12-24"
+  },
+  "/specialties/orthopedics": {
+    "hash": "3319caeb5ee7e8b6",
+    "date": "2026-12-24"
+  },
+  "/specialties/pain-management": {
+    "hash": "5390fe82178c5eb3",
+    "date": "2026-12-24"
+  },
+  "/specialties/neurology": {
+    "hash": "9c536af845156640",
+    "date": "2026-12-24"
+  },
+  "/specialties/gastroenterology": {
+    "hash": "6de2153f805b9119",
+    "date": "2026-12-24"
+  },
+  "/specialties/general-surgery": {
+    "hash": "c11599284c38091b",
+    "date": "2026-12-24"
+  },
+  "/specialties/anesthesiology": {
+    "hash": "693720250bdf6e95",
+    "date": "2026-12-24"
+  },
+  "/specialties/cardiology": {
+    "hash": "35c18d0b5271c9aa",
+    "date": "2026-12-24"
+  },
+  "/specialties/dermatology": {
+    "hash": "1e9457cadf530ba1",
+    "date": "2026-12-24"
+  },
+  "/specialties/emergency-medicine": {
+    "hash": "a6ad2d216670e28e",
+    "date": "2026-12-24"
+  },
+  "/specialties/gynecology-obstetrics": {
+    "hash": "7a5efcb29b542bf9",
+    "date": "2026-12-25"
+  },
+  "/specialties/hematology-oncology": {
+    "hash": "d5065a38d0647928",
+    "date": "2026-12-25"
+  },
+  "/specialties/pediatrics": {
+    "hash": "e0984d8b040a496a",
+    "date": "2026-12-25"
+  },
+  "/specialties/plastic-surgery": {
+    "hash": "9904b639544eb40f",
+    "date": "2026-12-24"
+  },
+  "/specialties/psychiatry": {
+    "hash": "bf4aaebe749bb178",
+    "date": "2026-12-24"
+  },
+  "/specialties/mental-health-counseling": {
+    "hash": "f25caef0a1e90e4a",
+    "date": "2026-12-25"
+  },
+  "/specialties/radiology": {
+    "hash": "1d0bc365c3de5cf5",
+    "date": "2026-12-24"
+  },
+  "/specialties/reproductive-endocrinology": {
+    "hash": "849a247a0c40db68",
+    "date": "2026-12-24"
+  },
+  "/specialties/rheumatology": {
+    "hash": "14d216efe55565a7",
+    "date": "2026-12-24"
+  },
+  "/specialties/urology": {
+    "hash": "fc8bb5e9f8e51202",
+    "date": "2026-12-24"
+  },
+  "/specialties/nurse-practitioner": {
+    "hash": "a8868621991e8a6e",
+    "date": "2026-12-24"
+  },
+  "/about-us": {
+    "hash": "48536f1657952b32",
+    "date": "2026-11-24"
+  },
+  "/contact": {
+    "hash": "2f433551abdc9488",
+    "date": "2026-12-06"
+  },
+  "/blog": {
+    "hash": "ce01efc2c2133e16",
+    "date": "2026-12-28"
+  },
+  "/blog/top-10-reasons-for-medical-claim-denials-and-how-to-fix-them": {
+    "hash": "d565c5c08f15ce1e",
+    "date": "2026-12-28"
+  },
+  "/blog/how-to-reduce-medical-claim-denials-complete-guide": {
+    "hash": "830853c06c9406d1",
+    "date": "2026-12-28"
+  },
+  "/blog/how-much-does-medical-billing-cost": {
+    "hash": "82675423c0ea0c63",
+    "date": "2026-12-28"
+  },
+  "/blog/how-long-does-medical-credentialing-take": {
+    "hash": "f46167d38dd4ec91",
+    "date": "2026-12-28"
+  },
+  "/blog/medical-billing-vs-medical-coding": {
+    "hash": "7776245ce03d1f35",
+    "date": "2026-12-28"
+  },
+  "/blog/can-an-health-insurance-company-reverse-a-paid-claim": {
+    "hash": "af95941d918e71c0",
+    "date": "2026-12-28"
+  },
+  "/blog/what-is-void-claim-in-medical-billing": {
+    "hash": "662ca1ea22b04635",
+    "date": "2026-12-28"
+  },
+  "/blog/difference-between-reversal-and-recoupment-in-medical-billing": {
+    "hash": "a4ee81e17df6cd8a",
+    "date": "2026-12-28"
+  },
+  "/blog/rendering-vs-referring-provider": {
+    "hash": "36e2485ee6dba472",
+    "date": "2026-12-28"
+  },
+  "/blog/what-is-the-icd-10-code-for-adhd": {
+    "hash": "6072ac26efb244bd",
+    "date": "2026-12-28"
+  },
+  "/blog/what-is-the-icd-10-code-for-anxiety": {
+    "hash": "31e7b45f6ba4108f",
+    "date": "2026-12-28"
+  },
+  "/blog/what-is-authorization-in-medical-billing": {
+    "hash": "fe72f8e291f60867",
+    "date": "2026-12-28"
+  },
+  "/blog/steps-involved-in-the-medical-billing-cycle": {
+    "hash": "791d7c41432fe089",
+    "date": "2026-12-28"
+  },
+  "/blog/in-house-vs-outsourced-medical-billing": {
+    "hash": "12d05c968bbcb5e9",
+    "date": "2026-12-28"
+  },
+  "/blog/annual-cpt-code-updates-how-practices-should-prepare": {
+    "hash": "20916f4efce97f6d",
+    "date": "2026-12-28"
+  },
+  "/denial-codes": {
+    "hash": "9f74d8b9fb31b531",
+    "date": "2026-12-25"
+  },
+  "/denial-codes/co-16": {
+    "hash": "ac9bf03c4ad5f744",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-97": {
+    "hash": "80240195b8aa281e",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-45": {
+    "hash": "7bdbff85d326e8cc",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/pr-1": {
+    "hash": "a1140c789f0b4636",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-4": {
+    "hash": "eb65b3cb2aa412e4",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-11": {
+    "hash": "76f979042318cd65",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-18": {
+    "hash": "36fe7eab4da1e30a",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-22": {
+    "hash": "c9932fdd2e85d590",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-29": {
+    "hash": "bcbd41e1c157e2f1",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-50": {
+    "hash": "42c4c16cdbf8941f",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-109": {
+    "hash": "0db29833311a9735",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-197": {
+    "hash": "9ff115ccfc057684",
+    "date": "2026-12-28"
+  },
+  "/free-consultation": {
+    "hash": "ad2f5ff8a55b39ef",
+    "date": "2026-11-23"
+  },
+  "/book-appointment": {
+    "hash": "36a167eee7f15847",
+    "date": "2026-12-06"
+  },
+  "/sitemap": {
+    "hash": "3216a2a7574567c5",
+    "date": "2026-12-28"
+  },
+  "/privacy-policy": {
+    "hash": "029d3b0993886d23",
+    "date": "2026-11-24"
+  },
+  "/terms-and-conditions": {
+    "hash": "1f444903afb21d31",
+    "date": "2026-11-23"
+  },
+  "/blog/what-is-the-icd-10-code-for-depression": {
+    "hash": "f9f77bdf04ca863c",
+    "date": "2026-12-28"
+  },
+  "/blog/what-is-the-icd-10-code-for-ptsd": {
+    "hash": "c095ae1a61e3ca29",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/pr-2": {
+    "hash": "eccc540547db4233",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/pr-3": {
+    "hash": "3d772b730113a693",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-24": {
+    "hash": "759908d3a3cdec51",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-59": {
+    "hash": "589e7669f5a91671",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-96": {
+    "hash": "6e716c7231fa0f7f",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-151": {
+    "hash": "ac49094bdf8a2e52",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-252": {
+    "hash": "3bee4364953ce22c",
+    "date": "2026-12-28"
+  },
+  "/blog/what-is-the-icd-10-code-for-bipolar-disorder": {
+    "hash": "7c5aec95dab2e47d",
+    "date": "2026-12-28"
+  },
+  "/blog/what-is-the-icd-10-code-for-autism": {
+    "hash": "f664eb7984b1545e",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-119": {
+    "hash": "bfb4ae0b3f410916",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-27": {
+    "hash": "7d07169c59373ff7",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-23": {
+    "hash": "7210ca259f2a411e",
+    "date": "2026-12-28"
+  },
+  "/blog/modifier-25-in-medical-billing": {
+    "hash": "78dcb5b34f818967",
+    "date": "2026-12-28"
+  },
+  "/blog/modifier-59-vs-x-modifiers": {
+    "hash": "67e678a2a90cd587",
+    "date": "2026-12-28"
+  },
+  "/blog/timely-filing-limits-in-medical-billing": {
+    "hash": "b0d9f105bdfa5ed6",
+    "date": "2026-12-28"
+  },
+  "/blog/cms-1500-claim-form-box-by-box-guide": {
+    "hash": "374e2576eba283eb",
+    "date": "2026-12-28"
+  },
+  "/blog/era-vs-eob-how-to-read-a-remittance": {
+    "hash": "75e3f1a757cc2423",
+    "date": "2026-12-28"
+  },
+  "/blog/what-is-the-icd-10-code-for-insomnia": {
+    "hash": "066912706435c8cd",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-253": {
+    "hash": "d559a4ce845cff00",
+    "date": "2026-12-28"
+  },
+  "/blog/corrected-claim-frequency-code-7": {
+    "hash": "21fb3dc0e6b60617",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-216": {
+    "hash": "ef23e19bb6b96c6d",
+    "date": "2026-12-28"
+  },
+  "/blog/what-is-the-icd-10-code-for-ocd": {
+    "hash": "73a8cc2ce1b6a82b",
+    "date": "2026-12-28"
+  },
+  "/blog/modifier-26-and-tc-professional-vs-technical-component": {
+    "hash": "6e4e644cb64cfc57",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-204": {
+    "hash": "503b81bd19703aab",
+    "date": "2026-12-28"
+  },
+  "/blog/coordination-of-benefits-primary-vs-secondary-insurance": {
+    "hash": "a910f4c60c3efab7",
+    "date": "2026-12-28"
+  },
+  "/blog/npi-type-1-vs-type-2": {
+    "hash": "be73c57f29c0daed",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-167": {
+    "hash": "f59cbd222c881d15",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-107": {
+    "hash": "73eb522ac843cc3d",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-272": {
+    "hash": "9b81c94bbf87607b",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-299": {
+    "hash": "b8fc687d229a4e59",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/pr-31": {
+    "hash": "ddf69dc2aa8c9289",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-234": {
+    "hash": "ae9bd4b984840dfb",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-236": {
+    "hash": "9416f6c75d6d8e46",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-226": {
+    "hash": "85efc733eecad58e",
+    "date": "2026-12-28"
+  },
+  "/remark-codes": {
+    "hash": "a144f578e57dce63",
+    "date": "2026-12-24"
+  },
+  "/remark-codes/n130": {
+    "hash": "82f78b227e6b92e0",
+    "date": "2026-12-28"
+  },
+  "/remark-codes/m127": {
+    "hash": "0a5b37e194ad1ba8",
+    "date": "2026-12-28"
+  },
+  "/remark-codes/n115": {
+    "hash": "1ef9e767b0d17466",
+    "date": "2026-12-28"
+  },
+  "/remark-codes/m15": {
+    "hash": "e3dd71fdf5cffc45",
+    "date": "2026-12-28"
+  },
+  "/remark-codes/ma130": {
+    "hash": "f907fefea9b0035d",
+    "date": "2026-12-28"
+  },
+  "/remark-codes/n290": {
+    "hash": "8aced6b8aeb3b977",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-129": {
+    "hash": "e188e69f93918d90",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-131": {
+    "hash": "d2222c5c60e0da88",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-150": {
+    "hash": "ba150def97c79d51",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-242": {
+    "hash": "0f8caa76d1abb137",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-a1": {
+    "hash": "7287329597c35b38",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-256": {
+    "hash": "39b643d844ab01bd",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-b7": {
+    "hash": "fd4c850ee08f6def",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-55": {
+    "hash": "fe663dde269d4de3",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-8": {
+    "hash": "38494406e0323d4b",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-198": {
+    "hash": "9a3ce0330f7909a6",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-222": {
+    "hash": "4483844ac812fe64",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-288": {
+    "hash": "9a3b61629a4ed60f",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-5": {
+    "hash": "a33361751e8eea8b",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-58": {
+    "hash": "1d5d28a24d99359d",
+    "date": "2026-12-28"
+  },
+  "/specialties/laboratory-billing": {
+    "hash": "1475380fff9104ee",
+    "date": "2026-12-25"
+  },
+  "/specialties/urgent-care": {
+    "hash": "389042723594b023",
+    "date": "2026-12-25"
+  },
+  "/specialties/dental-billing": {
+    "hash": "b57895cd7e939225",
+    "date": "2026-12-25"
+  },
+  "/specialties/physical-therapy": {
+    "hash": "93eeb43ab86d22d9",
+    "date": "2026-12-25"
+  },
+  "/denial-codes/co-231": {
+    "hash": "b272c30f77ebadab",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-273": {
+    "hash": "d2dd663fa7799745",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-193": {
+    "hash": "b8b7ceb2faa1e60e",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-246": {
+    "hash": "eea065b9ee46d463",
+    "date": "2026-12-28"
+  },
+  "/denial-codes/co-95": {
+    "hash": "e2e1ddbf95747e0f",
+    "date": "2026-12-28"
+  },
+  "/modifiers": {
+    "hash": "c0906491d42484c0",
+    "date": "2026-12-28"
+  },
+  "/modifiers/modifier-24": {
+    "hash": "ae7406f600c88210",
+    "date": "2026-12-28"
+  },
+  "/modifiers/modifier-51": {
+    "hash": "dab942ed0f9e5d5c",
+    "date": "2026-12-28"
+  },
+  "/modifiers/modifier-95": {
+    "hash": "1cd9ec0148b901fa",
+    "date": "2026-12-28"
+  },
+  "/modifiers/modifier-kx": {
+    "hash": "0be1aa99bdc16433",
+    "date": "2026-12-28"
+  },
+  "/modifiers/modifier-xu": {
+    "hash": "d763da6cf9db0ee3",
+    "date": "2026-12-28"
+  },
+  "/modifiers/modifier-22": {
+    "hash": "ed467b5bceb88645",
+    "date": "2026-12-28"
+  },
+  "/modifiers/modifier-50": {
+    "hash": "1f42bd3791e9444c",
+    "date": "2026-12-28"
+  },
+  "/modifiers/modifier-57": {
+    "hash": "b737441846cecb32",
+    "date": "2026-12-28"
+  },
+  "/modifiers/modifier-76": {
+    "hash": "a63651fbac060567",
+    "date": "2026-12-28"
+  },
+  "/modifiers/modifier-79": {
+    "hash": "38cac9b55a5d5a9d",
+    "date": "2026-12-28"
+  },
+  "/cpt-codes": {
+    "hash": "03f22b60542d6cf5",
+    "date": "2026-12-28"
+  },
+  "/cpt-codes/g2211": {
+    "hash": "8a97f1bb13fcea99",
+    "date": "2026-12-28"
+  },
+  "/cpt-codes/90791": {
+    "hash": "164bb71904dbf177",
+    "date": "2026-12-28"
+  },
+  "/cpt-codes/g0438-g0439-annual-wellness-visit": {
+    "hash": "345b88dc74986ae0",
+    "date": "2026-12-28"
+  },
+  "/cpt-codes/99213-vs-99214-vs-99215": {
+    "hash": "cb381ba612043749",
+    "date": "2026-12-28"
+  },
+  "/cpt-codes/place-of-service-codes": {
+    "hash": "09fb24e18a906037",
+    "date": "2026-12-28"
+  },
+  "/blog/what-is-caqh-proview": {
+    "hash": "a9ea922882d35424",
+    "date": "2026-12-28"
+  },
+  "/blog/advance-beneficiary-notice-abn-medicare": {
+    "hash": "e94e228d5974a0d8",
+    "date": "2026-12-28"
+  },
+  "/blog/coinsurance-vs-copay": {
+    "hash": "5ce1d1b16a0767fa",
+    "date": "2026-12-28"
+  },
+  "/blog/what-is-a-superbill": {
+    "hash": "4e012487f3120d3f",
+    "date": "2026-12-28"
+  },
+  "/blog/what-is-the-icd-10-code-for-schizophrenia": {
+    "hash": "f4eb210a8e77a082",
+    "date": "2026-12-28"
+  },
+  "/blog/icd-10-code-for-alcohol-use-disorder-f10-20": {
+    "hash": "a93379385036b109",
+    "date": "2026-12-28"
+  },
+  "/blog/icd-10-code-for-opioid-use-disorder": {
+    "hash": "f6e4198de6c4e752",
+    "date": "2026-12-28"
+  },
+  "/editorial-policy": {
+    "hash": "cab1e8d223baa7a0",
+    "date": "2026-12-28"
+  }
+}

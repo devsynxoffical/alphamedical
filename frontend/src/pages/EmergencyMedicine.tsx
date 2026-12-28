@@ -1,8 +1,11 @@
 import React, { useEffect } from 'react'
 import { Link } from 'react-router-dom'
-import { CheckCircle, Shield, TrendingUp, Users, Activity, FileText, Settings, ChevronDown, ChevronUp, Star, Database, DollarSign, ArrowLeft } from 'lucide-react'
+import { CheckCircle, Shield, TrendingUp, Users, Activity, FileText, Settings, ChevronDown, ChevronUp, Database, DollarSign, ArrowLeft, ShieldCheck } from 'lucide-react'
 import PageTitle from '../components/PageTitle'
-import drMichal from '../Images/doc lessa jenn.jpg'
+import RelatedLinks from '../components/RelatedLinks'
+import SpecialtyInsights from '../components/SpecialtyInsights'
+import LeadSection from '../components/LeadSection'
+import { specialtyRelatedLinks } from '../data/relatedLinks'
 import '../App.css'
 
 const EmergencyMedicine: React.FC = () => {
@@ -21,7 +24,7 @@ const EmergencyMedicine: React.FC = () => {
     return (
         <div className="internal-medicine-page">
             <PageTitle
-                title="Emergency Medicine Medical Billing Services | AlphaMedi Assist"
+                title="Emergency Medicine Billing Services | Alpha Medi Assist"
                 description="Expert emergency medicine medical billing services by AlphaMedi Assist. Accurate coding, faster claims, and optimized revenue cycle management."
             />
 
@@ -30,7 +33,7 @@ const EmergencyMedicine: React.FC = () => {
                 <section className="specialty-hero-enhanced">
                     <div className="container">
                         <div className="specialty-hero-content">
-                            <Link to="/specialties" className="back-link-enhanced">
+                            <Link to="/medical-billing-specialities" className="back-link-enhanced">
                                 <ArrowLeft size={16} />
                                 Back to Specialties
                             </Link>
@@ -42,25 +45,21 @@ const EmergencyMedicine: React.FC = () => {
                                         Efficient billing is critical for emergency medicine practices where high patient volume, rapid care delivery, and complex payer rules intersect. At AlphaMedi Assist, we specialize in emergency medicine medical billing services to manage claims, coding accuracy, and complete revenue cycle management. Our solutions reduce administrative strain, improve reimbursement timelines, and ensure HIPAA-compliant billing for emergency departments and physician groups.
                                     </p>
 
-                                    <div className="testimonial-badge">
-                                        <div className="doctor-image">
-                                            <img src={drMichal} alt="Dr. Michal" />
-                                        </div>
-                                        <div className="rating">
-                                            <Star size={20} fill="#ffc107" color="#ffc107" />
-                                            <span>5/5</span>
-                                            <span>Ratings</span>
-                                        </div>
-                                        <div className="doctor-info">
-                                            <span className="doctor-name">Dr. Michal</span>
-                                            <span className="years">6 Years working with AlphaMedi Assist</span>
-                                        </div>
+                                    <div className="testimonial-badge trust-badge">
+                                      <div className="trust-badge-icon"><ShieldCheck size={36} aria-hidden="true" /></div>
+                                      <div className="doctor-info">
+                                        <span className="doctor-name">HIPAA-compliant billing team</span>
+                                        <span className="years">Offices in Spotsylvania, VA and St. Petersburg, FL</span>
+                                      </div>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </section>
+
+                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
+                <SpecialtyInsights id="emergency-medicine" name="Emergency Medicine" />
 
                 {/* About Section - Redesigned Layout */}
                 <section className="section bg-white">
@@ -72,7 +71,7 @@ const EmergencyMedicine: React.FC = () => {
                                     AlphaMedi Assist is a trusted provider of emergency medicine medical billing services for hospitals, physician-owned emergency groups, freestanding emergency departments, and critical care facilities across the United States. Our billing experts understand the unique challenges emergency providers face, including time-based coding, medical necessity documentation, and frequent payer audits.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 
@@ -125,37 +124,37 @@ const EmergencyMedicine: React.FC = () => {
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Certified specialists experienced in emergency medicine coding and documentation</h4>
+                                    <h3>Certified specialists experienced in emergency medicine coding and documentation</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Settings size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Comprehensive emergency medicine revenue cycle management solutions</h4>
+                                    <h3>Comprehensive emergency medicine revenue cycle management solutions</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Shield size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>HIPAA-compliant workflows protecting sensitive patient data</h4>
+                                    <h3>HIPAA-compliant workflows protecting sensitive patient data</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><TrendingUp size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Faster reimbursements with reduced claim denials</h4>
+                                    <h3>Faster reimbursements with reduced claim denials</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Activity size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Scalable services for single-site and multi-facility emergency departments</h4>
+                                    <h3>Scalable services for single-site and multi-facility emergency departments</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><FileText size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Dedicated support and clear performance reporting</h4>
+                                    <h3>Dedicated support and clear performance reporting</h3>
                                 </div>
                             </div>
                         </div>
@@ -312,71 +311,6 @@ const EmergencyMedicine: React.FC = () => {
                     </div>
                 </section>
 
-                {/* Testimonials - Centered */}
-                <section className="section">
-                    <div className="container">
-                        <div className="section-header text-center">
-                            <h2>Testimonials</h2>
-                        </div>
-                        <div className="testimonials-grid">
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">“AlphaMedi Assist improved our emergency department collections and reduced denials.”</p>
-                                <p className="testimonial-author">Dr. Emily Harris, New York</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">“Reliable emergency medicine billing services with excellent reporting.”</p>
-                                <p className="testimonial-author">Dr. Michael Lee, California</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">“Their understanding of emergency medicine coding made a big difference.”</p>
-                                <p className="testimonial-author">Dr. Sarah Thompson, Texas</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">“Outsourcing emergency billing to Alpha Medi Assist streamlined our operations.”</p>
-                                <p className="testimonial-author">Dr. John Matthews, Florida</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">“Professional emergency billing support with consistent follow-ups.”</p>
-                                <p className="testimonial-author">Michael P., Practice Manager, Texas</p>
-                            </div>
-                        </div>
-                    </div>
-                </section>
 
                 {/* FAQ Section */}
                 <section className="section bg-light">
@@ -387,33 +321,35 @@ const EmergencyMedicine: React.FC = () => {
                         <div className="faq-container" style={{ maxWidth: '800px', margin: '0 auto' }}>
                             {[
                                 {
-                                    q: "1. What are emergency medicine medical billing services?",
+                                    q: "What are emergency medicine medical billing services?",
                                     a: "They include coding, claims submission, patient billing, and revenue cycle management for emergency departments and physician groups."
                                 },
                                 {
-                                    q: "2. Do you handle critical care billing?",
+                                    q: "Do you handle critical care billing?",
                                     a: "Yes, we specialize in emergency medicine critical care billing and time-based services."
                                 },
                                 {
-                                    q: "3. Are your services HIPAA-compliant?",
+                                    q: "Are your services HIPAA-compliant?",
                                     a: "Yes, all workflows meet strict HIPAA standards."
                                 },
                                 {
-                                    q: "4. Can you support hospital-based emergency departments?",
+                                    q: "Can you support hospital-based emergency departments?",
                                     a: "Absolutely. Our services scale for hospitals and freestanding emergency facilities."
                                 },
                                 {
-                                    q: "5. How quickly can services start?",
+                                    q: "How quickly can services start?",
                                     a: "Most emergency practices are onboarded within a few days."
                                 },
                                 {
-                                    q: "6. Do you provide detailed reporting?",
+                                    q: "Do you provide detailed reporting?",
                                     a: "Yes, we provide transparent financial and operational reports."
                                 }
                             ].map((item, index) => (
                                 <div key={index} className="faq-item" style={{ marginBottom: '1rem', border: '1px solid #e0e0e0', borderRadius: '8px', overflow: 'hidden', background: 'white' }}>
                                     <button
                                         onClick={() => toggleFaq(index)}
+                                        aria-expanded={openFaq === index}
+                                        data-faq-q
                                         style={{
                                             width: '100%',
                                             display: 'flex',
@@ -432,8 +368,8 @@ const EmergencyMedicine: React.FC = () => {
                                         {item.q}
                                         {openFaq === index ? <ChevronUp size={20} /> : <ChevronDown size={20} />}
                                     </button>
-                                    {openFaq === index && (
-                                        <div style={{ padding: '0 1.5rem 1.5rem', color: '#666', lineHeight: '1.6' }}>
+                                    {(
+                                        <div data-faq-a hidden={openFaq !== index} style={{ padding: '0 1.5rem 1.5rem', color: '#666', lineHeight: '1.6' }}>
                                             {item.a}
                                         </div>
                                     )}
@@ -442,6 +378,10 @@ const EmergencyMedicine: React.FC = () => {
                         </div>
                     </div>
                 </section>
+
+                <LeadSection title="Get a free Emergency Medicine billing assessment" />
+
+                <RelatedLinks links={specialtyRelatedLinks} />
 
                 {/* Final CTA */}
                 <section className="specialties-cta-enhanced">

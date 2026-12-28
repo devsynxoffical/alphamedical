@@ -1,8 +1,11 @@
 import React, { useEffect } from 'react'
 import { Link } from 'react-router-dom'
-import { CheckCircle, Shield, TrendingUp, Users, Activity, FileText, Settings, ChevronDown, ChevronUp, Star, Database, DollarSign, ArrowLeft } from 'lucide-react'
+import { CheckCircle, Shield, TrendingUp, Users, Activity, FileText, Settings, ChevronDown, ChevronUp, Database, DollarSign, ArrowLeft, ShieldCheck } from 'lucide-react'
 import PageTitle from '../components/PageTitle'
-import drEmily from '../Images/doc lessa jenn.jpg'
+import RelatedLinks from '../components/RelatedLinks'
+import LeadSection from '../components/LeadSection'
+import SpecialtyInsights from '../components/SpecialtyInsights'
+import { specialtyRelatedLinks } from '../data/relatedLinks'
 import '../App.css'
 
 const OBGYN: React.FC = () => {
@@ -21,8 +24,8 @@ const OBGYN: React.FC = () => {
     return (
         <div className="internal-medicine-page">
             <PageTitle
-                title="OB-GYN Medical Billing Services | AlphaMedi Assist"
-                description="Streamline OB-GYN medical billing services with AlphaMedi Assist. Expert coding, claims, and revenue cycle management for obstetrics and gynecology practices."
+                title="OB-GYN Medical Billing Services | Alpha Medi Assist"
+                description="OB-GYN medical billing ready for CPT 2027 maternity changes: per-encounter prenatal and postpartum billing, new delivery codes, GYN surgery and denials."
             />
 
             <div className="specialty-detail-page internal-medicine-page">
@@ -30,7 +33,7 @@ const OBGYN: React.FC = () => {
                 <section className="specialty-hero-enhanced">
                     <div className="container">
                         <div className="specialty-hero-content">
-                            <Link to="/specialties" className="back-link-enhanced">
+                            <Link to="/medical-billing-specialities" className="back-link-enhanced">
                                 <ArrowLeft size={16} />
                                 Back to Specialties
                             </Link>
@@ -39,28 +42,24 @@ const OBGYN: React.FC = () => {
                                 <div className="specialty-hero-text">
                                     <h1 className="specialty-title">OB-GYN Medical Billing Services</h1>
                                     <p className="specialty-description">
-                                        Efficient billing is crucial for OB-GYN practices to maintain smooth operations, maximize revenue, and focus on patient care. At AlphaMedi Assist, we specialize in OB-GYN medical billing services that streamline claims, coding, and revenue cycle management (RCM) for gynecology and obstetrics practices. Our expert solutions reduce administrative burdens, improve reimbursements, and ensure HIPAA-compliant processes, allowing your team to concentrate on delivering exceptional patient care.
+                                        Alpha Medi Assist provides OB-GYN medical billing and RCM services for obstetrics and gynecology practices. We handle the CPT 2027 maternity changes (global codes for 2026 deliveries, per-encounter prenatal and postpartum visits and new labor and delivery codes from 2027), bill mid-pregnancy coverage changes accurately, separate high-risk ultrasounds and GYN procedures with the right modifiers, and work every denial to payment.
                                     </p>
 
-                                    <div className="testimonial-badge">
-                                        <div className="doctor-image">
-                                            <img src={drEmily} alt="Dr. Emily" />
-                                        </div>
-                                        <div className="rating">
-                                            <Star size={20} fill="#ffc107" color="#ffc107" />
-                                            <span>5/5</span>
-                                            <span>Ratings</span>
-                                        </div>
-                                        <div className="doctor-info">
-                                            <span className="doctor-name">Dr. Emily</span>
-                                            <span className="years">6 Years working with AlphaMedi Assist</span>
-                                        </div>
+                                    <div className="testimonial-badge trust-badge">
+                                      <div className="trust-badge-icon"><ShieldCheck size={36} aria-hidden="true" /></div>
+                                      <div className="doctor-info">
+                                        <span className="doctor-name">HIPAA-compliant billing team</span>
+                                        <span className="years">Offices in Spotsylvania, VA and St. Petersburg, FL</span>
+                                      </div>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </section>
+
+                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
+                <SpecialtyInsights id="gynecology-obstetrics" name="OB/GYN" />
 
                 {/* About Section - Redesigned Layout */}
                 <section className="section bg-white">
@@ -72,7 +71,7 @@ const OBGYN: React.FC = () => {
                                     AlphaMedi Assist is a leading provider of OB/GYN billing services across the United States. Our team of experienced billing specialists delivers comprehensive gynecology medical billing services designed to optimize financial performance for private clinics, multi-provider facilities, and hospital-affiliated OB-GYN practices.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about" className="btn btn-primary">Learn more</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about Alpha Medi Assist</Link>
                                 </div>
                             </div>
 
@@ -131,37 +130,37 @@ const OBGYN: React.FC = () => {
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Skilled specialists trained in OB/GYN billing services and coding standards</h4>
+                                    <h3>Skilled specialists trained in OB/GYN billing services and coding standards</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Settings size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Comprehensive OB‑GYN revenue cycle management solutions, covering claims, coding, and reporting</h4>
+                                    <h3>Comprehensive OB‑GYN revenue cycle management solutions, covering claims, coding, and reporting</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Shield size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>HIPAA-compliant workflows to protect sensitive patient information</h4>
+                                    <h3>HIPAA-compliant workflows to protect sensitive patient information</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><TrendingUp size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Faster reimbursements and reduced claim denials</h4>
+                                    <h3>Faster reimbursements and reduced claim denials</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Activity size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Scalable services for solo practitioners, multi-provider clinics, and hospital-affiliated OB-GYN offices</h4>
+                                    <h3>Scalable services for solo practitioners, multi-provider clinics, and hospital-affiliated OB-GYN offices</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><FileText size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Transparent reporting and dedicated support to guide financial decisions</h4>
+                                    <h3>Transparent reporting and dedicated support to guide financial decisions</h3>
                                 </div>
                             </div>
                         </div>
@@ -310,71 +309,6 @@ const OBGYN: React.FC = () => {
                     </div>
                 </section>
 
-                {/* Testimonials - Centered */}
-                <section className="section">
-                    <div className="container">
-                        <div className="section-header text-center">
-                            <h2>Testimonials</h2>
-                        </div>
-                        <div className="testimonials-grid">
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">"Alpha Medi Assist’s OB-GYN medical billing services significantly reduced our claim denials and improved revenue."</p>
-                                <p className="testimonial-author">Dr. Emily Harris, New York</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">"Professional and accurate OB/GYN billing services. Workflow efficiency and collections improved tremendously."</p>
-                                <p className="testimonial-author">Dr. Michael Lee, California</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">"Their OB‑GYN RCM services made administrative tasks seamless and stress-free."</p>
-                                <p className="testimonial-author">Dr. Sarah Thompson, Texas</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">"Outsourcing gynecology billing services to Alpha Medi Assist was one of the best decisions for our clinic."</p>
-                                <p className="testimonial-author">Dr. John Matthews, Florida</p>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="stars">
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                    <Star fill="#FFD700" color="#FFD700" size={18} />
-                                </div>
-                                <p className="testimonial-text">"Reliable OB-GYN billing consultants who handle claims, denials, and patient statements professionally."</p>
-                                <p className="testimonial-author">Michael P., Practice Manager, Texas</p>
-                            </div>
-                        </div>
-                    </div>
-                </section>
 
                 {/* FAQ Section */}
                 <section className="section bg-light">
@@ -412,6 +346,8 @@ const OBGYN: React.FC = () => {
                                 <div key={index} className="faq-item" style={{ marginBottom: '1rem', border: '1px solid #e0e0e0', borderRadius: '8px', overflow: 'hidden', background: 'white' }}>
                                     <button
                                         onClick={() => toggleFaq(index)}
+                                        aria-expanded={openFaq === index}
+                                        data-faq-q
                                         style={{
                                             width: '100%',
                                             display: 'flex',
@@ -430,8 +366,8 @@ const OBGYN: React.FC = () => {
                                         {index + 1}. {item.q}
                                         {openFaq === index ? <ChevronUp size={20} /> : <ChevronDown size={20} />}
                                     </button>
-                                    {openFaq === index && (
-                                        <div style={{ padding: '0 1.5rem 1.5rem', color: '#666', lineHeight: '1.6' }}>
+                                    {(
+                                        <div data-faq-a hidden={openFaq !== index} style={{ padding: '0 1.5rem 1.5rem', color: '#666', lineHeight: '1.6' }}>
                                             {item.a}
                                         </div>
                                     )}
@@ -440,6 +376,10 @@ const OBGYN: React.FC = () => {
                         </div>
                     </div>
                 </section>
+
+                <LeadSection title="Get a free OB-GYN billing assessment" />
+
+                <RelatedLinks links={specialtyRelatedLinks} />
 
                 {/* Final CTA */}
                 <section className="specialties-cta-enhanced">

@@ -1,14 +1,17 @@
 import React from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowLeft, Star, CheckCircle, Shield, Quote, TrendingUp, Users, FileText, Lock, Activity, BarChart } from 'lucide-react'
+import { ArrowLeft, CheckCircle, Shield, TrendingUp, Users, FileText, Lock, Activity, BarChart, ShieldCheck } from 'lucide-react'
 import PageTitle from '../components/PageTitle'
-import drLissaJenn from '../Images/doc lessa jenn.jpg'
+import RelatedLinks from '../components/RelatedLinks'
+import LeadSection from '../components/LeadSection'
+import SpecialtyInsights from '../components/SpecialtyInsights'
+import { specialtyRelatedLinks } from '../data/relatedLinks'
 
 const InternalMedicine: React.FC = () => {
     return (
         <>
             <PageTitle
-                title="Internal Medicine Medical Billing Services | Alpha Medi Assist"
+                title="Internal Medicine Billing Services | Alpha Medi Assist"
                 description="Streamline Internal Medicine Medical Billing Services with Alpha Medi Assist. Expert coding, claims, and RCM solutions for your practice."
             />
 
@@ -17,7 +20,7 @@ const InternalMedicine: React.FC = () => {
                 <section className="specialty-hero-enhanced">
                     <div className="container">
                         <div className="specialty-hero-content">
-                            <Link to="/specialties" className="back-link-enhanced">
+                            <Link to="/medical-billing-specialities" className="back-link-enhanced">
                                 <ArrowLeft size={16} />
                                 Back to Specialties
                             </Link>
@@ -31,25 +34,21 @@ const InternalMedicine: React.FC = () => {
 
 
 
-                                    <div className="testimonial-badge">
-                                        <div className="doctor-image">
-                                            <img src={drLissaJenn} alt="Dr. Lissa Jenn" />
-                                        </div>
-                                        <div className="rating">
-                                            <Star size={20} fill="#ffc107" color="#ffc107" />
-                                            <span>5/5</span>
-                                            <span>Ratings</span>
-                                        </div>
-                                        <div className="doctor-info">
-                                            <span className="doctor-name">Dr. Lissa Jenn</span>
-                                            <span className="years">6 Years working with Alpha Medi Assist</span>
-                                        </div>
+                                    <div className="testimonial-badge trust-badge">
+                                      <div className="trust-badge-icon"><ShieldCheck size={36} aria-hidden="true" /></div>
+                                      <div className="doctor-info">
+                                        <span className="doctor-name">HIPAA-compliant billing team</span>
+                                        <span className="years">Offices in Spotsylvania, VA and St. Petersburg, FL</span>
+                                      </div>
                                     </div>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </section>
+
+                {/* Specialty-specific billing detail first: codes, modifiers, denials, payer rules, FAQs */}
+                <SpecialtyInsights id="internal-medicine" name="Internal medicine" />
 
                 {/* About Section */}
                 <section className="section bg-white">
@@ -64,7 +63,7 @@ const InternalMedicine: React.FC = () => {
                                     We provide medical billing services for internal medicine practices across the United States, helping providers streamline operations while maximizing revenue.
                                 </p>
                                 <div className="about-cta-wrapper">
-                                    <Link to="/about" className="btn btn-primary">Learn more about us</Link>
+                                    <Link to="/about-us" className="btn btn-primary">Learn more about us</Link>
                                 </div>
                             </div>
 
@@ -248,88 +247,43 @@ const InternalMedicine: React.FC = () => {
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><CheckCircle size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Experienced billing specialists trained for internal medicine practices</h4>
+                                    <h3>Experienced billing specialists trained for internal medicine practices</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><CheckCircle size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Comprehensive medical billing for internal medicine covering all aspects of RCM</h4>
+                                    <h3>Comprehensive medical billing for internal medicine covering all aspects of RCM</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Shield size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>HIPAA-compliant processes to protect patient data</h4>
+                                    <h3>HIPAA-compliant processes to protect patient data</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><TrendingUp size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Faster reimbursements and reduced claim denials</h4>
+                                    <h3>Faster reimbursements and reduced claim denials</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><Users size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Scalable solutions for practices of any size</h4>
+                                    <h3>Scalable solutions for practices of any size</h3>
                                 </div>
                             </div>
                             <div className="why-choose-card">
                                 <div className="why-choose-icon"><HeadphonesIcon size={24} /></div>
                                 <div className="why-choose-content">
-                                    <h4>Dedicated 24/7 support and transparent reporting</h4>
+                                    <h3>Dedicated 24/7 support and transparent reporting</h3>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </section>
 
-                {/* Testimonials Section */}
-                <section className="testimonials-enhanced section">
-                    <div className="container">
-                        <div className="testimonials-header">
-                            <h2>Testimonials</h2>
-                        </div>
-                        <div className="testimonials-grid">
-                            <div className="testimonial-card-enhanced">
-                                <div className="quote-icon"><Quote size={24} /></div>
-                                <p className="testimonial-quote">"Alpha Medi Assist streamlined our Internal Medicine Medical Billing Services, reducing errors and increasing revenue."</p>
-                                <div className="testimonial-author">
-                                    <span className="author-name">Dr. Lissa Jenn, Massachusetts</span>
-                                </div>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="quote-icon"><Quote size={24} /></div>
-                                <p className="testimonial-quote">"Fast, accurate, and hassle-free medical billing for internal medicine practices. Highly recommended!"</p>
-                                <div className="testimonial-author">
-                                    <span className="author-name">Dr. Theo James, New York</span>
-                                </div>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="quote-icon"><Quote size={24} /></div>
-                                <p className="testimonial-quote">"Reliable medical billing internal medicine solutions improved our collections and workflow efficiency."</p>
-                                <div className="testimonial-author">
-                                    <span className="author-name">Emilia Munro, California</span>
-                                </div>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="quote-icon"><Quote size={24} /></div>
-                                <p className="testimonial-quote">"Their Internal Medicine RCM services helped our practice manage claims efficiently and reduce administrative burden."</p>
-                                <div className="testimonial-author">
-                                    <span className="author-name">Dr. Branden Griffiths, Florida</span>
-                                </div>
-                            </div>
-                            <div className="testimonial-card-enhanced">
-                                <div className="quote-icon"><Quote size={24} /></div>
-                                <p className="testimonial-quote">"Outsourcing internal medicine billing to Alpha Medi Assist was one of the best decisions for our clinic."</p>
-                                <div className="testimonial-author">
-                                    <span className="author-name">Michael P., Practice Manager, Texas</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </section>
 
                 {/* FAQ Section */}
                 <section className="section bg-light">
@@ -339,32 +293,36 @@ const InternalMedicine: React.FC = () => {
                         </div>
                         <div className="faq-grid">
                             <div className="faq-item">
-                                <h3>1. What are Internal Medicine Medical Billing Services?</h3>
-                                <p>Services that handle coding, claims, insurance verification, patient billing, and revenue cycle management for internal medicine practices.</p>
+                                <h3 data-faq-q>What are Internal Medicine Medical Billing Services?</h3>
+                                <p data-faq-a>Services that handle coding, claims, insurance verification, patient billing, and revenue cycle management for internal medicine practices.</p>
                             </div>
                             <div className="faq-item">
-                                <h3>2. Can you manage multi-provider practices?</h3>
-                                <p>Yes, our outsourced internal medicine billing scales for practices of all sizes.</p>
+                                <h3 data-faq-q>Can you manage multi-provider practices?</h3>
+                                <p data-faq-a>Yes, our outsourced internal medicine billing scales for practices of all sizes.</p>
                             </div>
                             <div className="faq-item">
-                                <h3>3. Are your services HIPAA compliant?</h3>
-                                <p>Absolutely. All processes follow strict HIPAA guidelines for data security.</p>
+                                <h3 data-faq-q>Are your services HIPAA compliant?</h3>
+                                <p data-faq-a>Absolutely. All processes follow strict HIPAA guidelines for data security.</p>
                             </div>
                             <div className="faq-item">
-                                <h3>4. How quickly can services be implemented?</h3>
-                                <p>Services can start within a few days after practice assessment and integration.</p>
+                                <h3 data-faq-q>How quickly can services be implemented?</h3>
+                                <p data-faq-a>Services can start within a few days after practice assessment and integration.</p>
                             </div>
                             <div className="faq-item">
-                                <h3>5. Do you provide detailed reporting?</h3>
-                                <p>Yes. We provide comprehensive insights into revenues, claims, and outstanding balances.</p>
+                                <h3 data-faq-q>Do you provide detailed reporting?</h3>
+                                <p data-faq-a>Yes. We provide comprehensive insights into revenues, claims, and outstanding balances.</p>
                             </div>
                             <div className="faq-item">
-                                <h3>6. How are denied claims handled?</h3>
-                                <p>Our team monitors denials, corrects errors, and submits appeals for maximum reimbursement.</p>
+                                <h3 data-faq-q>How are denied claims handled?</h3>
+                                <p data-faq-a>Our team monitors denials, corrects errors, and submits appeals for maximum reimbursement.</p>
                             </div>
                         </div>
                     </div>
                 </section>
+
+                <LeadSection title="Get a free Internal Medicine billing assessment" />
+
+                <RelatedLinks links={specialtyRelatedLinks} />
 
                 {/* CTA Section */}
                 <section className="specialty-cta-enhanced section">

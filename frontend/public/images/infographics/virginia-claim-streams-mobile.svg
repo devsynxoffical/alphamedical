@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 962" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img">
+<title>Virginia medical billing has 3 claim streams: Medicare Part B claims processed by Palmetto GBA for Jurisdiction M, Virginia Medicaid (Cardinal Care, administered by DMAS) with most members in managed care plans, and commercial payers, each with its own enrollment, prior authorization and timely filing rules.</title>
+<rect width="600" height="962" fill="#eff6ff"/>
+<text x="300.0" y="58" text-anchor="middle" font-size="31" font-weight="800" fill="#0f172a">Virginia: 3 claim streams</text>
+<text x="300.0" y="92" text-anchor="middle" font-size="19" fill="#475569">Each payer has its own rules</text>
+<g><rect x="40.0" y="120" width="520" height="222" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+<circle cx="300.0" cy="176.0" r="28.0" fill="#2563eb"/>
+<text x="300.0" y="185.0" text-anchor="middle" font-size="24.0" font-weight="700" fill="#fff">1</text>
+<text x="300.0" y="242.0" text-anchor="middle" font-size="22.0" font-weight="700" fill="#0f172a">Medicare Part B</text>
+<text x="300.0" y="276.0" text-anchor="middle" font-size="18.0" fill="#475569">Claims go to Palmetto GBA,</text>
+<text x="300.0" y="302.0" text-anchor="middle" font-size="18.0" fill="#475569">the Medicare contractor</text>
+<text x="300.0" y="328.0" text-anchor="middle" font-size="18.0" fill="#475569">for Jurisdiction M</text>
+</g>
+<g><rect x="40.0" y="360" width="520" height="222" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+<circle cx="300.0" cy="416.0" r="28.0" fill="#2563eb"/>
+<text x="300.0" y="425.0" text-anchor="middle" font-size="24.0" font-weight="700" fill="#fff">2</text>
+<text x="300.0" y="482.0" text-anchor="middle" font-size="22.0" font-weight="700" fill="#0f172a">Virginia Medicaid</text>
+<text x="300.0" y="516.0" text-anchor="middle" font-size="18.0" fill="#475569">Cardinal Care, run by DMAS;</text>
+<text x="300.0" y="542.0" text-anchor="middle" font-size="18.0" fill="#475569">most members are in</text>
+<text x="300.0" y="568.0" text-anchor="middle" font-size="18.0" fill="#475569">managed care plans</text>
+</g>
+<g><rect x="40.0" y="600" width="520" height="222" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+<circle cx="300.0" cy="656.0" r="28.0" fill="#2563eb"/>
+<text x="300.0" y="665.0" text-anchor="middle" font-size="24.0" font-weight="700" fill="#fff">3</text>
+<text x="300.0" y="722.0" text-anchor="middle" font-size="22.0" font-weight="700" fill="#0f172a">Commercial payers</text>
+<text x="300.0" y="756.0" text-anchor="middle" font-size="18.0" fill="#475569">Large regional and</text>
+<text x="300.0" y="782.0" text-anchor="middle" font-size="18.0" fill="#475569">national carriers, each</text>
+<text x="300.0" y="808.0" text-anchor="middle" font-size="18.0" fill="#475569">with its own rules</text>
+</g>
+<rect x="40.0" y="846" width="520.0" height="86" rx="22" fill="#2563eb"/>
+<text x="300.0" y="882" text-anchor="middle" font-size="19" font-weight="600" fill="#fff">We track each payer’s rules and deadlines</text>
+<text x="300.0" y="909" text-anchor="middle" font-size="18" fill="#fff">so claims are followed up on time</text>
+</svg>

@@ -31,7 +31,8 @@ h2,
 h3,
 h4,
 h5,
-h6 {
+h6,
+.h4-look {
   font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
   font-weight: 700;
   line-height: 1.2;
@@ -53,7 +54,8 @@ h3 {
   font-weight: 600;
 }
 
-h4 {
+h4,
+.h4-look {
   font-size: 1.5rem;
   font-weight: 600;
 }
@@ -725,12 +727,19 @@ header.header.scrolled,
 
 .footer-content {
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr;
+  grid-template-columns: 1.6fr 1fr 1fr 1.3fr;
   gap: 3rem;
   margin-bottom: 2rem;
 }
 
-.footer-section h4 {
+@media (min-width: 769px) and (max-width: 1100px) {
+  .footer-content {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.footer-section h4,
+.footer-section .h4-look {
   color: #1A1A1A;
   margin-bottom: 1.5rem;
   font-size: 1.2rem;
@@ -1648,7 +1657,8 @@ header.header.scrolled,
   flex-shrink: 0;
 }
 
-.feature-content h4 {
+.feature-content h4,
+.feature-content .h4-look {
   margin-bottom: 0.5rem;
   color: white;
   font-size: 1.2rem;
@@ -2323,7 +2333,9 @@ header.header.scrolled,
 }
 
 /* Ensure Specialty Title is aligned */
-.service-card h4 {
+.service-card h4,
+/* Ensure Specialty Title is aligned */
+.service-card .h4-look {
   margin-top: 1rem;
   text-align: center;
 }
@@ -2512,7 +2524,8 @@ header.header.scrolled,
   margin-bottom: 1rem;
 }
 
-.visual-card h4 {
+.visual-card h4,
+.visual-card .h4-look {
   font-size: 1.1rem;
   margin-bottom: 0.5rem;
   color: #1A1A1A;
@@ -2589,7 +2602,8 @@ header.header.scrolled,
   gap: 1rem;
 }
 
-.author-info h4 {
+.author-info h4,
+.author-info .h4-look {
   font-size: 1.1rem;
   margin-bottom: 0.25rem;
   color: #1A1A1A;
@@ -2894,7 +2908,8 @@ header.header.scrolled,
   margin-bottom: 1.5rem;
 }
 
-.service-features h4 {
+.service-features h4,
+.service-features .h4-look {
   font-size: 1.1rem;
   margin-bottom: 1rem;
   color: #1A1A1A;
@@ -3047,7 +3062,8 @@ header.header.scrolled,
   margin-bottom: 1rem;
 }
 
-.benefit-card h4 {
+.benefit-card h4,
+.benefit-card .h4-look {
   font-size: 1.2rem;
   margin-bottom: 1rem;
   color: #1A1A1A;
@@ -3092,7 +3108,8 @@ header.header.scrolled,
   flex-shrink: 0;
 }
 
-.step-content h4 {
+.step-content h4,
+.step-content .h4-look {
   margin-bottom: 0.5rem;
   color: #1A1A1A;
 }
@@ -3143,7 +3160,9 @@ header.header.scrolled,
 }
 
 .specialty-challenges h4,
-.specialty-solutions h4 {
+.specialty-solutions h4,
+.specialty-challenges .h4-look,
+.specialty-solutions .h4-look {
   font-size: 1.1rem;
   margin-bottom: 1rem;
   color: #1A1A1A;
@@ -3224,7 +3243,8 @@ header.header.scrolled,
   margin-bottom: 1rem;
 }
 
-.solution-card h4 {
+.solution-card h4,
+.solution-card .h4-look {
   font-size: 1.2rem;
   margin-bottom: 1rem;
   color: #1A1A1A;
@@ -3462,7 +3482,8 @@ header.header.scrolled,
   transform: scale(1.1) rotate(5deg);
 }
 
-.value-content-redesigned h4 {
+.value-content-redesigned h4,
+.value-content-redesigned .h4-look {
   font-size: 1.35rem;
   font-weight: 700;
   margin-bottom: 0.75rem;
@@ -3732,7 +3753,8 @@ header.header.scrolled,
   box-shadow: 0 6px 20px rgba(33, 150, 243, 0.3);
 }
 
-.value-content-creative h4 {
+.value-content-creative h4,
+.value-content-creative .h4-look {
   font-size: 1.1rem;
   font-weight: 700;
   margin-bottom: 0.5rem;
@@ -4289,7 +4311,8 @@ header.header.scrolled,
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
 }
 
-.feature-item h4 {
+.feature-item h4,
+.feature-item .h4-look {
   margin-bottom: 0.5rem;
   color: #1A1A1A;
 }
@@ -4457,7 +4480,8 @@ header.header.scrolled,
   color: #2196F3;
 }
 
-.contact-item h4 {
+.contact-item h4,
+.contact-item .h4-look {
   margin-bottom: 0.5rem;
   color: #1A1A1A;
 }
@@ -5275,7 +5299,8 @@ header.header.scrolled,
   flex-shrink: 0;
 }
 
-.value-content h4 {
+.value-content h4,
+.value-content .h4-look {
   font-size: 1.2rem;
   font-weight: 600;
   color: #1A1A1A;
@@ -5545,7 +5570,8 @@ header.header.scrolled,
   gap: 1rem;
 }
 
-.author-info h4 {
+.author-info h4,
+.author-info .h4-look {
   font-size: 1.2rem;
   font-weight: 700;
   color: #1A1A1A;
@@ -6012,7 +6038,8 @@ header.header.scrolled,
   justify-content: center;
 }
 
-.author-info h4 {
+.author-info h4,
+.author-info .h4-look {
   font-size: 1.1rem;
   font-weight: 600;
   color: #1A1A1A;
@@ -8257,7 +8284,8 @@ header.header.scrolled,
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
 }
 
-.feature-content h4 {
+.feature-content h4,
+.feature-content .h4-look {
   font-size: 1.1rem;
   font-weight: 600;
   color: #1A1A1A;
@@ -8320,7 +8348,8 @@ header.header.scrolled,
   color: white;
 }
 
-.benefit-content h4 {
+.benefit-content h4,
+.benefit-content .h4-look {
   font-size: 1.2rem;
   font-weight: 600;
   color: #1A1A1A;
@@ -8422,7 +8451,8 @@ header.header.scrolled,
   z-index: 3;
 }
 
-.step-details h4 {
+.step-details h4,
+.step-details .h4-look {
   font-size: 1.3rem;
   font-weight: 600;
   color: #1A1A1A;
@@ -8789,7 +8819,8 @@ header.header.scrolled,
   color: white;
 }
 
-.why-choose-content h4 {
+.why-choose-content h4,
+.why-choose-content .h4-look {
   font-size: 1.2rem;
   font-weight: 600;
   color: #1A1A1A;
@@ -9246,7 +9277,8 @@ header.header.scrolled,
   color: white;
 }
 
-.why-choose-item h4 {
+.why-choose-item h4,
+.why-choose-item .h4-look {
   font-size: 1.2rem;
   font-weight: 600;
   color: #1A1A1A;
@@ -10530,7 +10562,8 @@ header.header.scrolled,
   opacity: 0.8;
 }
 
-.services-page .step-card h4 {
+.services-page .step-card h4,
+.services-page .step-card .h4-look {
   margin-bottom: 1rem;
   color: #1e3a8a;
 }
@@ -10647,7 +10680,8 @@ header.header.scrolled,
   padding: 2rem;
 }
 
-.services-page .faq-item h4 {
+.services-page .faq-item h4,
+.services-page .faq-item .h4-look {
   color: #1e3a8a;
   margin-bottom: 1rem;
   font-size: 1.2rem;
@@ -10984,7 +11018,8 @@ header.header.scrolled,
   padding: 2rem;
 }
 
-.value-sleek-item h4 {
+.value-sleek-item h4,
+.value-sleek-item .h4-look {
   font-size: 1.5rem !important;
   margin-bottom: 1.25rem !important;
   font-weight: 800 !important;
@@ -11027,7 +11062,8 @@ header.header.scrolled,
   transition: all 0.3s ease;
 }
 
-.choose-sleek-card h4 {
+.choose-sleek-card h4,
+.choose-sleek-card .h4-look {
   font-size: 1.5rem !important;
   font-weight: 800 !important;
   margin-bottom: 1.5rem !important;
@@ -11064,7 +11100,8 @@ header.header.scrolled,
   text-align: center;
 }
 
-.approach-item h4 {
+.approach-item h4,
+.approach-item .h4-look {
   text-align: center;
 }
 
@@ -11293,7 +11330,8 @@ header.header.scrolled,
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
 }
 
-.feature-card-enhanced h4 {
+.feature-card-enhanced h4,
+.feature-card-enhanced .h4-look {
   font-size: 1.3rem !important;
   margin-bottom: 0 !important;
   /* Let gap handle spacing */
@@ -11767,3 +11805,58 @@ header.header.scrolled,
     padding: 1rem;
   }
 }
+/* Service pages: hero photo and infographic */
+.service-hero-photo { flex: 0 0 42%; max-width: 520px; }
+.service-hero-photo img { width: 100%; height: auto; border-radius: 18px; box-shadow: 0 12px 32px rgba(15, 23, 42, 0.15); display: block; }
+.service-figure { margin: 2rem auto 0; max-width: 1200px; }
+.service-figure img { width: 100%; height: auto; border-radius: 16px; display: block; }
+.service-figure figcaption { text-align: center; color: #475569; font-size: 0.95rem; margin-top: 0.85rem; }
+.service-description a { color: #1d4ed8; font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+@media (max-width: 768px) {
+  .service-hero-photo { flex: none; max-width: 100%; width: 100%; }
+}
+
+/* Service template card titles are h3 (correct heading order); keep the former h4 look. */
+.feature-card-enhanced h3 { font-size: 1.3rem !important; margin-bottom: 0 !important; line-height: 1.3 !important; }
+.step-details h3 { font-size: 1.3rem; font-weight: 600; color: #1A1A1A; margin-bottom: 0.5rem; }
+.service-faqs h3[data-faq-q] { font-size: 1.5rem; }
+.booking-intro { max-width: 640px; margin: 0.5rem auto 0; line-height: 1.6; font-size: 0.95rem; opacity: 0.9; }
+.why-choose-content h3 { font-size: 1.2rem; font-weight: 600; color: #1A1A1A; margin-bottom: 0.5rem; line-height: 1.2; }
+
+/* Visually hidden, read by screen readers and crawlers (e.g. a section H2 that the design does not show) */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+/* Testimonial names were h4 (not real headings); now p.h4-look with the same line height */
+.author-info p.h4-look { line-height: 1.2; }
+
+/* Specialty hero trust badge (replaced the stock-photo rating badge) */
+.trust-badge { gap: 1.25rem; justify-content: flex-start; }
+.trust-badge-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 3px solid #2196F3;
+  background: #eff6ff;
+  color: #1d4ed8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+@media (max-width: 768px) {
+  .trust-badge { flex-direction: row; gap: 1rem; padding: 1.25rem; }
+  .trust-badge .doctor-info { text-align: left; }
+}
+
+/* Specialty card headings link to their specialty pages */
+.specialty-card h3 a { color: inherit; text-decoration: none; }
+.specialty-card h3 a:hover, .specialty-card h3 a:focus-visible { color: #1e6fd9; text-decoration: underline; }

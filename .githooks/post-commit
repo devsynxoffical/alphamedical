@@ -1,0 +1,10 @@
+#!/bin/sh
+# Push every commit made on main straight to origin/main (owner rule, see CLAUDE.md).
+# Enable with: git config core.hooksPath .githooks
+branch=$(git rev-parse --abbrev-ref HEAD)
+[ "$branch" = "main" ] || exit 0
+for i in 1 2 3 4; do
+  git -c push.negotiate=true push -q origin main && exit 0
+  sleep $((i * 2))
+done
+echo "post-commit: push to origin main failed; run 'git push origin main'" >&2

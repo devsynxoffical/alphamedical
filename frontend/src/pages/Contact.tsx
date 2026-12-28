@@ -65,8 +65,8 @@ const Contact: React.FC = () => {
   return (
     <>
       <PageTitle
-        title="Contact Us - Alpha Medi Assist | Get in Touch"
-        description="Get in touch with Alpha Medi Assist for expert medical billing services, coding solutions, and practice management inquiries."
+        title="Contact Alpha Medi Assist | Medical Billing Company"
+        description="Contact Alpha Medi Assist: call +1 424-542-7170 or email info@alphamediassist.com. Offices in Spotsylvania, VA and St. Petersburg, FL."
       />
       <div className="contact-page">
         {/* Split Hero Section (inspired design) */}
@@ -74,17 +74,17 @@ const Contact: React.FC = () => {
           <div className="contact-hero-inner">
             <div className="contact-hero-left">
               <div className="split-badge">We’re here to help</div>
-              <h1>Contact Us</h1>
+              <h1>Contact Alpha Medi Assist</h1>
               <p>
                 Whether you have a question about our services, need assistance with medical billing,
                 or want to discuss how Alpha Medi Assist can support your practice, we’re ready to connect.
               </p>
-              <Link to="/about" className="btn btn-primary split-btn">
-                Learn More <ArrowRight size={18} />
+              <Link to="/about-us" className="btn btn-primary split-btn">
+                About Alpha Medi Assist <ArrowRight size={18} />
               </Link>
             </div>
             <div className="contact-hero-right">
-              <img
+              <img loading="lazy" decoding="async" width={1280} height={720}
                 src={contactHeroImg}
                 alt="Team discussing strategy"
                 className="contact-hero-image"
@@ -109,21 +109,21 @@ const Contact: React.FC = () => {
                   <div className="contact-item">
                     <Mail size={20} className="text-primary" />
                     <div>
-                      <h4>Email</h4>
+                      <h3 className="h4-look">Email</h3>
                       <a href="mailto:info@alphamediassist.com">info@alphamediassist.com</a>
                     </div>
                   </div>
                   <div className="contact-item">
                     <Phone size={20} className="text-primary" />
                     <div>
-                      <h4>Phone</h4>
+                      <h3 className="h4-look">Phone</h3>
                       <a href="tel:+14245427170">+1 (424) 542-7170</a>
                     </div>
                   </div>
                   <div className="contact-item">
                     <MapPin size={20} className="text-primary" />
                     <div>
-                      <h4>Locations</h4>
+                      <h3 className="h4-look">Locations</h3>
                       <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', marginTop: '0.25rem' }}>
                         <div>
                           <strong>Spotsylvania, VA</strong>

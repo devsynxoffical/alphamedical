@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 640" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img">
+<title>Anesthesia billing: 4 denials to prevent: CO-59 multiple procedure cut (prevent it: rank procedures and verify the reduction); CO-4 modifier error (prevent it: add the modifier the code requires); CO-151 units or frequency (prevent it: match units to the record and payer limits); CO-16 missing information (prevent it: scrub claims for every required field).</title>
+<rect width="600" height="640" fill="#eff6ff"/>
+<text x="300.0" y="56" text-anchor="middle" font-size="25" font-weight="800" fill="#0f172a">Anesthesia: 4 denials to prevent</text>
+<text x="300.0" y="88" text-anchor="middle" font-size="18" fill="#475569">The codes we see most, and how we stop them</text>
+<g><rect x="30.0" y="112" width="262" height="236" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+<rect x="106.5" y="136.0" width="109.0" height="42.0" rx="21.0" fill="#2563eb"/>
+<text x="161.0" y="164.0" text-anchor="middle" font-size="22.0" font-weight="800" fill="#fff">CO-59</text>
+<text x="161.0" y="216.0" text-anchor="middle" font-size="21.0" font-weight="700" fill="#0f172a">Multiple procedure cut</text>
+<line x1="60.0" y1="236.0" x2="262.0" y2="236.0" stroke="#bfdbfe" stroke-width="2"/>
+<text x="161.0" y="264.0" text-anchor="middle" font-size="16.0" font-weight="700" fill="#2563eb">PREVENT IT</text>
+<text x="161.0" y="292.0" text-anchor="middle" font-size="18.0" fill="#475569">Rank procedures and</text>
+<text x="161.0" y="317.0" text-anchor="middle" font-size="18.0" fill="#475569">verify the reduction</text>
+</g>
+<g><rect x="308.0" y="112" width="262" height="236" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+<rect x="392.0" y="136.0" width="94.0" height="42.0" rx="21.0" fill="#2563eb"/>
+<text x="439.0" y="164.0" text-anchor="middle" font-size="22.0" font-weight="800" fill="#fff">CO-4</text>
+<text x="439.0" y="216.0" text-anchor="middle" font-size="21.0" font-weight="700" fill="#0f172a">Modifier error</text>
+<line x1="338.0" y1="236.0" x2="540.0" y2="236.0" stroke="#bfdbfe" stroke-width="2"/>
+<text x="439.0" y="264.0" text-anchor="middle" font-size="16.0" font-weight="700" fill="#2563eb">PREVENT IT</text>
+<text x="439.0" y="292.0" text-anchor="middle" font-size="18.0" fill="#475569">Add the modifier</text>
+<text x="439.0" y="317.0" text-anchor="middle" font-size="18.0" fill="#475569">the code requires</text>
+</g>
+<g><rect x="30.0" y="364" width="262" height="236" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+<rect x="99.0" y="388.0" width="124.0" height="42.0" rx="21.0" fill="#2563eb"/>
+<text x="161.0" y="416.0" text-anchor="middle" font-size="22.0" font-weight="800" fill="#fff">CO-151</text>
+<text x="161.0" y="468.0" text-anchor="middle" font-size="21.0" font-weight="700" fill="#0f172a">Units or frequency</text>
+<line x1="60.0" y1="488.0" x2="262.0" y2="488.0" stroke="#bfdbfe" stroke-width="2"/>
+<text x="161.0" y="516.0" text-anchor="middle" font-size="16.0" font-weight="700" fill="#2563eb">PREVENT IT</text>
+<text x="161.0" y="544.0" text-anchor="middle" font-size="18.0" fill="#475569">Match units to the</text>
+<text x="161.0" y="569.0" text-anchor="middle" font-size="18.0" fill="#475569">record and payer limits</text>
+</g>
+<g><rect x="308.0" y="364" width="262" height="236" rx="18" fill="#fff" stroke="#bfdbfe" stroke-width="2"/>
+<rect x="384.5" y="388.0" width="109.0" height="42.0" rx="21.0" fill="#2563eb"/>
+<text x="439.0" y="416.0" text-anchor="middle" font-size="22.0" font-weight="800" fill="#fff">CO-16</text>
+<text x="439.0" y="468.0" text-anchor="middle" font-size="21.0" font-weight="700" fill="#0f172a">Missing information</text>
+<line x1="338.0" y1="488.0" x2="540.0" y2="488.0" stroke="#bfdbfe" stroke-width="2"/>
+<text x="439.0" y="516.0" text-anchor="middle" font-size="16.0" font-weight="700" fill="#2563eb">PREVENT IT</text>
+<text x="439.0" y="544.0" text-anchor="middle" font-size="18.0" fill="#475569">Scrub claims for</text>
+<text x="439.0" y="569.0" text-anchor="middle" font-size="18.0" fill="#475569">every required field</text>
+</g>
+</svg>
